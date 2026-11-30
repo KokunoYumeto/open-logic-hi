@@ -1,4 +1,4 @@
-% Part: computability
+% Part: turing-machines
 % Chapter: machines-computations
 % Section: configuration
 
@@ -49,13 +49,14 @@
 \begin{defn}[आरंभिक विन्यास]
 $M$ का आगत $I \in \Sigma^*$ के लिए \emph{आरंभिक विन्यास} है:
 \[
-\tuple{\TMendtape \frown I, 1, q_0}.
+\tuple{\TMendtape \frown I \frown \TMblank, 1, q_0}.
 \]
 \end{defn}
 
 \begin{explain}
 प्रतीक~$\frown$, \emph{संलग्नन} के लिए है---आगत अक्षर-शृंखला बाएँ
-अंत-चिह्नक के तुरंत बाद आरंभ होती है।
+अंत-चिह्नक के तुरंत दाईं ओर आरंभ होती है। अंतिम~$\TMblank$ यह सुनिश्चित करता है कि
+आगत रिक्त होने पर भी खाना~$1$ मौजूद हो।
 \end{explain}
 
 \begin{defn}

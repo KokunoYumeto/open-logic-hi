@@ -15,6 +15,22 @@
 
 \olsection{\usetoken{S}{derivability} के गुण}
 
+\begin{editorial}
+यह अनुभाग शास्त्रीय अभिगृहीतों की एक अलग प्रस्तुति का उपयोग करता है। Ax0 में
+विधानात्मक सर्वसत्यों के सभी दृष्टांत हैं। Ax1 में
+$\lforall[x][!A] \lif \Subst{!A}{t}{x}$ हैं, जहाँ $t$, $x$ के लिए
+!!{free for} है; Ax2 है $\lforall[x][(!A \lif !B)] \lif
+(\lforall[x][!A] \lif \lforall[x][!B])$; और जब $x$, $!A$ में मुक्त नहीं है,
+तब Ax3 है $!A \lif \lforall[x][!A]$। इन अभिगृहीतों के सभी परिमित
+सार्वपरिमाणित संवरक भी अभिगृहीत हैं। यदि अस्तित्वपरक परिमाणक आदिम है, तो
+$\lexists[x][!A] \liff \lnot\lforall[x][\lnot !A]$ के सभी परिमित
+सार्वपरिमाणित संवरक भी शामिल करें। एकमात्र अनुमान-नियम पूर्वपक्ष-स्थापन है।
+यहाँ $\mathsf{Thm}_\Gamma$ वह समुच्चय है जो इस नियम द्वारा अभिगृहीतों और
+$\Gamma$ से मिलता है; अतः हर !!{derivation} केवल परिमित संख्या में
+पूर्वाधारों का उपयोग करती है। Ax0--Ax3 नाम और आगे के प्रमाण इसी प्रस्तुति
+को संदर्भित करते हैं, \olref[qua]{sec} के परिमाणक-नियमों को नहीं।
+\end{editorial}
+
 \begin{prop}[एकदिष्टता] यदि $\Gamma \subseteq \Delta$ और $\Gamma \Proves !A$,
 तो $\Delta \Proves !A$ भी। \end{prop}
 
@@ -25,7 +41,7 @@ $\Delta \Proves !A$ भी दिखाती है। \end{proof}
 \begin{prop}\ollabel{prop:provability} $\Gamma \Proves !A$ तभी और केवल तभी जब
 $\Gamma\cup \{\lnot!A \}$ असंगत हो। \end{prop}
 
-\begin{prop} \begin{enumerate}
+\begin{prop}\ollabel{prop:provability-properties} \begin{enumerate}
 \item \ollabel{prop:provability-contr} यदि $\Gamma \Proves !A$ और $\Gamma
 \cup \{ !A\} \Proves \lfalse$, तो $\Gamma$ असंगत है।
 
@@ -73,16 +89,16 @@ $\Gamma \Proves !B$।}{}
 चूँकि $\Gamma_0 \subseteq \Gamma$ और $\Gamma_1 \subseteq \Gamma$,
 इसलिए $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; अतः $\Gamma \Proves \lfalse$।
 
-\item मान लें $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$।
+\item मान लें $\Gamma_0 \cup\{!A\} \Proves \lfalse$।
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & मान्यता \\ 
-2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & निगमन प्रमेय\\
-3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\ 
-4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\ 
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & मान्यता \\ 
+2. & $\Gamma_0 \Proves !A \lif \lfalse$ & निगमन प्रमेय\\
+3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\ 
+4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\ 
 \end{derivation}
 
-\item मान लें $\Gamma \cup \{ !A \} \Proves \lfalse$ और
+\item मान लें $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ और
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 
 \begin{derivation} 
@@ -122,7 +138,7 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A \land !B$ & मान्यता \\ 
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\ 
-3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
+3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
 \end{derivation}
 
 अतः $\Gamma \Proves !A$। इसी प्रकार आरंभ होने वाली !!{derivation} दिखाती
@@ -132,8 +148,9 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 \tagitem{defAnd}{}{\iftag{probAnd}{अभ्यास।}{अभ्यास।}}
 
 % prop:provability-mp 
-\tagitem{defIf}{}{ \iftag{probIf}{अभ्यास।}{ मान लें $\Gamma_0 \Proves !A$
-और $\Gamma_0 \Proves !A \lif !B $ दोनों।
+\tagitem{defIf}{}{ \iftag{probIf}{अभ्यास।}{ ऐसा उभयनिष्ठ परिमित
+$\Gamma_0 \subseteq \Gamma$ चुनें कि $\Gamma_0 \Proves !A$ और
+$\Gamma_0 \Proves !A \lif !B $ दोनों हों।
 
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A$ & मान्यता \\ 
@@ -141,7 +158,7 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
-चूँकि $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$, इसका अर्थ है कि $\Gamma
+चूँकि $\Gamma_0 \subseteq \Gamma$, इसका अर्थ है कि $\Gamma
 \Proves !B$।}}
 
 % prop:provability-lif 
@@ -166,7 +183,7 @@ $\Gamma \Proves !B$ का प्रमाण इसी प्रकार ह�
 \end{proof}
 
 \begin{probtag}{probOr,probAnd,probIf}
-\olref[fol][axd][prv]{prop:provability} का प्रमाण पूरा कीजिए।
+\olref[fol][axd][prv-alt]{prop:provability-properties} का प्रमाण पूरा कीजिए।
 \end{probtag}
 
 \begin{thm}[सामान्यीकरण] \ollabel{thm:Generalization} यदि $\Gamma \Proves
@@ -199,7 +216,7 @@ MP से $\Gamma
 $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ यह अनुक्रम
 $\Subst{!A}{x}{c}$ का,~$\Gamma$ से, प्रमाण है। वास्तव में, प्रत्येक
 $i=1,\ldots,n$ के
-लिए: \begin{itemize} \item यदि $!A$ कोई अभिगृहीत है, तो
+लिए: \begin{itemize} \item यदि $!A_i$ कोई अभिगृहीत है, तो
 $\Subst{!A_i}{x}{c}$ भी; \item यदि $!A_i \in \Gamma$, तो क्योंकि $c$,
 $\Gamma$ में नहीं है, $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$; \item यदि
 $!A_i$, $!A_j$ और $!A_j \lif !A_i$ से मिलता है, तो $\Subst{!A_i}{x}{c}$,
@@ -227,7 +244,7 @@ $c$,~$!A$ में उसके लिए !!{free for} है। स्पष�
 $x$, $y$ के लिए,~$\Subst{!A}{y}{c}$ में !!{free for} है।
 \end{lem}
 
-\begin{proof} यदि $x$, $y$ के लिए,~$\Subst{!A}{y}{x}$ में !!{free for} नहीं
+\begin{proof} यदि $x$, $y$ के लिए,~$\Subst{!A}{y}{c}$ में !!{free for} नहीं
 है, तो $y$ का कोई मुक्त आविर्भाव, $\Subst{!A}{y}{c}$ में, किसी परिमाणक
 $\lforall[x]$ के क्षेत्र में आता है। पर परिकल्पना से $y$,~$!A$ में मुक्त
 नहीं है; अतः ऐसे सभी आविर्भाव प्रतिस्थापन $\Subst{}{y}{c}$ से आते हैं। तब
@@ -246,7 +263,7 @@ $c$ का कोई आविर्भाव $\lforall[x]$ के क्षे�
 परिकल्पनाओं से $y$, $c$ के लिए,~$!A$ में !!{free for} है और $x$,~$!A$ में
 मुक्त नहीं है; अतः पिछले \olref{lem:free-for} से $y$, $x$ के लिए,
 ~$\Subst{!A}{x}{c}$ में !!{free for} है। इससे
-$\lforall[x][\Subst{!A}{x}{c} \lif \Subst{!A}{x}{c} \Subst{}{y}{x}]$
+$\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$
 एक अभिगृहीत (\textbf{Ax1}) है। चूँकि $x$,~$!A$ में मुक्त नहीं है, इसलिए
 $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$; अतः
 \[

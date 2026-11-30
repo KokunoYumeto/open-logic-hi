@@ -1,6 +1,6 @@
 % Part: normal-modal-logic
-% Chapter: frame-correspondence
-% Section: standard-translation
+% Chapter: frame-definability
+% Section: second-order-definability
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -21,10 +21,11 @@
 एकस्थानिक !!{predicate}~$P_i$ भी होता है।
 
 \begin{defn}
-  \emph{मानक अनुवाद}~$\ST_x(!A)$ आगमनात्मक रूप से इस प्रकार परिभाषित है:
+  \emph{मानक अनुवाद}~$\ST_x(!A)$ आगमनात्मक रूप से इस प्रकार परिभाषित है।
+  मोडल उपबंधों में $y$ नया चुनें, और आवश्यकतानुसार बंधित चरों के नाम बदलें:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \lfalse$.}}{}
-  \tagitem{prvTrue}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \ltrue$.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\ST_x(\indfrm) = \ltrue$.}}{}
   \item \indcase{!A}{\Obj p_i}{$\ST_x(\indfrm) = \Atom{P_i}{x}$.}
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\ST_x(\indfrm) = \lnot \ST_x(!B)$.}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
@@ -34,7 +35,7 @@
   \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
       \lif \ST_x(!C))$.}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
-      \liff \ST_x(!C))}$.}{}
+      \liff \ST_x(!C))$.}}{}
   \tagitem{prvBox}{\indcase{!A}{\Box !B}{$\ST_x(\indfrm) =
       \lforall[y][(\Atom{Q}{x,y} \lif \ST_y(!B))]$.}}{}
   \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{$\ST_x(\indfrm) =
@@ -81,7 +82,8 @@ $V(\Obj p_i)$ हैं। इसलिए यह आश्चर्यजनक
 \end{prop}
 
 \begin{proof}
-  $\Sat{F'}{!A'}$ तभी जब प्रत्येक ऐसी !!{structure}~$\mModel{M'}$ में जहाँ
+  $\Sat{F'}{!A'}$ तभी जब $\Struct{F'}$ के प्रत्येक ऐसे विस्तार~$\Struct{M'}$ में,
+  जिसमें $\Domain{M'}=W$ और $\Assign{Q}{M'}=R$ हैं, जहाँ
   $i = 1$, \dots,~$n$ के लिए $\Assign{P_i}{M'} \subseteq W$, और प्रत्येक
   ऐसे $s$ के लिए जिसमें $s(x) \in W$, $\Sat{M'}{\ST_x(!A)}[s]$।
   \olref{prop:st} से यह तभी है जब $\mModel{F}$ पर आधारित सभी
@@ -91,7 +93,7 @@ $V(\Obj p_i)$ हैं। इसलिए यह आश्चर्यजनक
 
 \begin{defn}
   फ़्रेमों का वर्ग~$\mClass{F}$ \emph{द्वितीय-कोटि परिभाष्य} है, यदि केवल
-  एक द्विस्थानिक !!{predicate}~$P$ और केवल एकपदी समुच्चय चरों पर परिमाणकों वाली
+  एक द्विस्थानिक !!{predicate}~$P$ और केवल एकपदी समुच्चय चरों पर द्वितीय-कोटि परिमाणकों वाली
   द्वितीय-कोटि भाषा में कोई !!{sentence}~$!A$ ऐसा हो कि $\Domain{M} = W$ और
   $\Assign{P}{M} = R$ वाली !!{structure}~$\Struct{M}$ में $\Sat{M}{!A}$ तभी
   जब $\mModel{F} = \tuple{W, R} \in \mClass{F}$।
@@ -119,9 +121,9 @@ $V(\Obj p_i)$ हैं। इसलिए यह आश्चर्यजनक
 सत्य है। चूँकि $x$ और $X$ सार्विकतः परिमाणित हैं, शेष भाग किसी भी $x \in W$
 और समुच्चय~$X \subseteq W$ के लिए मान्य होना चाहिए, जैसे उस समुच्चय
 $\Setabs{z}{Rxz}$ के लिए जहाँ $R = \Assign{Q}{M}$। अतः किसी भी ऐसे~$s$ के
-लिए जिसमें $s(x) \in W$ और $s(X) = \Setabs{z}{Rxz}$, हमारे पास
+लिए जिसमें $s(x) \in W$ और $s(X) = \Setabs{z}{R s(x) z}$, हमारे पास
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif \Atom{X}{y})] \lif
-\Atom{X}{x}}$। किंतु $s(X)$ के चुनाव से इसका अर्थ है
+\Atom{X}{x}}[s]$। किंतु $s(X)$ के चुनाव से इसका अर्थ है
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif \Atom{Q}{x,y})] \lif
 \Atom{Q}{x,x}}[s]$, जो $\Atom{Q}{x,x}$ के तुल्य है क्योंकि पूर्ववर्ती मान्य
 है। चूँकि $s(x)$ स्वेच्छ है, $\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$।

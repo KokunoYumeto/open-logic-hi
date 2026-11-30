@@ -58,7 +58,7 @@ $\Box p \lor \lnot \Box p$---अपवर्जित मध्य सिद्�
       &\qquad \text{क्योंकि $\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}} \ident !D_i$}.
       \end{align*}}
-  \tagitem{prvFalse}{\indcase{!A}{\lnot !B}{%
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
       \begin{align*}
         \pSat{v}{\lnot !B} \Leftrightarrow {} & \pSat/{v}{!B}\\
         &\qquad \text{$\pSat{v}{}$ की परिभाषा से};\\
@@ -68,7 +68,7 @@ $\Box p \lor \lnot \Box p$---अपवर्जित मध्य सिद्�
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{$\pSat{v}{}$ की परिभाषा से}.
+        &\qquad \text{$\mSat{M}{}[w]$ की परिभाषा से}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -119,7 +119,7 @@ $\Box p \lor \lnot \Box p$---अपवर्जित मध्य सिद्�
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
+        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
         \text{या तो } \pSat{v}{!B} \text{ और } \pSat{v}{!C}\\
         & \text{या } \pSat/{v}{!B} \text{ और } \pSat/{v}{!C}\\
         &\qquad \text{$\pSat{v}{}$ की परिभाषा से}\\

@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: abstract-logics
 
@@ -52,11 +52,15 @@ $\Struct{N}$, $\Lang{L}$ के लिए, $\tuple{L, \models_L}$ में
   $L(\Lang{L}) \subseteq L(\Lang{L'})$.
 \item (\emph{विस्तार गुण}) प्रत्येक $!E \in L(\Lang{L})$ के लिए
   कोई \emph{परिमित} उपसमुच्चय $\Lang{L'}$, $\Lang{L}$ का, ऐसा है कि
-  संबंध $\Struct{M} \models_L !E$, $\Struct{M}$ के केवल $\Lang{L'}$ तक
+  $!E \in L(\Lang{L'})$ और संबंध $\Struct{M} \models_L !E$, $\Struct{M}$ के केवल $\Lang{L'}$ तक
   न्यूनीकृत रूप पर निर्भर करता है; अर्थात् यदि $\Struct{M}$ और
   $\Struct{N}$ के $\Lang{L'}$ तक न्यूनीकृत रूप समान हों, तो
   $\Struct{M}
   \models_L !E$ तभी और केवल तभी जब $\Struct{N} \models_L !E$।
+  अधिक सामान्यतः, यदि $!E \in L(\Lang{L'})$ और
+  $\Lang{L'} \subseteq \Lang{L}$, तो कोई $\Lang{L}$-!!{structure}
+  $!E$ को तभी और केवल तभी संतुष्ट करती है जब उसका $\Lang{L'}$ तक
+  न्यूनीकृत रूप $!E$ को संतुष्ट करता है।
 \item (\emph{समरूपता गुण}) यदि $\Struct{M} \models_L !E$ और
   $\Struct{M} \simeq \Struct{N}$, तो $\Struct{N} \models_L
   !E$ भी।
@@ -66,7 +70,7 @@ $\Struct{N}$, $\Lang{L}$ के लिए, $\tuple{L, \models_L}$ में
   किसी अलग अचर $c'$ से बदलकर प्राप्त की गई हो, तो प्रत्येक
   !!{structure}~$\Struct{M}$ और !!{sentence}~$!E$ के लिए $\Struct{M}
   \models_L !E$ तभी और केवल तभी जब $\Struct{M}' \models_L !E'$,
-  जहाँ $\Struct{M}'$, $\Lang{L}'$-!!{structure} है जो $\Lang{L}$ से संगत है और
+  जहाँ $\Struct{M}'$, $\Lang{L}'$-!!{structure} है जो $\Struct{M}$ से संगत है और
   $!E' \in L(\Lang{L}')$।
 \item (\emph{बूलीय गुण}) अमूर्त तर्क $\tuple{L,
   \models_L}$ बूलीय
@@ -77,7 +81,8 @@ $\Struct{N}$, $\Lang{L}$ के लिए, $\tuple{L, \models_L}$ में
   \Mod(L){!F}$। परमाण्विक
   !!{formula}s और अन्य संयोजकों के लिए भी इसी प्रकार।
 \item (\emph{परिमाणक गुण}) प्रत्येक अचर $c$, $\Lang{L}$ में, और
-  $!E \in L(\Lang{L})$ के लिए कोई $!F \in L(\Lang{L})$ ऐसा है कि
+  $!E \in L(\Lang{L})$ के लिए कोई $!F \in L(\Lang{L}')$ ऐसा है, जहाँ
+  $\Lang{L}' = \Lang{L} \setminus \{c\}$, कि
   \[
   \Mod[L'](L){!F} = \Setabs{\Struct{M}}{\Expan{M}{a} \in
   \Mod[L](L){!E} \text{ जहाँ कोई } a \in \Domain{M}},
@@ -94,8 +99,9 @@ $\Struct{N}$, $\Lang{L}$ के लिए, $\tuple{L, \models_L}$ में
   \Expan{M}{X, b_1, \ldots, b_n} \models_L !F \text{ तभी और
     केवल तभी जब } \Struct{N} \models_L !E,
   \]
-  जहाँ $\Struct{N}$, $\Struct{M}$ की वह उपसंरचना है जिसका !!{domain}
-  $\Domain{N} = \Setabs{a\in \Domain{M}}{\Assign{R}{M}(a, b_1, \dots, b_n)}$
+  जब भी निम्न प्रांत अरिक्त हो और $\Lang{L}$ के सभी अचरों के निर्वचन
+  उसमें हों। यहाँ $\Struct{N}$, $\Struct{M}$ की वह उपसंरचना है जिसका !!{domain}
+  $\Domain{N} = \Setabs{a\in \Domain{M}}{\tuple{a, b_1, \dots, b_n} \in X}$
   है (देखें \olref[bas][sub]{rem:substructure}), और
   $\Expan{M}{X, b_1, \ldots,
     b_n}$, $\Struct{M}$ का वह विस्तार है जो
@@ -126,7 +132,9 @@ $\tuple{L_2,
   प्रसामान्य है। वास्तव में, प्रथम-कोटि तर्कशास्त्र के लिए ऊपर के अधिकांश
   गुण सीधे हैं। हम केवल यह उल्लेख करते हैं कि विस्तार गुण विस्तारात्मकता
   में परिणत होता है, और !!a{sentence} $!E$ का
-  $\Atom{R}{x, c_1, \dots, c_n}$ तक सापेक्षीकरण, प्रत्येक !!{subformula}
+  $\Atom{R}{x, c_1, \dots, c_n}$ तक सापेक्षीकरण, पहले अस्तित्ववाची
+  परिमाणकों को निषेध और सार्विक परिमाणकों से लिखकर, फिर पुनरावर्ती रूप से
+  प्रत्येक !!{subformula}
   $\lforall[x][!F]$ को $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$ से बदलकर प्राप्त होता है। इसके अतिरिक्त, यदि $\tuple{L, \models_L}$ प्रसामान्य है, तो $\tuple{F, \models} \leq \tuple{L, \models_{L}}$; इसे प्रथम-कोटि !!{formula}s पर आगमन द्वारा दिखाया जा सकता
   है। अतः व्यापकता खोए बिना हम मान सकते हैं कि प्रत्येक प्रथम-कोटि
   !!{sentence}, प्रत्येक प्रसामान्य तर्क में आता है।

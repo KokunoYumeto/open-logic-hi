@@ -19,6 +19,11 @@
 \BinaryInf$\Gamma, \Pi \fCenter \Delta, \Lambda$
 \DisplayProof
 \]
+यहाँ प्रमुख सूत्र को ज्यों-का-त्यों रखने वाला \LeftR{\lif} नियम,~\Log{G3c}
+के व्युत्पाद्य नियम के रूप में प्रयुक्त है: उसके दूसरे आधार-वाक्य में
+$!B \lif !C$ से दुर्बलीकरण करें, सामान्य \LeftR{\lif} नियम लगाएँ, और
+निष्कर्ष में $!B \lif !C$ की दोनों प्रतियों का संकुचन करें।
+
 \Cut पर समाप्त होने वाले !!{proof}
 \[
 \AxiomC{}
@@ -40,7 +45,7 @@
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
-\Deduce$B!, \Gamma \fCenter \Delta, !C$
+\Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
 \RightLabel{$\pi_2''$}
 \Deduce$!C, \Pi \fCenter \Lambda$
@@ -49,8 +54,7 @@
 \DisplayProof
 \]
 जिसकी कट कोटि और कट !!{height} दोनों~$\pi$ की कट कोटि और !!{height} से कम
-हैं; अतः आगमन परिकल्पना $!B, \Gamma, \Pi, \Pi \fCenter \Delta, \Lambda,
-\Lambda$ का \Log{G3c}-!!{proof}~$\pi_2'''$ देती है। अब \Cut पर समाप्त होने
+हैं; अतः आगमन परिकल्पना $!B, \Gamma, \Pi \fCenter \Delta, \Lambda$ का \Log{G3c}-!!{proof}~$\pi_2'''$ देती है। अब \Cut पर समाप्त होने
 वाले !!{proof}
 \[
 \AxiomC{}
@@ -58,13 +62,12 @@
 \Deduce$\Gamma, \Pi \fCenter \Delta, \Lambda, !B$
 \AxiomC{}
 \RightLabel{$\pi_2'''$}
-\Deduce$!B, \Gamma, \Pi, \Pi \fCenter \Delta, \Lambda,
-\Lambda$
+\Deduce$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$
 \RightLabel{\Cut}
-\BinaryInf$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$
+\BinaryInf$\Gamma, \Gamma, \Pi, \Pi \fCenter \Delta, \Delta, \Lambda, \Lambda$
 \DisplayProof
 \]
 (जिसकी कट कोटि $< \cutr{\pi}$ है) पर आगमन परिकल्पना लगाकर $\Gamma, \Gamma,
-\Pi, \Pi, \Pi \fCenter \Delta, \Lambda, \Lambda, \Lambda$ का !!a{proof}
+\Pi, \Pi \fCenter \Delta, \Delta, \Lambda, \Lambda$ का !!a{proof}
 प्राप्त करें। \olref[seq][inv]{prop:G3c-cont-adm} लगाकर हमें $\Gamma, \Pi
 \fCenter \Delta, \Lambda$ का !!{proof} $\pi'$ मिलता है।

@@ -17,8 +17,8 @@
 $\Gamma \cup \{!A_1, \dots, !A_n\}$ के लिए $\Gamma, !A_1, \dots, !A_n$,
 और $\Gamma \cup \Delta$ के लिए $\Gamma, \Delta$ लिखते हैं।
 
-ध्यान दें कि $\Gamma \Sequent !A \land !A$ होने का अर्थ है कि हमारे पास ऐसी
-!!a{derivation} है जिसमें $\Gamma$ मुक्त न की गई मान्यताएँ और $!A \land !A$
+ध्यान दें कि $\Gamma \Sequent !A \land !B$ होने का अर्थ है कि हमारे पास ऐसी
+!!a{derivation} है जिसमें $\Gamma$ मुक्त न की गई मान्यताएँ और $!A \land !B$
 अंतिम !!{formula} है। तब नीचे $\Elim{\land}$ लगाकर हम समान मुक्त न की गई
 मान्यताओं और निष्कर्ष $!A$ वाली !!a{derivation} पा सकते हैं। दूसरे शब्दों में,
 यदि $\Gamma \Sequent !A \land !B$, तो $\Gamma \Sequent !A$।
@@ -111,14 +111,14 @@ $!A \Sequent !A$ है।
 गया।
 
 \begin{prooftree}
+  \Axiom$!B \fCenter !B$
+  \Axiom$!B \fCenter !B$
   \Axiom$!A \fCenter !A$
-  \UnaryInf $!A \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom $!B \fCenter !B$
-  \BinaryInf$!A, !B\lif \fCenter \lfalse$
-  \UnaryInf$(!B \fCenter !A \lif \lfalse$
-  \UnaryInf$( !B \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom$(!B \fCenter !B$
-  \BinaryInf$(!B \fCenter \lfalse$
+  \UnaryInf$!A \fCenter !A \lor (!A \lif \lfalse)$
+  \BinaryInf$!A, !B \fCenter \lfalse$
+  \UnaryInf$!B \fCenter !A \lif \lfalse$
+  \UnaryInf$!B \fCenter !A \lor (!A \lif \lfalse)$
+  \BinaryInf$!B \fCenter \lfalse$
   \UnaryInf$\fCenter !B \lif \lfalse$
 \end{prooftree}
 जहाँ $!B$, $(!A \lor (!A \lif \lfalse))\lif \lfalse$ का संक्षिप्त रूप है।

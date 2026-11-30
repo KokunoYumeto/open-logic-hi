@@ -50,10 +50,21 @@
 
 \begin{thm}[सुदृढ़ता]
 \ollabel{thm:soundness}
+\iftag{FOL}{मान लें कि $\Gamma$ वाक्यों का समुच्चय और $!A$ एक वाक्य है। }{}
 यदि $\Gamma \Proves !A$, तो $\Gamma \Entails !A$।
 \end{thm}
 
 \begin{proof}
+\iftag{FOL}{परिमित पूर्वाधार-समुच्चय चुनें। उसकी परिमित !!{derivation} में
+हर मुक्त चर को अलग नए स्थिरांक से बदलें और हर मुक्त आविर्भाव पर वही
+प्रतिस्थापन करें। इससे वाक्यरूपी पूर्वाधार और निष्कर्ष अपरिवर्तित रहते हैं
+तथा बीच के सभी सूत्र वाक्य बन जाते हैं। ये प्रतिस्थापन अभिगृहीत-दृष्टांतों,
+पूर्वपक्ष-स्थापन और परिमाणक-नियमों को सुरक्षित रखते हैं: नए स्थिरांक उस
+!!{derivation} में पहले से मौजूद हर अभिलाक्षणिक स्थिरांक से भिन्न हैं। मूल
+भाषा की हर संरचना का ऐसा विस्तार है जो परिमित संख्या में इन नए स्थिरांकों
+की व्याख्या करता है। इसलिए इस परिमित पूर्वाधार-समुच्चय से वाक्यों वाली
+!!{derivation} के लिए सुदृढ़ता सिद्ध करना पर्याप्त है; उस समुच्चय को फिर
+$\Gamma$ कहेंगे।}{}
 हम उस !!{derivation} की लंबाई पर आगमन करते हैं जिसमें $!A$ की व्युत्पत्ति
 $\Gamma$ से है। यदि किसी अनुमान से उचित ठहराया गया कोई चरण नहीं है, तो सभी
 !!{formula}s, जो !!{derivation} में हैं, या तो अभिगृहीतों के दृष्टान्त हैं
@@ -62,6 +73,9 @@ $\Gamma$ से है। यदि किसी अनुमान से उ�
 कोई अभिगृहीत है, तो $\Gamma \Entails !A$। यदि $!A \in \Gamma$, तो तुच्छतः
 $\Gamma
 \Entails !A$।
+
+यही सीधा तर्क तब भी लागू होता है जब अंतिम पंक्ति अभिगृहीत या पूर्वाधार हो,
+चाहे उससे पहले कोई भी अनुमान-चरण आए हों।
 
 यदि~$!A$ की !!{derivation} के अंतिम चरण को पूर्वपक्ष-स्थापन उचित ठहराता है,
 तो !!{formula}s $!B$ और $!B \lif !A$ उस !!{derivation} में हैं; और उस
@@ -76,8 +90,8 @@ $\Gamma \Entails !B \lif
       {\olref[pl][syn][sem]{thm:sem-deduction}} से $\Gamma \Entails !A$।
 
 \iftag{FOL}{अब मान लें कि अंतिम चरण को \QR उचित ठहराता है। तब वह चरण
-$!C \lif \lforall[x][B(x)]$ रूप का है और उससे पहले $!C \lif !B(c)$ चरण
-है, जहाँ $c$,~$\Gamma$, $!C$, या $\lforall[x][B(x)]$ में नहीं आता।
+$!C \lif \lforall[x][!B(x)]$ रूप का है और उससे पहले $!C \lif !B(c)$ चरण
+है, जहाँ $c$,~$\Gamma$, $!C$, या $\lforall[x][!B(x)]$ में नहीं आता।
 आगमन-परिकल्पना से $\Gamma
 \Entails !C \lif !B(c)$।
 \olref[syn][sem]{thm:sem-deduction} से $\Gamma \cup \{!C\} \Entails
@@ -88,13 +102,13 @@ $!C \lif \lforall[x][B(x)]$ रूप का है और उससे पह�
 $\lforall[x][!B(x)]$ !!a{sentence} है, इसका अर्थ है कि प्रत्येक चर-नियतन
 ~$s$ के लिए $\Sat{M}{!B(x)}[s]$ दिखाना होगा
 (\olref[syn][ass]{prop:sat-quant})। चूँकि $\Gamma \cup \{!C\}$ केवल वाक्यों
-से बना है, इसलिए \olref[syn][sat]{defn:satisfaction} से $\Sat{M}{!D}[s]$,
+से बना है, इसलिए \olref[syn][ass]{defn:sat} और \olref[syn][ass]{defn:satisfaction} से $\Sat{M}{!D}[s]$,
 हर $!D \in
 \Gamma$ के लिए। संरचना~$\Struct{M'}$ को $\Struct{M}$ जैसा
 ही मानें, सिवाय इसके कि $\Assign{c}{M'} = s(x)$। चूँकि $c$,~$\Gamma$ या
 ~$!C$ में नहीं आता, \olref[syn][ext]{cor:extensionality-sent} से
 $\Sat{M'}{\Gamma \cup \{!C\}}$। चूँकि $\Gamma \cup \{!C\}
-\Entails !B(c)$, इसलिए $\Sat{M'}{B(c)}$। चूँकि $!B(c)$ !!a{sentence} है,
+\Entails !B(c)$, इसलिए $\Sat{M'}{!B(c)}$। चूँकि $!B(c)$ !!a{sentence} है,
 \olref[syn][ass]{prop:sentence-sat-true} से $\Sat{M'}{!B(c)}[s]$।
 \olref[syn][ext]{prop:ext-formulas} से $\Sat{M'}{!B(x)}[s]$ तभी और केवल
 तभी जब $\Sat{M'}{!B(c)}[s]$ (याद रखें कि $!B(c)$ केवल
@@ -117,12 +131,12 @@ $\lexists[x][!B(x)] \lif !C$ रूप का है, उसे अभ्या�
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-यदि $\Proves !A$, तो $!A$ \iftag{FOL}{वैध}{सर्वसत्य} है।
+यदि $\Proves !A$\iftag{FOL}{ और $!A$ एक वाक्य है}{}, तो $!A$ \iftag{FOL}{वैध}{सर्वसत्य} है।
 \end{cor}
 
 \begin{cor}
 \ollabel{cor:consistency-soundness}
-यदि $\Gamma$ संतुष्टनीय है, तो वह संगत है।
+यदि $\Gamma$ \iftag{FOL}{वाक्यों का संतुष्टनीय समुच्चय}{संतुष्टनीय} है, तो वह संगत है।
 \end{cor}
 
 \begin{proof}

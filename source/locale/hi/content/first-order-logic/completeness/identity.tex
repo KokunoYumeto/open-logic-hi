@@ -64,7 +64,7 @@
 \item यदि $\Gamma^* \Proves \eq[t][t']$, तो
 \[
 \Gamma^* \Proves
-\eq[\Atom{f}{t_1,\dots,t_{i-1},t,t_{i+1},,\dots,t_n}][\Atom{f}{t_1,\dots,t_{i-1},t',t_{i+1},\dots,t_n}]
+\eq[\Atom{f}{t_1,\dots,t_{i-1},t,t_{i+1},\dots,t_n}][\Atom{f}{t_1,\dots,t_{i-1},t',t_{i+1},\dots,t_n}]
 \]
 प्रत्येक $n$-स्थानीय !!{function}~$f$ और बंद पदों $t_1$, \dots,
 $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$ के लिए।
@@ -83,11 +83,11 @@ $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$ के लिए।
 
 \begin{defn}
 मान लें कि $\Gamma^*$, भाषा~$\Lang L$ में संगत और !!{complete} समुच्चय है,
-$t$ बंद पद है, और $\approx$ पिछली परिभाषा जैसा है। तब:
+$t$ बंद पद है, और $\approx$ पिछली परिभाषा जैसा है। $T_0$ को~$\Lang L$ के बंद पदों का समुच्चय मानें। तब:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in T_0, t \approx t'}
 \]
-और $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$।
+और $\equivclass{T_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T_0}$।
 \end{defn}
 
 \begin{defn}
@@ -96,7 +96,7 @@ $t$ बंद पद है, और $\approx$ पिछली परिभाष
 \olref[mod]{defn:termmodel} वाला पद-प्रतिरूप है। तब
 $\Struct{\equivclass{M}{\approx}}$ निम्न !!{structure} है:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$।
+\item $\Domain{\equivclass{M}{\approx}} = \equivclass{T_0}{\approx}$।
 \item $\Assign{c}{\equivclass{M}{\approx}} = \equivrep{c}{\approx}$
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx}, \dots,
   \equivrep{t_n}{\approx}) = \equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx}$
@@ -110,7 +110,7 @@ $\Struct{\equivclass{M}{\approx}}$ निम्न !!{structure} है:
 
 \begin{explain}
 ध्यान दें कि हमने $\Assign{f}{\equivclass{M}{\approx}}$ और
-$\Assign{R}{\equivclass{M}{\approx}}$ को~$\equivclass{\Trm[L]}{\approx}$
+$\Assign{R}{\equivclass{M}{\approx}}$ को~$\equivclass{T_0}{\approx}$
 के अवयवों के लिए, उन्हें $\equivrep{t}{\approx}$
 कहकर, अर्थात् \emph{प्रतिनिधियों}~$t \in
 \equivrep{t}{\approx}$ के माध्यम से परिभाषित किया है। हमें सुनिश्चित करना
@@ -121,7 +121,7 @@ $\Assign{R}{\equivclass{M}{\approx}}$ को~$\equivclass{\Trm[L]}{\approx}$
 खंड कहता है कि $\equivrep{t}{\approx} \in \Assign{R}{\equivclass{M}{\approx}}$
 तभी और केवल तभी जब
 $\Sat{M}{\Atom{R}{t}}$। यदि किसी दूसरे पद~$t'$ के लिए, जहाँ $t \approx
-t'$, $\Sat/{M}{\Atom{R}{t}}$, तो परिभाषा माँगेगी कि
+t'$, $\Sat/{M}{\Atom{R}{t'}}$, तो परिभाषा माँगेगी कि
 $\equivrep{t'}{\approx} \notin \Assign{R}{\equivclass{M}{\approx}}$। यदि
 $t \approx t'$, तो $\equivrep{t}{\approx} =
 \equivrep{t'}{\approx}$, पर हमारे पास $\equivrep{t}{\approx}

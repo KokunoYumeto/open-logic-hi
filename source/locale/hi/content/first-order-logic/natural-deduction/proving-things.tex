@@ -58,7 +58,7 @@ $\land$ है, इसलिए $\land$ निरसन-नियम लगा�
 \end{prooftree}
 यह निष्कर्ष देने वाला तार्किक नियम खोजने के लिए निष्कर्ष के तार्किक संयोजक
 देखते हैं: $\lnot$, $\lor$, और $\lif$। अभी केवल $\lif$ की पहली आवृत्ति पर
-ध्यान देंगे, क्योंकि वही !!{main operator} है—अंतिम अनुक्रम के !!{sentence}
+ध्यान देंगे, क्योंकि वही !!{main operator} है—!!{derivation} के सबसे नीचे स्थित !!{sentence}
 का; $\lnot$, $\lor$, और $\lif$ की दूसरी आवृत्ति किसी अन्य संयोजक के परास में
 हैं, इसलिए उन्हें बाद में सँभालेंगे। अतः \Intro{\lif} नियम से आरम्भ करते हैं।
 उसका सही प्रयोग इस रूप का होगा:
@@ -106,7 +106,7 @@ $\land$ है, इसलिए $\land$ निरसन-नियम लगा�
 \end{prooftree}
 
 पूरी !!{derivation} के दो अधूरे भागों में हमें !!{derivation}s चाहिए: $!B$ की—
-बीच में $\lnot !A$ और $!A$ से तथा बाईं ओर $!A$ और $!B$ से। पहले बीच वाली
+बीच में $\lnot !A$ और $!A$ से तथा दाईं ओर $!A$ और $!B$ से। पहले बीच वाली
 लेते हैं। $\lnot
 !A$ और $!A$, \Elim{\lnot} के दो पूर्वाधार हैं:
 \begin{prooftree}
@@ -122,7 +122,7 @@ $\land$ है, इसलिए $\land$ निरसन-नियम लगा�
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \AxiomC{$\Discharge{\lnot !A}{2}$}
 \AxiomC{$\Discharge{!A}{3}$}
-\RightLabel{\Intro{\lfalse}}
+\RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \RightLabel{\FalseInt}
 \UnaryInfC{$!B$}

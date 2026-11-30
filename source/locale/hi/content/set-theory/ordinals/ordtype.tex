@@ -66,12 +66,15 @@ $\ordeq{\tuple{A, < }}{\alpha}$।
 मानें, तथा $f \colon \beta \to \tuple {B, \lessdot}$ को अपनी समाकृतिकता
 मानें। तब:
 \begin{align*}
-	\alpha \in \beta&\text{ तभी और केवल तभी जब }\funrestrictionto{f}{\alpha} \colon \alpha \to B_{f(\alpha)}\text{ समाकृतिकता है}\\
-	&\text{ तभी और केवल तभी जब }\ordeq{\tuple{A, <}}{\tuple{B_{f(\alpha)}, \lessdot_{f(\alpha)}}}\\
-	&\text{ तभी और केवल तभी जब किसी $b \in B$ के लिए }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}
+	\alpha \in \beta&\text{ तभी और केवल तभी जब किसी $b\in B$ के लिए }\ordeq{\alpha}{\tuple{B_b,\lessdot_b}}\\
+	&\text{ तभी और केवल तभी जब किसी $b\in B$ के लिए }\ordeq{\tuple{A,<}}{\tuple{B_b,\lessdot_b}}
 \end{align*}
 यह \olref[iso]{ordisounique}, \olref[iso]{wellordinitialsegment} और
-\olref[basic]{ordissetofsmallerord} से मिलता है।
+\olref[basic]{ordissetofsmallerord} से मिलता है। पहली अग्रगामी दिशा के लिए
+$f$ को $\alpha$ तक सीमित करें और $b=f(\alpha)$ लें। इसके विपरीत, दिए हुए
+$b\in B$ के लिए $\gamma=f^{-1}(b)\in\beta$ लें। $f$ का $\gamma$ तक
+प्रतिबंध दिखाता है कि $\gamma$ का क्रम-प्रकार $B_b$ का क्रम-प्रकार है;
+अतः अद्वितीयता से $\alpha=\gamma\in\beta$।
 \end{proof}
 
 \end{document}

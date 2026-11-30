@@ -16,7 +16,7 @@ $\text{finfun}(\alpha,\beta)$ पर सुव्यवस्था इस प�
 \sqsubset g$ तभी जब $f \neq g$ और $f(\gamma_0) < g(\gamma_0)$, जहाँ
 $\gamma_0 = \text{max}\Setabs{\gamma \in \alpha}{f(\gamma) \neq
 g(\gamma)}$। तब हम $\ordexpo{\alpha}{\beta}$ को
-$\ordtype{\text{finfun}(\alpha, \beta), \sqsubset}$ के रूप में परिभाषित
+$\ordtype{\text{finfun}(\beta, \alpha), \sqsubset}$ के रूप में परिभाषित
 कर सकते हैं। पॉटर इस स्पष्ट परिभाषा का उपयोग करते हैं और तुरंत समझाते हैं:
 \begin{quote}
 	इस क्रम का चयन केवल ऐसी क्रमसूचक घातांक की परिभाषा पाने की हमारी इच्छा
@@ -34,7 +34,8 @@ $\ordtype{\text{finfun}(\alpha, \beta), \sqsubset}$ के रूप में �
 \begin{align*}
 	\ordexpo{\alpha}{0} &= 1\\
 	\ordexpo{\alpha}{\beta\ordplus 1} &=\ordexpo{\alpha}{\beta} \ordtimes \alpha\\
-	\ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{जब $\beta$ सीमा क्रमसूचक हो}
+	\ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{जब $\beta$ सीमा क्रमसूचक और $\alpha \neq 0$ हो}\\
+	\ordexpo{0}{\beta} &= 0 & & \text{जब $\beta$ सीमा क्रमसूचक हो}
 \end{align*}
 \end{defn}
 
@@ -50,7 +51,7 @@ $\ordexpo{2}{3} = 8 < 9 = \ordexpo{3}{2}$।
 
 \begin{prob}
 परिमितेतर आगमन का उपयोग करके सिद्ध कीजिए कि यदि हम
-$\ordexpo{\alpha}{\beta} = \ordtype{\text{finfun}(\alpha, \beta),
+$\ordexpo{\alpha}{\beta} = \ordtype{\text{finfun}(\beta, \alpha),
 \sqsubset}$ परिभाषित करें, तो हमें
 \olref[sth][ord-arithmetic][expo]{ordexporecursion} के पुनरावर्तन समीकरण
 प्राप्त होते हैं।

@@ -11,13 +11,13 @@
 \olsection{\printtoken{P}{sentence} का पृथक्करण}
 
 अंतर्वेशन प्रमेय के प्रमाण पर आगे बढ़ने से पहले कुछ आधार तैयार करना
-आवश्यक है। $!A$ और $!B$ का अंतर्वेशक ऐसा !!a{sentence}~$!C$ है कि
+आवश्यक है। $!A$ और $!B$ का अंतर्वेशक उनकी साझा भाषा का ऐसा !!a{sentence}~$!C$ है कि
 $!A \Entails !C$ और $!C \Entails !B$। प्रतिपक्ष द्वारा, बाद वाला कथन
 तभी और केवल तभी सत्य है जब $\lnot !B \Entails \lnot
 !C$। इस गुण वाले
 !!^a{sentence}~$!C$ को $!A$ और $\lnot !B$ को \emph{पृथक करने वाला}
 कहते हैं। अतः $!A$ और $!B$ का अंतर्वेशक खोजना, $!A$ और $\lnot !B$ को
-पृथक करने वाला !!a{sentence} खोजने के बराबर है। जैसा प्रायः होता है,
+पृथक करने वाला उनकी साझा भाषा का !!a{sentence} खोजने के बराबर है। जैसा प्रायः होता है,
 एक व्यापकीकरण पर विचार करना उपयोगी होगा: ऐसा वाक्य जो !!{sentence}s के
 दो \emph{समुच्चयों} को पृथक करे।
 
@@ -63,7 +63,7 @@ $\Delta$, $\Lang{L}'_0$ में पृथक हैं। तब $\Gamma \Enta
 \Subst{!C}{c}{x}$ और $\Delta \Entails \lnot \Subst{!C}{c}{x}$ ऐसे
 किसी $!C \in
 \Lang{L}_0$ के लिए हैं (यहाँ $c$ एक नया !!{constant} है---वह स्थिति भी
-समान है जिसमें $!C$ में ऐसे एक से अधिक नए !!{constant}s आते हैं)।
+समान है जिसमें पृथक करने वाले !!{sentence} में ऐसे एक से अधिक नए !!{constant}s आते हैं)।
 संहतता से, कोई \emph{परिमित} उपसमुच्चय $\Gamma_0$, $\Gamma$ का, और कोई
 परिमित उपसमुच्चय $\Delta_0$, $\Delta$ का, ऐसे हैं कि
 $\Gamma_0 \Entails \Subst{!C}{c}{x}$ और $\Delta_0 \Entails \lnot \Subst{!C}{c}{x}$।
@@ -75,7 +75,7 @@ $!H$ को $\Delta_0$ के सभी !!{formula}s का संयोजन �
 पहले तात्पर्य से, व्यापकीकरण द्वारा, हमें $!G \Entails
 \lforall[x][!C]$ मिलता है; और दूसरे से, प्रतिपक्ष द्वारा,
 $\Subst{!C}{c}{x} \Entails \lnot !H$, अतः $\lforall[x][!C]
-\Entails \lnot \delta$ भी मिलता है। फिर से प्रतिपक्ष लेने पर $!H \Entails
+\Entails \lnot !H$ भी मिलता है। फिर से प्रतिपक्ष लेने पर $!H \Entails
 \lnot \lforall[x][!C]$ मिलता है। एकदिशता से,
 \begin{align*}
   \Gamma &\Entails \lforall[x][!C], & 
@@ -95,7 +95,7 @@ $\Subst{!C}{c}{x} \Entails \lnot !H$, अतः $\lforall[x][!C]
 \begin{proof}
 विरोधार्थ मान लें कि $!C$, $\Gamma \cup \{
 \lexists[x][!S], \Subst{!S}{c}{x}\}$ और $\Delta$ को पृथक करता है, जबकि उसी समय
-$\Gamma \cup \{\lexists[x]{!S} \}$ और $\Delta$ अपृथक्करणीय हैं। हम
+$\Gamma \cup \{\lexists[x][!S] \}$ और $\Delta$ अपृथक्करणीय हैं। हम
 दो स्थितियाँ अलग करते हैं:
 \begin{enumerate}
 \item $c$, $!C$ में नहीं आता: इस स्थिति में $\Gamma \cup

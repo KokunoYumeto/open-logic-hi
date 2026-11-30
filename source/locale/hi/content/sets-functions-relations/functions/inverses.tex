@@ -62,14 +62,14 @@ $g(f(x)) = x$? ऐसा $g$, $f$ के किए को “पूर्वव�
 \end{explain}
 
 \begin{prop}
-यदि $f\colon A \to B$ !!{injective} है, तो कोई फलन
+यदि $f\colon A \to B$ !!{injective} है और $A \neq \emptyset$, तो कोई फलन
 $g\colon B \to A$ ऐसा होता है जो~$f$ का \emph{वाम प्रतिलोम} है और जिसके लिए
 $g(f(x)) = x$, सभी $x
 \in A$ के लिए।
 \end{prop}
 
 \begin{proof}
-मान लीजिए कि $f\colon A \to B$ !!{injective} है। किसी $y \in B$ पर विचार
+मान लीजिए कि $f\colon A \to B$ !!{injective} है और $A \neq \emptyset$। किसी $y \in B$ पर विचार
 कीजिए। यदि $y \in \ran{f}$, तो कोई $x \in A$ ऐसा है कि $f(x) = y$। चूँकि
 $f$ !!{injective} है, ऐसा केवल एक~$x \in A$ है। तब हम परिभाषित कर सकते हैं:
 $g(y) = x$, अर्थात $g(y)$ वह “एकमात्र” $x \in A$ है जिसके लिए $f(x)
@@ -155,7 +155,7 @@ $x \in A$ और $y \in B$ के लिए।
 \colon A \to \ran{f}$ इस प्रकार प्रेरित करता है कि $f'(x) = f(x)$ सभी
 $x \in A$ के लिए। स्पष्टतः, यदि $f$ !!{injective} है,
 तो $f'$ !!{bijective} है; अतः \olref{prop:bijection-inverse} के अनुसार उसका
-एक अद्वितीय प्रतिलोम है। संकेतन का बहुत मामूली दुरुपयोग करते हुए हम कभी-कभी
+एक प्रतिलोम है, जो \olref{prop:inverse-unique} के अनुसार अद्वितीय है। संकेतन का बहुत मामूली दुरुपयोग करते हुए हम कभी-कभी
 $f'$ के प्रतिलोम को बस “$f$ का प्रतिलोम” कहते हैं।
 \end{explain}
 

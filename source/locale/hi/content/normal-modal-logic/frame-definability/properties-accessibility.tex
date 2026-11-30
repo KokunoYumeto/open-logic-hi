@@ -1,5 +1,5 @@
 % Part: normal-modal-logic
-% Chapter: frame-correspondence
+% Chapter: frame-definability
 % Section: properties-accessibility
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -91,7 +91,7 @@
 यह सत्य नहीं कि यदि कोई प्रतिरूप किसी स्कीमा को सत्य बनाता है, तो उस प्रतिरूप
 के अभिगम्यता संबंध में संगत गुण होता है। \Ax{T} और स्वपरावर्ती प्रतिरूपों के
 मामले में ऐसे प्रतिरूप का उदाहरण देना आसान है जिसमें स्वयं \Ax{T} विफल हो:
-$W = \{w\}$ और $V(p) = \emptyset$ लें। तब $R$ स्वपरावर्ती नहीं है, पर
+$W = \{w\}$, $R = \emptyset$ और $V(p) = \emptyset$ लें। तब $R$ स्वपरावर्ती नहीं है, पर
 $\mSat{M}{\Box p}[w]$ और $\mSat/{M}{p}[w]$। किंतु यहाँ \Ax{T} का केवल एक
 दृष्टांत $\mModel{M}$ में विफल है; अन्य दृष्टांत, जैसे
 $\Box \lnot p \lif \lnot p$, सत्य हैं। ऐसे उदाहरण देना कठिन है जिनमें
@@ -100,8 +100,7 @@ $\mModel{M}$ स्वपरावर्ती न हो। किंतु ऐ
 
 \begin{prop}\ollabel{prop:reflexive}
   मान लें $\mModel{M} = \tuple{W, R, V}$ ऐसा प्रतिरूप है कि
-  $W = \{u, v\}$, जहाँ जगत $u$ और $v$, $R$ से जुड़े हैं: अर्थात् $Ruv$ और
-  $Rvu$ दोनों। मान लें कि प्रत्येक $p$ के लिए
+  $W = \{u, v\}$, जहाँ जगत $u$ और $v$, $R$ से जुड़े हैं: अर्थात् $R = \{\tuple{u, v}, \tuple{v, u}\}$। मान लें कि प्रत्येक $p$ के लिए
   $u \in V(p) \Leftrightarrow v \in V(p)$। तब:
   \begin{enumerate}
   \item प्रत्येक $!A$ के लिए $\mSat{M}{!A}[u]$ तभी जब

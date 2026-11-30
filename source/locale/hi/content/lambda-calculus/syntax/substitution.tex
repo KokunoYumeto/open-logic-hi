@@ -71,9 +71,9 @@ $\lambd[y][P]$ में~$x$ के स्थान पर $N$ प्रति�
   \item $M$, ~$\lambd[y][P]$ रूप का है; और चूँकि
     $\Subst{\lambd[y][P]}{N}{x}$ परिभाषित है, इसलिए उसे
     $\lambd[y][\Subst{P}{N}{x}]$ होना चाहिए। तब $\Subst{P}{N}{x}$ भी
-    परिभाषित होना चाहिए; साथ ही $x \neq y$ और $x \notin \FV{Q}$। तब:
+    परिभाषित होना चाहिए; साथ ही $x \neq y$ और $x \notin \FV{P}$। तब:
     \begin{multline*}
-      \FV{\Subst{\lambd[y][P]}{N}{x}} = \\
+      \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} &&
       \text{\olref{defn:substitution-4} से}\\
@@ -91,7 +91,7 @@ $\lambd[y][P]$ में~$x$ के स्थान पर $N$ प्रति�
 \end{prob}
 
 \begin{thm} \ollabel{thm:infv}
-  यदि $x \in \FV{M})$, तो $\FV{\Subst{M}{N}{x}} = (\FV{M} \setminus
+  यदि $x \in \FV{M}$, तो $\FV{\Subst{M}{N}{x}} = (\FV{M} \setminus
   \{x\}) \cup \FV{N}$, बशर्ते बायाँ पक्ष परिभाषित हो।
 \end{thm}
 
@@ -99,7 +99,7 @@ $\lambd[y][P]$ में~$x$ के स्थान पर $N$ प्रति�
   ~$M$ के निर्माण पर आगमन द्वारा।
   \begin{enumerate}
   \item $M$ कोई चर है: अभ्यास।
-  \item $M$, ~$PQ$ रूप का है: चूँकि $\Subst{(PQ)}{N}{y}$ परिभाषित है,
+  \item $M$, ~$PQ$ रूप का है: चूँकि $\Subst{(PQ)}{N}{x}$ परिभाषित है,
     इसलिए उसे $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$ होना चाहिए और दोनों
     प्रतिस्थापन परिभाषित होने चाहिए। साथ ही, चूँकि $x \in \FV{PQ}$,
     इसलिए या तो $x \in \FV{P}$, या $x \in \FV{Q}$, अथवा दोनों। शेष
@@ -107,17 +107,17 @@ $\lambd[y][P]$ में~$x$ के स्थान पर $N$ प्रति�
   \item $M$, ~$\lambd[y][P]$ रूप का है। चूँकि
     $\Subst{\lambd[y][P]}{N}{x}$ परिभाषित है, इसलिए उसे
     $\lambd[y][\Subst{P}{N}{x}]$ होना चाहिए, जहाँ $\Subst{P}{N}{x}$
-    परिभाषित है, $x \neq y$ और $y \notin \FV{N}$; साथ ही, चूँकि $y \in
-    \FV{\lambd[x][P]}$, इसलिए $y \in \FV{P}$ भी। अब:
+    परिभाषित है, $x \neq y$ और $y \notin \FV{N}$; साथ ही, चूँकि $x \in
+    \FV{\lambd[y][P]}$, इसलिए $x \in \FV{P}$ भी। अब:
     \begin{multline*}
-      \FV{\Subst{(\lambd[y][P])}{N}{x}} = \\
+      \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\
-      & = ((\FV{P} \setminus \{y\}) \cup (\FV{N} \setminus \{x\})
+      & = ((\FV{P} \setminus \{x\}) \cup \FV{N}) \setminus \{y\}
        && \text{आगमन-परिकल्पना से} \\
       & = (\FV{P} \setminus \{x, y\}) \cup \FV{N}
-       && x \notin \FV{N} \\
+       && y \notin \FV{N} \\
       & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N}
       \end{aligned}
       \end{multline*}

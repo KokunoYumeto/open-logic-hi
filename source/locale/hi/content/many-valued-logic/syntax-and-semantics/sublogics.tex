@@ -31,9 +31,10 @@ $\{\True,\False\}$ तक प्रतिबंधित $\lnot$, $\land$, $\lor
     \item\ollabel{prop:lif} $\tf{\lif}[\Log L](x,y) = \tf{\lif}[\LogCL](x,y)$,
     यदि $x, y \in \{\True, \False\}$।
   \end{enumerate}
-  तब~$V$ में ऐसे किसी भी मूल्यांकन $\pAssign v$ के लिए कि $\pAssign v(p)
-  \in \{\True,\False\}$, ~$\pValue v[\Log L](!A) = \pValue
-  v[\LogCL](!A)$।
+  तब~$V$ में ऐसे किसी भी मूल्यांकन $\pAssign v$ के लिए कि प्रत्येक
+  !!{propositional variable}~$p$ के लिए $\pAssign v(p) \in \{\True,\False\}$,
+  केवल इन संयोजकों का उपयोग करके !!{propositional variable}ों से बने प्रत्येक
+  !!{formula}~$!A$ के लिए $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$।
 \end{prop}
 
 \begin{proof}
@@ -42,7 +43,7 @@ $\{\True,\False\}$ तक प्रतिबंधित $\lnot$, $\land$, $\lor
   \item यदि $!A \ident p$ परमाण्विक है, तो $\pValue v[\Log L](!A) =
   \pAssign v(p) = \pValue
   v[\LogCL](!A)$.
-  \item यदि $!A \ident \lnot B$, तो
+  \item यदि $!A \ident \lnot !B$, तो
   \begin{align*}
     \pValue v[\Log L](!A) & = \tf{\lnot}[\Log L](\pValue v[\Log L](!B)) & &\text{\olref[val]{defn:pValue} से}\\
     & = \tf{\lnot}[\Log L](\pValue v[\LogCL](!B)) && \text{आगमन-परिकल्पना से}\\
@@ -81,8 +82,7 @@ $!A \ident (!B \lor !C)$ और $!A \ident (!B \lif !C)$ वाली स्थ�
   V$, इसलिए !!{valuation}~$\pAssign v$, ~$\Log L$ के लिए भी
   !!a{valuation} है। \olref{prop:mvl-cl} से सभी $!A \in \Gamma$ के लिए
   $\pValue v[\Log L](!A) = \True$ और $\pValue v[\Log L](!B) = \False$।
-  चूँकि $\True \in V^+$ और $\False \notin V^+$, इसका अर्थ है $\pAssign v
-  \Entails[\Log L] \Gamma$ और $\pAssign v \Entails/[\Log L] !B$, अर्थात्
+  चूँकि $\True \in V^+$ और $\False \notin V^+$, इसका अर्थ है $\pSat{v}{\Gamma}[\Log L]$ और $\pSat/{v}{!B}[\Log L]$, अर्थात्
   $\Gamma \Entails/[\Log L] !B$।
 \end{proof}
 \end{document}

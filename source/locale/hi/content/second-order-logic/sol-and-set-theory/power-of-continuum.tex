@@ -1,5 +1,5 @@
 % Part: second-order-logic
-% Chapter: sol-and-sets
+% Chapter: sol-and-set-theory
 % Section: power-of-continuum
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -62,7 +62,7 @@ $Y$, ~$\Pow{X}$ को~$R$ द्वारा कूटित कर सकत�
   \fn{Pow}(Y, R, X) \ident \\
   \lforall[Z][(Z \subseteq X \lif \lexists[x][(Y(x) \land
     \fn{Codes}(x, R, Z))])] \land {} \\ \lforall[x][(Y(x) \lif
-  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)]]
+  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)])]
 \end{multline*}
 यह व्यक्त करता है कि $s(Y)$, ~$s(R)$ के द्वारा~$s(X)$ के घात-समुच्चय को
 कूटित करता है; अर्थात् $s(Y)$ के अवयव~$s(R)$ द्वारा ठीक~$s(X)$ के
@@ -97,7 +97,7 @@ $Y$, ~$\Pow{X}$ को~$R$ द्वारा कूटित कर सकत�
 !!a{denumerable} समुच्चय के घात-समुच्चय को कूटित कर सके, तो हम यह बात इस
 प्रकार व्यक्त कर सकते हैं कि कोई समुच्चय सातत्य के आकार का है: वह ऐसे किसी
 समुच्चय~$Y$ के समसंख्यक है जो आकार~$\aleph_0$ वाले समुच्चय~$X$ के
-घात-समुच्चय को कूटित करता है। (यदि प्रांत पर्याप्त बड़ा नहीं है, अर्थात्
+प्रत्येक उपसमुच्चय को ठीक एक बार कूटित करता है। (यदि प्रांत पर्याप्त बड़ा नहीं है, अर्थात्
 उसमें~$\Real$ के समसंख्यक कोई उपसमुच्चय नहीं है, तो~$\Pow{X}$ को कूटित करने
 वाला कोई संबंध भी नहीं हो सकता।)
 \end{explain}
@@ -109,7 +109,7 @@ $Y$, ~$\Pow{X}$ को~$R$ द्वारा कूटित कर सकत�
 \lexists[X][\lexists[R][((\fn{Aleph}_0(X) \land
       \fn{Pow}(Y, R, X)) \land \\ 
       \lforall[x][\lforall[y][((Y(x) \land {} 
-      Y(y) \land \lforall[z][R(x,z) \liff R(y,z)]) \lif \eq[x][y])]])]]
+      Y(y) \land \lforall[z][(R(x,z) \liff R(y,z))]) \lif \eq[x][y])]])]]
 \end{multline*}
 यह व्यक्त करता है कि $\cardeq{s(Y)}{\Real}$।
 \end{prop}
@@ -120,15 +120,15 @@ $Y$, ~$\Pow{X}$ को~$R$ द्वारा कूटित कर सकत�
   परिगणनीय है। अतः $s(Y)$ कम-से-कम सातत्य की शक्ति जितना बड़ा है, यद्यपि
   वह उससे बड़ा भी हो सकता है (यदि $s(Y)$ के अनेक अवयव~$X$ के एक ही
   उपसमुच्चय को कूटित करते हों)। अंतिम संयोज्य इसे निषिद्ध करता है; वह माँग
-  करता है कि $s(R)$ के माध्यम से $s(Y)$ के अवयवों और $s(Z)$ के उपसमुच्चयों
+  करता है कि $s(R)$ के माध्यम से $s(Y)$ के अवयवों और $s(X)$ के उपसमुच्चयों
   के बीच संबंध !!{injective} हो।
 \end{proof}
 
 \begin{prop}
 $\cardeq{\Domain{M}}{\Real}$ तभी और केवल तभी जब
 \begin{multline*}
-  \Sat{M}{\lexists[X][\lexists[Y][\lexists[R][(\fn{Aleph}_0(X) \land \fn{Pow}(Y, R, X) \land \\
-          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {} \\\lforall[y][(Y(y) \lif \lexists[x][\eq[y][u(x)]])])])]]]}.
+  \Sat{M}{\lexists[Y][(\fn{Cont}(Y) \land {} \\
+          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land \lforall[x][Y(u(x))])])]}.
         \end{multline*}
   \end{prop}
 

@@ -3,14 +3,14 @@
 *Open Logic Project — Complete Hindi Edition*
 
 यह [ओपन लॉजिक परियोजना](https://openlogicproject.org/) (Open Logic Project) की गणितीय तर्कशास्त्र की मुक्त
-पाठ्यपुस्तक *Open Logic Text* का संपूर्ण हिंदी अनुवाद है: मूल स्रोत की सभी 722 सामग्री-फ़ाइलें, देवनागरी में 975 A4
+पाठ्यपुस्तक *Open Logic Text* का संपूर्ण हिंदी अनुवाद है: मूल स्रोत की सभी 722 सामग्री-फ़ाइलें, देवनागरी में 991 A4
 पृष्ठों की एक PDF पुस्तक और उसके संपादन-योग्य LaTeX स्रोत। भाषा मानक आधुनिक हिंदी (`hi-Deva-IN`) है,
 विश्वविद्यालय-स्तर की तर्कशास्त्रीय शैली में और अंतरराष्ट्रीय गणितीय संकेतन के साथ।
 
-[**हिंदी पुस्तक पढ़ें या डाउनलोड करें — PDF, 975 पृष्ठ**](https://github.com/KokunoYumeto/open-logic-hi/releases/download/HI-OLP-PUB-0008/00_OpenLogic_hi-Deva-IN_reader.pdf)
+[**हिंदी पुस्तक पढ़ें या डाउनलोड करें — PDF, 991 पृष्ठ**](https://github.com/KokunoYumeto/open-logic-hi/releases/download/HI-OLP-PUB-0009/00_OpenLogic_hi-Deva-IN_reader.pdf)
 
-[LaTeX स्रोत और जाँच-अभिलेख — ZIP](https://github.com/KokunoYumeto/open-logic-hi/releases/download/HI-OLP-PUB-0008/01_OpenLogic_hi-Deva-IN_sources_and_provenance.zip) ·
-[सभी डाउनलोड](https://github.com/KokunoYumeto/open-logic-hi/releases/tag/HI-OLP-PUB-0008)
+[LaTeX स्रोत और जाँच-अभिलेख — ZIP](https://github.com/KokunoYumeto/open-logic-hi/releases/download/HI-OLP-PUB-0009/01_OpenLogic_hi-Deva-IN_sources_and_provenance.zip) ·
+[सभी डाउनलोड](https://github.com/KokunoYumeto/open-logic-hi/releases/tag/HI-OLP-PUB-0009)
 
 ## अनुवाद कैसे हुआ
 
@@ -20,10 +20,12 @@ Sol (Ultra) है। अनुवाद का आधार Open Logic Project 
 उस स्रोत की सभी 722 सामग्री-TeX फ़ाइलें (अध्यायों को जोड़ने वाली फ़ाइलों सहित) अनूदित हैं और पुस्तक में सम्मिलित हैं।
 
 जाँचें: हर स्रोत-फ़ाइल का पुस्तक में सम्मिलन, फ़ाइलों के SHA-256 हैश, संकलन, आंतरिक संदर्भ, फ़ॉन्ट और PDF से हिंदी
-पाठ का निष्कर्षण। 975 में से 28 पृष्ठ 300 dpi पर देखकर जाँचे गए। पुनर्निर्मित सामग्री में अनुवाद करने वाले मॉडल ने
+पाठ का निष्कर्षण। HI-OLP-PUB-0008 की PDF के 975 में से 28 पृष्ठ 300 dpi पर देखकर जाँचे गए। पुनर्निर्मित सामग्री में अनुवाद करने वाले मॉडल ने
 स्रोत और अनुवाद को फिर से पढ़ा और सूत्रों का अक्षरशः मिलान किया; इसमें मिली त्रुटियाँ, जैसे गणित के सीमांकक, मैक्रो,
 पुराने संदर्भ और अंग्रेज़ी में रह गए तीन नियम-परिचय, ठीक की गईं। पूरा विवरण
 [`evidence/reconciliation/ACCEPTANCE.json`](evidence/reconciliation/ACCEPTANCE.json) में है।
+
+**अद्यतन, 30 नवंबर 2026 (HI-OLP-PUB-0009):** अंग्रेज़ी स्रोत के बाद के परिवर्तन, कमिट [2e19d095](https://github.com/OpenLogicProject/OpenLogic/tree/2e19d0957dca5effe1e739efb13018573bbc41ce) तक, और अंग्रेज़ी पाठ के 154 सुधार, जो 29 नवंबर 2026 को मूल परियोजना को प्रस्तावित किए गए, हिंदी पाठ में लाए गए; 481 फ़ाइलें बदलीं। यह स्थानांतरण भी AI ने किया (GPT-6.0 Astra, ChatGPT Pro मोड); एकीकरण, संकलन और जाँच Claude Opus 5.5 (effort max) ने की। पूरा अभिलेख: [`evidence/sync-20261130/`](evidence/sync-20261130/README.md)।
 
 ## स्थिति
 
@@ -40,7 +42,8 @@ Sol (Ultra) है। अनुवाद का आधार Open Logic Project 
 हैं, उनके खंड पुस्तक में एक ही बार छपे हैं।
 
 - **पुस्तक (PDF):** `00_OpenLogic_hi-Deva-IN_reader.pdf`, ऊपर की कड़ी से या [`reader/`](reader/) फ़ोल्डर से।
-  रिलीज़ HI-OLP-PUB-0006, 0007 और 0008 में यही PDF है; उनसे पहले की रिलीज़ें पुराने संस्करण हैं।
+  रिलीज़ HI-OLP-PUB-0009 में 30 नवंबर 2026 के अद्यतन वाली PDF है; HI-OLP-PUB-0006, 0007 और 0008 में उससे पहले की PDF
+  है; उनसे पहले की रिलीज़ें पुराने संस्करण हैं।
 - **LaTeX स्रोत:** [`source/locale/hi/`](source/locale/hi/), मुख्य फ़ाइल `open-logic-complete-hi-reconciled.tex`।
   अध्याय `content/` में मूल स्रोत की ही फ़ोल्डर-संरचना में हैं; ग्रंथसूची [`source/bib/`](source/bib/) में है।
 - **संकलन:** PowerShell में `powershell -File build/build.ps1` चलाएँ (MiKTeX/XeLaTeX और latexmk आवश्यक); PDF
@@ -52,7 +55,7 @@ Sol (Ultra) है। अनुवाद का आधार Open Logic Project 
   [`PRIORITY_REVIEW.md`](terminology/PRIORITY_REVIEW.md) में सबसे पहले जाँचने योग्य 270 मामले (P1/P2) हैं, जिनमें
   सभी 20 अस्थायी पद शामिल हैं। रिलीज़ HI-OLP-PUB-0008 में `DECISION_OCCURRENCES.csv` (पुस्तक में हर प्रयोग की एक
   पंक्ति, और जिन 38 पदों का पुस्तक में प्रयोग नहीं हुआ उनकी शब्दावली-पंक्तियाँ; कुल 26,942) और `DECISIONS.json`
-  (यही सामग्री मशीन-पठनीय रूप में) भी हैं।
+  (यही सामग्री मशीन-पठनीय रूप में) भी हैं; इनकी पृष्ठ-संख्याएँ HI-OLP-PUB-0008 की PDF की हैं।
 - **जाँच-अभिलेख:** [`evidence/`](evidence/); वर्तमान अभिलेख [`evidence/reconciliation/`](evidence/reconciliation/) में हैं।
 
 ## स्रोत और श्रेय

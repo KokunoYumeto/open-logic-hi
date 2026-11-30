@@ -35,7 +35,7 @@
       !!{derivation}याँ दिखाती हैं कि $\Gamma \Proves !B$ और
       $\Delta \Proves !C$। आगमन-परिकल्पना से $\Gamma \Entails !B$ और
       $\Delta \Entails !C$। हमें
-      $\Gamma \cup \Delta \Entails !A \land !B$ दिखाना है, क्योंकि पूरी
+      $\Gamma \cup \Delta \Entails !B \land !C$ दिखाना है, क्योंकि पूरी
       !!{derivation} की !!{undischarged} मान्यताएँ $\Gamma$ और $\Delta$ साथ
       मिलकर हैं। अतः मान लें $\mSat{M}{\Gamma \cup \Delta}[w]$। तब
       $\mSat{M}{\Gamma}[w]$ भी। चूँकि $\Gamma \Entails !B$,
@@ -77,10 +77,10 @@
     $\mSat{M}{\Gamma}[w]$; और चूँकि $\Gamma \Entails !B \lor !C$,
     $\mSat{M}{!B \lor !C}[w]$। $\mSat{M}{}$ की परिभाषा से या तो
     $\mSat{M}{!B}[w]$ या $\mSat{M}{!C}[w]$। अतः मामलों में भेद करें:
-    (a)~$\mSat{M}{!B}$[w]। तब $\mSat{M}{\Delta_1 \cup \{!B\}}[w]$।
-    चूँकि $\Delta_1 \cup !B \Entails !D$, इसलिए $\mSat{M}{!D}[w]$।
+    (a)~$\mSat{M}{!B}[w]$। तब $\mSat{M}{\Delta_1 \cup \{!B\}}[w]$।
+    चूँकि $\Delta_1 \cup \{!B\} \Entails !D$, इसलिए $\mSat{M}{!D}[w]$।
     (b)~$\mSat{M}{!C}[w]$। तब $\mSat{M}{\Delta_2 \cup \{!C\}}[w]$।
-    चूँकि $\Delta_2 \cup !C \Entails !D$, इसलिए $\mSat{M}{!D}[w]$। अतः
+    चूँकि $\Delta_2 \cup \{!C\} \Entails !D$, इसलिए $\mSat{M}{!D}[w]$। अतः
     दोनों मामलों में $\mSat{M}{!D}[w]$, जैसा हमें दिखाना था।}
 
   \item !!{derivation} $\Intro{\lif}$ पर समाप्त होकर~$!B\lif !C$ निष्कर्ष

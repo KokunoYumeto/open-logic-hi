@@ -1,5 +1,5 @@
 % Part: first-order-logic
-% Chapter: axiomatic-proofs
+% Chapter: axiomatic-deduction
 % Section: identity
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -36,11 +36,11 @@ $\eq$ को !!{derivation}s में सम्मिलित करने क
 \end{prob}
 
 \begin{prop}\ollabel{prop:iden1}
- $\Gamma \Proves \eq[t][t]$, किसी भी पद $t$ और समुच्चय~$\Gamma$ के लिए।
+ $\Gamma \Proves \eq[t][t]$, किसी भी बंद पद $t$ और समुच्चय~$\Gamma$ के लिए।
 \end{prop}
 
 \begin{prop}\ollabel{prop:iden2}
-  यदि $\Gamma \Proves !A(t_1)$ और $\Gamma \Proves
+  यदि $t_1$ और $t_2$ बंद पद हैं, $\Gamma \Proves !A(t_1)$ और $\Gamma \Proves
   \eq[t_1][t_2]$, तो $\Gamma \Proves !A(t_2)$।
 \end{prop}
 

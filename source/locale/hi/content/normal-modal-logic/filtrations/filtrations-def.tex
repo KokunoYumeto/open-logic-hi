@@ -77,39 +77,49 @@ V^*(p)$, तब हम (केवल) यह निष्कर्ष निक�
       उन्हीं !!{formula}ों को सत्य बनाते हैं। परिकल्पना से $p \in \Gamma$
       और $\mSat{M}{p}[v]$, इसलिए $\mSat{M}{\indfrm}[w]$।}
 
-    \tagitem{prvNot}{\iftag{probNot}{अभ्यास।}{\indcase{!A}{\lnot
-          !B}{$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat/{M}{!B}[w]$।
+    \tagitem{prvNot}{\indcase{!A}{\lnot
+          !B}
+          {\iftag{probNot}{अभ्यास।}
+          {$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat/{M}{!B}[w]$।
           आगमनात्मक परिकल्पना से $\mSat/{M}{!B}[w]$ तभी जब
           $\mSat/{M^*}{!B}[{[w]}]$। अंततः,
           $\mSat/{M^*}{!B}[{[w]}]$ तभी जब
           $\mSat{M^*}{\indfrm}[{[w]}]$।}}}{}
         
-    \tagitem{prvAnd}{\iftag{probAnd}{अभ्यास।}{\indcase{!A}{(!B \land
-          !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat{M}{!B}[w]$ और
+    \tagitem{prvAnd}{\indcase{!A}{(!B \land
+          !C)}
+          {\iftag{probAnd}{अभ्यास।}
+          {$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat{M}{!B}[w]$ और
           $\mSat{M}{!C}[w]$। आगमनात्मक परिकल्पना से
           $\mSat{M}{!B}[w]$ तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
           $\mSat{M}{!C}[w]$ तभी जब $\mSat{M^*}{!C}[{[w]}]$। तथा
           $\mSat{M^*}{\indfrm}[{[w]}]$ तभी जब
           $\mSat{M^*}{!B}[{[w]}]$ और $\mSat{M^*}{!C}[{[w]}]$।}}}{}
 
-    \tagitem{prvOr}{\iftag{probOr}{अभ्यास।}{\indcase{!A}{(!B \lor
-          !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat{M}{!B}[w]$ या
+    \tagitem{prvOr}{\indcase{!A}{(!B \lor
+          !C)}
+          {\iftag{probOr}{अभ्यास।}
+          {$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat{M}{!B}[w]$ या
           $\mSat{M}{!C}[w]$। आगमनात्मक परिकल्पना से
           $\mSat{M}{!B}[w]$ तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
           $\mSat{M}{!C}[w]$ तभी जब $\mSat{M^*}{!C}[{[w]}]$। तथा
           $\mSat{M^*}{\indfrm}[{[w]}]$ तभी जब
           $\mSat{M^*}{!B}[{[w]}]$ या $\mSat{M^*}{!C}[{[w]}]$।}}}{}
 
-    \tagitem{prvIf}{\iftag{probIf}{अभ्यास।}{\indcase{!A}{(!B \lif
-          !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat/{M}{!B}[w]$ या
+    \tagitem{prvIf}{\indcase{!A}{(!B \lif
+          !C)}
+          {\iftag{probIf}{अभ्यास।}
+          {$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat/{M}{!B}[w]$ या
           $\mSat{M}{!C}[w]$। आगमनात्मक परिकल्पना से
           $\mSat{M}{!B}[w]$ तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
           $\mSat{M}{!C}[w]$ तभी जब $\mSat{M^*}{!C}[{[w]}]$। तथा
           $\mSat{M^*}{\indfrm}[{[w]}]$ तभी जब
           $\mSat/{M^*}{!B}[{[w]}]$ या $\mSat{M^*}{!C}[{[w]}]$।}}}{}
 
-    \tagitem{prvIff}{\iftag{probIff}{अभ्यास।}{\indcase{!A}{(!B \liff
-          !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब या तो
+    \tagitem{prvIff}{\indcase{!A}{(!B \liff
+          !C)}
+          {\iftag{probIff}{अभ्यास।}
+          {$\mSat{M}{\indfrm}[w]$ तभी जब या तो
           $\mSat{M}{!B}[w]$ और $\mSat{M}{!C}[w]$, या
           $\mSat/{M}{!B}[w]$ और $\mSat/{M}{!C}[w]$। आगमनात्मक परिकल्पना
           से $\mSat{M}{!B}[w]$ तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
@@ -119,8 +129,10 @@ V^*(p)$, तब हम (केवल) यह निष्कर्ष निक�
           $\mSat/{M^*}{!B}[{[w]}]$ और
           $\mSat/{M^*}{!C}[{[w]}]$।}}}{}
 
-    \tagitem{prvBox}{\iftag{probBox}{अभ्यास।}{\indcase{!A}{\Box
-          !B}{मान लें $\mSat{M}{\indfrm}[w]$; यह दिखाने के लिए कि
+    \tagitem{prvBox}{\indcase{!A}{\Box
+          !B}
+          {\iftag{probBox}{अभ्यास।}
+          {मान लें $\mSat{M}{\indfrm}[w]$; यह दिखाने के लिए कि
           $\mSat{M^*}{\indfrm}[{[w]}]$, $v$ ऐसा मानें कि $R^*[w][v]$।
           \olref{defn:filtration}\olref{defn:filtration-R2} से
           $\mSat{M}{!B}[v]$, और आगमनात्मक परिकल्पना से
@@ -134,8 +146,10 @@ V^*(p)$, तब हम (केवल) यह निष्कर्ष निक�
           से $\mSat{M}{!B}[v]$, और $v$ के मनमाना होने से
           $\mSat{M}{\indfrm}[w]$।}}}{}
     
-    \tagitem{prvDiamond}{\iftag{probDiamond}{अभ्यास।}{\indcase{!A}{\Diamond
-          !B}{मान लें $\mSat{M}{\indfrm}[w]$। तब किसी $v \in W$ के लिए
+    \tagitem{prvDiamond}{\indcase{!A}{\Diamond
+          !B}
+          {\iftag{probDiamond}{अभ्यास।}
+          {मान लें $\mSat{M}{\indfrm}[w]$। तब किसी $v \in W$ के लिए
           $Rwv$ और $\mSat{M}{!B}[v]$। आगमनात्मक परिकल्पना से
           $\mSat{M^*}{!B}[{[v]}]$, और
           \olref{defn:filtration}\olref{defn:filtration-R1} से

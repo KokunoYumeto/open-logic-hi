@@ -13,11 +13,16 @@
 \begin{lem}\ollabel{lem:one-par}
   यदि $M \bredone M'$, तो $M \bredpar M'$।
 \end{lem}
-\begin{proof} यदि $M \bredone M'$, तो किन्हीं $x$, $N$ और~$Q$ के लिए $M$,
+\begin{proof}
+  संगत एक-चरणीय संकुचन की व्युत्पत्ति पर आगमन करें। मूल रिडेक्स की स्थिति में किन्हीं $x$, $N$ और~$Q$ के लिए $M$,
     ~$(\lambd[x][N])Q$ और $M'$, ~$\Subst{N}{Q}{x}$ है। चूँकि
     \olref[pb]{thm:refl} से $N \bredpar N$ और $Q \bredpar Q$, इसलिए
     \olref[pb]{defn:bredpar}\olref[pb]{defn:bredpar4} से तुरंत
     $(\lambd[x][N])Q \bredpar \Subst{N}{Q}{x}$।
+  अमूर्तन के भीतर संकुचन होने पर \olref[pb]{defn:bredpar2} से
+  आगमन-परिकल्पना को ऊपर उठाएँ। अनुप्रयोग के किसी भी उपपद के भीतर संकुचन
+  होने पर आगमन-परिकल्पना को अपरिवर्तित उपपद के लिए
+  \olref[pb]{thm:refl} के साथ मिलाकर \olref[pb]{defn:bredpar3} उपयोग करें।
 \end{proof}
 
 \begin{lem}\ollabel{lem:par-red}
@@ -38,7 +43,7 @@
     $Q \bredpar Q'$। आगमन-परिकल्पना से $P \bred P'$ और $Q \bred Q'$।
     अतः पहले $P \bred P'$ और फिर $Q \bred Q'$ वाले अपचयन अनुक्रम से $PQ
     \bred P'Q'$।
-  \item अंतिम नियम \olref[pb]{defn:bredpar4} है: किन्हीं $x$, $N$, $M'$,
+  \item अंतिम नियम \olref[pb]{defn:bredpar4} है: किन्हीं $x$, $N$, $N'$,
     $Q$, $Q'$ के लिए $M$, ~$(\lambd[x][N])Q$ और $M'$,
     ~$\Subst{N'}{Q'}{x}$ है, जहाँ $N \bredpar N'$ और $Q \bredpar Q'$।
     आगमन-परिकल्पना से $Q \bred Q'$ और $N \bred N'$। अतः पहले $N \bred

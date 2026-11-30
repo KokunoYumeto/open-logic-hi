@@ -83,7 +83,7 @@ $\equivrep{a+b, b+a}{} = \equivrep{0, 0}{} = 0_\Int$। अब $i + j =
 	&= \equivrep{a_1, b_1}{} \times \equivrep{a_2 + a_3,b_2+b_3}{}\\
 	&= \equivrep{a_1  (a_2 + a_3) + b_1  (b_2+b_3), a_1  (b_2 + b_3) + b_1 (a_2 + a_3)}{}\\
 	&= \equivrep{a_1 a_2 + a_1a_3 + b_1 b_2+b_1b_3, a_1 b_2 + a_1b_3 + a_2b_1 + a_3b_1}{}\\		
-%		&= \equivrep{a_1 a_2 + b_1b_2 + a_1a_3 + b_1 b_2+b_1b_3, a_1 b_2 + a_1b_3 + a_2b_1 + a_3b_1}{}\\		
+%		&= \equivrep{a_1 a_2 + b_1b_2 + a_1a_3 + b_1b_3, a_1 b_2 + a_1b_3 + a_2b_1 + a_3b_1}{}\\		
 	&= \equivrep{a_1a_2 + b_1b_2, a_1b_2 + a_2b_1}{} + \equivrep{a_1a_3 + b_1b_3, a_1b_3 + a_3b_1}{}\\
 	&= (\equivrep{a_1, b_1}{} \times \equivrep{a_2,b_2}{}) + (\equivrep{a_1, b_1}{} \times  \equivrep{a_3, b_3}{})\\
 	&= (i \times j) + (i \times k)
@@ -104,8 +104,8 @@ $\equivrep{a+b, b+a}{} = \equivrep{0, 0}{} = 0_\Int$। अब $i + j =
 \emph{क्रमित} वलय है।\footnote{\olref[sfr][rel][ord]{def:linearorder} से याद
 	करें कि संपूर्ण क्रम ऐसा संबंध है जो स्वतुल्य, संक्रामक, प्रति-सममित और
 	संबद्ध हो। क्रम-संबंधों के संदर्भ में संबद्धता को कभी-कभी
-	\emph{त्रिविकल्प} कहते हैं, क्योंकि किन्हीं $a$ और $b$ के लिए $a \leq b \lor a
-	= b \lor a \geq b$ होता है।}
+	\emph{त्रिविकल्प} कहते हैं, क्योंकि किन्हीं $a$ और $b$ के लिए $a < b \lor a
+	= b \lor a > b$ होता है।}
 
 \begin{defn}
 कोई \emph{क्रमित वलय} ऐसा क्रमविनिमेय वलय है जिस पर एक संपूर्ण क्रम-संबंध
@@ -128,7 +128,7 @@ $\leq$ भी दिया गया हो और जो इन शर्तो
 परिमेय संख्याओं को एक क्रमित \emph{क्षेत्र} सिद्ध करना है; ये संक्रियाएँ हैं
 $+$, $\times$, और $\leq$:
 \begin{defn}\ollabel{orderedfield}
-कोई \emph{क्रमित क्षेत्र} ऐसा क्रमित वलय है जो यह शर्त भी संतुष्ट करे:
+कोई \emph{क्रमित क्षेत्र} ऐसा क्रमित वलय है जिसमें $0 \neq 1$ हो और जो यह शर्त भी संतुष्ट करे:
 \begin{align*}
 	\emph{गुणात्मक प्रतिलोम}& & (\forall a \in S \setminus \{0\})(\exists b \in S) a\times b& = 1
 \end{align*}

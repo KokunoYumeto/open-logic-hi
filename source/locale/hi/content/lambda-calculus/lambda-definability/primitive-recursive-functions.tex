@@ -30,8 +30,8 @@ $\Succ$ और $\Proj{n}{i}$ से संयोजन और आदिम प�
 
 \begin{lem}
   \ollabel{lem:comp} मान लें $k$-स्थानी फलन $f$ और $n$-स्थानी फलन $g_0$,
-  \dots, $g_{k-1}$ पदों $F$, $G_0$, \dots, $G_k$ द्वारा !!{lambda
-  definable} हैं और $h$ को उनसे संयोजन द्वारा परिभाषित किया गया है। तब $H$
+  \dots, $g_{k-1}$ पदों $F$, $G_0$, \dots, $G_{k-1}$ द्वारा !!{lambda
+  definable} हैं और $h$ को उनसे संयोजन द्वारा परिभाषित किया गया है। तब $h$
   !!{lambda definable} है।
 \end{lem}
 
@@ -65,9 +65,9 @@ $\Succ$ और $\Proj{n}{i}$ से संयोजन और आदिम प�
   स्मरण करें कि $h$ इस प्रकार परिभाषित है:
   \begin{align*}
     h(x_1, \dots, x_n, 0) &= f(x_1, \dots, x_n)\\
-    h(x_1, \dots, x_n, y+1) & = h(x_1, \dots, x_n, y, h(x_1, \dots, x_n, y)).
+    h(x_1, \dots, x_n, y+1) & = g(x_1, \dots, x_n, y, h(x_1, \dots, x_n, y)).
   \end{align*}
-  अनौपचारिक रूप से, आदिम पुनरावर्ती परिभाषा फलन $h$ के अनुप्रयोग को $y$
+  अनौपचारिक रूप से, आदिम पुनरावर्ती परिभाषा फलन $g$ के अनुप्रयोग को $y$
   बार पुनरावर्तित करके उसे $f(x_1, \dots, x_n)$ पर लागू करती है। यह चर्च
   अंकों की परिभाषा की याद दिलाता है, जो स्वयं पुनरावर्तक के रूप में
   परिभाषित हैं।
@@ -122,9 +122,9 @@ $\Succ$ और $\Proj{n}{i}$ से संयोजन और आदिम प�
 
   अंततः, विचार करें:
   \begin{align*}
-    H\,\num n\,\num m &\ident \lambd[x][\lambd[y][\fn{Snd} (y
+    H\,\num n\,\num m &\ident (\lambd[x][\lambd[y][\fn{Snd} (y
         (\lambd[p].\tuple{\fn{Succ} (\fn{Fst}\, p), (G\, x\,
-          (\fn{Fst}\, p)\, (\fn{Snd}\, p))}) \tuple{\num{0}, F x})]]\\
+          (\fn{Fst}\, p)\, (\fn{Snd}\, p))}) \tuple{\num{0}, F x})]])\\
     & \qquad\,\num n\, \num m\\
     & \red \fn{Snd} (\num m \,
     \underbrace{(\lambd[p].\tuple{\fn{Succ} (\fn{Fst}\, p), (G \,\num n\,

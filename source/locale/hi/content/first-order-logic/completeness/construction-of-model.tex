@@ -127,7 +127,7 @@ $\Value{t}{M(\Gamma^*)} = t$।
     $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ तभी और केवल तभी जब कम-से-कम एक
     चर-निर्धारणा~$s$ के लिए $\Sat{M(\Gamma^*)}{!A(x)}[s]$। चूँकि
     $\Domain{M(\Gamma^*)}$ में~$\Lang{L}$ के बंद पद होते हैं, यह तभी और केवल
-    तभी सत्य है जब कोई कम-से-कम एक बंद पद~$t$ ऐसा हो कि $s(x) = t$ और
+    तभी सत्य है जब कोई चर-निर्धारणा~$s$ और कोई बंद पद~$t$ ऐसे हों कि $s(x) = t$ और
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$।
     \olref[fol][syn][ext]{prop:ext-formulas} से
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ तभी और केवल तभी जब
@@ -140,7 +140,7 @@ $\Value{t}{M(\Gamma^*)} = t$।
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ तभी और केवल तभी जब प्रत्येक
     चर-निर्धारणा $s$ के लिए $\Sat{M(\Gamma^*)}{!A(x)}[s]$। याद करें कि
     $\Domain{M(\Gamma^*)}$ में~$\Lang{L}$ के बंद पद होते हैं, अतः प्रत्येक
-    बंद पद~$t$ के लिए $s(x) = t$ ऐसी चर-निर्धारणा है, और किसी भी
+    बंद पद~$t$ के लिए ऐसी चर-निर्धारणा~$s$ है कि $s(x) = t$, और किसी भी
     चर-निर्धारणा के लिए $s(x)$ कोई बंद पद~$t$ है।
     \olref[fol][syn][ext]{prop:ext-formulas} से
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ तभी और केवल तभी जब
@@ -240,24 +240,37 @@ $!A \in \Gamma^*$।
     \lif !C) \in \Gamma^*$
     (\olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} से)।}}}{}
 
+\tagitem{prvIff}{%
+\iftag{probIff}{%
+  \indcase!{!A}{!B \liff !C}{}}{%
+  \indcase{!A}{!B \liff !C}
+    {प्रतिज्ञप्तिक नियमों और
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in} से, दोनों निहितार्थों के लिए
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} का उपयोग करते हुए,
+    $(!B\liff !C)\in\Gamma^*$ तभी और केवल तभी जब $!B$ और $!C$ दोनों
+    $\Gamma^*$ में हों या दोनों उसमें न हों। आगमन-परिकल्पनाओं से यह तभी और
+    केवल तभी जब \iftag{FOL}{$\Struct{M(\Gamma^*)}$}{$\pAssign{v(\Gamma^*)}$}
+    में $!B$ और $!C$ के सत्य-मूल्य समान हों, जो $!B\liff !C$ की संतुष्टि की
+    ठीक वही शर्त है।}}}{}
+
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ तभी और
-      केवल तभी जब $\Sat{M(\Gamma^*)}{!B(t)}$ सभी पदों~$t$ के लिए हो
+      केवल तभी जब $\Sat{M(\Gamma^*)}{!B(t)}$ सभी बंद पदों~$t$ के लिए हो
       (\olref{prop:quant-termmodel})। आगमन-परिकल्पना से यह तभी और केवल तभी
-      जब $!B(t) \in \Gamma^*$ सभी पदों~$t$ के लिए हो; और
+      जब $!B(t) \in \Gamma^*$ सभी बंद पदों~$t$ के लिए हो; और
       \olref[hen]{prop:saturated-instances} से यह आगे तभी और केवल तभी जब
-      $\lforall[x][!A(x)] \in \Gamma^*$।}}}{}
+      $\lforall[x][!B(x)] \in \Gamma^*$।}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ तभी और
-      केवल तभी जब $\Sat{M(\Gamma^*)}{!B(t)}$ कम-से-कम एक पद~$t$ के लिए हो
+      केवल तभी जब $\Sat{M(\Gamma^*)}{!B(t)}$ कम-से-कम एक बंद पद~$t$ के लिए हो
       (\olref{prop:quant-termmodel})। आगमन-परिकल्पना से यह तभी और केवल तभी
-      जब $!B(t) \in \Gamma^*$ कम-से-कम एक पद~$t$ के लिए हो।
+      जब $!B(t) \in \Gamma^*$ कम-से-कम एक बंद पद~$t$ के लिए हो।
       \olref[hen]{prop:saturated-instances} से यह आगे तभी और केवल तभी जब
       $\lexists[x][!B(x)] \in \Gamma^*$।}}}{}
 }{}
@@ -265,7 +278,7 @@ $!A \in \Gamma^*$।
 \end{proof}
 
 
-\tagprob[FOL]{probOr,probAnd,probIf,probEx,probAll}
+\tagprob[FOL]{probOr,probAnd,probIf,probIff,probEx,probAll}
 
 \begin{prob}
 \olref[fol][com][mod]{lem:truth} का प्रमाण पूरा कीजिए।
@@ -273,7 +286,7 @@ $!A \in \Gamma^*$।
 
 \tagendprob
 
-\tagprob[notFOL]{probOr,probAnd,probIf}
+\tagprob[notFOL]{probOr,probAnd,probIf,probIff}
 
 \begin{prob}
 \olref[pl][com][mod]{lem:truth} का प्रमाण पूरा कीजिए।

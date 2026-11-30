@@ -1,6 +1,6 @@
-% Part: first-order-logic
-% Chapter: model-theory
-% Section: partial-iso
+% Part: model-theory
+% Chapter: basics
+% Section: dlo
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -42,9 +42,11 @@
   \PIso{I}$ लें और $p(a_i) = b_i$ मानें, जहाँ $i = 1$, \dots,~$n$।
   व्यापकता की हानि के बिना मान लें कि $a_1 <_1 a_2 <_1 \cdots <_1
   a_n$।
-  कोई $a \in \Domain{M_1}$ दिया हो, तो $b \in \Domain{M_2}$ को इस प्रकार
+  कोई $a \in \Domain{M_1}$ दिया हो, तो यदि किसी~$i$ के लिए $a = a_i$,
+  तब $q = p$ ही पर्याप्त है। अन्यथा $b \in \Domain{M_2}$ को इस प्रकार
   खोजें:
   \begin{enumerate}
+  \item यदि $p = \emptyset$, तो कोई भी $b \in \Domain{M_2}$ लें;
   \item यदि $a <_1 a_1$, तो $b \in \Domain{M_2}$ ऐसा लें कि $b <_2
     b_1$;
   \item यदि $a_n <_1 a$, तो $b \in \Domain{M_2}$ ऐसा लें कि $b_n <_2 b$;

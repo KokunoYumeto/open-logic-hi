@@ -66,14 +66,14 @@ $\lnot\Diamond\lnot !A$ से}, या $\lnot\lnot !A$ को $!A$ से। �
 \begin{proof}
   \begin{derivation}
     1. & $\Log{K} \Proves !A \lif (!B \lif (!A \land !B))$ & \Taut \\
-    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B)))$ & \RK, 1\\
+    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \RK, 1\\
     3. & $\Log{K} \Proves (\Box!A \land \Box!B) \lif \Box(!A \land !B)$ & \PL, 2
   \end{derivation}
 \end{proof}
 
 \begin{prop}\ollabel{prop:rewriting}
   यदि $\Log{K} \Proves !A \liff !B$ और $\Log{K} \Proves
-  \Subst{!C}{!A}{q}$, तो $\Log{K} \Proves \Subst{!C}{B}{q}$
+  \Subst{!C}{!A}{q}$, तो $\Log{K} \Proves \Subst{!C}{!B}{q}$
 \end{prop}
 
 \begin{proof}
@@ -90,8 +90,8 @@ $\lnot\Diamond\lnot !A$ से}, या $\lnot\lnot !A$ को $!A$ से। �
 यह प्रतिज्ञप्ति विशेष रूप से तब उपयोगी है जब हम $\Diamond$ को $\Box$ में
 (या इसके विपरीत) बदलना, या किसी !!{formula} के भीतर द्विनिषेध हटाना चाहते
 हैं। आगे जब भी हम !!{formula}~$!C(!A)$ को~$!C(!B)$ के रूप में पुनर्लिखेंगे,
-\olref{prop:rewriting} के अनुप्रयोग को ``$!B$ के स्थान पर $!A$'' से चिह्नित
-करेंगे। दूसरे शब्दों में, ``$!B$ के स्थान पर $!A$'' इसका संक्षिप्त रूप है:
+\olref{prop:rewriting} के अनुप्रयोग को ``$!A$ के स्थान पर $!B$'' से चिह्नित
+करेंगे। दूसरे शब्दों में, ``$!A$ के स्थान पर $!B$'' इसका संक्षिप्त रूप है:
   \begin{derivation}
     & $\Proves !C(!A)$ \\
     & $\Proves !A \liff !B$\\

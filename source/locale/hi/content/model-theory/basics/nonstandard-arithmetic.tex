@@ -1,5 +1,5 @@
-% Part: first-order-logic
-% Chapter: model-theory
+% Part: model-theory
+% Chapter: basics
 % Section: nonstandard-arithmetic
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -44,7 +44,7 @@ $\Lang{L_N}$ की कोई !!{structure}~$\Struct{M}$ \emph{मानक} त
 पर विचार करें। यह सिद्धांत परिमित रूप से संतुष्टनीय है, अतः संहतता से इसका
 एक निदर्श $\Struct{M}$ है, जिसे अधोमुखी लोवेनहाइम--स्कोलेम प्रमेय से
 !!{enumerable} लिया जा सकता है। जहाँ $\Domain{M}$, $\Struct{M}$ का प्रांत
-है, $\Struct{M}$ को $\Lang{L}$ के अतार्किक अचरों का निर्वचन इस प्रकार करने
+है, $\Struct{M}$ को $\Lang{L_N}$ के अतार्किक अचरों का निर्वचन इस प्रकार करने
 दें: $\mathbf{z} = \Assign{\Obj{0}}{M} \in \Domain{M}$, ${\prec} =
 \Assign{<}{M} \subseteq M^2$, $* = \Assign{\prime}{M} \colon \Domain{M}
 \to \Domain{M}$, और $\oplus = \Assign{+}{M}, \otimes =
@@ -52,13 +52,15 @@ $\Lang{L_N}$ की कोई !!{structure}~$\Struct{M}$ \emph{मानक} त
 \Domain{M}$ के लिए, $*$ को $x$ पर लागू करने से मिले $\Domain{M}$ के अवयव को
 हम $x^*$ लिखते हैं।
 
-अब यदि $h$, $\Struct{N}$ और $\Struct{M}$ के बीच समाकृतिकता होता, तो कोई $n
+अब यदि $h$, $\Struct{N}$ और $\Struct{M}$ के $\Lang{L_N}$-अपचय के बीच
+समाकृतिकता होता, तो कोई $n
 \in \Nat$ होता ऐसा कि $h(n) = \Assign{c}{M}$। अतः $\Struct{N}$ में कोई
 ऐसा नियतन $s$ लें कि $s(x) = n$। तब $\Sat{N}{\eq[\num{n}][x]}[s]$;
 \olref[iso]{thm:isom} के प्रमाण से $\Sat{M}{\eq[\num{n}][x]}[h \circ s]$
 भी, अतः $\Assign{c}{M} = \mathbf{z}^{*\cdots *}$ ($*$ को $n$ बार दोहराकर)।
 किंतु यह असंभव है, क्योंकि मान्यता से $\Sat{M}{\num{n} < c}$ और $\prec$
-अस्वपरावर्ती है। इसलिए $\Struct{M}$ गैर-मानक है।
+अस्वपरावर्ती है। इसलिए $\Struct{M}$ का $\Lang{L_N}$-अपचय गैर-मानक है;
+आगे इसी अपचय को $\Struct{M}$ से निरूपित करेंगे।
 \end{proof}
 
 \begin{prob}
@@ -115,21 +117,22 @@ $x_2$,~\dots न हों कि $\dots x_2Rx_1Rx_0$। ज़र्मेल�
   क्योंकि उससे $x \approx y$ निष्पन्न होता है, अतः $x \prec y$। इसी प्रकार
   यदि $x \prec y$ और $x \not\approx y$, तो $x \prec {^*y}$। इसलिए यदि $x
   \prec y$ और $x \not\approx y$, तो प्रत्येक $w \approx x$, प्रत्येक $v
-  \approx y$ से $\prec$-लघुतर है। तदनुसार प्रत्येक खंड $[x]$ द्वि-अनंत
+  \approx y$ से $\prec$-लघुतर है। तदनुसार प्रत्येक गैर-मानक खंड $[x]$ द्वि-अनंत
   शृंखला बनाता है
   \[
   \cdots \prec  {^{**}x} \prec {^*}x \prec x \prec x^* \prec x^{**}
   \prec \cdots
   \]
   जिसे $Z$-शृंखला कहते हैं क्योंकि इसका क्रम-प्रकार पूर्णांकों वाला है।
-\item $\prec$ क्रम को खंडों तक उठाया जा सकता है: यदि $x \prec y$, तो $x$ का
+\item $\prec$ क्रम को खंडों तक उठाया जा सकता है: यदि $x \prec y$ और
+  $x \not\approx y$, तो $x$ का
   खंड $y$ के खंड से लघुतर है। कोई खंड \emph{गैर-मानक} है यदि उसमें कोई
   गैर-मानक अवयव हो। मानक खंड सबसे छोटा खंड है।
 \item कोई लघुतम गैर-मानक खंड नहीं है: यदि $y$ गैर-मानक है, तो कोई $x \prec
   y$ है जहाँ $x$ भी गैर-मानक और $x \not\approx y$ है। प्रमाण: मानक निदर्श
   $\Struct{N}$ में प्रत्येक संख्या दो से विभाज्य है, संभवतः शेषफल एक के साथ,
   अर्थात्
-  $\Sat{N}{\lforall[y][\lforall[x][(y = x + x \lor y = x + x +
+  $\Sat{N}{\lforall[y][\lexists[x][(y = x + x \lor y = x + x +
         \Obj{0}')]]}$। प्राथमिक तुल्यता से प्रत्येक $y \in \Domain{M}$ के
   लिए कोई $x \in \Domain{M}$ है ऐसा कि या तो $x \oplus x = y$ या $x
   \oplus x \oplus \mathbf{z}^*= y$। यदि $x$ मानक होता, तो $y$ भी मानक
@@ -146,7 +149,7 @@ $x_2$,~\dots न हों कि $\dots x_2Rx_1Rx_0$। ज़र्मेल�
   $x \prec y$। पहले की तरह $x \oplus y$ दो से विभाज्य है (संभवतः शेषफल के
   साथ), अतः कोई $u \in \Domain{M}$ है ऐसा कि या तो $x \oplus y = u \oplus
   u$ या $x \oplus y = u \oplus u \oplus \mathbf{z}^*$। अवयव $u$, $x$ और
-  $y$ का औसत है, अतः उनके बीच है। मान लें $x \oplus y = u \oplus u$ (दूसरी
+  $y$ के औसत को नीचे के पूर्णांक तक घटाने पर मिलता है, अतः उनके बीच है। मान लें $x \oplus y = u \oplus u$ (दूसरी
   स्थिति भी इसी प्रकार): यदि $u \approx x$, तो किसी मानक $n$ के लिए:
   \[
   x \oplus y = x \oplus n \oplus x \oplus n,
@@ -204,7 +207,7 @@ $a$ से बड़ा मानें और $b$ को~$c$ का ठीक �
 संतुष्ट करता है, तो $c$ भी करता है (क्यों?)। इससे निष्पन्न होता है कि $!D$,
 $\Struct{M}$ में और इसलिए $\Struct{N}$ में भी सत्य है। किंतु इससे निष्पन्न
 होता है कि $!A$ द्वारा परिभाषित $\Struct{N}$ का उपसमुच्चय या तो परिमित या
-सहपरिमित है।
+सहपरिमित है।)
 \end{prob}
 
 \end{document}

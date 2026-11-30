@@ -69,13 +69,15 @@ $\in \Gamma \cup \{!A\}$ होता है या कोई अभिगृह
 तो $\Gamma \Proves !B$। \olref[prp]{ax:lif1} से हमारे पास $\Gamma
 \Proves !B \lif (!A \lif !B)$ भी है; अतः \olref{prop:mp} से
 $\Gamma \Proves !A \lif !B$। यदि $!B \in \{ !A\}$, तो
-$\Gamma \Proves !A \lif !B$, क्योंकि अंतिम !!{sentence}~$!A
+$\Gamma \Proves !A \lif !B$, क्योंकि अंतिम !!{formula}~$!A
 \lif !B$, $!A \lif !A$ के समान
 है और इसे हम \olref[pro]{ex:identity} में !!{derive} कर चुके हैं।
 
 आगमन-चरण में मान लें कि !!a{derivation} में~$!B$ की व्युत्पत्ति
 $\Gamma \cup \{!A\}$ से होती है और वह ऐसे चरण~$!B$ पर समाप्त होती है जिसे
-पूर्वपक्ष-स्थापन उचित ठहराता है। (यदि उसे पूर्वपक्ष-स्थापन उचित नहीं ठहराता,
+पूर्वपक्ष-स्थापन उचित ठहराता है। \iftag{FOL}{परिमाणक-नियमों के अतिरिक्त
+प्रकरण \olref[ddq]{thm:deduction-thm-q} में सिद्ध हैं।}{}
+(यदि उसे पूर्वपक्ष-स्थापन\iftag{FOL}{ या \QR}{} उचित नहीं ठहराता,
 तो $!B \in \Gamma$, $!B
 \ident !A$, अथवा $!B$ कोई अभिगृहीत है; तब आगमन-आधार वाला ही तर्क लागू होता
 है।) तब !!{derivation} के पहले के कुछ चरण $!C \lif !B$ और $!C$ हैं, जहाँ
@@ -106,7 +108,7 @@ $\Gamma \Proves !A \lif !B$ देते हैं।
   \ollabel{prop:derivfacts}
 \begin{enumerate}
 \item $\Proves (!A \lif !B) \lif ((!B \lif !C)
-  \lif (!A \lif !C)$; \ollabel{derivfacts:a}
+  \lif (!A \lif !C))$; \ollabel{derivfacts:a}
 \item यदि $\Gamma \cup \{ \lnot !A\}
   \Proves \lnot !B$, तो $\Gamma \cup \{ !B\} \Proves
   !A$ (प्रतिधन); \ollabel{derivfacts:b}

@@ -107,8 +107,9 @@ $\Sat{N}{!A_\le(\num n, \num m)}$ तभी और केवल तभी जब
 \[
 !B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
 \]
-स्पष्टतः कोई समुच्चय $Y \subseteq \Nat$, ~$!B(\num n, Y)$ को तभी और केवल
-तभी संतुष्ट करता है जब $\Setabs{m}{n \le m} \subseteq Y$; अतः हम
+यदि कोई समुच्चय $Y \subseteq \Nat$, ~$!B(\num n, Y)$ को संतुष्ट करता है,
+तो $\Setabs{m}{n \le m} \subseteq Y$। यह समुच्चय स्वयं
+$!B(\num n, Y)$ को संतुष्ट करता है; अतः हम
 $!A_\le(x, y) \ident \lforall[Y][(!B(x, Y) \lif Y(y))]$ ले सकते हैं।
 
 यह देखने के लिए कि योग परिभाष्य है, ध्यान दें कि $k+l=m$ तभी और केवल तभी
@@ -116,8 +117,8 @@ $!A_\le(x, y) \ident \lforall[Y][(!B(x, Y) \lif Y(y))]$ ले सकते ह�
 $m = u(l)$। इस तुल्यता का उपयोग करके हम निम्न सूत्र द्वारा
 $\Th{PA^{2\dagger}}$ में योग को परिभाषित कर सकते हैं:
 \[
-!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u
- (x)'] \land u(y)=z)]
+!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(w')=u
+ (w)'] \land u(y)=z)]
 \] 
 यह स्पष्ट होना चाहिए कि $\Sat{N}{!A_+(\num k, \num l, \num m)}$ तभी और
 केवल तभी जब $k+l=m$।

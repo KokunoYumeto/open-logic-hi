@@ -32,16 +32,16 @@
 \olref{repeatedapplication} को समुच्चय-सैद्धांतिक रूप में इस प्रकार पुनः
 सूत्रबद्ध किया:
 \begin{enumerate}
-	\item[3$'$.] प्राकृत संख्याएँ वह लघुतम समुच्चय हैं जो \emph{उत्तरवर्ती
+	\item[3$'$.] प्राकृत संख्याएँ $0$ को समाविष्ट करने वाला वह लघुतम समुच्चय हैं जो \emph{उत्तरवर्ती
 	फलन के अधीन संवृत} है: अर्थात समुच्चय के किसी भी !!{element} पर $s$ लगाने
 	से उसी समुच्चय का एक !!{element} प्राप्त होता है।
 \end{enumerate}
 किन्तु हमें इसे धीरे-धीरे खोलकर लिखना होगा।
 
 \begin{defn}\ollabel{Closure}
-	किसी भी फलन $f$ के लिए समुच्चय $X$, $f$-\emph{संवृत} है तभी और केवल तभी
-	जब $(\forall x \in X)f(x) \in X$। अब किसी भी $o$ के लिए परिभाषित करें:
-	$$\closureofunder{f}{o} = \bigcap\Setabs{X}{o \in X\text{ और }X
+	किसी भी फलन $f\colon A \to A$ के लिए समुच्चय $X \subseteq A$, $f$-\emph{संवृत} है तभी और केवल तभी
+	जब $(\forall x \in X)f(x) \in X$। अब किसी भी $o \in A$ के लिए परिभाषित करें:
+	$$\closureofunder{f}{o} = \bigcap\Setabs{X \subseteq A}{o \in X\text{ और }X
 \text{ $f$-संवृत है}}$$
 \end{defn}
 
@@ -50,7 +50,7 @@ $o$ कोई !!a{element} है। इसलिए सहजतः $\closureof
 \emph{लघुतम} $f$-संवृत समुच्चय है जिसमें $o$ कोई !!a{element} है। अगला परिणाम
 इस सहज विचार को यथार्थ रूप देता है:
 \begin{lem}\ollabel{closureproperties}
-	किसी भी फलन $f$ और किसी भी $o \in A$ के लिए:
+	किसी भी फलन $f\colon A \to A$ और किसी भी $o \in A$ के लिए:
 	\begin{enumerate}
 		\item\ollabel{closurehaselem} $o \in \closureofunder{f}{o}$; और
 		\item\ollabel{closureclosed} $\closureofunder{f}{o}$, $f$-संवृत है; और

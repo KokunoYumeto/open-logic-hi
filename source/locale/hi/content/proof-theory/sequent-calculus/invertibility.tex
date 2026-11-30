@@ -21,9 +21,9 @@
 \DisplayProof
 \]
 किसी प्रणाली में \emph{प्रतिलोम्य} है यदि जब भी $\Proves S$ हो, तब $i = 1$,
-\dots,~$n$ के लिए $\Proves[h_i] S_i$ हो। वह किसी प्रणाली में
-\emph{!!{height}-संरक्षक प्रतिलोम्य} (या \emph{!!{hp}-प्रतिलोम्य}) है यदि जब
-भी $\Proves_n S$ हो, तब $i = 1$, \dots,~$n$ के लिए $\Proves[n] S_i$ हो।
+\dots,~$n$ के लिए $\Proves S_i$ हो। वह किसी प्रणाली में
+\emph{!!{height}-संरक्षक प्रतिलोम्य} (या \emph{!!{hp}-प्रतिलोम्य}) है यदि प्रत्येक $h$ के लिए, जब
+भी $\Proves[h] S$ हो, तब $i = 1$, \dots,~$n$ के लिए $\Proves[h] S_i$ हो।
 \end{defn}
 
 \begin{lem}\ollabel{lem:G3c-invert}
@@ -70,7 +70,8 @@ $\pheight{\pi'} \le \pheight{\pi}$। इसे हम $n = \pheight{\pi}$ प�
 करते हैं।
 
 यदि $n = 0$, तो $\pi$ में केवल अभिगृहीति $!A \land !B, \Gamma \Sequent
-\Delta$ है। \Log{G3c} में अभिगृहीतियाँ $!C, \Gamma \Sequent \Delta, !C$
+\Delta$ है। यदि $\Gamma$ में $\lfalse$ आता है, तो $!A, !B, \Gamma
+\Sequent \Delta$ फिर से असत्यता-वाम अभिगृहीति है। अन्यथा अभिगृहीति $!C, \Gamma \Sequent \Delta, !C$
 रूप की हैं, जहाँ $!C$ परमाण्विक है। दूसरे शब्दों में, $!C$, $!A \land !B$
 नहीं हो सकता। यदि $!A \land !B, \Gamma \Sequent \Delta$ अभिगृहीति है, तो
 कोई परमाण्विक $!C$, $\Gamma$ और~$\Delta$ दोनों का !!a{element} होना चाहिए।
@@ -110,7 +111,7 @@ $!A, !B$ हैं। प्रमाण~$\pi'$ पाने के लिए �
 \]
 यहाँ बाईं ओर $!C \lif !D$ प्रमुख है, और बाईं ओर का प्रसंग $!A \land !B,
 \Gamma'$ है (अर्थात $\Gamma = \Gamma', !C \lif !D$)। आगमन परिकल्पना से
-क्रमशः $!A \land !B, \Gamma' \Sequent \Delta, !C$ और $!A \land !B,
+क्रमशः $!A, !B, \Gamma' \Sequent \Delta, !C$ और $!A, !B,
 \Gamma', !D \Sequent \Delta$ के !!{proof}s $\pi_1'$ और $\pi_2'$ मिलते हैं।
 ये दोनों अनुक्रम फिर \LeftR{\lif} नियम के आधार-वाक्य बनकर~$\pi'$ दे सकते हैं:
 \[
@@ -162,7 +163,7 @@ $\lforall[x][!A(x)]$ अथवा $\lexists[x][!A(x)]$ में न आता �
   \Sequent \Delta, !A(a)$ का है, और उस पर समाप्त होने वाले निकटस्थ
   उप-!!{proof}~$\pi_1$ के लिए $\pheight{\pi_1} < \pheight{\pi}$। इसके
   अतिरिक्त, आइगेनचर प्रतिबंध से $a$, $\Gamma$, $\Delta$ या
-  $\lforall[x][!A(x)]$ में नहीं आता। चूँकि हम $\pi_1$ को नियमित मान सकते हैं,
+  $\lforall[x][!A(x)]$ में नहीं आता। चूँकि हम $\pi_1$ को नियमित और उसके अभिलाक्षणिक चरों को $a$ तथा~$c$ से भिन्न मान सकते हैं,
   इसलिए \olref[qua]{lem:subst-regular} से $\Subst{\pi_1}{c}{a}$ समान
   !!{height} वाला $\Gamma \Sequent \Delta, !A(c)$ का !!a{proof} है।
 
@@ -220,9 +221,11 @@ $!A, !A, \Gamma \Sequent \Delta$ का !!a{proof} है। हमें दि
 
 यदि $n=0$, तो $\pi$ केवल अभिगृहीति है। किंतु यदि $\Gamma \Sequent \Delta,
 !A, !A$, \Log{G3c} की अभिगृहीति है, तो $\Gamma \Sequent \Delta, !A$ भी है:
-या तो कोई परमाण्विक~$!C$, $\Gamma$ और~$\Delta$ दोनों का !!a{element} है, या
+या तो $\Gamma$ में $\lfalse$ आता है, या कोई परमाण्विक~$!C$, $\Gamma$ और~$\Delta$ दोनों का !!a{element} है, या
 $!A$ परमाण्विक और~$\Gamma$ का !!a{element} है। यही तर्क तब लागू होता है जब
-अंतिम अनुक्रम $!A, !A, \Gamma \Sequent \Delta$ हो।
+अंतिम अनुक्रम $!A, !A, \Gamma \Sequent \Delta$ हो:
+बाईं ओर $\lfalse$ की दो उपस्थितियों को संकुचित करने पर भी असत्यता-वाम
+अभिगृहीति बचती है।
 
 यदि $n>0$, तो $\pi$ किसी नियम~$R$ पर समाप्त होता है। यदि $!A$ इस अंतिम
 निगमन में प्रमुख नहीं है, तो हम~$\pi$ के निकटस्थ उप-!!{proof}s पर आगमन
@@ -314,14 +317,15 @@ $\Gamma \Sequent \Delta, !B, !B$ का !!a{proof}~$\pi_1'$ पाने के 
 \AxiomC{}
 \RightLabel{$\pi_1$}
 \Deduce$\Gamma \fCenter \Delta, \lforall[x][!B(x)], !B(a)$
-\RightLabel{\RightR{\lexists}}
+\RightLabel{\RightR{\lforall}}
 \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!B(x)], \lforall[x][!B(x)]$
 \DisplayProof
 \]
 \olref{lem:invert-quant} से ऐसे किसी भी~$c$ के लिए, जो $\Gamma \fCenter
 \Delta, \lforall[x][!B(x)], !B(a)$ में न आता हो, $\Gamma \fCenter \Delta,
 !B(c), !B(a)$ का !!{height} $\le \pheight{\pi_1}$ वाला कोई
-!!a{proof}~$\pi_1'$ है। हम $\pi_1'$ को नियमित मान सकते हैं; अतः
+!!a{proof}~$\pi_1'$ है। हम $\pi_1'$ को नियमित तथा उसका कोई भी अभिलाक्षणिक चर $a$ या~$c$
+के बराबर न होना मान सकते हैं; अतः
 \olref[qua]{lem:subst-regular} से !!{proof} $\Subst{\pi_1'}{a}{c}$,
 $\Gamma \fCenter \Delta, !B(a), !B(a)$ का भी !!{height} $\le
 \pheight{\pi_1}$ वाला !!a{proof} है। अब आगमन परिकल्पना लागू होती है और हमें
@@ -348,12 +352,12 @@ $\pi$ इस प्रकार दिखता है:
 \DisplayProof
 \]
 आगमन परिकल्पना~$\pi_1$ पर लागू होती है और $\Gamma \Sequent \Delta,
-\lexists[x][!B(x)], !B$ का !!a{proof}~$\pi_1'$ है। (ध्यान दें कि यहाँ किसी
+\lexists[x][!B(x)], !B(t)$ का !!a{proof}~$\pi_1'$ है। (ध्यान दें कि यहाँ किसी
 प्रतिलोमन प्रमेयिका की आवश्यकता नहीं!) तब !!{proof}~$\pi'$ है:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
-\Deduce$\Gamma \fCenter \Delta,  \lexists[x][!B(x)], !B$
+\Deduce$\Gamma \fCenter \Delta,  \lexists[x][!B(x)], !B(t)$
 \RightLabel{\RightR{\lexists}}
 \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!B(x)]$
 \DisplayProof

@@ -1,5 +1,5 @@
 % Part: normal-modal-logic
-% Chapter: frame-correspondence
+% Chapter: frame-definability
 % Section: first-order-definability
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -58,8 +58,10 @@ $R = \Assign{Q}{M}$ संक्रमणशील और विलोमतः 
 \Gamma = \{!F, !A_1, !A_2, \dots\}.
 \]
 $\Gamma$ का प्रत्येक परिमित उपसमुच्चय संतुष्टनीय है: ऐसा सबसे बड़ा $k$ लें
-कि $!A_k$ उपसमुच्चय में हो, $\Domain{M_k} = \{1, \dots, k\}$,
-$\Assign{a_i}{M_k} = i$ और $\Assign{Q}{M_k} = <$ रखें। चूँकि
+कि $!A_k$ उपसमुच्चय में हो; यदि ऐसा कोई सूत्र न हो तो $k=1$ लें।
+$\Domain{M_k} = \{1, \dots, k\}$, $1\le i\le k$ के लिए
+$\Assign{a_i}{M_k} = i$, $i>k$ के लिए $\Assign{a_i}{M_k}=1$
+और $\Assign{Q}{M_k} = <$ रखें। चूँकि
 $\{1,\dots,k\}$ पर $<$ संक्रमणशील और विलोमतः सुस्थापित है,
 $\Sat{M_k}{!F}$। निर्माण से प्रत्येक $i \le k$ के लिए
 $\Sat{M_k}{!A_i}$। प्रथम-कोटि तर्कशास्त्र के संहतता प्रमेय से $\Gamma$ किसी

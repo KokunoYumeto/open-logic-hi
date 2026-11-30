@@ -10,7 +10,7 @@
 
 \olsection{अनुक्रमों सहित प्राकृतिक निगमन: \Log{N2c} और~\Log{N2i}}
 
-\Log{G1c} या \Log{G1i} में !!^a{proof}~$\delta$ दिखाता है कि उसका
+\Log{N1c} या \Log{N1i} में !!^a{proof}~$\delta$ दिखाता है कि उसका
 अंतिम-!!{formula}~$!A$ उसकी खुली मान्यताओं से निष्पन्न होता है। यदि $\Gamma$,
 !!{formula}s~$!B$ का वह समुच्चय है जहाँ $!B^x$,~$\delta$ में खुली मान्यता
 के रूप में आता है, तो इसे $\delta \Proves \Gamma \Sequent !A$ लिख सकते हैं।
@@ -40,7 +40,8 @@
 वास्तव में मुक्त कर सकते हैं, पर ऐसा आवश्यक नहीं, इसलिए हम \Log{N2c}
 और~\Log{N2i} में संबद्ध नियमों के सही अनुप्रयोग तब भी स्वीकार करते हैं जब
 संबद्ध प्रसंग !!{formula}s $!A$, $!B$ और $!A(a)$ संबद्ध आधार-वाक्य के प्रसंग
-में उपस्थित न हों।
+में उपस्थित न हों। यही परिपाटी \Log{N2c} के \FalseCl पर भी लागू होती
+है: उसकी निर्दिष्ट निषेधित मान्यता आधार-वाक्य के प्रसंग में अनुपस्थित हो सकती है।
 
 \begin{prop}
 यदि $\delta$,~$!A$ का \Log{N1c} या \Log{N1i} में कोई !!a{proof} है, तो
@@ -77,7 +78,7 @@
   \[
   \AxiomC{}
   \RightLabel{$\delta_1'$}
-  \Deduce$x:B, \Gamma \fCenter !C$
+  \Deduce$x:!B, \Gamma \fCenter !C$
   \RightLabel{\Intro{\lif}}
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
@@ -131,13 +132,13 @@
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  आगमन परिकल्पना से~\Log{N1c} (\Log{N1i}) में~$!C$ का कोई !!a{proof} है।
-  पहली स्थिति में $!B^x$,~$\delta'$ की खुली मान्यता है; दूसरी में नहीं। हम
+  आगमन परिकल्पना से~\Log{N1c} (\Log{N1i}) में~$!C$ का कोई !!a{proof}~$\delta_1'$ है।
+  पहली स्थिति में $!B^x$,~$\delta_1'$ की खुली मान्यता है; दूसरी में नहीं। हम
   !!{proof}~$\delta'$ को यह ले सकते हैं
   \[
   \bottomAlignProof
   \AxiomC{$\Discharge{!B}{x}$}
-  \RightLabel{$\delta_1$}
+  \RightLabel{$\delta_1\prime$}
   \DeduceC{$!C$}
   \DischargeRule{\Intro{\lif}}{x}
   \UnaryInfC{$!B \lif !C$}
@@ -145,7 +146,7 @@
   \quad\text{ या }\quad
   \bottomAlignProof
   \AxiomC{}
-  \RightLabel{$\delta_1$}
+  \RightLabel{$\delta_1\prime$}
   \DeduceC{$!C$}
   \RightLabel{\Intro{\lif}}
   \UnaryInfC{$!B \lif !C$}

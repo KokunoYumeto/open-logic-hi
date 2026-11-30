@@ -134,10 +134,21 @@ $\iftag{FOL}{\Gamma'}{\Gamma}$ को !!a{complete} और परिमितत
 बनाएँ।\iftag{FOL}{ ध्यान दें कि \olref[mod]{prop:quant-termmodel} ने इस तथ्य
 पर भरोसा नहीं किया था कि $\Gamma^*$ संगत है (या !!{complete} अथवा संतृप्त,
 इस विषय में), बल्कि केवल इस तथ्य पर कि $\Struct{M(\Gamma^*)}$ आच्छादित है।}{}
+\iftag{FOL}{यदि तादात्म्य आता है, तो इसके स्थान पर
+\olref[ide]{defn:term-model-factor} का भागफल-निर्माण प्रयोग करें, जहाँ बंद पदों के लिए
+$t \approx t'$ तभी और केवल तभी जब $\eq[t][t'] \in \Gamma^*$ हो। पूर्णता और
+परिमित संतुष्टनीयता से स्वतुल्यता, सममिति, संक्रामकता तथा फलनों और विधेयों के साथ
+संगतता मिलती है: इनमें से किसी गुण के असफल होने पर, परिमिततः अनेक तादात्म्य और
+उनके किसी अर्थगत परिणाम का निषेध~$\Gamma^*$ में होंगे, जिससे एक असंतुष्टनीय
+परिमित उपसमुच्चय मिलेगा। अतः भागफल की व्याख्याएँ सुपरिभाषित हैं और प्रत्येक अवयव
+किसी बंद पद का मान है। परमाण्विक तादात्म्य के लिए,
+$\equivrep{t}{\approx}=\equivrep{t'}{\approx}$ तभी और केवल तभी जब
+$\eq[t][t']\in\Gamma^*$। \olref[ide]{lem:truth} का प्रमाण नीचे दिए गए
+परिमित-संतुष्टनीयता वाले प्रतिस्थापनों के साथ चलता है।}{}
 सत्यता उपपत्ति (\olref[mod]{lem:truth}) का प्रमाण तब भी चलता है जब हम
-\olref[ccs]{prop:ccs}\iftag{FOL}{ और
-\olref[hen]{prop:saturated-instances} के संदर्भों के स्थान पर क्रमशः
-\olref{prop:fsat-ccs} और \olref{prop:fsat-instances} के संदर्भ रखें}।
+\olref[ccs]{prop:ccs} के संदर्भों के स्थान पर \olref{prop:fsat-ccs} के संदर्भ
+रखें\iftag{FOL}{, और \olref[hen]{prop:saturated-instances} के संदर्भों के स्थान पर
+\olref{prop:fsat-instances} के संदर्भ रखें}{}।
 \end{proof}
 
 \tagprob{FOL}

@@ -1,5 +1,5 @@
 % Part: lambda-calculus
-% Chapter: lambda-definablity
+% Chapter: lambda-definability
 % Section: arithmetical-functions
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -26,8 +26,8 @@
     हो, तो वह अपचयित होकर चर्च अंक बनता है। विचार करें:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{अंतर्निहित पद $\num{n}fx$ रिडेक्स है, क्योंकि $\num{n}$,
-     ~$\lambd[fx][f^nx]$ है। अतः $\num{n}fx \redone f^nx$ और पूरे पद के
+   \intertext{अंतर्निहित पद $\num{n}fx$ में एक रिडेक्स है, क्योंकि $\num{n}$,
+     ~$\lambd[fx][f^nx]$ है। अतः $\num{n}fx \red f^nx$ और पूरे पद के
      लिए}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
@@ -69,14 +69,14 @@
   स्वीकार करके $af(bfx)$ लौटाता है। यदि $a$ और $b$ चर्च अंक $\num{n}$ और
   $\num{m}$ हों, तो यह अपचयित होकर $f^{n+m}(x)$ बनता है, जो
   $f^{n}(f^{m}(x))$ के समान है। अथवा धीरे-धीरे:}
-  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \red
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
-  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
-  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+  & \red \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \red \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{योग का दूसरा निरूपण $\fn{Add'}$ अलग ढंग से काम करता है: दो
   चर्च अंकों $\num{n}$ और $\num{m}$ पर लागू करने पर,}
 \fn{Add}' \num n \,\num m
-& \redone \num{n}\, \fn{Succ}\, \num{m}.
+& \red \num{n}\, \fn{Succ}\, \num{m}.
 \intertext{किंतु $\num{n} f x$ सदा अपचयित होकर $f^n(x)$ बनता है। अतः,}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
@@ -113,24 +113,32 @@
 किंतु तब हमें पहले $\eta$-अपचयन समझाना होगा।
 \end{editorial}
 
+\begin{prop}\ollabel{prop:mult-exp-ld}
+गुणन और घातांक को निम्न पदों द्वारा !!{lambda define} किया जा सकता है:
+\begin{align*}
+  \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ और}\\
+  \fn{Exp}'  & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\end{align*}
+\end{prop}
+
+\begin{proof}
+  अभ्यास।
+\end{proof}
+
 \begin{prob}
-गुणन को इस पद द्वारा !!{lambda define} किया जा सकता है:
-\[
-  \fn{Mult}' \ident \lambd[ab][a (\fn{Add}\, a) \num{0}].
-\]
-समझाएँ कि यह क्यों काम करता है।
+\olref{prop:mult-exp-ld} में दी गई गुणन और घातांक की परिभाषाएँ क्यों काम
+करती हैं, यह समझाएँ।
 \end{prob}
 
-घातांक को $\lambd$-पद के रूप में परिभाषित करना आश्चर्यजनक रूप से सरल है:
+\begin{editorial}
+घातांक को $\lambd$-पद के रूप में परिभाषित करने का एक आश्चर्यजनक रूप से सरल तरीका है:
 \[
   \fn{Exp} \ident \lambd[be][e b].
 \]
 पहला तर्क $b$ आधार और दूसरा~$e$ घातांक है। संख्याओं के हमारे कूटन से सहज
-रूप से $e f$, ~$f^e$ है। यदि इसे समझना कठिन लगे, तो घातांक को पुनरावर्तित
-गुणन द्वारा भी परिभाषित कर सकते हैं:
-\[
-  \fn{Exp}' \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
-\]
+रूप से $e b$, ~$b^e$ है। किंतु $\eta$-अपचयन के बिना यह घातांक~$0$ के लिए
+काम नहीं करता।
+\end{editorial}
 
 चर्च अंकों पर पूर्ववर्ती और व्यवकलन उतने सरल नहीं जितना हम सोच सकते हैं:
 इसके लिए युग्मों का कूटन आवश्यक है।

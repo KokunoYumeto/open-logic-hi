@@ -30,7 +30,7 @@ $1 \leq i \leq k$ के लिए:
 $\mu(\overline{a}_1, \ldots, \overline{a}_k)$ वह लघुतम चरण $V$ है जो
 प्रत्येक $1 \leq i \leq k$ के लिए निम्न सभी सशर्तों को संतुष्ट करता है:
 \[
-\exists x\phi_i(\overline{a}_i, x) \rightarrow (\exists x \in V) \phi_i(\overline{a}_i, x))
+\exists x\phi_i(\overline{a}_i, x) \rightarrow (\exists x \in V) \phi_i(\overline{a}_i, x)
 \]
 यह पुष्टि करना सरल है कि सभी
 $\overline{a}_1, \ldots, \overline{a}_k$ के लिए
@@ -41,7 +41,7 @@ $\mu(\overline{a}_1, \ldots, \overline{a}_k)$ का अस्तित्व �
 	S_{n+1} & = S_n \cup \bigcup
 	\Setabs{\mu(\overline{a}_1, \ldots, \overline{a}_k)}
 	{\overline{a}_1, \ldots, \overline{a}_k \in S_n} \\
-	S &= \bigcup_{m < \omega} S_n.
+	S &= \bigcup_{n < \omega} S_n.
 \end{align*}
 प्रत्येक $S_n$, और इसलिए स्वयं $S$, $V_\alpha$ के बाद का चरण है। अब
 $\overline{a}_1$, \dots,~$\overline{a}_k \in S$ को नियत करें; अतः कोई
@@ -100,8 +100,9 @@ $\overline{a}_i \in V_\beta$ को नियत करें; तब:
 
 चूँकि हम $\Z$ में काम कर रहे हैं, परावर्तन को ठीक ऊपर दिए रूप में प्रस्तुत
 नहीं कर सकते। आखिर हमने परावर्तन को ``$V_\alpha$'' संकेतन से सूत्रित किया
-और उसे $\Z$ में परिभाषित नहीं किया जा सकता
-(\olref[sth][spine][zf]{sec} देखें)। अतः इसके बजाय हम प्रतिस्थापन का प्रकटतः
+और प्रत्येक क्रमसूचक के लिए उसके अस्तित्व को $\Z$ में सिद्ध नहीं किया
+जा सकता, यद्यपि उसका संभावित आलेख परिभाष्य है
+(\olref[sth][spine][zf]{sec} देखें)। अतः इसके बजाय हम परावर्तन का प्रकटतः
 अधिक दुर्बल सूत्रीकरण इस प्रकार देंगे:
 
 \begin{defish}
@@ -150,7 +151,7 @@ $S$ के लिए निरपेक्ष हैं; चौथा दाव�
 \begin{thm}[$\Z$ + दुर्बल परावर्तन में]\label{thm:replacement}
 किसी भी सूत्र $\phi(v,w)$ और किसी भी $A$ के लिए यदि
 $(\forall x \in A)\lexists![y][\phi(x,y)]$, तो
-$\Setabs{y}{(\exists x \in A)\phi(x,y}$ का अस्तित्व है।
+$\Setabs{y}{(\exists x \in A)\phi(x,y)}$ का अस्तित्व है।
 \end{thm}
 
 \begin{proof}

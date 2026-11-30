@@ -22,25 +22,24 @@ $\mSat{M}{!A}$ सिद्ध करना पर्याप्त है।
 
 \begin{proof}
   मान लें $\mModel{M}=\tuple{W, R, V}$ ऐसा है कि $\mSat/{M}{!A}$, और
-  $P$,~$!A$ में आने वाले !!{propositional variable}ों का समुच्चय है।
+  $\Sigma$,~$!A$ के !!{subformula}ों का समुच्चय है।
   $W' = \Setabs{[w]}{w \in W}$, जहाँ
-  $[w] = \Setabs{p \in P}{w \in V(p)}$, लेकर; $R'$ को उपसमुच्चय संबंध;
+  $[w] = \Setabs{!B \in \Sigma}{\mSat{M}{!B}[w]}$, लेकर; $R'$ को उपसमुच्चय संबंध;
   और $V'(p)=\Setabs{[w]}{p \in [w]}$ लेकर
   $\mModel{M'}=\tuple{W', R', V'}$ परिभाषित करें। स्पष्ट होना चाहिए कि
   $W'$ परिमित समुच्चय और $\mModel{M'}$ कोई !!{relational model} है।
 
-  ~$!A$ पर आगमन द्वारा दिखाया जा सकता है कि
+  ~$!B$ पर आगमन द्वारा दिखाया जा सकता है कि
   \[
-    \mSat{M}{!A}[w] \text{ तभी जब } \mSat{M'}{!A}[{[w]}]
+    \mSat{M}{!B}[w] \text{ तभी और केवल तभी जब } \mSat{M'}{!B}[{[w]}]
   \]
-  ऐसे सभी !!{formula}ों $!A$ के लिए जिनमें केवल~$P$ के !!{propositional variable}
-  आते हैं। इसे पाठक के लिए अभ्यास के रूप में छोड़ा गया है।
+  प्रत्येक $!B \in \Sigma$ के लिए। इसे पाठक के लिए अभ्यास के रूप में छोड़ा गया है।
 \end{proof}
 
 \begin{prob}
 यह दिखाकर \olref[int][sc][dec]{thm:decidability} का प्रमाण पूरा कीजिए कि
-केवल~$P$ के प्रतिज्ञप्तिक चर वाले सभी !!{formula}ों~$!A$ के लिए
-$\mSat{M,w}{!A}$ तभी जब $\mSat{M',[w]}{!A}$।
+प्रत्येक $!B \in \Sigma$ के लिए
+$\mSat{M,w}{!B}$ तभी और केवल तभी जब $\mSat{M',[w]}{!B}$।
 \end{prob}
 
 \olref{thm:decidability} से निकलता है कि यह निर्णय करने के लिए कोई

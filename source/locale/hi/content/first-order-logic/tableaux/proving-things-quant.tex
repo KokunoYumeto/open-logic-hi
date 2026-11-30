@@ -35,8 +35,8 @@ $\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$ के लिए हो
 ]
 \end{oltableau}
 अब पंक्ति~$2$ पर काम करना है। हम $\TRule{\True}{\lexists}$ का प्रयोग करते
-हैं। इसके लिए नया !!{constant} चाहिए; चूँकि अभी कोई !!{constant} नहीं आया
-है, हम कोई भी चुन सकते हैं, मान लें~$a$।
+हैं। इसके लिए नया !!{constant} चाहिए; ऐसा $a$ चुनें जो वास्तविक शाखा पर
+कहीं भी, $!A(x)$ के भीतर भी, न आता हो।
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss, checked
@@ -110,8 +110,9 @@ $\TRule{\True}{\lforall}$ को पंक्ति~$5$ पर लगाने �
   ]
 \end{oltableau}
 अभिलाक्षणिक-चर शर्त वाला नियम हमें सदा पहले लगाना चाहिए; यहाँ इसका अर्थ है
-कि $\TRule{\True}{\lexists}$ को पंक्ति~$2$ पर लगाया जाए। चूँकि मान्यताओं में
-!!{constant}~$b$ है, हमें कोई दूसरा चुनना होगा; फिर से~$a$ चुनते हैं।
+कि $\TRule{\True}{\lexists}$ को पंक्ति~$2$ पर लगाया जाए। ऐसा $a$ चुनें जो
+सभी मान्यताओं में, $!A$, $!B$ और~$!C$ द्वारा दर्शाए गए !!{formula}s में भी,
+न आता हो; विशेषतः $a$,~$b$ से भिन्न होना चाहिए।
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -254,8 +255,9 @@ $\TRule{\True}{\lif}$ को पंक्ति~$2$ पर लगाते ह�
     ]
   ]
 \end{oltableau}
-दोनों नए !!{signed formula}s पर अभिलाक्षणिक-चर शर्त वाले नियम लगने हैं,
-इसलिए अगला चरण यही होना चाहिए:
+दोनों नए !!{signed formula}s पर अभिलाक्षणिक-चर शर्त वाले नियम लगने हैं।
+ऐसे !!{constant}s $b$ और $c$ चुनें जो मान्यताओं में न आते हों, और अगले चरण
+में ये नियम लगाएँ:
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -274,7 +276,7 @@ $\TRule{\True}{\lif}$ को पंक्ति~$2$ पर लगाते ह�
     ]
   ]
 \end{oltableau}
-शाखाएँ बंद करने के लिए पंक्ति~$1$ और~$3$ के !!{signed formula}s का प्रयोग
+शाखाएँ बंद करने के लिए पंक्ति~$1$ और~$4$ के !!{signed formula}s का प्रयोग
 करना होगा। संगत नियमों (\TRule{\True}{\lforall} और
 \TRule{\False}{\lexists}) पर अभिलाक्षणिक-चर शर्त नहीं है, इसलिए उपयुक्त पद
 स्वतंत्रतापूर्वक चुन सकते हैं। यहाँ वे क्रमशः $b$ और~$c$ हैं।

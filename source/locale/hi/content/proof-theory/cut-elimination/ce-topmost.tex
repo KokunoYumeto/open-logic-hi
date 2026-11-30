@@ -65,8 +65,12 @@ $\cheight{\pi} > 0$ या $\cutrank{\pi} > 0$ (या दोनों) मा�
 !!{proof} से अंतिम~\CutCS{} हटाया जा सकता है जिसकी या तो कट कोटि
 $= \cutrank{\pi}$ और कट !!{height} $< \cheight{\pi}$ है, या कट कोटि
 ~$< \cutrank{\pi}$ है। $\cheight{\pi} = 0$ (दोनों आधार-वाक्य अभिगृहीत) वाली
-स्थिति A और~B में, तथा $\cheight{\pi} > 0$ वाली स्थितियाँ C--D में समेटी गई
+स्थिति A और~B में, तथा $\cheight{\pi} > 0$ वाली स्थितियाँ C--E में समेटी गई
 हैं।
+
+स्थितियों A और B के पहले रूप यह मानते हैं कि अभिगृहीतियाँ परमाण्विक
+तादात्म्य-अभिगृहीतियाँ हैं; नीचे दिए वैकल्पिक रूप असत्यता-अभिगृहीतियों को भी
+समेटते हैं।
 
 \paragraph{स्थिति A:}
 कोई $!B$, $\Gamma$ और~$\Delta$ दोनों में आता है। तब $\Gamma \Sequent \Delta$
@@ -100,7 +104,7 @@ $!C, \Gamma' \Sequent \Delta', !C$ रूप का अभिगृहीत ह
 आधार-वाक्य अभिगृहीत हो तो) $!A \in \Delta$ और $\Delta = \Delta', !A$। पहली
 स्थिति में $\pi_2$, $!A, !A, \Gamma' \Sequent \Delta$ का !!a{proof} है, और
 \LeftR{\Contraction} की ग्राह्यता (\olref[seq][inv]{prop:G3c-cont-adm}) से
-$\Gamma \Sequent \Delta$ का !!a{proof} है। दूसरी स्थिति में $\pi_2$, $\Gamma
+$\Gamma \Sequent \Delta$ का !!a{proof} है। दूसरी स्थिति में $\pi_1$, $\Gamma
 \Sequent \Delta', !A, !A$ का !!a{proof} है और \RightR{\Contraction} की
 ग्राह्यता से $\Gamma \Sequent \Delta$ का !!a{proof} मिलता है।
 
@@ -157,7 +161,7 @@ $A$,~$R$ का प्रमुख !!{formula} नहीं है, और ज�
 \RightLabel{\CutCS}
 \BinaryInf$\Gamma, \Pi \fCenter \Delta', !D, \Lambda$
 \RightLabel{$R$}
-\UnaryInf$\Gamma, \fCenter \Delta', !D, !D$
+\UnaryInf$\Gamma \fCenter \Delta', !D, !D$
 \DisplayProof
 \]
 हम !!{height}-संरक्षक दुर्बलीकरण से $\pi_1$ और $\pi_3$ से क्रमशः $\pi_1'$ और
@@ -244,7 +248,7 @@ $\Gamma \Sequent \Delta$, अर्थात् $\Gamma \fCenter \Delta', !B \li
 \UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \RightSubproofLabel{$\pi_2$}
 \RightLabel{\CutCS}
-\BinaryInf$\Gamma' \fCenter \Delta$
+\BinaryInf$\lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \DisplayProof
 \]
 हम फिर आगमन परिकल्पना निम्न पर लगाते हैं
@@ -307,7 +311,7 @@ $\pi_1$ और $\pi_2$ में से कम-से-कम एक ऐसे �
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
-\Deduce$\Gamma \fCenter \Delta, !B \land !C, !C, !A$
+\Deduce$\Gamma \fCenter \Delta', !B \land !C, !C, !A$
 \AxiomC{}
 \RightLabel{$\pi_4'$}
 \Deduce$!A, \Gamma \fCenter \Delta', !B \land !C, !C$
@@ -334,7 +338,7 @@ $\pi_1$ और $\pi_2$ में से कम-से-कम एक ऐसे �
 \RightLabel{$\pi_6$}
 \Deduce$\Gamma \fCenter \Delta', !B \land !C, !C$
 \RightLabel{\RightR{\land}}
-\BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
+\BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !B \land !C$
 \DisplayProof
 \]
 $\Gamma \Sequent \Delta$, अर्थात् $\Gamma \fCenter \Delta', !B \land !C$, का
@@ -347,7 +351,8 @@ $\Gamma \Sequent \Delta$, अर्थात् $\Gamma \fCenter \Delta', !B \la
 कुल छह स्थितियाँ हैं।
 
 प्रत्येक स्थिति में कट !!{formula}~$!A$ वाले \CutCS{} को~$!A$ के
-उप-!!{formula}s पर एक या अधिक कटों में बदलते हैं; अर्थात् उन अनुमानों के
+उचित उप-!!{formula}s या उसके परिमाणित अंतःसूत्र के प्रतिस्थापन-उदाहरणों
+पर एक या अधिक कटों में बदलते हैं, जिनकी गहराई कम होती है; अर्थात् उन अनुमानों के
 सक्रिय !!{formula}s पर जिनमें~$!A$ प्रमुख !!{formula} है। इसलिए इन स्थितियों
 को प्रायः कट अनुमान का ``अपचयन'' या ``रूपांतरण'' कहते हैं।
 
@@ -464,8 +469,8 @@ $\Gamma \Sequent \Delta$, अर्थात् $\Gamma \fCenter \Delta', !B \la
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''[!B \Sequent {}]$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
@@ -526,7 +531,9 @@ $c$ किसी~$\RightR{\lforall}$ अनुमान का आइगेन�
 $\Gamma$ या~$\Delta$ में नहीं आता। हम !!{proof}~$\pi$ को नियमित मानते हैं,
 इसलिए $c$ केवल निम्न~$\RightR{\lforall}$ अनुमान का आइगेनचर है और केवल उसके
 ऊपर आता है; अर्थात् केवल~$\pi_1'$ में आता है और~$\pi_1'$ के किसी अनुमान का
-आइगेनचर नहीं है। चूँकि $c$,~$\pi_2$ में नहीं आता, वह~$t$ में भी नहीं आ सकता।
+आइगेनचर नहीं है। यदि $x$,~$!B(x)$ में मुक्त नहीं आता, तो $t$ को नया अचर चुनें;
+इससे~$!B(t)$ नहीं बदलता। $\pi_1'$ के~$t$ में आने वाले अभिलाक्षणिक चरों
+को नए अचरों से नामांतरित करें, जिससे अंतिम अनुक्रम और ऊँचाई न बदलें।
 \olref[seq][qua]{lem:subst-regular} से !!{proof}~$\Subst{\pi_1'}{t}{c}$,
 $\Gamma \Sequent \Delta, !B(t)$ का !!a{proof} है। अब हम आगमन परिकल्पना इस
 !!{proof} पर लगाते हैं
@@ -555,7 +562,7 @@ $\Gamma \Sequent \Delta, !B(t)$ का !!a{proof} है। अब हम आग
 \end{prob}
 
 \begin{prob}
-\olref{lem:cut-adm-G3c} के प्रमाण में स्थिति~D की उस उपस्थिति को सत्यापित करें
+\olref{lem:cut-adm-G3c} के प्रमाण में स्थिति~C की उस उपस्थिति को सत्यापित करें
 जिसमें~$!A$,~$\pi_1$ के~$\LeftR{\lforall}$ पर समाप्त होने वाले अंतिम अनुमान
 में प्रमुख नहीं है।
 \end{prob}
@@ -584,18 +591,19 @@ $\Gamma \Sequent \Delta, !B(t)$ का !!a{proof} है। अब हम आग
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''$}
-\Deduce$!C, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''[!B \Sequent {}]$}
+\Deduce$!C, !B, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \RightSubproofLabel{$\pi_1''$}
 \RightLabel{\CutCS}
-\BinaryInf$!B, \Gamma \fCenter \Delta$
+\BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
 $\pi_1'$ और $\pi_2''$ के बीच के ऊपर वाले \CutCS{} की कट कोटि और कट
-!!{height} दोनों~$\pi$ से कम हैं। किंतु आगमन परिकल्पना लगाने से प्राप्त
-!!{proof}~$\pi_1''$ की कट !!{height} अब~$\pi$ से कम नहीं है। फिर भी नीचे वाले
+!!{height} दोनों~$\pi$ से कम हैं। किंतु ऊपर के कट को हटाकर प्राप्त !!{proof} की !!{height} अधिक हो सकती है;
+इसलिए उसे उपयोग करने वाले नीचे के कट की कट !!{height},~$\pi$ से कम होना
+आवश्यक नहीं है। फिर भी नीचे वाले
 \CutCS{} का कट !!{formula} $!B$ होने से उसकी कट \emph{कोटि},~$\pi$ की कट कोटि
 से कम है।
 

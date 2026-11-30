@@ -14,6 +14,8 @@
 $(\lforall[x][!A(x)] \land
 \lforall[y][!B(y)]) \lif \lforall[x][(!A(x) \land !B(x))]$ की
 !!a{derivation} दें।
+मान लें कि $!A(x)$ और $!B(y)$ के संभावित मुक्त चर क्रमशः केवल $x$ और
+$y$ हैं, और ऐसा $a$ चुनें जो दोनों सूत्रों में न आता हो।
 
 पहले ध्यान दें कि
 \begin{align*}
@@ -27,7 +29,7 @@ $(\lforall[x][!A(x)] \land
     \lforall[y][!B(y)] & \lif !B(a)\\
     \intertext{क्रमशः \olref[prp]{ax:land2} और \olref[qua]{ax:q1} के दृष्टान्त हैं, इसलिए}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !B(a)\\
-    \intertext{\olref[pro]{prop:chain} से व्युत्पन्न है। \olref[prp]{ax:land3} के उपयुक्त दृष्टान्त और~\MP{} के दो प्रयोगों से मिलता है कि}
+    \intertext{\olref[pro]{prop:chain} से व्युत्पन्न है। \olref[prp]{ax:land3} और \olref[pro]{prop:chain} से ऊपर का पहला आपादन उसी पूर्वपद से $!B(a) \lif (!A(a) \land !B(a))$ का आपादन देता है। \olref[prp]{ax:lif2} का संगत दृष्टांत और उसके बाद~\MP{} के दो प्रयोग इसे दूसरे आपादन के साथ जोड़कर दिखाते हैं कि}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif (!A(a) \land !B(a))\\
     \intertext{व्युत्पन्न है। अब \QR{} लगाकर मिलता है}
 (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][(!A(x) \land !B(x))].

@@ -46,8 +46,8 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ तभी जब $!A \in \Delta$, इसका म
   \Delta} \subseteq \Delta'$।}{दाएँ-से-बाएँ दिशा पर विचार करें: वह कहती
   है कि यदि $!A \in \Delta'$, तो ऐसे किसी भी $!A$ और $\Delta'$ के लिए
   $\Diamond!A \in \Delta$ जिनके लिए $R^\Sigma\Delta\Delta'$। यदि हम यह
-  अनुबंध करें कि जब भी प्रत्येक $!A \in \Delta'$ के लिए $\Diamond!A \in
-  \Delta$ हो, तब $R^\Sigma\Delta\Delta'$ सत्य हो, तो यह सत्य होता है।
+  अनुबंध करें कि $R^\Sigma\Delta\Delta'$ तभी और केवल तभी सत्य हो जब प्रत्येक
+  $!A \in \Delta'$ के लिए $\Diamond!A \in \Delta$ हो, तो यह सत्य होता है।
   ``तभी जब'' के दाईं ओर की शर्त को अधिक संक्षेप में इस प्रकार लिख सकते
   हैं: $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$।}
 
@@ -89,9 +89,9 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ तभी जब $!A \in \Delta$, इसका म
 
 \begin{proof}
   यदि $\Gamma \Proves[\Sigma] !A$, तो ऐसे $!B_1$, \dots, $!B_k \in
-  \Gamma$ हैं कि $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots (!B_n
+  \Gamma$ हैं कि $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots (!B_k
   \lif !A)\cdots)$। चूँकि $\Sigma$ सामान्य है, नियम \RK{} से $\Sigma
-  \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_n \lif
+  \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_k \lif
   \Box!A)\cdots)$, जहाँ स्पष्टतः $\Box!B_1$, \dots, $\Box!B_k \in
   \Box\Gamma$। अतः परिभाषा से $\Box\Gamma \Proves[\Sigma] \Box !A$।
 \end{proof}

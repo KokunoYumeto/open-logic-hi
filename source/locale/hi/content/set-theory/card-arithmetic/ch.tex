@@ -32,8 +32,8 @@ $\cardsucc{\cardfont{a}}$ की परिभाषा उचित है, क�
 \olref[cardinals][classing]{lem:NoLargestCardinal} हमें बताता है कि प्रत्येक
 कार्डिनल $\cardfont{a}$ के लिए $\cardfont{a}$ से बड़ा कोई कार्डिनल है, और
 परिमितेतर आगमन प्रत्याभूत करता है कि $\cardfont{a}$ से बड़ा कोई
-\emph{लघुतम} कार्डिनल है। $\aleph$ अनुक्रम की शेष परिभाषा परिमितेतर
-पुनरावर्तन से दी जाती है।
+\emph{लघुतम} कार्डिनल है। दोनों अनुक्रमों की शेष परिभाषाएँ परिमितेतर
+पुनरावर्तन से दी जाती हैं।
 
 कैंटर ने यह ``$\aleph$'' संकेत प्रस्तुत किया; यह \emph{आलेफ़} है, हिब्रू
 वर्णमाला का पहला अक्षर और ``अनंत'' के हिब्रू शब्द का पहला अक्षर। पियर्स ने
@@ -66,17 +66,18 @@ $\cardfont{a}=\aleph_\gamma$।
 \end{prop}
 
 \begin{proof}
-कार्डिनलों पर परिमितेतर आगमन से। आगमन के लिए मान लें कि यदि
-$\cardfont{b}<\cardfont{a}$, तो
-$\cardfont{b}=\aleph_{\gamma_\cardfont{b}}$। यदि किसी $\cardfont{b}$ के
-लिए $\cardfont{a}=\cardsucc{\cardfont{b}}$, तो
+अनंत कार्डिनलों पर परिमितेतर आगमन से। आगमन के लिए मान लें कि यदि
+$\omega\leq\cardfont{b}<\cardfont{a}$, तो
+$\cardfont{b}=\aleph_{\gamma_\cardfont{b}}$। यदि $\cardfont{a}=\omega$,
+तो $\cardfont{a}=\aleph_0$। यदि किसी $\cardfont{b}$ के
+लिए $\cardfont{a}=\cardsucc{\cardfont{b}}$, तो $\cardfont{b}$ अनंत है और
 $\cardfont{a}=\cardsucc{(\aleph_{\gamma_\cardfont{b}})}=
-\aleph_{\gamma_\cardfont{b}+1}$। यदि $\cardfont{a}$ किसी कार्डिनल का
-उत्तरवर्ती नहीं है, तो चूँकि कार्डिनल क्रमसूचक होते हैं,
-$\cardfont{a}=\bigcup_{\cardfont{b}<\cardfont{a}}\cardfont{b}=
-\bigcup_{\cardfont{b}<\cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$,
+\aleph_{\gamma_\cardfont{b}+1}$। अन्यथा $\omega<\cardfont{a}$ और $\cardfont{a}$ किसी कार्डिनल का
+उत्तरवर्ती नहीं है; चूँकि कार्डिनल क्रमसूचक होते हैं,
+$\cardfont{a}=\bigcup_{\omega\leq\cardfont{b}<\cardfont{a}}\cardfont{b}=
+\bigcup_{\omega\leq\cardfont{b}<\cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$,
 अतः $\cardfont{a}=\aleph_\gamma$, जहाँ
-$\gamma=\bigcup_{\cardfont{b}<\cardfont{a}}\gamma_\cardfont{b}$।
+$\gamma=\bigcup_{\omega\leq\cardfont{b}<\cardfont{a}}\gamma_\cardfont{b}$।
 \end{proof}
 
 चूँकि प्रत्येक अनंत कार्डिनल एक $\aleph$ है, यह हमें पूछने के लिए प्रेरित
@@ -91,7 +92,7 @@ $\aleph_\alpha=\beth_\alpha$।
 
 इसके अतिरिक्त यदि GCH सत्य होता, तो हम कार्डिनल घातांक में कुछ पर्याप्त
 सरलीकरण कर सकते थे। विशेषतः हम दिखा सकते थे कि
-$\cardfont{b}<\cardfont{a}$ होने पर
+$\cardfont{a}$ अनंत और $0<\cardfont{b}<\cardfont{a}$ होने पर
 $\cardexpo{\cardfont{a}}{\cardfont{b}}$ का मान
 $\cardfont{a}\leq\cardexpo{\cardfont{a}}{\cardfont{b}}\leq
 \cardsucc{\cardfont{a}}$ के बीच रहता है। फिर हम वे सटीक शर्तें दे सकते थे

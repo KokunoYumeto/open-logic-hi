@@ -28,9 +28,11 @@ $\emptyset$, $a$, $aa$, $aaa$, \dots), और जिसकी व्याख्
 \begin{align*}
   \Assign{\Obj{0}}{M} & = \emptyset\\
   \Assign{\prime}{M}(s) & = s \concat a\\
-  \Assign{+}{M}(n, m) & = a^{n + m}\\
-  \Assign{\times}{M}(n, m) & = a^{nm}
+  \Assign{+}{M}(a^n, a^m) & = a^{n + m}\\
+  \Assign{\times}{M}(a^n, a^m) & = a^{nm}
 \end{align*}
+$\Struct{M}$ में $<$ का निर्वचन इस प्रकार करें:
+$\tuple{a^n,a^m}\in\Assign{<}{M}$ तभी और केवल तभी जब $n<m$।
 ये दोनों संरचनाएँ इस अर्थ में “मूलतः एक जैसी” हैं कि अंतर केवल उनके
 !!{domain}s के !!{element}s में है, इस बात में नहीं कि व्याख्या-फलनों द्वारा
 उन !!{domain}s के !!{element}s को परस्पर कैसे संबंधित किया गया है। हम कहते
@@ -45,7 +47,8 @@ $\emptyset$, $a$, $aa$, $aaa$, \dots), और जिसकी व्याख्
 \[
 \Domain{N} = \Setabs{\Value{\num{n}}{N}}{n \in \Nat}
 \]
-पर अमानक प्रतिरूपों में ऐसा नहीं होता: यदि $\Struct{M}$ अमानक है, तो कम-से-कम
+पर~$\Th{Q}$ के अमानक प्रतिरूपों में ऐसा नहीं होता: यदि $\Struct{M}$,
+$\Th{Q}$ का अमानक प्रतिरूप है, तो कम-से-कम
 एक $x \in \Domain{M}$ ऐसा है कि $x \neq \Value{\num{n}}{M}$ प्रत्येक~$n$ के
 लिए।
 
@@ -62,7 +65,7 @@ $\Sat/{N}{\lnot
 सभी प्रतिरूप अमानक होने चाहिए।
 $\Th{PA} \cup \{\lnot \OCon[\Th{PA}]\}$ के प्रतिरूपों में कोई ऐसा
 !!{element} अवश्य होना चाहिए
-जो $\lexists[x][\OPrf[\Th{PA}](\gn{\lfalse})]$ को सत्य बनाने वाला साक्षी
+जो $\lexists[x][\OPrf[\Th{PA}](x, \gn{\lfalse})]$ को सत्य बनाने वाला साक्षी
 बने, अर्थात्~$\Th{PA}$ से किसी विरोधाभास की !!a{derivation} की एक ग्योडेल
 (G\"odel) संख्या। ऐसा !!a{element} मानक नहीं हो सकता---क्योंकि
 $\Th{PA} \Proves \lnot

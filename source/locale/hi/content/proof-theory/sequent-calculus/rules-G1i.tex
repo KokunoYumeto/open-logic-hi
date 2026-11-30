@@ -1,6 +1,6 @@
 % Part: proof-theory
 % Chapter: sequent-calculus
-% Section: rules-G1c
+% Section: rules-G1i
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -108,10 +108,11 @@ $!A \Sequent !A$ & $\lfalse \Sequent \quad$
 $\RightR{\forall}$ और $\LeftR{\exists}$ में !!{constant}~$a$ निष्कर्ष
 अनुक्रम में नहीं आना चाहिए। $\Gamma$, !!{formula}s का बहुसमुच्चय है और
 $\Delta$ या तो रिक्त हो सकता है या उसमें एक अकेला !!{formula} हो सकता है।
-\RightR{\Contraction} नियम नहीं है। \Log{G1m}, \Log{G1i} में से
-\RightR{\Weakening} और $\lfalse, \Gamma \Sequent \Delta$ अभिगृहीतियाँ
-हटाने पर मिलता है।}
-\ollabel{tab:G1c}
+\RightR{\Contraction} नियम नहीं है। \Log{G1m} के लिए रिक्तेतर अनुवर्ती उपयोग करें और $\lnot !A$ को
+$!A\lif\lfalse$ का संक्षेप मानें; दोनों आदिम निषेध नियम हटा दें।
+इसके शेष नियम \Log{G1i} के नियम हैं, जिनमें से \RightR{\Weakening}
+और अभिगृहीति $\lfalse \Sequent \quad$ हटा दिए गए हैं।}
+\ollabel{tab:G1i}
 \end{table}
 
 \end{document}

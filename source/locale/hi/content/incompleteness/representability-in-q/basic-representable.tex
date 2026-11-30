@@ -115,16 +115,16 @@ $\Th{Q}$ सिद्ध कर सकता है कि अलग-अलग �
 $\Char{=}(n, m) = 1$। किंतु
 $\Th{Q} \Proves (\eq[\num{n}][\num{m}] \land
 \eq[\num{1}][\num{1}])$, इसलिए वह
-$!A_=(\num{n}, \num{m}, \num{1})$ को सिद्ध करता है। यदि $n \neq m$,
+$!A_{\Char{=}}(\num{n}, \num{m}, \num{1})$ को सिद्ध करता है। यदि $n \neq m$,
 तो $\Char=(n, m) = 0$। \olref{lem:q-proves-neq} के अनुसार
 $\Th{Q} \Proves \eq/[\num{n}][\num{m}]$, और इसलिए
 $(\eq/[\num{n}][\num{m}] \land \Obj 0 = \Obj 0)$ भी। अतः
-$\Th{Q} \Proves !A_=(\num{n}, \num{m}, \num{0})$।
+$\Th{Q} \Proves !A_{\Char{=}}(\num{n}, \num{m}, \num{0})$।
 
 दूसरे भाग के लिए भी दो मामले हैं। यदि $n = m$, तो हमें दिखाना है कि
-$\Th{Q} \Proves \lforall[y][(!A_=(\num{n}, \num{m}, y)
+$\Th{Q} \Proves \lforall[y][(!A_{\Char{=}}(\num{n}, \num{m}, y)
   \lif \eq[y][\num{1}])]$। अनौपचारिक रूप से तर्क करते हुए, मान लें कि
-$!A_=(\num{n}, \num{m}, y)$, अर्थात्
+$!A_{\Char{=}}(\num{n}, \num{m}, y)$, अर्थात्
 \[
 (\eq[\num{n}][\num{n}] \land \eq[y][\num{1}]) \lor
 (\eq/[\num{n}][\num{n}] \land \eq[y][\num{0}])
@@ -132,7 +132,7 @@ $!A_=(\num{n}, \num{m}, y)$, अर्थात्
 बायाँ वियोज्य तर्क द्वारा $\eq[y][\num{1}]$ देता है; दायाँ वियोज्य
 $\eq[\num{n}][\num{n}]$ के विरुद्ध है, जो तर्क द्वारा सिद्ध है।
 
-दूसरी ओर मान लें कि $n \neq m$। तब $!A_=(\num{n}, \num{m}, y)$ है
+दूसरी ओर मान लें कि $n \neq m$। तब $!A_{\Char{=}}(\num{n}, \num{m}, y)$ है
 \[
 (\eq[\num{n}][\num{m}] \land \eq[y][\num{1}]) \lor
 (\eq/[\num{n}][\num{m}] \land \eq[y][\num{0}])

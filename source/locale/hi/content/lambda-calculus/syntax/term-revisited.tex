@@ -1,5 +1,5 @@
 % Part: lambda-calculus
-% Chapter: introduction
+% Chapter: syntax
 % Section: term-revisited
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -48,7 +48,7 @@ $FV(\rep{M}[0]) = FV(\rep{M}[1])$।
 \begin{defn} \ollabel{def:sub}
   ~$M$ में $y$ के स्थान पर $R$ का \emph{प्रतिस्थापन}, अथवा
   $\Subst{M}{R}{y}$, ऐसा कोई भी $\rep{M}$ और $\rep{R}$ लेकर
-  $\Subst{\rep{M}}{\rep{R}}{y}$ परिभाषित है जिसके लिए यह प्रतिस्थापन
+  $\Subst{\rep{M}}{\rep{R}}{y}$ को समाहित करने वाला $\alpha$-तुल्यता वर्ग परिभाषित है जिसके लिए यह प्रतिस्थापन
   परिभाषित हो।
 \end{defn}
 
@@ -56,7 +56,7 @@ $FV(\rep{M}[0]) = FV(\rep{M}[1])$।
 
 ध्यान दें कि यह परिभाषा हमारे तर्क को कितना सरल करती है। उदाहरणार्थ:
 \begin{align}
-  \Subst{\lambd[x][x]}{y}{x} & =\ollabel{eq:1}\\
+  \Subst{\lambd[x][x]}{y}{x} & \ollabel{eq:1}\\
   &= \Subst{\lambd[z][z]}{y}{x} \ollabel{eq:2}\\
   &= \lambd[z][\Subst{z}{y}{x}] \\
   &= \lambd[z][z]

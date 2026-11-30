@@ -49,7 +49,7 @@ x < y \Proves \lexists[R][\Atom{R}{x,y}]
 \lexists[R][!A]
 \]
 जहाँ $\Subst{!A}{\lambd[\vec x][!B(\vec x)]}{R}$,
-$\Obj{R}{t_1,\dots,t_k}$ रूप के प्रत्येक परमाण्विक !!{formula} को~$!A$ में
+$\Atom{R}{t_1,\dots,t_k}$ रूप के प्रत्येक परमाण्विक !!{formula} को~$!A$ में
 $!B(t_1, \dots, t_k)$ से बदलने पर मिला परिणाम निरूपित करता है। यह अंतिम
 नियम एक {\em परिग्रहण-योजना} रखने के समतुल्य है, अर्थात् इस रूप का अभिगृहीत:
 \[
@@ -128,7 +128,7 @@ $!B(t_1, \dots, t_k)$ से बदलने पर मिला परिणा
 तो उनके व्यवहार के वर्णन के लिए निम्न अभिगृहीत जोड़ सकते हैं:
 \begin{enumerate}
 \item $\lforall[x][\lnot x' = \Obj 0]$
-\item $\lforall[x][\lforall[y][(s(x) = s(y) \lif x = y)]]$
+\item $\lforall[x][\lforall[y][(x' = y' \lif x = y)]]$
 \item $\lforall[x][(x + \Obj 0) = x]$
 \item $\lforall[x][\lforall[y][(x + y') = (x + y)']]$
 \item $\lforall[x][(x \times \Obj 0) = \Obj 0]$

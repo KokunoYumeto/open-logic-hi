@@ -27,7 +27,7 @@
   का कोई संवृत !!{tableau} है, तो $!B_1, \dots, !B_n \Entails !A$।
   प्रतिधनात्मक सिद्ध करना सरल है: यदि किसी $\mModel{M}$ और जगत~$w$ के
   लिए सभी $i=1$, \dots,~$n$ हेतु $\mSat{M}{!B_i}[w]$, किंतु
-  $\mSat{M}{!A}[w]$, तो कोई !!{tableau} संवृत नहीं हो सकता। ऐसा
+  $\mSat/{M}{!A}[w]$, तो कोई !!{tableau} संवृत नहीं हो सकता। ऐसा
   प्रतिप्रतिरूप दिखाता है कि !!{tableau} की आरंभिक मान्यताएँ संतोषणीय हैं।
   प्रमाण की रणनीति यह दिखाना है कि जब भी किसी !!a{tableau} की शाखा के सभी
   उपसर्गयुक्त !!{formula} संतोषणीय हों, तब नियम का कोई भी अनुप्रयोग कम-से-कम
@@ -110,8 +110,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ वह !!{signed formula} हो जिस �
 विस्तृत शाखा, अर्थात् नियम के निष्कर्षों सहित $\Gamma$, अब भी संतोषणीय
 है। यदि नियम शाखा को विभक्त करता है, तो हमें दिखाना है कि उससे मिली दो
 शाखाओं में कम-से-कम एक संतोषणीय है।
-\tagfalse{prvDiamond}
-पहले हम केवल एक आधार-वाक्य वाले संभावित अनुमानों पर विचार करते हैं।
+पहले हम शाखा को विभक्त न करने वाले नियमों पर विचार करते हैं।
 \begin{enumerate}
 \item शाखा को $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$ पर
   $\TRule{\True}{\lnot}$ लगाकर विस्तृत किया जाता है। तब विस्तृत शाखा में
@@ -130,7 +129,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ वह !!{signed formula} हो जिस �
   तब $\mSat{M}{!B}[f(\sigma)]$ और $\mSat{M}{!C}[f(\sigma)]$। इसका अर्थ
   है कि $\mModel{M}$, $f$ के सापेक्ष $\sFmla{\True}{!B}[\sigma]$ और
   $\sFmla{\True}{!C}[\sigma]$, दोनों को संतुष्ट करता है।
-\item शाखा को $\sFmla{\False}{!B \lor !C} \in \Gamma$ पर
+\item शाखा को $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$ पर
   $\TRule{\False}{\lor}$ लगाकर विस्तृत किया जाता है: अभ्यास।
 \item शाखा को $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$ पर
   $\TRule{\False}{\lif}$ लगाकर विस्तृत किया जाता है। इससे शाखा पर दो नए
@@ -156,10 +155,10 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ वह !!{signed formula} हो जिस �
 
 \item शाखा को $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$ पर
   $\TRule{\False}{\Box}$ लगाकर विस्तृत किया जाता है:
-  \iftag{probBox}{अभ्यास।}{इससे नया !!{signed formula}~$\sFmla{\False}{!A}[\sigma.n]$ मिलता है, जहाँ $\sigma.n$
+  \iftag{probBox}{अभ्यास।}{इससे नया !!{signed formula}~$\sFmla{\False}{!B}[\sigma.n]$ मिलता है, जहाँ $\sigma.n$
     शाखा पर नया उपसर्ग है, अर्थात् $\sigma.n \notin P(\Gamma)$। चूँकि
-    $\Gamma$ संतोषणीय है, ऐसी कोई $\Struct{M}$ और $P(\Gamma)$ की
-    व्याख्या~$f$ है कि $\Sat{M}{\Gamma}[f]$, विशेषतः
+    $\Gamma$ संतोषणीय है, ऐसा कोई $\mModel{M}$ और $P(\Gamma)$ की
+    व्याख्या~$f$ है कि $\mSat{M}{\Gamma}[f]$, विशेषतः
     $\mSat/{M}{\Box !B}[f(\sigma)]$। हमें दिखाना है कि $\Gamma \cup
     \{\sFmla{\False}{!B}[\sigma.n]\}$ संतोषणीय है। इसके लिए हम
     $P(\Gamma) \cup \{\sigma.n\}$ की व्याख्या इस प्रकार परिभाषित करते हैं:
@@ -178,10 +177,10 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ वह !!{signed formula} हो जिस �
 \iftag{prvDiamond}{%
 \item शाखा को $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$ पर
   $\TRule{\True}{\Diamond}$ लगाकर विस्तृत किया जाता है:
-  \iftag{probDiamond}{अभ्यास।}{इससे नया !!{signed formula}~$\sFmla{\True}{!A}[\sigma.n]$ मिलता है, जहाँ $\sigma.n$
+  \iftag{probDiamond}{अभ्यास।}{इससे नया !!{signed formula}~$\sFmla{\True}{!B}[\sigma.n]$ मिलता है, जहाँ $\sigma.n$
     शाखा पर नया उपसर्ग है, अर्थात् $\sigma.n \notin P(\Gamma)$। चूँकि
-    $\Gamma$ संतोषणीय है, ऐसी कोई $\Struct{M}$ और $P(\Gamma)$ की
-    व्याख्या~$f$ है कि $\Sat{M}{\Gamma}[f]$, विशेषतः
+    $\Gamma$ संतोषणीय है, ऐसा कोई $\mModel{M}$ और $P(\Gamma)$ की
+    व्याख्या~$f$ है कि $\mSat{M}{\Gamma}[f]$, विशेषतः
     $\mSat{M}{\Diamond !B}[f(\sigma)]$। हमें दिखाना है कि $\Gamma \cup
     \{\sFmla{\True}{!B}[\sigma.n]\}$ संतोषणीय है। इसके लिए हम
     $P(\Gamma) \cup \{\sigma.n\}$ की व्याख्या इस प्रकार परिभाषित करते हैं:
@@ -207,7 +206,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ वह !!{signed formula} हो जिस �
     करते हैं।}
   }{}
 \end{enumerate}
-अब दो आधार-वाक्यों वाले संभावित अनुमानों पर विचार करें।
+अब शाखा को विभक्त करने वाले नियमों पर विचार करें।
 \begin{enumerate}
 \item शाखा को $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$ पर
   $\TRule{\False}{\land}$ लगाकर विस्तृत किया जाता है। इससे दो शाखाएँ
@@ -246,7 +245,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ वह !!{signed formula} हो जिस �
   तब $f$, $\mModel{M}$ में $P(\Delta)$ की व्याख्या है, और $\mModel{M}$,
   $f$ के सापेक्ष $\Delta$ को संतुष्ट करता है। किंतु
   \olref{thm:tableau-soundness} से $\Delta$ असंतोषणीय है, क्योंकि उसका
-  संवृत !!{tableau} है; यह विरोधाभास है। अतः अंततः $\Gamma \Proves !A$
+  संवृत !!{tableau} है; यह विरोधाभास है। अतः अंततः $\Gamma \Entails !A$
   होना ही चाहिए।
 \end{proof}
 

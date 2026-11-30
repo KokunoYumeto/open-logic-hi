@@ -38,8 +38,9 @@
     \tuple{0, \Gn{\Gamma \Sequent \Delta}}.
   \]
 \item यदि $\pi$ एक या दो आधारवाक्यों वाले अनुमान पर समाप्त होती है, उसका
-  निष्कर्ष $\Gamma \Sequent \Delta$ है, और $\pi_1$ तथा $\pi_2$ अंतिम अनुमान
-  के आधारवाक्यों पर समाप्त होने वाले तात्कालिक उपप्रमाण हैं, तो $\Gn{\pi}$
+  निष्कर्ष $\Gamma \Sequent \Delta$ है, और $\pi_1$ (तथा दो आधारवाक्यों
+  की स्थिति में $\pi_2$) अंतिम अनुमान के संबंधित आधारवाक्यों पर समाप्त
+  होने वाले तात्कालिक उपप्रमाण हैं, तो $\Gn{\pi}$
   क्रमशः है
   \begin{align*}
     & \tuple{1, \Gn{\pi_1}, \Gn{\Gamma \Sequent \Delta}, k} \text{ अथवा}\\ 
@@ -75,16 +76,16 @@
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\fCenter (!A \land !B) \lif !A$
   \end{prooftree}
-  आरंभिक अनुक्रम की ग्योडेल (G\"odel) संख्या $p_0 = \tuple{0,
+  एक शीर्ष वाली !!{derivation} की ग्योडेल (G\"odel) संख्या $p_0 = \tuple{0,
     \Gn{!A \Sequent !A}}$ होगी।~$\LeftR{\land}$ के निष्कर्ष पर समाप्त होने
   वाली !!{derivation} की ग्योडेल (G\"odel) संख्या $p_1 = \tuple{1, p_0,
     \Gn{!A \land !B \Sequent !A}, 9}$ होगी ($1$ इसलिए कि $\LeftR{\land}$ का
     एक आधारवाक्य है, $!A \land !B \Sequent !A$ निष्कर्ष की ग्योडेल (G\"odel)
      संख्या है, और $9$,~$\LeftR{\land}$ को कूटित करने वाली संख्या
     है)। तब संपूर्ण !!{derivation} की ग्योडेल (G\"odel) संख्या
-    $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A)}, 14}$ है, अर्थात्
+    $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A}, 14}$ है, अर्थात्
   \[
-  \tuple{1, \tuple{1, \tuple{0, \Gn{!A \Sequent !A)}}, \Gn{!A \land !B \Sequent !A}, 9},
+  \tuple{1, \tuple{1, \tuple{0, \Gn{!A \Sequent !A}}, \Gn{!A \land !B \Sequent !A}, 9},
     \Gn{\Sequent (!A \land !B) \lif !A}, 14}.
   \]
 \end{ex}
@@ -94,11 +95,12 @@
 !!{derivation} पर आदिम पुनरावर्ती ढंग से क्रियाएँ की जा सकती हैं और उनके
 आवश्यक गुण तथा संबंध भी उसी ढंग से व्यक्त किए जा सकते हैं। कुछ संक्रियाएँ
 सरल हैं: उदाहरणतः किसी !!a{derivation} की ग्योडेल (G\"odel) संख्या~$p$ दिए
-जाने पर $\fn{EndSeq}(p) = (p)_{(p)_0+1}$ उसके अंतिम अनुक्रम की ग्योडेल (G\"odel)
+जाने पर $\fn{EndSequent}(p) = (p)_{(p)_0+1}$ उसके अंतिम अनुक्रम की ग्योडेल (G\"odel)
  संख्या और $\fn{LastRule}(p) = (p)_{(p)_0+2}$ उसके अंतिम नियम का कूट
 देता है। गुण $\fn{Sequent}(s)$, जिसे
 \[
-  \len{s} = 2 \land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
+  \fn{Seq}(s) \land \len{s} = 2 \land
+  \fn{SentSeq}((s)_0) \land \fn{SentSeq}((s)_1)
 \]
 से परिभाषित किया गया है,~$s$ के लिए तभी लागू होता है जब $s$, !!{sentence} से
 बने किसी अनुक्रम की ग्योडेल (G\"odel) संख्या हो। कुछ संक्रियाएँ कहीं अधिक
@@ -107,6 +109,17 @@
 और~$!A$ की ग्योडेल (G\"odel) संख्याओं का आदिम पुनरावर्ती संबंध है।
 \end{explain}
 
+यहाँ $\fn{SentSeq}(u)$, $\fn{Seq}(u)\land\bforall{i<\len{u}}{\fn{Sent}((u)_i)}$
+का संक्षेप है। हम आदिम पुनरावर्ती विधेय $\fn{Node}(p)$ का भी उपयोग करेंगे:
+\begin{multline*}
+\fn{Seq}(p)\land\fn{Sequent}(\fn{EndSequent}(p))\land{}\\
+[((p)_0=0\land\len{p}=2)\lor
+ ((p)_0=1\land\len{p}=4)\lor{}\\
+ ((p)_0=2\land\len{p}=5)].
+\end{multline*}
+यह निर्धारित टुपल-आकार और अंतिम अनुक्रम को जाँचता है; अनुमान तथा उसकी
+उपव्युत्पत्तियों की शुद्धता अलग से जाँची जाती है।
+
 \begin{prop}\ollabel{prop:followsby}
   गुण $\fn{Correct}(p)$, जो तभी लागू होता है जब ग्योडेल (G\"odel) संख्या~$p$
   वाली !!{derivation}~$\pi$ का अंतिम अनुमान सही हो, आदिम पुनरावर्ती है।
@@ -114,7 +127,7 @@
 
 \begin{proof}
   $\Gamma \Sequent \Delta$ आरंभिक अनुक्रम है यदि या तो कोई !!a{sentence}~$!A$
-  ऐसा है कि $\Gamma \Sequent \Delta$, $!A \Sequent !A$ है, अथवा कोई पद~$t$
+  ऐसा है कि $\Gamma \Sequent \Delta$, $!A \Sequent !A$ है, अथवा कोई बंद पद~$t$
   ऐसा है कि $\Gamma \Sequent \Delta$, $\emptyset \Sequent \eq[t][t]$ है।
   ग्योडेल (G\"odel) संख्याओं के पदों में $\fn{InitSeq}(s)$ लागू होता है यदि
   और केवल यदि
@@ -122,9 +135,16 @@
   \bexists{x < s}{} (\fn{Sent}(x) & \land
   s = \tuple{\tuple{x},\tuple{x}})
   \lor {}\\
-  \bexists{t<s}{} (\fn{Term}(t) & \land
-  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}}).
+  \bexists{t<s}{} (\fn{ClTerm}(t) & \land
+  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}})
+  \iftag{prvTrue}{\\
+  {}\lor s &= \tuple{0,\tuple{\Gn{\ltrue}}}}{}
+  \iftag{prvFalse}{\\
+  {}\lor s &= \tuple{\tuple{\Gn{\lfalse}},0}}{}.
   \end{align*}
+
+  \iftag{prvTrue}{सत्य वाला आरंभिक अनुक्रम भी सम्मिलित है।}{}
+  \iftag{prvFalse}{असत्य वाला आरंभिक अनुक्रम भी सम्मिलित है।}{}
 
   हमें यह भी दिखाना है कि प्रत्येक अनुमान-नियम~$R$ के लिए संबंध
   $\fn{FollowsBy}_R(p)$ आदिम पुनरावर्ती है, जहाँ $\fn{FollowsBy}_R(p)$ तभी
@@ -156,7 +176,10 @@
   \Gn{\Delta}$। अतः $\fn{FollowsBy}_{\RightR{\land}}(p)$ लागू होता है यदि
   और केवल यदि
 \begin{align*}
+& \fn{Node}(p)\land\fn{Node}((p)_1)\land\fn{Node}((p)_2)\land{}\\
 & \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
+& \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land
+  \fn{Sent}(a)\land\fn{Sent}(b)\land{}\\
 & \qquad \fn{EndSequent}(p) = 
   \tuple{g, d \concat 
     \tuple{\Gn{(} \concat a \concat \Gn{\land} \concat b \concat \Gn{)}}} \land {} \\
@@ -174,13 +197,16 @@ $\Gamma \Sequent \Delta, !A$ है'', ``$\pi_2$ का अंतिम अन�
 तथा अंतिम अनुमान-नियम $\RightR\land$ (संख्या~$10$ वाला) है''।
 
 ~$\pi$ का अंतिम अनुमान $\RightR\lexists$ का सही अनुप्रयोग है यदि और केवल यदि
-ऐसे अनुक्रम $\Gamma$ और $\Delta$, !!a{formula}~$!A$, चर~$x$ और पद~$t$ हैं कि
+ऐसे अनुक्रम $\Gamma$ और $\Delta$, !!a{formula}~$!A$, चर~$x$ और बंद पद~$t$ हैं कि
 $\pi$ का अंतिम अनुक्रम $\Gamma \Sequent \Delta, \lexists[x][!A]$ और
 $\pi_1$ का अंतिम अनुक्रम $\Gamma \Sequent \Delta, \Subst{!A}{t}{x}$ है। अतः
 ग्योडेल (G\"odel) संख्याओं के पदों में $\fn{FollowsBy}_{\RightR\lexists}(p)$
 लागू होता है यदि और केवल यदि
 \begin{align*}
+  & \fn{Node}(p)\land\fn{Node}((p)_1)\land{}\\
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
+  & \qquad \fn{SentSeq}(g)\land\fn{SentSeq}(d)\land
+  \fn{Frm}(a)\land\fn{Var}(x)\land\fn{ClTerm}(t)\land{}\\
   & \qquad \fn{EndSequent}(p) = 
   \tuple{
     g,
@@ -195,13 +221,13 @@ $\pi_1$ का अंतिम अनुक्रम $\Gamma \Sequent \Delta, \S
 \end{align*}
 तब हम $\fn{Correct}(p)$ को इस प्रकार परिभाषित करते हैं:
 \begin{multline*}
-  \fn{Sequent}(\fn{EndSequent}(p)) \land {}\\ 
+  \fn{Node}(p) \land {}\\ 
   [(\fn{LastRule}(p) = 1 \land 
   \fn{FollowsBy}_{\LeftR\Weakening}(p)) \lor \dots \lor {}\\
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
-  (p)_0 = 0 \land \fn{InitialSeq}(\fn{EndSequent}(p))]
+  (p)_0 = 0 \land \fn{InitSeq}(\fn{EndSequent}(p))]
 \end{multline*}
-पहली पंक्ति सुनिश्चित करती है कि~$d$ का अंतिम अनुक्रम वास्तव में !!{sentence}
+पहली पंक्ति सुनिश्चित करती है कि~$p$ का अंतिम अनुक्रम वास्तव में !!{sentence}
 से बना अनुक्रम है। अंतिम पंक्ति उस स्थिति को समेटती है जिसमें $p$ केवल एक
 आरंभिक अनुक्रम है।
 \end{proof}
@@ -223,16 +249,16 @@ $\pi_1$ का अंतिम अनुक्रम $\Gamma \Sequent \Delta, \S
 
 \begin{prop}
   \ollabel{prop:deriv}
-  संबंध $\fn{Deriv}(p)$, जो तब लागू होता है जब $p$ किसी सही
+  संबंध $\fn{Deriv}(p)$, जो तभी और केवल तभी लागू होता है जब $p$ किसी सही
   !!{derivation}~$\pi$ की ग्योडेल (G\"odel) संख्या हो, आदिम पुनरावर्ती है।
 \end{prop}
 
 \begin{proof}
   !!^a{derivation}~$\pi$ तब सही है जब उसका प्रत्येक अनुमान किसी नियम का सही
   अनुप्रयोग हो; अर्थात् उसकी प्रत्येक उप-!!{derivation} किसी सही अनुमान पर
-  समाप्त हो। अतः $\fn{Deriv}(d)$ यदि और केवल यदि
+  समाप्त हो। अतः $\fn{Deriv}(p)$ यदि और केवल यदि
   \[
-  \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i}.
+  \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i)}.
   \]
 \end{proof}
 
@@ -258,7 +284,7 @@ $\Log{LK}$ में किसी सही !!{derivation}~$\pi$ का कू�
 है; इसलिए $(\fn{EndSequent}(x))_0$ अंतिम अनुक्रम के बाएँ पक्ष का कूट और
 $(\fn{EndSequent}(x))_1$ दाएँ पक्ष का कूट है। अतः हम ``~$\pi$ के अंतिम
 अनुक्रम का दायाँ पक्ष~$!A$ है'' को $\len{(\fn{EndSequent}(x))_1} = 1 \land
-((\fn{EndSequent}(x))_1)_0 = x$ से व्यक्त कर सकते हैं। $\pi$ के अंतिम अनुक्रम
+((\fn{EndSequent}(x))_1)_0 = y$ से व्यक्त कर सकते हैं। $\pi$ के अंतिम अनुक्रम
 का बायाँ पक्ष निस्संदेह स्वतः परिमित है; हमें केवल यह व्यक्त करना है कि उसमें
 प्रत्येक वाक्य~$\Gamma$ में है। इस प्रकार हम $\Prf[\Gamma](x, y)$ को परिभाषित
 कर सकते हैं:

@@ -55,9 +55,9 @@ $\eq[(a' + \num{n}')][(a + \num{n}')']$ को सिद्ध करता ह�
 \begin{align}
   \Th{Q} & \Proves \eq[(a' + \num n')][(a' + \num n)'] \quad
   \text{अभिगृहीत $!Q_5$ से} \ollabel{step5}\\
-  \Th{Q} & \Proves \eq[(a' + \num n')][(a + \num n')'] \quad
-  \text{आगमन परिकल्पना} \ollabel{step6}\\
   \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n')'] \quad
+  \text{आगमन परिकल्पना, $!Q_5$, और समता से} \ollabel{step6}\\
+  \Th{Q} & \Proves \eq[(a' + \num n')][(a + \num n')'] \quad
   \text{\olref{step5} और \olref{step6} से।} \notag
 \end{align}
 \end{proof}
@@ -179,7 +179,7 @@ $(b < \num{m} \lor \num{m} < b) \lor \eq[b][\num{m}]$।
 $\lexists[z][\eq[(z' + b)][\num{m}]]$ के समतुल्य है। मान लें $c$ में यह
 गुण है। यदि $\eq[(c' + b)][\num{m}]$, तो
 $\eq[(c' + b)'][\num{m}']$ भी। $!Q_5$ से
-$\eq[(c' + b)'][(c' + b')]$। अतः $\eq[(c' + b')][\num{m}']$। $c'$ पर
+$\eq[(c' + b)'][(c' + b')]$। अतः $\eq[(c' + b')][\num{m}']$। $c$ पर
 अस्तित्वात्मक व्यापकीकरण करके और $\num{m}' \ident \num{m+1}$ ध्यान में
 रखकर हमें $\lexists[u][\eq[(u' + b')][\num{m+1}]]$ मिलता है। अतः यदि
 $b < \num{m}$, तो $b' < \num{m+1}$ और इसलिए $a < \num{m+1}$।

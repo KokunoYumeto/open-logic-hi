@@ -42,24 +42,24 @@
 \end{defn}
 
 \begin{explain}
-उदाहरणार्थ, किसी पूर्ण शाखा में जब भी $\sFmla{\True}{!B \land !C}$ हो,
+उदाहरणार्थ, किसी पूर्ण शाखा में जब भी $\sFmla{\True}{!B \land !C}[\sigma]$ हो,
 तब $\sFmla{\True}{!B}[\sigma]$ और $\sFmla{\True}{!C}[\sigma]$, दोनों
 होते हैं। यदि उसमें $\sFmla{\True}{!B \lor !C}[\sigma]$ हो, तो उसमें
-$\sFmla{\False}{!B}[\sigma]$ और $\sFmla{\True}{!C}[\sigma]$ में से
+$\sFmla{\True}{!B}[\sigma]$ और $\sFmla{\True}{!C}[\sigma]$ में से
 कम-से-कम एक होता है। यदि उसमें \iftag{prvBox}
-{$\sFmla{\False}{\Box}[\sigma]$} {$\sFmla{\True}{\Diamond}[\sigma]$} हो,
+{$\sFmla{\False}{\Box !B}[\sigma]$} {$\sFmla{\True}{\Diamond !B}[\sigma]$} हो,
 तो उसमें कम-से-कम एक~$n$ के लिए \iftag{prvBox}
-{$\sFmla{\False}{\Box}[\sigma.n]$}
-{$\sFmla{\True}{\Diamond}[\sigma.n]$} भी होता है। और जब भी उसमें
-\iftag{prvBox} {$\sFmla{\True}{\Box}[\sigma]$}
-{$\sFmla{\False}{\Diamond}[\sigma]$} हो, तब शाखा पर $\sigma.n$ प्रयुक्त
+{$\sFmla{\False}{!B}[\sigma.n]$}
+{$\sFmla{\True}{!B}[\sigma.n]$} भी होता है। और जब भी उसमें
+\iftag{prvBox} {$\sFmla{\True}{\Box !B}[\sigma]$}
+{$\sFmla{\False}{\Diamond !B}[\sigma]$} हो, तब शाखा पर $\sigma.n$ प्रयुक्त
 होने वाले प्रत्येक~$n$ के लिए उसमें \iftag{prvBox}
-{$\sFmla{\True}{\Box}[\sigma.n]$}
-{$\sFmla{\False}{\Diamond}[\sigma.n]$} भी होता है।
+{$\sFmla{\True}{!B}[\sigma.n]$}
+{$\sFmla{\False}{!B}[\sigma.n]$} भी होता है।
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
-  प्रत्येक परिमित $\Gamma$ का ऐसा !!a{tableau} है जिसमें हर शाखा पूर्ण है।
+  प्रत्येक परिमित $\Gamma$ का ऐसा !!a{tableau} है जिसमें हर शाखा संवृत या पूर्ण है।
 \end{prop}
 
 \begin{proof}
@@ -72,9 +72,13 @@ $\sFmla{\False}{!B}[\sigma]$ और $\sFmla{\True}{!C}[\sigma]$ में से
   परिणामी शाखा के सिरे पर नियम लगाएँ। चूँकि उपसर्गयुक्त !!{formula}ों की
   संख्या परिमित है और शाखा पर प्रयुक्त उपसर्गों की संख्या परिमित है, यह
   प्रक्रिया अंततः मूल शाखा को विस्तृत करने वाली (संभवतः अनेक) शाखाएँ देती
-  है। प्रत्येक पर यह प्रक्रिया लगाएँ और दोहराएँ। किंतु निर्माण से हर शाखा
-  संवृत है।
+  है। प्रत्येक पर यह प्रक्रिया लगाएँ और दोहराएँ। निर्माण से खुली रह जाने वाली हर शाखा पूर्ण है।
 \end{proof}
+
+जैसा कि \olref[rul]{sec} में है, सभी प्रारंभिक धारणाओं का उपसर्ग $1$ है।
+ऐसी धारणाओं के किसी भी समुच्चय $\Gamma$ के लिए संवृत टैब्लो का अर्थ है
+$\Gamma$ के किसी परिमित उपसमुच्चय से बना संवृत परिमित टैब्लो;
+नए उपसर्ग की शर्त वास्तविक परिमित शाखा पर जाँची जाती है।
 
 \begin{thm}[पूर्णता]
   \ollabel{thm:tableau-completeness}
@@ -82,11 +86,12 @@ $\sFmla{\False}{!B}[\sigma]$ और $\sFmla{\True}{!C}[\sigma]$ में से
 \end{thm}
 
 \begin{proof}
-प्रतिज्ञप्ति से $\Gamma$ का ऐसा !!a{tableau} है जिसमें हर शाखा पूर्ण है।
-चूँकि उसका कोई संवृत !!{tableau} नहीं है, उसका ऐसा !!a{tableau} है जिसमें
-कम-से-कम एक शाखा खुली और पूर्ण है। $\Delta$ उस शाखा के उपसर्गयुक्त
-!!{formula}ों का समुच्चय हो और $P(\Delta)$ उसमें आने वाले उपसर्गों का
-समुच्चय हो।
+पहले मानें कि $\Gamma$ परिमित है। यदि वह रिक्त है, तो रिक्त उपसर्ग-व्याख्या
+के साथ कोई भी एक-जगत वाला प्रतिरूप उसे संतुष्ट करता है। अन्यथा प्रतिज्ञप्ति
+से $\Gamma$ का ऐसा !!a{tableau} है जिसमें हर शाखा संवृत या पूर्ण है।
+चूँकि उसका कोई संवृत !!{tableau} नहीं है, कम-से-कम एक शाखा खुली और पूर्ण है।
+$\Delta$ उस शाखा के उपसर्गयुक्त !!{formula}ों का समुच्चय हो और
+$P(\Delta)$ उसमें आने वाले उपसर्गों का समुच्चय हो।
 
 हम प्रतिरूप~$\mModel{M(\Delta)} = \tuple{P(\Delta), R, V}$ परिभाषित
 करते हैं, जहाँ जगत $\Delta$ में आने वाले उपसर्ग हैं और अभिगम्यता संबंध
@@ -135,7 +140,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       होने से या तो $\sFmla{\False}{!B}[\sigma] \in \Delta$, या
       $\sFmla{\False}{!C}[\sigma] \in \Delta$। आगमनात्मक परिकल्पना से या
       तो $\mSat/{M(\Delta)}{!B}[\sigma]$, या
-      $\mSat/{M(\Delta)}{!B}[\sigma]$। अतः
+      $\mSat/{M(\Delta)}{!C}[\sigma]$। अतः
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{अभ्यास।}{यदि
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, तो शाखा के पूर्ण होने
@@ -149,7 +154,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       होने से $\sFmla{\False}{!B}[\sigma] \in \Delta$ और
       $\sFmla{\False}{!C}[\sigma] \in \Delta$, दोनों। आगमनात्मक परिकल्पना
       से $\mSat/{M(\Delta)}{!B}[\sigma]$ और
-      $\mSat/{M(\Delta)}{!B}[\sigma]$, दोनों। अतः
+      $\mSat/{M(\Delta)}{!C}[\sigma]$, दोनों। अतः
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{अभ्यास।}{यदि
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, तो शाखा के पूर्ण होने
@@ -163,7 +168,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       होने से $\sFmla{\True}{!B}[\sigma] \in \Delta$ और
       $\sFmla{\False}{!C}[\sigma] \in \Delta$, दोनों। आगमनात्मक परिकल्पना
       से $\mSat{M(\Delta)}{!B}[\sigma]$ और
-      $\mSat/{M(\Delta)}{!B}[\sigma]$, दोनों। अतः
+      $\mSat/{M(\Delta)}{!C}[\sigma]$, दोनों। अतः
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{अभ्यास।}{यदि
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, तो शाखा के पूर्ण होने
@@ -197,6 +202,13 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$।
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}}
 \end{enumerate}
 चूँकि $\Gamma \subseteq \Delta$, इसलिए $\mSat{M(\Delta)}{\Gamma}$।
+किसी भी $\Gamma$ के लिए उसका प्रत्येक परिमित उपसमुच्चय परिमित स्थिति से संतोषणीय है।
+हर सत्य-चिह्नित प्रारंभिक सूत्र को उसके सूत्र से और हर असत्य-चिह्नित सूत्र को
+उसके निषेध से बदलें। परिणामी साधारण सिद्धांत, सुदृढ़ता और निगमन की परिमित
+आधारवाक्यों वाली परिभाषा से, $\Log{K}$-संगत है।
+\olref[com][lin]{thm:lindenbaum} और \olref[com][tru]{prop:truthlemma} से वह
+किसी विहित जगत पर संतुष्ट होता है; सभी का साझा प्रारंभिक उपसर्ग $1$ उस जगत
+को निरूपित करे, तो पूरा $\Gamma$ संतुष्ट होता है।
 \end{proof}
 
 \begin{prob}

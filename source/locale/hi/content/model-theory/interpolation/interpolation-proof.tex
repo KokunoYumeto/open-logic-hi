@@ -12,7 +12,7 @@
 
 \begin{thm}[क्रेग का अंतर्वेशन प्रमेय]
 \ollabel{thm:interpol} 
-यदि $\Entails !A \lif !B$, तो ऐसा !!a{sentence} $!C$ है कि
+यदि $!A$ और $!B$ !!{sentence}s हैं और $\Entails !A \lif !B$, तो ऐसा !!a{sentence} $!C$ है कि
 $\Entails !A \lif !C$ और $\Entails !C \lif !B$, और प्रत्येक
 !!{constant}, !!{function} और !!{predicate} ($\eq$ के अतिरिक्त), जो
 $!C$ में आता है, $!A$ और~$!B$ दोनों में आता है। !!{sentence} $!C$ को
@@ -39,8 +39,8 @@ $\{\lnot !B\}$, $\Lang{L}_0$ में अपृथक्करणीय है�
 
 हमारा लक्ष्य युग्म $(\{ !A \}, \{\lnot!B\})$ को किसी अधिकतम
 अपृथक्करणीय युग्म $(\Gamma^*, \Delta^*)$ तक विस्तृत करना है। $!A_0$,
-$!A_1$, $!A_2$, \dots को $\Lang{L}_1$ के !!{sentence}s की गणना और
-$!B_0$, $!B_1$, $!B_2$, \dots को $\Lang{L}_2$ के !!{sentence}s की
+$!A_1$, $!A_2$, \dots को $\Lang{L}'_1$ के !!{sentence}s की गणना और
+$!B_0$, $!B_1$, $!B_2$, \dots को $\Lang{L}'_2$ के !!{sentence}s की
 गणना मानें। हम !!{sentence}s के समुच्चयों के दो वर्धमान अनुक्रम
 $(\Gamma_n, \Delta_n)$, जहाँ $n \ge 0$, निम्न प्रकार परिभाषित करते हैं।
 $\Gamma_0 = \{ !A\}$ और $\Delta_0 = \{\lnot !B \}$ रखें। मान लें कि
@@ -87,14 +87,14 @@ $\Delta_{n+1}$ को इस प्रकार परिभाषित कर�
 \end{enumerate}
 इससे ऊपर के \olref{part-a} और \olref{part-b} के लिए आगमन का आधार पूरा
 होता है। अब आगमन-चरण लें। \olref{part-a} के लिए, यदि
-$\Delta_{n+1} = \Delta_n \cup \{ !B_n \}$, तो रचना से
+$\Gamma_{n+1}$ और $\Delta_n \cup \{!B_n\}$ अपृथक्करणीय हैं, तो रचना से
 $\Gamma_{n+1}$ और $\Delta_{n+1}$ अपृथक्करणीय हैं ($!B_n$ के
 अस्तित्ववाची होने पर भी, \olref[sep]{lem:sep2} द्वारा); यदि
 $\Delta_{n+1} = \Delta_n$ (क्योंकि $\Gamma_{n+1}$ और
 $\Delta_n \cup \{!B_n\}$ पृथक्करणीय हैं), तो हम \olref{part-b} पर
 आगमन-परिकल्पना का उपयोग करते हैं। \olref{part-b} के आगमन-चरण के लिए, यदि
-$\Gamma_{n+2} = \Gamma_{n+1} \cup
-\{!A_{n+1} \}$, तो रचना से
+$\Gamma_{n+1} \cup \{!A_{n+1}\}$ और $\Delta_{n+1}$
+अपृथक्करणीय हैं, तो रचना से
 $\Gamma_{n+2}$ और $\Delta_{n+1}$ अपृथक्करणीय हैं ($!A_{n+1}$ के
 अस्तित्ववाची होने पर भी, \olref[sep]{lem:sep2} द्वारा); और यदि
 $\Gamma_{n+2} = \Gamma_{n+1}$, तो हम अभी सिद्ध किए गए
@@ -102,8 +102,8 @@ $\Gamma_{n+2} = \Gamma_{n+1}$, तो हम अभी सिद्ध किए
 \olref{part-a} और \olref{part-b} पर आगमन पूरा होता है।
 
 इससे $\Gamma^*$ और $\Delta^*$ के अपृथक्करणीय होने का निष्कर्ष निकलता
-है; अन्यथा संहतता से कोई $n \ge 0$ होता जो $\Gamma_n$ और $\Delta_n$
-को पृथक करता, जो \olref{part-a} के विरुद्ध है। विशेषतः, $\Gamma^*$ और
+है; अन्यथा संहतता से किसी $n \ge 0$ के लिए वही !!{sentence}
+$\Gamma_n$ और $\Delta_n$ को पृथक करता, जो \olref{part-a} के विरुद्ध है। विशेषतः, $\Gamma^*$ और
 $\Delta^*$ संगत हैं: क्योंकि यदि पहला या दूसरा असंगत होता, तो उन्हें
 क्रमशः $\lexists[x][\eq/[x][x]]$ या $\lforall[x][\eq[x][x]]$ पृथक
 करते।
@@ -171,7 +171,7 @@ $\Assign{c}{M'_2} \in
 जाने वाली अन्य शर्तें भी इसी प्रकार स्थापित की जा सकती हैं।
 
 अब एक प्रतिरूप $\Struct{M}$ को !!{language}
-$\Lang{L_1} \cup \Lang{L_2}$ के लिए निम्न प्रकार परिभाषित करें:
+$\Lang{L'_1} \cup \Lang{L'_2}$ के लिए निम्न प्रकार परिभाषित करें:
 \begin{enumerate}
 \item !!{domain} $\Domain{M}$ ठीक $\Domain{M_2}$ है, अर्थात् सभी अवयवों
   $\Assign{c}{M'_2}$ का समुच्चय;
@@ -179,7 +179,7 @@ $\Lang{L_1} \cup \Lang{L_2}$ के लिए निम्न प्रकार
   \Lang{L_1}$ में
   है, तो $\Assign{P}{M} = \Assign{P}{M'_2}$;
 \item यदि कोई विधेय $P$, $\Lang{L}_1\setminus \Lang{L}_2$ में है, तो
-  $\Assign{P}{M} = h(\Assign{P}{M'_2})$, अर्थात्
+  $\Assign{P}{M} = h(\Assign{P}{M'_1})$, अर्थात्
   $\tuple{\Assign{c_1}{M'_2}, \dots, \Assign{c_n}{M'_2}} \in
   \Assign{P}{M}$ तभी और केवल तभी जब
   $\tuple{\Assign{c_1}{M'_1}, \dots,
@@ -188,7 +188,7 @@ $\Lang{L_1} \cup \Lang{L_2}$ के लिए निम्न प्रकार
   $\Assign{P}{M} =
   \Assign{P}{M'_2} = h(\Assign{P}{M'_1})$।
 \item $\Lang{L}_1 \cup \Lang{L}_2$ के !!^{function}s, जिनमें
-  !!{constant}s भी सम्मिलित हैं, इसी प्रकार सँभाले जाते हैं।
+  !!{constant}s भी सम्मिलित हैं, इसी प्रकार सँभाले जाते हैं; नए साझा अचर~$\Struct{M'_2}$ में अपने निर्वचन बनाए रखते हैं।
 \end{enumerate}
 
 अंततः !!{formula}s पर आगमन द्वारा दिखाया जाता है कि $\Struct{M}$,

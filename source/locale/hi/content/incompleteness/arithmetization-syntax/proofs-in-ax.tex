@@ -84,7 +84,7 @@
   उप-!!{formula} हैं। अतः हम परिभाषित कर सकते हैं:
   \begin{multline*}
   \fn{IsAx}_{!B \lif (!C \lif !B)}(n) \defiff \bexists{b< n}{
-    \bexists{c < n}{(\fn{Sent}(b) \land \fn{Sent}(c) \land {}}}\\ n =
+    \bexists{c < n}{(\fn{Frm}(b) \land \fn{Frm}(c) \land {}}}\\ n =
   \Gn{(} \concat b \concat \Gn{\lif} \concat \Gn{(} \concat c \concat
   \Gn{\lif} \concat b \concat \Gn{))}).
   \end{multline*}
@@ -104,46 +104,48 @@
   पुनरावर्ती संबंध परिभाषित करता है।
 \item $\delta$ की कोई पंक्ति \QR{} से औचित्यप्राप्त है यदि वह $!B \lif
   \lforall[x][!A(x)]$ रूप की है, कोई पिछली पंक्ति किसी !!{constant}~$c$ के
-  लिए $!B \lif !A(c)$ है, और $c$,~$!B$ में नहीं आता। यह लागू होता है यदि और
+  लिए $!B \lif !A(c)$ है, और $c$,~$!B$ या~$!A(x)$ में नहीं आता। यह लागू होता है यदि और
   केवल यदि
   \begin{enumerate}
-  \item कोई !!a{sentence}~$!B$ है, और
-  \item केवल एक चर~$x$ मुक्त रखने वाला !!a{formula}~$!A(x)$ ऐसा है कि
+  \item कोई !!a{formula}~$!B$ है, और
+  \item कोई !!a{formula}~$!A(x)$ और एक चर~$x$ ऐसे हैं कि
   \item पंक्ति $i$ में $!B \lif \lforall[x][!A(x)]$ है,
   \item किसी पंक्ति $j < i$ में किसी अचर~$c$ के लिए $!B \lif
     \Subst{!A}{c}{x}$ है,
-  \item और वह अचर~$!B$ में नहीं आता।
+  \item और वह अचर~$!B$ या~$!A(x)$ में नहीं आता।
   \end{enumerate}
   इन सभी को आदिम पुनरावर्ती ढंग से जाँचा जा सकता है, क्योंकि $!B$, $!A(x)$
   और $x$ की ग्योडेल (G\"odel) संख्याएँ पंक्ति~$i$ के सूत्र की ग्योडेल (G\"odel)
-   संख्या से छोटी हैं, और $a$ की संख्या पंक्ति~$j$ के सूत्र की
-  ग्योडेल (G\"odel) संख्या से छोटी है:
+   संख्या से छोटी हैं। यदि $x$,~$!A(x)$ में मुक्त आता है, तो अचर-कूट~$c$
+  पंक्ति~$j$ के आधार के कूट से छोटा है। अन्यथा हम नया अचर $\Obj c_d$
+  चुन सकते हैं, क्योंकि प्रमाण के सभी चिह्नों के सूचक~$d$ से छोटे हैं।
+  अतः दोनों स्थितियों में $c<1+\Gn{\Obj c_d}$ पर्याप्त है:
   \begin{multline*}
-    \fn{QR}_1(d, i) \defiff \bexists{b < (d)_i}{\bexists{x <
-        (d)_i}{\bexists{a < (d)_i}{\bexists{c < (d)_j}{(}}}}
-    \\ \fn{Var}(x) \land \fn{Const}(c) \land {} \\
+    \fn{QR}_1(d, i) \defiff \bexists{j<i}{}\bexists{b < (d)_i}{}\bexists{x <
+        (d)_i}{}\\ \bexists{a < (d)_i}{}\bexists{c < 1+\Gn{\Obj c_d}}{(}
+    \fn{Var}(x) \land \fn{Const}(c) \land {} \\
     (d)_i = \Gn{(} \concat
     b \concat \Gn{\lif} \concat \Gn{\lforall} \concat x \concat a
     \concat \Gn{)} \land {}\\
     (d)_j = \Gn{(} \concat b \concat
-    \Gn{\lif} \concat \fn{Subst}(a,c,x) \concat \Gn{)} \land {}\\ \fn{Sent}(b)
-    \land \fn{Sent}(\fn{Subst}(a,c,x)) \land {} \bforall{k <
-      \len{b}}{(b)_k \neq (c)_0})
+    \Gn{\lif} \concat \fn{Subst}(a,c,x) \concat \Gn{)} \land {}\\ \fn{Frm}(b) \land \fn{Frm}(a) \land {} \bforall{k <
+      \len{b \concat a}}{(b \concat a)_k \neq (c)_0})
   \end{multline*}
-  यहाँ हम मानते हैं कि $c$ और $x$, पदों के रूप में लिए गए चर और अचर की
-  ग्योडेल (G\"odel) संख्याएँ हैं (अर्थात् उनके चिह्न-कूट नहीं)। हम यह जाँचकर
-  परीक्षण करते हैं कि $x$,~$!A(x)$ का एकमात्र मुक्त चर है कि
-  $\Subst{!A(x)}{c}{x}$ !!a{sentence} है या नहीं; और~$!B$ के प्रत्येक चिह्न
-  को~$c$ से भिन्न अपेक्षित करके सुनिश्चित करते हैं कि $c$,~$!B$ में नहीं आता।
+  यहाँ हम मानते हैं कि $c$ और $x$, पदों के रूप में लिए गए अचर और चर की
+  ग्योडेल (G\"odel) संख्याएँ हैं (अर्थात् उनके चिह्न-कूट नहीं)। हम जाँचते
+  हैं कि $!B$ और $!A(x)$ सूत्र हैं, और दोनों सूत्रों के प्रत्येक चिह्न
+  को कूट~$(c)_0$ वाले चिह्न से भिन्न अपेक्षित करके सुनिश्चित करते हैं कि
+  $c$,~$!B$ या~$!A(x)$ में नहीं आता।
 
   \QR{} का दूसरा रूप अभ्यास के लिए छोड़ते हैं।
 \item $d$ किसी सही !!{derivation} की ग्योडेल (G\"odel) संख्या है यदि और केवल
   यदि उसकी प्रत्येक पंक्ति अभिगृहीत है अथवा मोडस पोनेन्स या~\QR{} से
   औचित्यप्राप्त है। अतः:
-  \[
-  \fn{Deriv}(d) \defiff \bforall{i < \len{d}}{(\fn{IsAx}((d)_i) \lor
-    \fn{MP}(d,i) \lor \fn{QR}(d, i))}
-  \]
+  \begin{multline*}
+  \fn{Deriv}(d) \defiff \fn{Seq}(d) \land \len{d}>0 \land {}\\
+  \bforall{i < \len{d}}{(\fn{Frm}((d)_i) \land
+    (\fn{IsAx}((d)_i) \lor \fn{MP}(d,i) \lor \fn{QR}(d, i)))}
+  \end{multline*}
 \end{enumerate}
 \end{proof}
 
@@ -158,25 +160,28 @@
 
 \begin{prop}
 मान लें कि $\Gamma$, !!{sentence} का आदिम पुनरावर्ती समुच्चय है। तब यह
-व्यक्त करने वाला संबंध $\Prf[\Gamma](x, y)$ कि ``$x$,~$\Gamma$ से~$!A$ की
-!!a{derivation}~$\delta$ का कूट है और $y$,~$!A$ की ग्योडेल (G\"odel) संख्या
-है'', आदिम पुनरावर्ती है।
+व्यक्त करने वाला संबंध $\Prf[\Gamma](x, y)$ कि ``$x$ ऐसे अंतर्निहित
+प्रतिबंधात्मक की बिना किसी धारणा की !!a{derivation}~$\delta$ का कूट है
+जिसके पूर्वपक्ष~$\Gamma$ में हैं और उत्तरपक्ष~$!A$ है, तथा $y$,~$!A$ की
+ग्योडेल (G\"odel) संख्या है'', आदिम पुनरावर्ती है।
 \end{prop}
 
 \begin{proof}
 मान लें कि ``$y \in \Gamma$'' आदिम पुनरावर्ती विधेय~$R_\Gamma(y)$ से दिया
 गया है। हमें दिखाना है कि संबंध $\Prf[\Gamma](x, y)$ आदिम पुनरावर्ती है,
 जहाँ $\Prf[\Gamma](x, y)$ तब लागू होता है जब $y$ किसी !!a{sentence}~$!A$ की
-ग्योडेल (G\"odel) संख्या और $x$,~$\Gamma$ से~$!A$ की !!a{derivation} का कूट
-हो।
+ग्योडेल (G\"odel) संख्या हो और $x$ ऐसे अंतर्निहित प्रतिबंधात्मक की
+धारणारहित !!{derivation} का कूट हो जिसके पूर्वपक्ष~$\Gamma$ में हैं और
+उत्तरपक्ष~$!A$ है।
 
 पिछली प्रतिज्ञप्ति के अनुसार गुण $\fn{Deriv}(x)$, जो तभी लागू होता है जब $x$
 किसी सही !!{derivation}~$\delta$ का कूट हो, आदिम पुनरावर्ती है। किंतु उस
 परिभाषा ने !!{derivation} की पंक्तियों को औचित्य देने के अतिरिक्त उपाय के रूप
 में समुच्चय $\Gamma$ को सम्मिलित नहीं किया। किसी पंक्ति के \QR{} से
 औचित्यप्राप्त होने के हमारे आदिम पुनरावर्ती परीक्षण ने यह अपेक्षा भी छोड़ दी
-कि अचर~$c$ को~$\Gamma$ में आने की अनुमति नहीं। परिभाषा में संशोधन करके
-$\Gamma$ को सीधे सम्मिलित करना संभव है, किंतु $\fn{Deriv}$ और निगमन प्रमेय का
+कि अचर~$c$ को~$\Gamma$ से उपयोग की गई धारणाओं के परिमित समुच्चय में
+आने की अनुमति नहीं। उस परिमित आधार को कूटबद्ध करके सीधे जाँचना संभव
+है, किंतु $\fn{Deriv}$ और निगमन प्रमेय का
 उपयोग अधिक सरल है। $\Gamma \Proves !A$ यदि और केवल यदि !!{sentence} की कोई
 परिमित सूची $!B_1$, \dots, $!B_n \in \Gamma$ ऐसी है कि $\{!B_1, \dots,
 !B_n\} \Proves !A$। और निगमन प्रमेय के अनुसार यह तब लागू होता है जब $\Proves
@@ -186,6 +191,8 @@ $\Gamma$ को सीधे सम्मिलित करना संभव 
 संख्या~$y$ वाले !!{sentence} की !!a{derivation} की ग्योडेल (G\"odel) संख्या
 मानने के स्थान पर हम $x$ को~$\emptyset$ से उपर्युक्त रूप के अंतर्निहित
 प्रतिबंधात्मक की !!a{derivation} की ग्योडेल (G\"odel) संख्या मानते हैं।
+निगमन प्रमेय सुनिश्चित करता है कि ऐसा प्रमाणपत्र ठीक तभी अस्तित्व में है
+जब $\Gamma\Proves !A$।
 
 पहले, यदि हमारे पास !!{sentence} का कोई अनुक्रम है, तो हम आदिम पुनरावर्ती
 ढंग से ऐसा प्रतिबंधात्मक बना सकते हैं जिसमें ये सभी वाक्य पूर्वपक्ष और दिया
@@ -193,10 +200,11 @@ $\Gamma$ को सीधे सम्मिलित करना संभव 
 \begin{align*}
   \fn{hCond}(s, y, 0) & = y \\
   \fn{hCond}(s, y, n+1) & = \Gn{(} \concat (s)_{n} \concat \Gn{\lif}
-  \concat \fn{Cond}(s, y, n) \concat \Gn{)}\\
+  \concat \fn{hCond}(s, y, n) \concat \Gn{)}\\
   \fn{Cond}(s, y) & = \fn{hCond}(s, y, \len{s})\\
   \intertext{अतः हम $\Prf[\Gamma](x, y)$ को इस प्रकार परिभाषित कर सकते हैं:}
-  \Prf[\Gamma](x, y) & \defiff \bexists{s < \fn{sequenceBound}(x,x)}{(} \\
+  \Prf[\Gamma](x, y) & \defiff \fn{Sent}(y) \land {}
+  \bexists{s < \fn{sequenceBound}(x,x)}{(\fn{Seq}(s) \land {}} \\
   &\qquad (x)_{\len{x}-1} = \fn{Cond}(s,y) \land {} \\
   &\qquad\bforall{i<\len{s}}{(s)_i \in \Gamma} \land {} \\
   &\qquad\fn{Deriv}(x)).

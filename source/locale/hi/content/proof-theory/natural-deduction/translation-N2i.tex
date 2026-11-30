@@ -11,7 +11,7 @@
 \olsection{\Log{N2} से \Log{G2} में अनुवाद}
 
 \begin{prop}\ollabel{prop:N2-to-G2} यदि $\Log{N2c}\ (\Log{N2i}) \Proves
-\Gamma \Sequent !A$, तो $\Log{G2c}\ (\Log{N2i}) + \Cut \Proves \Gamma'
+\Gamma \Sequent !A$, तो $\Log{G2c}\ (\Log{G2i}) + \Cut \Proves \Gamma'
 \Sequent \Delta$, जहाँ $\Gamma'$, $\Gamma$ से चिह्न हटाने पर मिले
 !!{formula}s का बहुसमुच्चय है, और यदि $!A$,~$\lfalse$ नहीं है तो $\Delta =
 \{!A\}$, तथा यदि है तो $\Delta = \emptyset$।
@@ -51,9 +51,10 @@ $!A \Sequent !A$, अथवा $!A \ident \lfalse$ होने पर $\lfalse 
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  आगमन परिकल्पना $\Gamma' \Sequent !C$ का कोई !!a{proof}~$\pi_1$ देती है,
-  जिससे हम~$!B$ सहित \LeftR{\Weakening}, और फिर~\RightR{\lif} लागू करके
-  $\pi$ प्राप्त करते हैं।
+  आगमन परिकल्पना $\Gamma' \Sequent !C$ का, या $!C\ident\lfalse$ होने पर
+  $\Gamma'\Sequent\ $ का, कोई !!a{proof}~$\pi_1$ देती है। दूसरी स्थिति में
+  पहले $!C$ सहित \RightR{\Weakening} लागू करें। फिर $!B$ सहित
+  \LeftR{\Weakening} और \RightR{\lif} लागू करके $\pi$ प्राप्त करें।
   \item यदि $R$, \Elim{\lif} है, तो $\delta$ का अंत है
   \[
   \AxiomC{}
@@ -68,7 +69,10 @@ $!A \Sequent !A$, अथवा $!A \ident \lfalse$ होने पर $\lfalse 
   \]
   जहाँ $\Gamma = \Gamma_1 \cup \Gamma_2$। आगमन परिकल्पना $\Gamma_1'
   \Sequent !B \lif !A$ का !!{proof} $\pi_1$ और $\Gamma_2' \Sequent !B$ का
-  !!{proof} $\pi_2$ देती है। हमें !!{proof}~$\pi$ इस रूप में मिलता है
+  !!{proof} $\pi_2$ देती है, किंतु $!B\ident\lfalse$ होने पर दूसरे का
+  उत्तरपक्ष रिक्त है। उस स्थिति में पहले $\pi_2$ में $!B$ सहित
+  \RightR{\Weakening} जोड़ें। यदि $!A\not\ident\lfalse$, तो !!{proof}~$\pi$
+  इस रूप में मिलता है
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -89,10 +93,18 @@ $!A \Sequent !A$, अथवा $!A \ident \lfalse$ होने पर $\lfalse 
   की दो प्रतियाँ हैं, पर $(\Gamma_1 \cup \Gamma_2)'$ में केवल एक। उपयुक्त
   \LeftR{\Contraction} अनुमान जोड़कर इसे ठीक कर सकते हैं।
 
-  $!A \ident \lfalse$ होने पर $\delta_2$ पर लागू आगमन परिकल्पना $\Gamma_2'
-  \Sequent \ $ का कोई !!a{proof} देती है, जिससे हम उपयुक्त
-  \LeftR{\Weakening} अनुमान और~$!A$ सहित एक \RightR{\Weakening} जोड़कर
-  !!{proof}~$\pi$ प्राप्त कर सकते हैं।
+  यदि $!A\ident\lfalse$, तो इसी रचना में $!A\Sequent !A$ की जगह
+  अभिगृहीत $\lfalse\Sequent\ $ उपयोग करें। उसके \LeftR{\lif} अनुमान और
+  अगले \Cut का उत्तरपक्ष तब आवश्यकतानुसार रिक्त होगा। पूर्वपक्ष पर वही
+  संकुचन लागू करें।
+\item शेष नियमों में प्रवेश-नियमों का अनुवाद संबद्ध दाएँ नियमों से और
+  निष्कासन-नियमों का संबद्ध बाएँ नियमों के बाद \Cut से करें। निहितार्थ की
+  स्थितियों की तरह असत्यता-निष्कर्षों के लिए रिक्त उत्तरपक्ष रखें, आवश्यक
+  होने पर मध्यवर्ती असत्यता-सूत्र को दाएँ शिथिलन से लौटाएँ, और बिना वास्तविक
+  मान्यता-मोचन के लिए बाएँ शिथिलन उपयोग करें। \FalseInt{} का अनुवाद दाएँ
+  शिथिलन से करें। दोहराए गए प्रसंगों का और \Log{G2c} में \LeftR{\lor} से
+  दोहराए गए समान उत्तरपक्ष का आवश्यकतानुसार संकुचन करें। चिह्न हटाने पर
+  मूल आइगेनचर-शर्तें बनी रहती हैं.
 \item यदि $R$, \FalseCl है, तो $\delta$ का अंत है
   \[
   \AxiomC{}
@@ -110,15 +122,21 @@ $!A \Sequent !A$, अथवा $!A \ident \lfalse$ होने पर $\lfalse 
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$x: \lnot !A, \Gamma' \fCenter $
+  \Deduce$\lnot !A, \Gamma' \fCenter $
   \RightLabel{\Cut}
   \BinaryInf$\Gamma' \fCenter !A$
   \DisplayProof
   \]
+  यदि $!A\ident\lfalse$, तो आवश्यक रिक्त उत्तरपक्ष पाने के लिए अंत में
+  अभिगृहीत $\lfalse\Sequent\ $ के साथ कर्तन जोड़ें। यदि $\FalseCl$ अनुमान
+  कोई मान्यता मुक्त नहीं करता, तो उसके आधार-वाक्य में $x:\lnot !A$ नहीं है।
+  आगमन परिकल्पना तब पहले ही $\Gamma'\Sequent\ $ देती है; $!A\ident\lfalse$
+  होने पर वही प्रमाण रखें, अन्यथा $!A$ सहित \RightR{\Weakening} लागू करें.
 \end{enumerate}
-ध्यान दें कि केवल \FalseCl{} का अनुवाद ऐसा !!a{proof}~$\pi$ देता है जिसके
-दाईं ओर एक से अधिक !!{formula} हैं। अर्थात् किसी~\Log{N2i} !!{proof} का
-अनुवाद एक \Log{G2i}-!!{proof} है।
+सभी अशास्त्रीय स्थितियाँ समान उत्तरपक्ष वाला \LeftR{\lor} नियम उपयोग
+करके सीधे $\Log{G2i}+\Cut$ में की जा सकती हैं। \FalseCl की रचना में
+दाईं ओर दो सूत्रों वाला शास्त्रीय अनुक्रम आता है। अतः \Log{N2i} के
+!!{proof} का अनुवाद $\Log{G2i}+\Cut$ का !!{proof} है.
 \end{proof}
 
 \end{document}

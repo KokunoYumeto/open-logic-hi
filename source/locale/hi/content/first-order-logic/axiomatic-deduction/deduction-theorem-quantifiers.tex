@@ -16,6 +16,11 @@
 \end{thm}
 
 \begin{proof}
+दी गई !!{derivation} के लिए परिमित पूर्वाधार चुनें और
+\olref[ptn]{prop:transitivity} की तरह परिमाणक-नियमों के अभिलाक्षणिक स्थिरांकों
+का नाम-परिवर्तन करें, ताकि $!A$ को पूर्वाधार के रूप में जोड़ना अनुमत हो।
+अन्य पूर्वाधारों के इस परिमित समुच्चय के लिए दावा सिद्ध करना पर्याप्त है;
+इसे फिर $\Gamma$ कहेंगे। मूल समुच्चय के लिए परिणाम एकदिष्टता से मिलता है।
 हम फिर $!B$ की, $\Gamma \cup \{!A\}$ से, !!{derivation} की लंबाई पर आगमन
 करते हैं।
 
@@ -28,7 +33,7 @@
 \olref[ded]{thm:deduction-thm} के प्रमाण की तरह आगे बढ़ते हैं। यदि
 अनुमान-नियम \QR है, तो हम जानते हैं कि $!B \ident !C \lif \lforall[x][!D(x)]$ और
 $!C \lif !D(a)$ रूप का !!a{formula},~!!{derivation}
-में पहले आता है, जहाँ $a$,~$!C$, $!A$, या $\Gamma$ में नहीं आता। अतः हमारे
+में पहले आता है, जहाँ $a$,~$!C$, $!A$, $!D(x)$, या $\Gamma$ में नहीं आता। अतः हमारे
 पास है:
 \begin{align*}
   \Gamma \cup \{!A\} & \Proves !C \lif !D(a),\\
@@ -41,11 +46,11 @@ $!C \lif !D(a)$ रूप का !!a{formula},~!!{derivation}
   \intertext{क्योंकि अभिलाक्षणिक-चर शर्त अब भी लागू है, इसलिए इस !!{derivation} में \QR से उचित ठहराया गया चरण जोड़कर मिलता है}
     \Gamma & \Proves (!A \land !C) \lif \lforall[x][!D(x)].\\
     \intertext{हमारे पास यह भी है}
-    & \Proves ((!A \land !C) \lif \lforall[x][!D(x)]) \lif (!A \lif (!C \lif \lforall[x][!D(x)]),\\
+    & \Proves ((!A \land !C) \lif \lforall[x][!D(x)]) \lif (!A \lif (!C \lif \lforall[x][!D(x)])),\\
     \intertext{अतः पूर्वपक्ष-स्थापन से}
     \Gamma & \Proves !A \lif (!C \lif \lforall[x][!D(x)]),
 \end{align*}
-अर्थात् $\Gamma \Proves !B$।
+अर्थात् $\Gamma \Proves !A \lif !B$।
 
 जिस प्रसंग में $!B$ को \QR नियम उचित ठहराता है, पर वह
 $\lexists[x][!D(x)] \lif !C$ रूप का है, उसे अभ्यास के लिए छोड़ते हैं।

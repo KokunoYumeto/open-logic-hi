@@ -20,8 +20,8 @@
 \emph{विरोधाभास का तर्कशास्त्र}~$\LogLP$ निम्नलिखित आव्यूह से परिभाषित होता
 है:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ वाली मानक प्रतिज्ञप्तिक भाषा
-  $\Lang L_0$।
+  \item $\Lang L_0$ की वह उपभाषा जिसमें केवल
+  $\lnot$, $\land$, $\lor$, $\lif$ हैं।
   \item सत्य-मूल्यों का समुच्चय $V = \{\True, \Undef, \False\}$।
   \item $\True$ और $\Undef$ निर्दिष्ट हैं, अर्थात्
   $V^+ = \{\True, \Undef\}$।
@@ -33,8 +33,9 @@
 हॉल्डेन का \emph{निरर्थकता का तर्कशास्त्र}~$\LogHal$ निम्नलिखित आव्यूह से
 परिभाषित होता है:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ और एक $1$-स्थानिक संयोजक~$+$
-  वाली मानक प्रतिज्ञप्तिक भाषा $\Lang L_0$।
+  \item $\Lang L_0$ की वह उपभाषा जिसमें केवल
+  $\lnot$, $\land$, $\lor$, $\lif$ हैं, एक $1$-स्थानिक संयोजक~$+$
+  जोड़कर विस्तृत की गई है।
   \item सत्य-मूल्यों का समुच्चय $V = \{\True, \Undef, \False\}$।
   \item $\True$ और $\Undef$ निर्दिष्ट हैं, अर्थात्
   $V^+ = \{\True, \Undef\}$।
@@ -91,8 +92,10 @@
   \begin{enumerate}
     \item आगमन-आधार: $!A \ident p$।
     \olref[syn][val]{defn:pValue} के अनुसार,
-    $\pValue v(!A)[\LogKs] = \pAssign v(p) =
-    \pValue {v'}(!A)[\LogCL]$, जिससे (a) और (b) दोनों निष्कर्ष निकलते हैं।
+    $\pValue v(!A)[\LogKs] = \pAssign v(p)$ और
+    $\pValue {v'}(!A)[\LogCL] = \pAssign {v'}(p)$; तथा यदि
+    $\pAssign v(p) \in \{\True, \False\}$, तो
+    $\pAssign {v'}(p) = \pAssign v(p)$, जिससे (a) और (b) दोनों निष्कर्ष निकलते हैं।
     
     आगमन-चरण के लिए निम्नलिखित स्थितियों पर विचार करें:
     \item $!A \ident \lnot !B$।
@@ -114,14 +117,14 @@
       \item मान लें कि $\pValue v(!B \land !C)[\LogKs] = \False$।
       $\tf{\land}[\LogKs]$ की परिभाषा से
       $\pValue v(!B)[\LogKs] = \False$ या
-      $\pValue v(!B)[\LogKs] = \False$। आगमन-परिकल्पना के (a) मामले से
+      $\pValue v(!C)[\LogKs] = \False$। आगमन-परिकल्पना के (a) मामले से
       $\pValue {v'}(!B)[\LogCL] = \False$ या
       $\pValue {v'}(!C)[\LogCL] = \False$ मिलता है, अतः
       $\pValue {v'}(!B \land !C)[\LogCL] = \False$।
       \item मान लें कि $\pValue v(!B \land !C)[\LogKs] = \True$।
       $\tf{\land}[\LogKs]$ की परिभाषा से
       $\pValue v(!B)[\LogKs] = \True$ और
-      $\pValue v(!B)[\LogKs] = \True$। आगमन-परिकल्पना के (b) मामले से
+      $\pValue v(!C)[\LogKs] = \True$। आगमन-परिकल्पना के (b) मामले से
       $\pValue {v'}(!B)[\LogCL] = \True$ और
       $\pValue {v'}(!C)[\LogCL] = \True$ मिलता है, अतः
       $\pValue {v'}(!B \land !C)[\LogCL] = \True$।
@@ -166,7 +169,7 @@ $\lnot !A, !A \Entails !B$ सामान्यतः मान्य नही
   \end{enumerate}
 \end{prob}
 
-यदि $\LogLuk[3]$ में $\Undef$ को निर्दिष्ट कर दिया जाए तो क्या होगा?
+यदि $\LogLuk[3]$ में $\Undef$ को निर्दिष्ट कर दिया जाए और $\lif$ का सत्य-फलन भी बदल दिया जाए तो क्या होगा?
 
 \begin{defn}
   \emph{त्रिमूल्य आर-मिंगल}~$\LogRM[3]$ निम्नलिखित आव्यूह से परिभाषित होता
@@ -177,7 +180,18 @@ $\lnot !A, !A \Entails !B$ सामान्यतः मान्य नही
     \item सत्य-मूल्यों का समुच्चय $V = \{\True, \Undef, \False\}$।
     \item $\True$ और $\Undef$ निर्दिष्ट हैं, अर्थात्
     $V^+ = \{\True, \Undef\}$।
-    \item सत्य-फलन लुकासिएविच तर्कशास्त्र~$\LogLuk[3]$ के समान हैं।
+    \item $\lif$ का सत्य-फलन निम्न प्रकार दिया गया है:
+    \[
+    \begin{array}{c|ccc}
+      \tf{\lif} & \True & \Undef & \False\\
+      \hline
+      \True & \True & \False & \False\\
+      \Undef & \True & \Undef & \False\\
+      \False & \True & \True & \True
+    \end{array}
+    \]
+    और अन्य सत्य-फलन लुकासिएविच तर्कशास्त्र~$\LogLuk[3]$ के समान हैं
+    (जहाँ $\tf{\lfalse} = \False$)।
   \end{enumerate}
 \end{defn}
 

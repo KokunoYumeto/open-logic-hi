@@ -92,7 +92,8 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ होता है।
   \Delta$ ऐसा है कि $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$।
   
   यदि $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ किसी $!C \in \Gamma$ के लिए,
-  तो $!C \in \Theta$ भी है क्योंकि $\Theta = !A, \Gamma$; अतः
+  तो $!C \in \Theta$ भी है क्योंकि बाएँ दुर्बलीकरण में $\Theta = !A, \Gamma$
+  और दाएँ दुर्बलीकरण में $\Theta = \Gamma$; अतः
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ किसी $!C \in \Theta$ के लिए।
   इसी प्रकार, यदि $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ किसी $!C \in
   \Delta$ के लिए, तो $!C \in \Xi$; इसलिए
@@ -151,9 +152,9 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ होता है।
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$, और $!C \in \Xi$ भी है क्योंकि
   $\Xi = \Delta$। अतः प्रत्येक प्रकरण में \iftag{FOL}{$\Struct
     M$}{$\pAssign{v}$}, $!A \land !B, \Gamma \Sequent
-  \Delta$ को संतुष्ट
+  \Delta$, अर्थात् $\Theta \Sequent \Xi$, को संतुष्ट
   करता है। चूँकि \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} स्वेच्छ था,
-  $\Gamma \Sequent \Delta$ वैध है। जिस प्रकरण में $!A
+  $\Theta \Sequent \Xi$ वैध है। जिस प्रकरण में $!A
   \land !B$ को $!B$
   से निष्कर्षित किया जाता है, वह इसी प्रकार सँभलता है: $!A$ को $!B$ से बदल दें।
 \item अंतिम अनुमान \RightR{\lor} है। इसके दो रूप हैं: $!A
@@ -203,9 +204,9 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ होता है।
   \Gamma$ के लिए $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$। प्रकरण (d) में
   किसी $!C \in \Delta$ के लिए $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$। प्रत्येक
   प्रकरण में \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}, $\Gamma
-  \Sequent \Delta, !A \lif !B$ को संतुष्ट करता है। चूँकि
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} स्वेच्छ था, $\Gamma
-  \Sequent \Delta, !A \lif !B$ वैध है। \iftag{FOL}{%
+  \Sequent \Delta, !A \lif !B$, अर्थात् $\Theta \Sequent \Xi$, को संतुष्ट करता है। चूँकि
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} स्वेच्छ था, $\Theta
+  \Sequent \Xi$ वैध है। \iftag{FOL}{%
 \item अंतिम अनुमान \LeftR{\lforall} है। तब कोई !!a{formula}~$!A(x)$ और
   कोई बंद पद~$t$ ऐसा है कि $\pi$ निम्न पर समाप्त होती है:
   \begin{prooftree}
@@ -225,7 +226,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ होता है।
   (c) में $\Struct{M}$ भी $\lforall[x][!A(x)], \Gamma
   \Sequent \Delta$ को
   संतुष्ट करता है। चूँकि $\Struct M$ स्वेच्छ था,
-  $\lforall[x][!A(x)], \Gamma \Sequent \Delta$ वैध है।
+  $\lforall[x][!A(x)], \Gamma \Sequent \Delta$, अर्थात् $\Theta \Sequent \Xi$, वैध है।
 \item अंतिम अनुमान \RightR{\lexists} है: अभ्यास।
 \item अंतिम अनुमान \RightR{\lforall} है। तब कोई !!a{formula}~$!A(x)$ और
   कोई !!a{constant}~$a$ ऐसा है कि $\pi$ निम्न पर समाप्त होती है:
@@ -286,7 +287,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ होता है।
   संतुष्ट करने के लिए \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} को
   $\Gamma \Sequent \Delta$ संतुष्ट करना होगा। तब वह निष्कर्ष को भी संतुष्ट
   करता है। प्रकरण (b) में, दाएँ पूर्वाधार को संतुष्ट करने के लिए
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} को $\Pi \setminus \Lambda$
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} को $\Pi \Sequent \Lambda$
   संतुष्ट करना होगा। यहाँ भी \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
   निष्कर्ष को संतुष्ट करता है।
 \item अंतिम अनुमान \RightR{\land} है। तब $\pi$ निम्न पर समाप्त होती है:
@@ -303,7 +304,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ होता है।
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} $\Gamma \Sequent
   \Delta$ को
   संतुष्ट करता है, तो काम पूरा हुआ। अतः मानें कि वह ऐसा नहीं करता। चूँकि
-  $\Gamma \fCenter
+  $\Gamma \Sequent
   \Delta, !A$ आगमन-परिकल्पना से वैध है,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। इसी प्रकार, चूँकि $\Gamma
   \Sequent \Delta, !B$ वैध है, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$। तब

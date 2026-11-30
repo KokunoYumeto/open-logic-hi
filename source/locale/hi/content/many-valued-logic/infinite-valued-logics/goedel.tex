@@ -1,6 +1,6 @@
 % Part: many-valued-logic
-% Chapter: three-valued-logics
-% Section: lukasiewicz
+% Chapter: infinite-valued-logics
+% Section: goedel
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -25,8 +25,8 @@
   \begin{align*}
     \tf{\lfalse} & = 0\\
     \tf{\lnot}[\LogGod](x) & = \begin{cases}
-      $1$ & \text{यदि } x =0\\
-      $0$ & \text{अन्यथा}
+      1 & \text{यदि } x =0\\
+      0 & \text{अन्यथा}
     \end{cases}\\
     \tf{\land}[\LogGod](x,y) & = \min(x,y)\\
     \tf{\lor}[\LogGod](x,y) & = \max(x,y)\\
@@ -97,7 +97,7 @@ $V = V_m$ लिया जाता है।
   \olref[mvl][inf][god]{prop:god-infty-m} सिद्ध कीजिए।
 \end{prob}
 
-वास्तव में विलोम भी मान्य है।
+वास्तव में, जब $\Gamma$ परिमित हो, तो विलोम भी मान्य है।
 
 $\LogGod[3]$ की तरह $\LogGod[\infty]$ में सभी अंतःप्रज्ञावादी रूप से मान्य
 !!{formula} सर्वसत्यताएँ हैं, और गैर-सर्वसत्यताओं के वही उदाहरण

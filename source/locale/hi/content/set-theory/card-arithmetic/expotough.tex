@@ -27,7 +27,7 @@ $\cardexpo{(\cardexpo{\cardfont{a}}{\cardfont{b}})}{\cardfont{c}} =
 $f_\cardfont{b}(\beta)=f(\beta,0)$ और प्रत्येक
 $\gamma\in\cardfont{c}$ के लिए
 $f_\cardfont{c}(\gamma)=f(\gamma,1)$ परिभाषित करके ``इसे विभाजित करें''।
-प्रतिचित्रण $f\mapsto(f_{\cardfont{b}}\times f_\cardfont{c})$ एक
+प्रतिचित्रण $f\mapsto\tuple{f_{\cardfont{b}},f_\cardfont{c}}$ एक
 !!a{bijection} है
 $\funfromto{\cardfont{b} \disjointsum \cardfont{c}}{\cardfont{a}} \to
 (\funfromto{\cardfont{b}}{\cardfont{a}} \times
@@ -41,7 +41,7 @@ $\tuple{\beta,\gamma}\in\cardfont{b}\times\cardfont{c}$ के लिए
 $f^*(\beta,\gamma)=(f(\gamma))(\beta)$ परिभाषित करें। प्रतिचित्रण
 $f\mapsto f^*$ एक !!a{bijection} है
 $\funfromto{\cardfont{c}}{(\funfromto{\cardfont{b}}{\cardfont{a}})}
-\to \funfromto{\cardfont{b} \cardtimes \cardfont{c}}{\cardfont{a}}$. 
+\to \funfromto{\cardfont{b} \times \cardfont{c}}{\cardfont{a}}$. 
 \end{proof}
 
 अब अनंत कार्डिनलों से काम करते समय हम $\cardexpo{\cardfont{a}}{\cardfont{b}}$
@@ -66,14 +66,14 @@ $\cardexpo{\cardfont{a}}{\cardfont{b}}=\cardexpo{2}{\cardfont{b}}$।
 \end{proof}
 
 हमें वास्तव में इसके और सरलीकरण की अपेक्षा नहीं करनी चाहिए, क्योंकि
-\olref[card-arithmetic][opps]{lem:SizePowerset2Exp} से
+\olref[card-arithmetic][opps]{cantorcor} से
 $\cardfont{b}<\cardexpo{2}{\cardfont{b}}$। किंतु यह हमें नहीं बताता कि
 $\cardfont{b}<\cardfont{a}$ होने पर
 $\cardexpo{\cardfont{a}}{\cardfont{b}}$ के बारे में क्या कहा जाए। निस्संदेह
 यदि $\cardfont{b}$ \emph{परिमित} है, तो हम जानते हैं कि क्या करना है।
 
 \begin{prop}
-यदि $\cardfont{a}$ अनंत और $n\in\omega$, तो
+यदि $\cardfont{a}$ अनंत और $0 < n\in\omega$, तो
 $\cardexpo{\cardfont{a}}{n}=\cardfont{a}$।
 \end{prop}
 

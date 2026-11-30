@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: ls-property
 
@@ -21,7 +21,8 @@
 
 \begin{defn}
 $\tuple{L, \models_L}$ में \emph{अवरोही लोवेनहाइम--स्कोलेम (L\"owenheim--Skolem) गुण} है, यदि
-प्रत्येक संतुष्टनीय $\Gamma$ का कोई !!a{enumerable} प्रतिरूप हो।
+किसी !!{enumerable} !!{language} के !!{sentence}s के प्रत्येक
+संतुष्टनीय समुच्चय~$\Gamma$ का कोई !!a{enumerable} प्रतिरूप हो।
 \end{defn}
 
 
@@ -48,7 +49,11 @@ $\tuple{L,
 $\Struct{M} \models_L !E$ जबकि $\Struct{N} \not\models_L !E$। समरूपता
 गुण से हम मान सकते हैं कि $\Domain{M}$ और $\Domain{N}$ असंयुक्त हैं, और
 विस्तार गुण से हम मान सकते हैं कि $!E \in
-L(\Lang{L})$, किसी परिमित !!{language}~$\Lang{L}$ के लिए। मान लें कि
+L(\Lang{L})$, किसी परिमित !!{language}~$\Lang{L}$ के लिए। दोनों घटकों
+के लिए इस भाषा की असंयुक्त पुनर्नामित प्रतियाँ लें, और उनके अवयव-प्रांतों
+तथा अनुक्रम-प्रांतों की असंयुक्त चिह्नित प्रतियाँ लें। नीचे घटक संरचनाओं
+का अर्थ संबंधित प्रतिलिपि भाषाओं तक न्यूनीकृत रूप है, जिनकी तुलना करते
+समय मूल नाम वापस रखे जाते हैं। मान लें कि
 $\mathcal{I}$, $\Struct{M}$ और
 $\Struct{N}$ के बीच आंशिक समरूपताओं का एक समुच्चय है; और व्यापकता खोए बिना
 यह भी मान लें कि यदि $p
@@ -73,15 +78,16 @@ $\Domain{N}^{<\omega}$, $S'$, $T'$, $P'$, $Q'$ और
 $\Struct{N}^*$ को इसी प्रकार परिभाषित करें। परिकल्पना से $\Struct{M} \simeq_p
 \Struct{N}$ है, इसलिए कोई संबंध $I$, $\Domain{M}^{<\omega}$ और
 $\Domain{N}^{<\omega}$ के बीच, ऐसा है कि $I(\mathbf{a}, \mathbf{b})$
-तभी और केवल तभी मान्य है जब $\mathbf{a}$ और $\mathbf{b}$ समरूपी हों और
-वे
-\olref[bas][pis]{defn:partialisom} की आगे-पीछे शर्त को संतुष्ट करें। अब $\Struct{M}$ को वह
+तभी और केवल तभी मान्य है जब $\mathbf{a}$ और $\mathbf{b}$ की युग्मित
+प्रविष्टियों से प्रेरित प्रतिचित्र $\mathcal{I}$ में हो। प्रतिचित्रों का
+यही परिवार \olref[bas][pis]{defn:partialisom} की आगे-पीछे शर्त को
+संतुष्ट करता है। अब $\Struct{A}$ को वह
 !!{structure} मानें जिसका !!{domain},
 $\Struct{M}^*$ और $\Struct{N}^*$ के !!{domain}s का संघ है, जिसमें $\Struct{M}^*$ और
-$\Struct{N}^*$ उप!!{structure}s हैं, और जिसकी !!{language} में एक अतिरिक्त
+$\Struct{N}^*$ संबंधित न्यूनीकृत रूपों की उप!!{structure}s हैं, और जिसकी !!{language} में एक अतिरिक्त
 द्वयी !!{predicate}~$R$ है जिसकी व्याख्या संबंध~$I$ से होती है, तथा ऐसे
 !!{predicate}s हैं जो !!{domain}s $\Domain{M}^*$
-और~$\Domain{N}*$ को निरूपित करते हैं।
+और~$\Domain{N}^*$ को निरूपित करते हैं।
 
 \begin{figure}[h]
   \centering
@@ -91,7 +97,7 @@ $\Struct{N}^*$ उप!!{structure}s हैं, और जिसकी !!{languag
     \draw (2,2) circle (1.25cm);
     \draw (6,2) circle (0.5cm);
     \draw (6,2) circle (1.25cm);
-    \path node at (0.75,3.5) {\large $\Struct{M}$};
+    \path node at (0.75,3.5) {\large $\Struct{A}$};
     \path node at (2,2) {\large $\Struct{M}$};
     \path node at (6,2) {\large $\Struct{N}$};
     \path node at (3.5,1) {\large $\Struct{M}^*$};
@@ -100,17 +106,17 @@ $\Struct{N}^*$ उप!!{structure}s हैं, और जिसकी !!{languag
     \node (Irng) at (5.2,2) {};
     \draw[<->, bend left] (Idom) to node {\large $I$} (Irng) ;
   \end{tikzpicture} 
-  \caption{आंतरिक आंशिक समरूपता वाली !!{structure}~$\Struct{M}$।}
+  \caption{आंतरिक आंशिक समरूपता वाली !!{structure}~$\Struct{A}$।}
 \end{figure}
 
-निर्णायक बात यह है कि !!{structure}~$\Struct{M}$ की !!{language} में कोई
-\emph{प्रथम-कोटि} !!{sentence} $!D_1$ ऐसा है जो $\Struct{M}$ में सत्य है
+निर्णायक बात यह है कि !!{structure}~$\Struct{A}$ की !!{language} में कोई
+$L$ का !!{sentence} $!D_1$ ऐसा है जो $\Struct{A}$ में सत्य है
 और कहता है कि $\Struct{M} \models_L !E$ तथा $\Struct{N} \not\models_L !E$ (इसके लिए सापेक्षीकरण गुण आवश्यक है); साथ ही कोई \emph{प्रथम-कोटि}
-!!{sentence} $!D_2$ ऐसा है जो $\Struct{M}$ में सत्य है और कहता है कि
+!!{sentence} $!D_2$ ऐसा है जो $\Struct{A}$ में सत्य है और कहता है कि
 $\Struct{M} \simeq_p \Struct{N}$, आंशिक समरूपता~$I$ के माध्यम से।
 लोवेनहाइम--स्कोलेम (L\"owenheim--Skolem) गुण से $!D_1$ और $!D_2$, किसी !!a{enumerable} प्रतिरूप
-$\Struct{M}_0$ में संयुक्त रूप से सत्य हैं; उसमें आंशिक रूप से समरूपी
-उपसंरचनाएँ $\Struct{M}_0$ और $\Struct{N}_0$ ऐसी हैं कि $\Struct{M}_0 \models_L !E$ और $\Struct{N}_0
+$\Struct{A}_0$ में संयुक्त रूप से सत्य हैं; उसमें आंशिक रूप से समरूपी
+घटक न्यूनीकृत रूप $\Struct{M}_0$ और $\Struct{N}_0$ ऐसी हैं कि $\Struct{M}_0 \models_L !E$ और $\Struct{N}_0
 \not\models_L !E$। किंतु
 \olref[bas][pis]{thm:p-isom1} से !!{enumerable} आंशिक रूप से समरूपी
 !!{structure}s वास्तव में समरूपी हैं, जो प्रसामान्य अमूर्त तर्कों के

@@ -12,7 +12,7 @@
 
 प्रतिज्ञप्ति तर्कशास्त्र में !!^{formula}s का निर्माण \emph{!!{propositional
     variable}s}\iftag{prvFalse}{\iftag{prvTrue}{,}{ तथा} प्रतिज्ञप्ति
-  नियतांक~$\lfalse$}{}\iftag{prvTrue}{\iftag{prvFalse}{ तथा}{} प्रतिज्ञप्ति
+  नियतांक~$\lfalse$}{}\iftag{prvTrue}{\iftag{prvFalse}{ तथा}{ तथा} प्रतिज्ञप्ति
   नियतांक~$\ltrue$}{} और \emph{तार्किक संयोजकों} से होता है।
 
 \begin{enumerate}
@@ -32,7 +32,7 @@
 
 प्रतिज्ञप्ति तर्कशास्त्र की इस भाषा को हम $\Lang L_0$ से निरूपित करते हैं।
 
-\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}{%
+\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}{%
 ऊपर प्रस्तुत आदिम संयोजकों के अतिरिक्त हम निम्नलिखित \emph{परिभाषित}
 प्रतीकों का भी उपयोग करते हैं:
 \startycommalist
@@ -44,7 +44,7 @@
   \iftag{defFalse}{\ycomma $\lfalse$ (!!{falsity})}{}%
   \iftag{defTrue}{\ycomma $\ltrue$ (!!{truth})}{}.}{}
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{explain}
 परिभाषित प्रतीक औपचारिक रूप से भाषा का भाग नहीं होता, बल्कि उसे अनौपचारिक
 संक्षेप के रूप में प्रस्तुत किया जाता है: उससे हम उन सूत्रों को संक्षिप्त लिख
@@ -125,11 +125,11 @@ $\Obj p_i$. अतः ``परमाण्विक !!{formula}'' का अर�
 संयोजक~$\ast$ का उपयोग करके बना है, हम प्रायः सबसे बाहरी कोष्ठक-युग्म
 छोड़कर केवल~$!B \ast !C$ लिखेंगे।
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{defn}
 परिभाषित संक्रियकों से बने सूत्रों को इस प्रकार समझना है:
 
-\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defEx,defAll}
+\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff}
 
 \tagitem{defTrue}{$\ltrue$ इसका संक्षेप है:
   \iftag{prvFalse}{$\lnot\lfalse$}{$(!A \lor \lnot !A)$, जहाँ कोई
@@ -150,7 +150,7 @@ $\Obj p_i$. अतः ``परमाण्विक !!{formula}'' का अर�
     \lnot !B)$।}.}{}
 
 \tagitem{defIf}{$!A \lif !B$ इसका संक्षेप है:
-  \iftag{prvOr}{$\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}.}{}
+  \iftag{prvOr}{$(\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}.}{}
 
 \tagitem{defIff}{$!A \liff !B$, $(!A \lif !B) \land (!B
   \lif !A)$ का संक्षेप है।}{}

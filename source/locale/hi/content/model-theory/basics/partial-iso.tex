@@ -1,5 +1,5 @@
-% Part: first-order-logic
-% Chapter: model-theory
+% Part: model-theory
+% Chapter: basics
 % Section: partial-iso
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -23,7 +23,8 @@
     \Assign P M$ तभी और केवल तभी जब $\langle p(a_1), \dots, p(a_n) \rangle
     \in \Assign P N$;
   \item प्रत्येक $n$-स्थानीय !!{function} $f$ के लिए निम्न शर्त लागू होती
-    है: यदि $a_1$, \dots, $a_n$, $p$ के प्रांत में हैं, तो
+    है: यदि $a_1$, \dots, $a_n$ और $\Assign f M(a_1,\dots,a_n)$,
+    $p$ के प्रांत में हैं, तो
     $p(\Assign f M (a_1, \dots,a_n))
     = \Assign f N (p(a_1), \dots, p(a_n))$।
   \end{enumerate}
@@ -66,7 +67,7 @@
     कोई $p_{n+1} \in I$ ऐसा खोजें कि $p_n \subseteq p_{n+1}$ और $a_r$,
     $p_{n+1}$ के प्रांत में हो;
   \item यदि $n+1$ सम है, मान लें $n+1 =2r$, तो पीछे गुणधर्म का उपयोग करके
-    कोई $p_{n+1} \in I$ ऐसा खोजें कि $p_n \subseteq p_{n+1}$ और $b_r$,
+    कोई $p_{n+1} \in I$ ऐसा खोजें कि $p_n \subseteq p_{n+1}$ और $b_{r-1}$,
     $p_{n+1}$ के परिसर में हो।
   \end{enumerate}
 अब यदि हम रखें:
@@ -91,9 +92,10 @@ p = \bigcup_{n\ge 0} p_n,
 
 \begin{proof}
   !!{formula}s पर आगमन द्वारा दिखाया जाता है कि यदि $a_1$, \dots, $a_n$
-  और $b_1$, \dots, $b_n$ ऐसे हैं कि कोई आंशिक समरूपता $p$ प्रत्येक $a_i$
+  और $b_1$, \dots, $b_n$ ऐसे हैं कि कोई आंशिक समरूपता $p \in I$, जहाँ $I$ ऐसा समुच्चय है जैसा \olref{defn:partialisom} में है, प्रत्येक $a_i$
   को $b_i$ पर प्रतिचित्रित करती है, तथा $s_1(x_i) =a_i$ और $s_2(x_i) =b_i$
-  ($i =1$, \dots,~$n$ के लिए), तो $\Sat{M}{!A}[s_1]$ तभी और केवल तभी जब
+  ($i =1$, \dots,~$n$ के लिए), और $!A$ के सभी मुक्त !!{variable}s
+  $x_1$, \dots,~$x_n$ में हों, तो $\Sat{M}{!A}[s_1]$ तभी और केवल तभी जब
   $\Sat{N}{!A}[s_2]$। $n=0$ की स्थिति से
   $\Struct{M} \elemequiv \Struct{N}$ मिलता है।
 \end{proof}
@@ -119,7 +121,7 @@ $b_1$, \dots, $b_n$ द्वारा जनित उप!!{structure} के �
 \end{defn}
 
 \begin{prop}\ollabel{prop:qr-finite}
-  मान लें कि $\Lang{L}$ कोई परिमित शुद्ध संबंधात्मक !!{language} है, अर्थात्
+  मान लें कि $\Lang{L}$ कोई परिमित !!{language} है, अर्थात्
   ऐसी !!{language} जिसमें परिमित रूप से अनेक !!{predicate}s और
   !!{constant}s हों, तथा कोई !!{function} न हो। तब प्रत्येक $n \in \Nat$
   के लिए, तार्किक तुल्यता तक, !!{language}~$\Lang{L}$ में परिमाणक-कोटि~$n$
@@ -127,7 +129,7 @@ $b_1$, \dots, $b_n$ द्वारा जनित उप!!{structure} के �
 \end{prop}
 
 \begin{proof}
-  $n$ पर आगमन द्वारा।
+  $n$ पर आगमन द्वारा, उन !!{formula}ों के लिए जिनके मुक्त !!{variable} एक नियत परिमित चर-समुच्चय में आते हैं।
 \end{proof}
 
 \begin{defn}
@@ -151,7 +153,8 @@ $b_1$, \dots, $b_n$ द्वारा जनित उप!!{structure} के �
      !!{formula}s को संतुष्ट करते हैं; अर्थात् यदि $s_1(x_i) = a_i$ और
      $s_2(x_i) =
      b_i$, तथा $!A$ परमाण्विक है और उसके सभी !!{variable}s
-     $x_1$, \dots,~$x_n$ में हैं, तो $\Sat{M}{!A}[s_1]$ तभी और केवल तभी जब
+     $x_1$, \dots,~$x_k$ में हैं, जहाँ $k$, $\mathbf{a}$ और
+     $\mathbf{b}$ की लंबाई है, तो $\Sat{M}{!A}[s_1]$ तभी और केवल तभी जब
      $\Sat{N}{!A}[s_2]$।
    \item $I_{n+1} (\mathbf{a},\mathbf{b})$ तभी और केवल तभी जब प्रत्येक
      $a\in \Domain M$ के लिए कोई $b\in \Domain N$ ऐसा है कि $I_n
@@ -169,7 +172,9 @@ $b_1$, \dots, $b_n$ द्वारा जनित उप!!{structure} के �
 \begin{thm}\ollabel{thm:b-n-f}
   मान लें कि $\Lang{L}$ कोई शुद्ध संबंधात्मक !!{language} है। तब $I_n
   (\mathbf{a},\mathbf{b})$ से यह निष्पन्न होता है कि प्रत्येक ऐसे $!A$ के
-  लिए, जिसके लिए $\QuantRank{!A} \le n$, $\Sat{M}{!A}[\mathbf{a}]$ तभी और
+  लिए, जिसके लिए $\QuantRank{!A} \le n$ और जिसके सभी मुक्त !!{variable}s
+  $x_1$, \dots,~$x_k$ में हैं, जहाँ $k$ टपलों की लंबाई है,
+  $\Sat{M}{!A}[\mathbf{a}]$ तभी और
   केवल तभी जब $\Sat{N}{!A}[\mathbf{b}]$ (यहाँ फिर $\mathbf{a}$, $!A$ को तब
   संतुष्ट करता है जब कोई भी $s$, जिसके लिए $s(x_i) = a_i$, $!A$ को संतुष्ट करता
   हो)। इसके अतिरिक्त, यदि $\Lang{L}$ परिमित है, तो विलोम भी सत्य है।
@@ -200,8 +205,8 @@ $b_1$, \dots, $b_n$ द्वारा जनित उप!!{structure} के �
 
   कोई $a \in \Domain M$ दिया हो। $!T^a_n$ को उन !!{formula}s
   $!B(x,\mathbf{y})$ का समुच्चय मानें जिनकी कोटि~$n$ से अधिक नहीं है और
-  जिन्हें $\mathbf{a}a$, $\Struct{M}$ में संतुष्ट करता है। $!T^a_n$ परिमित
-  है, इसलिए हम उसे एक ही
+  जिन्हें $\mathbf{a}a$, $\Struct{M}$ में संतुष्ट करता है। $!T^a_n$ तार्किक तुल्यता तक परिमित
+  है (\olref{prop:qr-finite}), इसलिए हम उसे एक ही
   प्रथम-कोटि !!{formula} मान सकते हैं। इससे $\mathbf{a}$,
   $\lexists[x][!T^a_n(x,\mathbf{y})]$ को संतुष्ट करता है, जिसकी
   परिमाणक-कोटि~$n+1$ से अधिक नहीं है। परिकल्पना से $\mathbf{b}$,

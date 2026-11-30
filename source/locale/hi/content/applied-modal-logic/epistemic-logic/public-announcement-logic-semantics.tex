@@ -1,4 +1,4 @@
-% Part: applied-modal-logics
+% Part: applied-modal-logic
 % Chapter: epistemic-logic
 % Section: public-announcement-logic-semantics
 
@@ -61,7 +61,7 @@
 
 यह भी ध्यान दें कि हमारा अर्थविज्ञान घोषणा-संकारक को $\Box$ संकारक मानता
 है। अतः यदि किसी !!{formula}~$!A$ को किसी जगत पर सत्यतापूर्वक घोषित नहीं किया
-जा सकता, तो $[!A]B$ वहाँ सहजतः सत्य होगा, ठीक वैसे ही जैसे सभी $\Box$-सूत्र
+जा सकता, तो $[!A]!B$ वहाँ सहजतः सत्य होगा, ठीक वैसे ही जैसे सभी $\Box$-सूत्र
 अंतिम बिंदुओं पर सत्य होते हैं।
 
 \begin{figure}
@@ -112,12 +112,16 @@ $\mSat{M}{[p]\CKnows_{\{a,b\}} p}[w_1]$। दूसरे शब्दों �
 रूप से उत्तर नहीं है। वास्तव में ऐसे !!{formula}ों को सत्यतापूर्वक घोषित करना
 संभव है जो घोषणा के बाद सत्य नहीं रहते। उदाहरण के लिए,
 \olref{fig:announcement-example} में~$w_1$ पर
-$p \land \lnot \Knows_b p$ घोषित करने के प्रभाव पर विचार करें। वस्तुतः
-$\mModel M \mid p$ और $\mModel M \mid (p \land \lnot \Knows_b p)$ एक ही
-प्रतिरूप हैं। किंतु, जैसा हम देख चुके हैं,
-$\mSat{M \mid p}{\Knows_b p}[w'_1]$। अतः
-$\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
-(p \land \lnot \Knows_b p)}[w'_1]$; इसलिए यह ऐसा !!{formula} है जो घोषित
+$p \land \lnot \Knows_b p$ घोषित करने के प्रभाव पर विचार करें। चूँकि
+$\mSat{M}{\Knows_b p}[w_3]$, इसलिए $\mModel M \mid (p \land \lnot \Knows_b p)$,
+$\mModel M \mid p$ से~$w'_3$ हटाने पर मिलता है। दोनों प्रतिरूपों में,
+$w'_1$ ही~$w'_1$ से $b$-अभिगम्य एकमात्र जगत है; इसलिए जैसे
+$\mSat{M \mid p}{\Knows_b p}[w'_1]$, वैसे ही
+$\mSat{M \mid (p \land \lnot \Knows_b p)}{\Knows_b p}[w'_1]$ भी। अतः
+\[
+\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
+(p \land \lnot \Knows_b p)}[w'_1]
+\]; इसलिए यह ऐसा !!{formula} है जो घोषित
 होते ही असत्य हो जाता है।
 
 \end{document}

@@ -1,5 +1,5 @@
 % Part: second-order-logic
-% Chapter: sol-and-sets
+% Chapter: sol-and-set-theory
 % Section: comparing-sets
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -31,16 +31,17 @@ s(Y)$।
 
 समुच्चय~$X$ का आकार समुच्चय~$Y$ से अधिक नहीं है, $\cardle{X}{Y}$, तभी और
 केवल तभी जब कोई !!a{injective} फलन $f\colon X \to Y$ हो। चूँकि हम व्यक्त
-कर सकते हैं कि कोई फलन अंतःक्षेपी है, और यह भी कि~$X$ के अवयवों पर उसके
-मान~$Y$ में हैं, इसलिए हम प्रांत के उपसमुच्चयों पर ``आकार में अधिक न होने''
+कर सकते हैं कि~$X$ के अवयवों पर किसी फलन के मान~$Y$ में हैं और वह
+अंतःक्षेपी है, इसलिए हम प्रांत के उपसमुच्चयों पर ``आकार में अधिक न होने''
 के संबंध को भी परिभाषित कर सकते हैं।
 
 \begin{prop}
 यह सूत्र
-\[
-\lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land \lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
+\begin{multline*}
+\lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land {}\\
+\lforall[x][\lforall[y][((X(x) \land X(y) \land \eq[u(x)][u(y)]) \lif
       \eq[x][y])]])]
-\]
+\end{multline*}
 आकार में अधिक न होने के संबंध को परिभाषित करता है।
 \end{prop}
 
@@ -51,7 +52,7 @@ s(Y)$।
 यह सूत्र
 \begin{multline*}
   \lexists[u][(\lforall[x][(X(x) \lif Y(u(x)))] \land {}\\
-    \lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]]
+    \lforall[x][\lforall[y][((X(x) \land X(y) \land \eq[u(x)][u(y)]) \lif \eq[x][y])]]
   \land {} \\\lforall[y][(Y(y) \lif \lexists[x][(X(x)
       \land \eq[y][u(x)])])])]
 \end{multline*}

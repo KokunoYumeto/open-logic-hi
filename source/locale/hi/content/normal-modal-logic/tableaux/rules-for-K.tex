@@ -15,8 +15,7 @@
 स्थिति में किसी चिह्नित !!{formula} $\sFmla{S}{!A}[\sigma]$ पर लगाया गया
 नियम ऐसे नए !!{formula} उत्पन्न करता है जिनका उपसर्ग भी~$\sigma$ है। यह
 सहजतः स्पष्ट होना चाहिए: जैसे यदि $!A \land !B$, $\sigma$ (द्वारा नामित
-जगत) पर सत्य है, तो $!A$ और $!B$, $\sigma$ पर सत्य हैं (किसी अन्य जगत पर
-नहीं)। हम प्रतिज्ञप्तिक नियमों को \olref{tab:prop-rules} में एकत्र करते हैं।
+जगत) पर सत्य है, तो $!A$ और $!B$, $\sigma$ पर सत्य हैं (यह नियम अन्य जगतों के बारे में कोई दावा नहीं करता)। हम प्रतिज्ञप्तिक नियमों को \olref{tab:prop-rules} में एकत्र करते हैं।
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -166,7 +165,7 @@
 \end{table}
 
 \iftag{prvBox}{\TRule{\True}{\Box}}{\TRule{\False}{\Diamond}} का उपसर्ग
-प्रयुक्त होना चाहिए---इस प्रतिबंध की अपेक्षा आवश्यक है, क्योंकि अन्यथा हम
+प्रयुक्त होना चाहिए---यह प्रतिबंध आवश्यक है, क्योंकि अन्यथा हम
 निम्न को संवृत !!{tableau} गिनेंगे:
 \iftag{notprvBox,notprvDiamond}{%
   \iftag{prvBox}{%
@@ -196,7 +195,7 @@
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\True}{\lnot}[5]}, close]
+                  just ={\TRule{\False}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -224,7 +223,7 @@
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\True}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

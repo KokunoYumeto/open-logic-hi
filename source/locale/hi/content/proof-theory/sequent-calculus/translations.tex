@@ -29,7 +29,7 @@
 
   यदि $n = 0$, तो $\pi$ अभिगृहीति है। अभिगृहीति $\lfalse \Sequent \quad$
   भी \Log{G3c} की अभिगृहीति है (प्रसंग $\Gamma$, $\Delta$ को रिक्त लें)।
-  \Log{G3c} में केवल परमाण्विक ही नहीं, मनमाने~$!A$ के साथ अभिगृहीतियाँ
+  \Log{G1c} में केवल परमाण्विक ही नहीं, मनमाने~$!A$ के साथ अभिगृहीतियाँ
   $!A \Sequent !A$ अनुमत हैं। किंतु हमने \olref[ex]{prop:G3c-axioms} में
   सिद्ध किया कि ऐसे सभी अनुक्रम \Log{G3c} में !!{provable} हैं।
   
@@ -37,10 +37,13 @@
   प्रत्याभूत करती है कि उस नियम के आधार-वाक्यों के \Log{G3c} में !!{proof}s
   हैं, अर्थात निकटस्थ उप-!!{proof}s के \Log{G3c} में रूपांतरण हैं। यदि नियम
   ~$R$ भी \Log{G3c} का नियम है, तो हम उसे आधार-वाक्यों के रूपांतरित
-  !!{proof}s पर लागू करते हैं। जो नियम \Log{G3c} के भी नियम नहीं हैं, उन्हें
-  हम पहले ही कम-से-कम ग्राह्य दिखा चुके हैं। अतः यदि नियम~$R$
-  $\LeftR{\land}$ या $\RightR{\lor}$ था, तो
-  \olref[adm]{prop:lor-G3-adm} लगाएँ। यदि वह दुर्बलीकरण नियम था, तो
+  !!{proof}s पर लागू करते हैं। जो नियम \Log{G3c} के भी नियम नहीं हैं, उनके लिए
+  ग्राह्य दुर्बलीकरण का उपयोग करें। यदि नियम~$R$, $\LeftR{\land}$ या
+  $\RightR{\lor}$ था, तो पहले \olref[adm]{prop:weak-G3c-adm} द्वारा
+  अनुपस्थित सक्रिय संयोज्य या वियोज्य जोड़ें, फिर \Log{G3c} का नियम लगाएँ।
+  $\LeftR{\lforall}$ या $\RightR{\lexists}$ के लिए पहले दुर्बलीकरण से
+  ज्यों-का-त्यों रखा जाने वाला प्रमुख !!{formula} जोड़ें, फिर \Log{G3c} का
+  नियम लगाएँ। यदि वह दुर्बलीकरण नियम था, तो
   \olref[adm]{prop:weak-G3c-adm} लगाएँ। यदि वह संकुचन नियम था, तो
   \olref[inv]{prop:G3c-cont-adm} लगाएँ।
 \end{proof}
@@ -71,9 +74,9 @@
   \]
   यदि $\pi$ किसी नियम~$R$ पर समाप्त होता है, तो आगमन परिकल्पना आधार-वाक्यों
   के \Log{G1c} में !!{proof}s देती है, और हम उन !!{proof}s पर वही नियम~$R$
-  लागू कर सकते हैं। अपवाद \LeftR{\land} और \RightR{\lor} नियम हैं, जो
-  \Log{G1c} और~\Log{G3c} में भिन्न हैं। \Log{G3c} के रूप \Log{G1c} में इस
-  प्रकार व्युत्पाद्य हैं:
+  लागू कर सकते हैं। अपवाद \LeftR{\land}, \RightR{\lor}, \LeftR{\lforall} और
+  \RightR{\lexists} नियम हैं, जो \Log{G1c} और~\Log{G3c} में भिन्न हैं।
+  इनमें से पहले दो \Log{G3c} नियम \Log{G1c} में इस प्रकार व्युत्पाद्य हैं:
   \[
   \Axiom$!A, !B, \Gamma \fCenter \Delta$
   \RightLabel{\LeftR{\land}}
@@ -88,11 +91,15 @@
   \RightLabel{\RightR{\lor}}
   \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B, !B$
   \RightLabel{\RightR{\lor}}
-  \UnaryInf$\Gamma \fCenter \Delta, , !A \lor !B, !A \lor !B$
+  \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B, !A \lor !B$
   \RightLabel{\RightR{\Contraction}}
   \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B$
     \DisplayProof
   \]
+  \LeftR{\lforall} और \RightR{\lexists} के लिए ज्यों-का-त्यों रखे गए
+  प्रमुख !!{formula} को प्रसंग का भाग मानते हुए \Log{G1c} का नियम लागू करें।
+  इससे उस !!{formula} की दो प्रतियाँ मिलती हैं; अनुरूपी संकुचन नियम का एक
+  अनुप्रयोग अपेक्षित निष्कर्ष देता है।
 \end{proof}
 
 \end{document}

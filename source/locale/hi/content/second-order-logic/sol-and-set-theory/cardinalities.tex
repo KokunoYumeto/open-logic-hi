@@ -1,5 +1,5 @@
 % Part: second-order-logic
-% Chapter: sol-and-sets
+% Chapter: sol-and-set-theory
 % Section: cardinalities
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -20,9 +20,9 @@
 \begin{prop}
 सूत्र $\fn{Inf}(X) \ident$
 \begin{multline*}
-\lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif 
+\lexists[u][(\lforall[x][(X(x) \lif X(u(x)))] \land {} \\\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif 
       \eq[x][y])]] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
-      \lif \eq/[y][u(x)])]])]
+      \lif \eq/[y][u(x)])])])]
 \end{multline*}
 किसी चर-नियतन~$s$ के सापेक्ष तभी और केवल तभी संतुष्ट होता है जब $s(X)$
 अनंत हो।
@@ -31,9 +31,10 @@
 \begin{prop}
 सूत्र $\fn{Count}(X) \ident $
 \begin{multline*}
+\lforall[x][\lnot X(x)] \lor {} \\
 \lexists[z][\lexists[u][(X(z) \land 
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X = Y])]])
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
 \end{multline*}
 किसी चर-नियतन~$s$ के सापेक्ष तभी और केवल तभी संतुष्ट होता है जब $s(X)$
 !!{enumerable} हो।
@@ -50,11 +51,12 @@
 (अर्थात् आकार~$\aleph_0$ का) हुए बिना हो सकता है। ``$X$ का आकार
 $\aleph_0$ है'' को हम $\fn{Aleph}_0(X) \liff \fn{Inf}(X) \land
 \fn{Count}(X)$ से परिभाषित कर सकते हैं। $X$ का आकार $\aleph_1$ तभी और केवल
-तभी है जब उसके सभी उपसमुच्चय परिमित हों या आकार~$\aleph_0$ के हों, किंतु
-वह स्वयं आकार~$\aleph_0$ का न हो। अतः इसे सूत्र $\fn{Aleph_1}(X) \ident
-\lforall[Y][(Y \subseteq X \lif (\lnot\fn{Inf}(Y) \lor
-\fn{Aleph}_0(Y)))] \land \lnot \fn{Aleph}_0(X)$ द्वारा व्यक्त किया जा
-सकता है। आकार $\aleph_2$ का होना भी इसी प्रकार परिभाषित होता है, इत्यादि।
+तभी है जब वह अनंत हो, आकार~$\aleph_0$ का न हो, और उसका प्रत्येक ऐसा
+उपसमुच्चय जो उसके समसंख्यक नहीं है, परिमित या आकार~$\aleph_0$ का हो।
+अतः इसे सूत्र $\fn{Aleph_1}(X) \ident \fn{Inf}(X) \land
+\lnot\fn{Aleph}_0(X) \land \lforall[Y][((Y \subseteq X \land
+\lnot\cardeq{X}{Y}) \lif (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))]$
+द्वारा व्यक्त किया जा सकता है। आकार $\aleph_2$ का होना भी इसी प्रकार परिभाषित होता है, इत्यादि।
 
 एक आकार विशेष रुचि का है, जिसे सातत्य की कार्डिनैलिटी कहते हैं। यह
 $\Pow{\Nat}$ का आकार है, अथवा तुल्य रूप से~$\Real$ का आकार। किसी समुच्चय का

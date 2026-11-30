@@ -1,6 +1,6 @@
 % Part: turing-machines
 % Chapter: machines-computations
-% Section: well-behaved-machines
+% Section: disciplined-machines
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -40,8 +40,8 @@
 प्रत्येक ऐसे युग्म $\tuple{q,\sigma}$ के लिए
 जोड़ते हैं जहाँ मूल $\delta$ अपरिभाषित है। यह सत्य
 है, यद्यपि इसका प्रमाण श्रमसाध्य है, कि किसी भी ट्यूरिंग मशीन~$M$ को ऐसी
-अनुशासित ट्यूरिंग मशीन~$M'$ में बदला जा सकता है जो उन्हीं आगतों पर रुकती
-और वही निर्गत उत्पन्न करती है। उदाहरणार्थ, यदि ट्यूरिंग मशीन रुकती है और
+अनुशासित ट्यूरिंग मशीन~$M'$ में बदला जा सकता है जो जब भी $M$ का निर्गत हो,
+वही निर्गत उत्पन्न करती है, और यदि $M$ नहीं रुकती, तो नहीं रुकती। उदाहरणार्थ, यदि ट्यूरिंग मशीन रुकती है और
 खाना~$1$ पर नहीं है, तो कुछ निर्देश जोड़कर शीर्ष को बाईं ओर तब तक चला
 सकते हैं जब तक उसे पट्टी-अंत चिह्नक न मिल जाए; फिर उसे एक खाना दाईं ओर
 ले जाकर मशीन रोक सकते हैं। अन्य शर्तों को कैसे पूरा किया जाए, इस पर आप
@@ -50,7 +50,7 @@
 
 \begin{ex}
     \olref{fig:adder-disc} में हम \olref[una]{ex:adder} की योग मशीन को
-    अनुशासित मशीन में बदलते हैं।
+    ऐसी मशीन में बदलते हैं जो निर्दिष्ट संख्यात्मक आगतों पर अनुशासित है।
     \begin{figure}\[
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
                     semithick]
@@ -70,7 +70,7 @@
         (D) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (D)
         edge node {\TMtrans{\TMendtape}{\TMendtape}{\TMright}} (H);
 \end{tikzpicture}
-\]\caption{एक अनुशासित योग मशीन}
+\]\caption{संख्यात्मक आगतों पर अनुशासित योग मशीन}
 \ollabel{fig:adder-disc}
 \end{figure}
 \end{ex}
@@ -89,8 +89,8 @@ $f(x) = x+1$ संगणित करने वाली एक अनुशा
 
 
 \begin{prob}\label{tur:mac:dis:prob:copier}
-ऐसी अनुशासित मशीन खोजें जो आगत $\TMstroke^n$ पर आरंभ किए जाने पर निर्गत
-$\TMstroke^n \concat \TMblank \concat \TMstroke^n$ उत्पन्न करे।
+ऐसी अनुशासित मशीन खोजें जो आगत $\TMstroke^n$ पर आरंभ किए जाने पर $n>0$ के लिए निर्गत
+$\TMstroke^n \concat \TMblank \concat \TMstroke^n$ और $n=0$ के लिए रिक्त निर्गत उत्पन्न करे।
 \end{prob}
 
 \end{document}

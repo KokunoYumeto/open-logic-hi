@@ -34,7 +34,7 @@ $\Bin^\omega$ को गिनने की समस्या का न्य�
 में करने के लिए हम~$A$ के किसी गणन को~$B$ के गणन में बदलने का ढंग देते हैं।
 इसका सबसे सरल उपाय कोई !!a{surjection} $f\colon A \to B$ परिभाषित करना है।
 यदि $x_1$, $x_2$, \dots{},~$A$ को गिनते हैं, तो $f(x_1)$, $f(x_2)$,
-\dots{},~$B$ को गिनेंगे। हमारे मामले में हम कोई !!a{surjection}
+\dots{}, पुनरावृत्तियाँ हटाने पर,~$B$ को गिनेंगे। हमारे मामले में हम कोई !!a{surjection}
 $f\colon \Pow{\Nat}
 \to \Bin^\omega$ खोज रहे हैं।
 
@@ -49,8 +49,8 @@ $B$~!!{nonenumerable} है, तो~$A$ भी अगणनीय है। इ
 कोई गणन $N_{1}$, $N_{2}$, $N_{3}$, \dots{} है।
 
 फलन $f \colon \Pow{\Nat} \to \Bin^\omega$ इस प्रकार परिभाषित कीजिए:
-$f(N)$ वह लड़ी $s_{k}$ हो जिसके लिए $s_{k}(n) = 1$ यदि और केवल यदि
-$n \in N$, और अन्यथा $s_k(n) = 0$।
+$f(N)$ वह लड़ी $s$ हो जिसके लिए $s(n) = 1$ यदि और केवल यदि
+$n \in N$, और अन्यथा $s(n) = 0$।
 
 इससे स्पष्टतः एक फलन परिभाषित होता है, क्योंकि जब भी $N \subseteq \Nat$
 हो, तब कोई भी $n \in \Nat$ या तो~$N$ का !!a{element} है या नहीं है। उदाहरण
@@ -87,15 +87,15 @@ f(N_1), f(N_2), f(N_3), \dots
 %For instance, !!a{surjective} function $g \colon \Bin^\omega \to X$
 %does \emph{not} establish that $X$ is !!{nonenumerable}.  (Consider $g
 %\colon \Bin^\omega \to \Bin$ defined by $g(s) = s(1)$, the function
-%that maps a sequence of $0$'s and $1$'s to its first !!{element}.  It
-%is surjective, because some sequences start with $0$ and some start
-%with $1$. But $\Bin$ is finite.)  Note also that the function $f$ must
+%that maps a sequence of $0$'s and $1$'s to its second !!{element}.  It
+%is surjective, because some sequences have $0$ as their second entry and some have
+%$1$. But $\Bin$ is finite.)  Note also that the function $f$ must
 %be surjective, or otherwise the argument does not go through:
 %$f(x_1)$, $f(x_2)$, \dots{} would then not be guaranteed to include
-%all the !!{element}s of~$Y$. For instance, $h\colon \Nat \to
+%all the !!{element}s of~$B$. For instance, $h\colon \Nat \to
 %\Bin^\omega$ defined by
 %\[
-%h(n) = \underbrace{000\dots0}_{\text{$n$ $0$'s}}
+%h(n) = \underbrace{000\dots0}_{\text{$n$ $0$'s}}111\dots
 %\]
 %is a function, but $\Nat$ is !!{enumerable}.
 %\end{explain}

@@ -10,17 +10,21 @@
 
 \olsection{$\beta\eta$-अपचयन}
 
-$\beta\eta$-अपचयन ($\bered$) के लिए चर्च--रॉसर गुण लागू होता है।
+$\beta\eta$-अपचयन ($\bered$) के लिए चर्च--रॉसर गुण लागू होता है। $M\bredone N$ या $M\eredone N$ होने पर
+$M\beredone N$ लिखते हैं; अतः $\beredone$ दोनों संगत एक-चरणीय
+संकुचन-संबंधों का सम्मिलन है।
 
 \begin{lem}\ollabel{lem:one-par}
   यदि $M \beredone M'$, तो $M \beredpar M'$।
 \end{lem}
 
-\begin{proof} 
-  $M \beredone M'$ के !!{derivation} पर आगमन द्वारा। यदि $M \bredone M'$,
-  ~$\eta$-परिवर्तन द्वारा (अर्थात्
-  \olref[syn][eta]{defn:beredone}), तो हम \olref[pbe]{thm:refl} उपयोग करते
-  हैं। अन्य स्थितियाँ \olref[b]{lem:one-par} जैसी हैं।
+\begin{proof}
+  संगत एक-चरणीय संकुचन की व्युत्पत्ति पर आगमन करें। मूल पर
+  $\eta$-संकुचन होने पर $M=\lambd[x][Nx]$, $M'=N$ और
+  $x\notin\FV{N}$ है। \olref[pbe]{thm:refl} से $N\beredpar N$
+  लें और फिर \olref[pbe]{defn:beredpar5} लागू करें। मूल पर $\beta$ की
+  स्थिति तथा अमूर्तन और अनुप्रयोग के भीतर की स्थितियाँ
+  \olref[b]{lem:one-par} की तरह हैं।
 \end{proof}
 
 

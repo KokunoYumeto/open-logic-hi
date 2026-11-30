@@ -1,6 +1,6 @@
 % Part: proof-theory
 % Chapter: sequent-calculus
-% Section: rules-G3c
+% Section: rules-G3i
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -38,10 +38,17 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \BinaryInf$!A \lor !B, \Gamma \fCenter \Delta$
 \DisplayProof
 &
-\Axiom$\Gamma \fCenter !A, !B$
+\begin{tabular}[t]{@{}r@{}}
+\Axiom$\Gamma \fCenter !A$
 \RightLabel{\RightR{\lor}}
 \UnaryInf$ \Gamma \fCenter !A \lor !B$
 \DisplayProof
+\\[3ex]
+\Axiom$ \Gamma \fCenter !B$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\DisplayProof\\[3ex]
+\end{tabular}
 \\[4ex]
 \Axiom$!A \lif !B, \Gamma \fCenter !A$
 \Axiom$!B, \Gamma \fCenter \Delta$
@@ -54,7 +61,7 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \UnaryInf$ \Gamma \fCenter !A \lif !B $
 \DisplayProof
 \\[4ex]
-\Axiom$ !A(t), \lforall[x][!A(x)]\Gamma \fCenter \Delta$
+\Axiom$ !A(t), \lforall[x][!A(x)], \Gamma \fCenter \Delta$
 \RightLabel{\LeftR{\lforall}}
 \UnaryInf$ \lforall[x][!A(x)],\Gamma \fCenter \Delta$
 \DisplayProof
@@ -78,10 +85,11 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 $\RightR{\forall}$ और $\LeftR{\exists}$ में !!{constant}~$a$ निष्कर्ष
 अनुक्रम में नहीं आना चाहिए। $\Gamma$, !!{formula}s का बहुसमुच्चय है और
 $\Delta$ या तो रिक्त हो सकता है या उसमें एक अकेला !!{formula} हो सकता है।
-अभिगृहीतियों में !!{formula}~$!C$ परमाण्विक होना चाहिए। \Log{G1m},
-\Log{G1i} में से $\lfalse, \Gamma \Sequent \Delta$ अभिगृहीतियाँ हटाने पर
-मिलता है।}
-\ollabel{tab:G3c}
+अभिगृहीतियों में !!{formula}~$!C$ परमाण्विक होना चाहिए। न्यूनतम कलन \Log{G3m}, \Log{G3i} के रिक्तेतर अनुवर्ती वाले अंश का
+उपयोग करता है, $\lnot !A$ को $!A\lif\lfalse$ का संक्षेप मानता है,
+और आदिम निषेध नियमों तथा असत्यता की अभिगृहीतियों
+$\lfalse,\Gamma\Sequent\Delta$ को हटा देता है।}
+\ollabel{tab:G3i}
 \end{table}
 
 \end{document}

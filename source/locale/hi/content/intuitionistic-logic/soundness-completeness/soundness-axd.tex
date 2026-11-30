@@ -26,11 +26,11 @@
   !!{formula}ों की संख्या~$n$ पर आगमन द्वारा है। हम दिखाते हैं कि यदि
   $!A_1$, \dots, $!A_n = !A$,~$\Gamma$ से कोई !!{derivation} है, तो
   $\Gamma \Entails !A_n$। ध्यान दें कि यदि $!A_1$, \dots, $!A_n$ कोई
-  !!{derivation} है, तो प्रत्येक $k<n$ के लिए $!A_1$, \dots, $!A_k$ भी
+  !!{derivation} है, तो प्रत्येक $0<k<n$ के लिए $!A_1$, \dots, $!A_k$ भी
   !!{derivation} है।
 
   लंबाई~$0$ की कोई !!{derivation} नहीं है, अतः $n=0$ के लिए दावा रिक्ततः
-  सत्य है। मान लें कि दावा लंबाई~$<n$ वाली सभी !!{derivation}यों के लिए
+  सत्य है। $n>0$ के लिए मान लें कि दावा लंबाई~$<n$ वाली सभी !!{derivation}यों के लिए
   सत्य है। हम~$!A_n$ के औचित्य के अनुसार मामलों में भेद करते हैं।
   
   \begin{enumerate}
@@ -38,7 +38,7 @@
     ~$\Gamma$ के लिए $\Gamma \Entails !A_n$।
   \item $!A_n \in \Gamma$। तब किसी भी $\mModel{M}$ और $w$ के लिए, यदि
     $\mSat{M}{\Gamma}[w]$, तो स्पष्टतः
-    $\mSat{M}{\Gamma}{!A_n}[w]$; अर्थात $\Gamma \Entails !A$।
+    $\mSat{M}{!A_n}[w]$; अर्थात $\Gamma \Entails !A$।
   \item $!A_n$,~$!A_i$ और $!A_j \ident !A_i \lif !A_n$ से \MP{} द्वारा
     मिलता है। $!A_1$, \dots, $!A_i$ और $!A_1$, \dots, $!A_j$,~$\Gamma$
     से !!{derivation}याँ हैं, इसलिए आगमन-परिकल्पना से

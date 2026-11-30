@@ -17,9 +17,9 @@ $\Proj{n}{i}$ से संयोजन, आदिम पुनरावर्�
 
 \begin{lem}
   \ollabel{lem:min} यदि $f(x_1, \dots, x_k, y)$ नियमित और !!{lambda
-  definable} है, तो निम्न द्वारा परिभाषित~$g$
+  definable} है, तो निम्न द्वारा परिभाषित~$h$
   \[
-  g(x_1, \dots, x_k) = \umin{y}{f(x_1,\dots,x_k, y) = 0}
+  h(x_1, \dots, x_k) = \umin{y}{f(x_1,\dots,x_k, y) = 0}
   \]
   भी !!{lambda definable} है।
 \end{lem}
@@ -30,13 +30,15 @@ $\Proj{n}{i}$ से संयोजन, आदिम पुनरावर्�
   संयोजक उपयोग करते हैं:
   \begin{align*}
     \fn{Search} & \ident \lambd[g][\lambd[f\,\vec{x}\,y][
-        \fn{IsZero} (f\, \vec{x}\, y)\, y\, (g\, \vec{x} (\fn{Succ}\, y)]]\\
+        \fn{IsZero} (f\, \vec{x}\, y)\, y\, (g\, f\, \vec{x} (\fn{Succ}\, y))]]\\
     H & \ident \lambd[\vec x][(Y \, \fn{Search}) F\, \vec{x}\, \num{0}],
   \end{align*}
-  जहाँ $Y$ कोई भी अचल-बिंदु संयोजक है। अनौपचारिक रूप से $\fn{Search}$
-  स्वसंदर्भी फलन है: ~$y$ से आरंभ करके जाँचता है कि $f\, \vec x\, y$
-  शून्य है या नहीं; यदि हाँ तो~$y$ लौटाता है, अन्यथा $\fn{Succ}\, y$ के
-  साथ स्वयं को पुकारता है। अतः $(Y \, \fn{Search}) F
+  जहाँ $Y$, \olref[fp]{defn:Turing-Y} का ट्यूरिंग अचल-बिंदु संयोजक है।
+  अनौपचारिक रूप से $\fn{Search}$ खोज के एक चरण का वर्णन करता है: ~$y$
+  से आरंभ करके जाँचें कि $f\,\vec x\,y$ शून्य है या नहीं; यदि हाँ तो
+  ~$y$ लौटाएँ, अन्यथा इसके प्राचल $g$ को $f$, $\vec x$ और
+  $\fn{Succ}\,y$ के साथ पुकारें। अचल-बिंदु $Y\,\fn{Search}$ पुनरावर्ती
+  खोज देता है। अतः $(Y \, \fn{Search}) F
   \num{n_1}\dots\num{n_k}\,\num{0}$ वह न्यूनतम~$m$ लौटाता है जिसके लिए
   $f(n_1, \dots, n_k, m) = 0$।
   

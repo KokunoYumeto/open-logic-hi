@@ -95,7 +95,7 @@ $\delta$ को $!A$ की !!a{derivation} मानें। हम~$\delta$ �
   \end{prooftree}
   आगमन-परिकल्पना से $!A \land !B$, !!{undischarged} मान्यताओं~$\Gamma$ से
   तार्किकतः निष्पन्न होता है; ये~$\delta_1$ की मान्यताएँ हैं। किसी
-  !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} पर विचार करें। हमें
+  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$} पर विचार करें। हमें
   दिखाना है कि यदि $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, तो
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$। मानें कि
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$। हमारी आगमन-परिकल्पना
@@ -190,7 +190,7 @@ $\delta$ को $!A$ की !!a{derivation} मानें। हम~$\delta$ �
   $\Sat{M}{!A(x)}[s]$ दिखाना है
   (\olref[syn][ass]{prop:sat-quant})। चूँकि $\Gamma$ में केवल वाक्य हैं,
   $\Sat{M}{!B}[s]$ हर $!B \in \Gamma$ के लिए,
-  \olref[syn][sat]{defn:satisfaction} के अनुसार।~$\Struct{M'}$ को
+  \olref[syn][ass]{defn:sat} और \olref[syn][ass]{defn:satisfaction} के अनुसार।~$\Struct{M'}$ को
   $\Struct{M}$ जैसा ही मानें, सिवाय इसके
   कि $\Assign{a}{M'} = s(x)$। चूँकि $a$,~$\Gamma$ में नहीं आता,
   \olref[syn][ext]{cor:extensionality-sent} से $\Sat{M'}{\Gamma}$। चूँकि
@@ -211,7 +211,7 @@ $\delta$ को $!A$ की !!a{derivation} मानें। हम~$\delta$ �
 \end{enumerate}
 
 अब अनेक पूर्वाधारों वाले संभावित अनुमानों पर विचार करें:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif}, और
+\Elim{\lor}, \Intro{\land}, \Elim{\lnot}, \iftag{FOL}{\Elim{\lif}, और
   \Elim{\lexists}}{और \Elim{\lif}}।
 \begin{enumerate}
 

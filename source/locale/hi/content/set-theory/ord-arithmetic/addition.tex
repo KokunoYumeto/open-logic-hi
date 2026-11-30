@@ -50,7 +50,7 @@ $\alpha \ordplus \beta = \ordtype{\alpha \disjointsum \beta,
 \noindent
 ध्यान दें कि यहाँ हमने संकेतन का थोड़ा दुरुपयोग किया है; कठोर रूप में
 ``$\rlexless$'' के स्थान पर
-``$\Setabs{\tuple{x,y}\in \alpha\disjointsum\beta}{x \rlexless y}$''
+``$\Setabs{\tuple{x,y}\in (\alpha\disjointsum\beta)^2}{x \rlexless y}$''
 लिखना चाहिए। किंतु संक्षेप के लिए आगे भी संकेतन का यह दुरुपयोग करते रहेंगे।
 
 निम्न परिणाम \olref[ordinals][ordtype]{thmOrdinalRepresentation} के साथ
@@ -80,7 +80,7 @@ $\alpha \ordplus 1 = \ordsucc{\alpha}$।
 
 \begin{proof}
 $\ordsucc{\alpha} = \alpha \cup \{\alpha\}$ से
-$\alpha\disjointsum1 = (\alpha \times \{0\}) \disjointsum
+$\alpha\disjointsum1 = (\alpha \times \{0\}) \cup
 (\{0\} \times \{1\})$ में उस समाकृतिकता $f$ पर विचार करें जो
 $\gamma \in \alpha$ के लिए $f(\gamma) = \tuple{\gamma, 0}$ और
 $f(\alpha) = \tuple{0, 1}$ से दी गई है।
@@ -102,7 +102,7 @@ $f(\alpha) = \tuple{0, 1}$ से दी गई है।
 \begin{align*}
 	\alpha \ordplus  0 
 	& = \ordtype{(\alpha \times \{0\}) \cup (0 \times \{1\}), \rlexless} \\
-	&= \ordtype{(\alpha \times \{0\}) \cup \{0\}, \rlexless}\\
+	&= \ordtype{\alpha \times \{0\}, \rlexless}\\
 	&= \alpha\\
 	\alpha \ordplus (\beta \ordplus  1) 
 	%&= \ordtype{(\alpha\times \{0\}) \cup (\ordtype{\beta \ordplus  1}\times \{1\}), \rlexless} \\
@@ -132,7 +132,7 @@ $\alpha \ordplus \beta =
 उन्हें \emph{संश्लेषणात्मक} रूप से परिभाषित कर सकते हैं। अथवा केवल पुनरावर्तन
 समीकरण निर्धारित करके उन्हें \emph{पुनरावर्ती} रूप से परिभाषित कर सकते हैं।
 किंतु सही ढंग से करने पर परिणाम समान है। क्योंकि
-\olref[ordinals][ordtype]{thmOrdinalRepresentation} गारंटी देता है कि ये
+एक सरल परिमितेतर आगमन दिखाता है कि ये
 पुनरावर्तन समीकरण \emph{अद्वितीय} क्रमसूचक निर्धारित करते हैं।
 
 कई अर्थों में क्रमसूचक अंकगणित प्राकृतिक संख्याओं के योग जैसा ही व्यवहार

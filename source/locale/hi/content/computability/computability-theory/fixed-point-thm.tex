@@ -74,16 +74,16 @@ $(1) \Rightarrow (2)$: $f$ मिलने पर $g$ को $g(x,y) \simeq
 \fn{Un}(f(x),y)$ से परिभाषित करें। (1) से ऐसा सूचकांक~$e$ पाएँ कि
 प्रत्येक~$y$ के लिए
 \begin{align*}
-\cfind{e}(y) & = \fn{Un}(f(e),y) \\
-& = \cfind{f(e)}(y).
+\cfind{e}(y) & \simeq \fn{Un}(f(e),y) \\
+& \simeq \cfind{f(e)}(y).
 \end{align*}
 
 $(2) \Rightarrow (1)$: $g$ मिलने पर $s$-$m$-$n$ प्रमेय से ऐसा $f$ पाएँ
 कि प्रत्येक $x$ और~$y$ के लिए $\cfind{f(x)}(y) \simeq g(x,y)$। (2) से
 ऐसा सूचकांक~$e$ पाएँ कि
 \begin{align*}
-\cfind{e}(y) & = \cfind{f(e)}(y) \\
-& = g(e,y).
+\cfind{e}(y) & \simeq \cfind{f(e)}(y) \\
+& \simeq g(e,y).
 \end{align*}
 इससे प्रमाण पूरा होता है।
 \end{proof}
@@ -176,9 +176,9 @@ print(diag('print(diag(x))'))
 संख्यात्मक तर्क $y$ स्वीकार करता है तथा अक्षर-शृंखला $x$ को $y$ बार
 मुद्रित करता है। तब ``प्रोग्राम''
 \begin{quote}
+\footnotesize
 \begin{verbatim}
-getinput(y);
-print(diag('getinput(y); print(diag(x), y)'), y)
+getinput(y); print(diag('getinput(y); print(diag(x), y)'), y)
 \end{verbatim}
 \end{quote}
 आगत $y$ पर स्वयं को $y$ बार मुद्रित करता है।
@@ -203,7 +203,7 @@ g(diag('g(diag(x), y)'), y)
 \begin{digress}
 यही विचार ``नियत-बिंदु'' संयोजक प्राप्त करने में प्रयुक्त हो सकता है।
 मान लें कि आपके पास लैम्ब्डा पद $g$ है और आप ऐसा दूसरा पद $k$ चाहते हैं
-जिसमें $k$, $\beta$-अर्थ में $gk$ के समतुल्य हो। पदों को परिभाषित करें:
+जिसमें $k$, $\beta$-अर्थ में $gk$ के समतुल्य हो। $x$ ऐसा चुनें जो $g$ में मुक्त न हो, और पदों को परिभाषित करें:
 \[
 \fn{diag}(x) = xx
 \]

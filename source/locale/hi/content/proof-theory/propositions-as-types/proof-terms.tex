@@ -1,4 +1,4 @@
-% part: intuitionistic-logic
+% part: proof-theory
 % chapter: propositions-as-types
 % section: proof-terms
 
@@ -10,9 +10,15 @@
 
 \olsection{प्रमाण पद}
 
+इस अध्याय में प्रमाण-पद अनुरूपता $\lif$, $\land$, $\lor$ और $\lfalse$
+वाले प्रतिज्ञप्तीय अंश तक सीमित है; निषेध को संक्षेप
+$\lnot !A\equiv(!A\lif\lfalse)$ माना जाता है। सारणियों की पद-चिह्नित
+प्रतिज्ञप्तीय प्रणालियाँ \Log{tN2ip} और \Log{tN3ip} हैं; गद्य में इन्हें
+संक्षेपतः \Log{tN2i} और \Log{tN3i} लिखते हैं।
+
 \Log{N1i} में हम मान्यताओं को चरों (जैसे $!A^x$) से मुक्तिकरण चिह्न देते हैं।
 \Log{N2i} में प्रत्येक अनुक्रम $\Gamma \Sequent !A$ के बाएँ प्रसंग~$\Gamma$
-में चर--!!{formula} युग्मों की सूची होती है। अतः \Log{N2i} में किसी !!{proof}
+में चर--!!{formula} युग्मों का संगत समुच्चय होता है। अतः \Log{N2i} में किसी !!{proof}
 का प्रत्येक अनुक्रम न केवल यह सूचना रखता है कि अब तक !!{proof} ने क्या
 !!{prove} किया है (अर्थात्~$!A$), बल्कि यह भी कि प्रत्येक बिंदु पर कौन-सी
 मान्यताएँ खुली हैं (अर्थात्~$\Gamma$)। यदि हर अनुक्रम में यह सूचना भी शामिल
@@ -35,7 +41,7 @@ $c^\land$ (द्विस्थानी) और $d^\land_1$ (एकस्थ�
 \Axiom$\Gamma_1 \fCenter N: !A$
 \Axiom$\Gamma_2 \fCenter M: !B$
 \RightLabel{\Intro{\land}}
-\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, m) : !A \land !B $
+\BinaryInf$\Gamma_1, \Gamma_2 \fCenter c^\land(N, M) : !A \land !B $
 \DisplayProof
 \quad
 \Axiom$\Gamma \fCenter N: !A \land !B$
@@ -67,7 +73,7 @@ $c^{\lif}([x]N)$ और नियम इस प्रकार लिख सक�
 \[
 \Axiom$\Gamma \fCenter N:!A$
 \RightLabel{\Intro{\lor}[1]}
-\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1:!A \lor !B$
+\UnaryInf$\Gamma \fCenter c^{\lor{!B}}_1(N):!A \lor !B$
 \DisplayProof
 \quad
 \Axiom$\Gamma \fCenter N:\lfalse$
@@ -97,7 +103,7 @@ $\proj{i}{N}$ लिखते हैं।
     ~(\Intro\land)।
   \item यदि $N$ प्रमाण पद है, तो $\proj{i}{N}$ भी प्रमाण पद है, जहाँ $i$, $1$
     या~$2$ है~(\Elim\land[i])।
-  \item यदि $N$ प्रमाण पद और $!A$ कोई सूत्र है, तो $\inj[!A]{i}{!M}$ प्रमाण
+  \item यदि $N$ प्रमाण पद और $!A$ कोई सूत्र है, तो $\inj[!A]{i}{N}$ प्रमाण
     पद है, जहाँ $i$, $1$ या~$2$ है~(\Intro\lor[i])।
   \item यदि $M$, $N_1$, $N_2$ प्रमाण पद और $x_1$, $x_2$ चर हैं, तो
     $\dcase{M}{x_1}{N_1}{x_2}{N_2}$ प्रमाण पद है~(\Elim\lor)।

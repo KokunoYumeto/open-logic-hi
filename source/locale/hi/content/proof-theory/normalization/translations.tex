@@ -11,7 +11,7 @@
 \olsection{प्रसामान्य \Log{N2i}-\usetoken{P}{proof} और \Log{G2i} के बीच अनुवाद}
 
 \Log{N2i} के !!{proof}s का \Log{G2i} के !!{proof}s में और इसके विपरीत अनुवाद
-किया जा सकता है। सबसे पहले, कट-मुक्त \Log{2i} !!{proof}s का अनुवाद प्रसामान्य
+किया जा सकता है। सबसे पहले, कट-मुक्त \Log{G2i} !!{proof}s का अनुवाद प्रसामान्य
 \Log{N2i}-!!{proof}s देता है।
 
 परिणाम कहने के लिए हमें कुछ शब्दावली चाहिए, जिससे~\Log{N2i} और~\Log{G2i} के
@@ -23,7 +23,8 @@
 
 \begin{cor}
 यदि $\Log{G2i} \Proves \Gamma \Sequent \Delta$, तो $\Gamma' \Sequent !C$ का
-कोई प्रसामान्य \Log{N2c}-!!{proof}~$\delta$ है, जहाँ चिह्नित !!{formula}s का
+कोई प्रसामान्य \Log{N2c}-!!{proof}~$\delta$ है, जहाँ $\Delta$ रिक्त होने पर $!C$ असत्यता~$\lfalse$
+है और अन्यथा~$\Delta$ का एकमात्र सूत्र है; चिह्नित !!{formula}s का
 समुच्चय~$\Gamma'$, बहुसमुच्चय~$\Gamma$ के अनुरूप है; अर्थात् प्रत्येक
 !!{formula}~$!A$ के लिए~$\Gamma'$ में $x : !A$ रूप के !!{element}s की संख्या,
 ~$\Gamma$ में~$!A$ की बहुलता (अर्थात्~$!A$ की प्रतियों की संख्या) से कम या
@@ -32,13 +33,16 @@
 
 \begin{proof}
 \olref[nat][tgi]{prop:G2i-to-N2i} के प्रमाण के निरीक्षण से: हम
-!!{introduction} नियमों को !!{proof}s के अंत में और !!{elimination} नियमों को
-केवल !!{proof}s के ऊपर जोड़ते हैं; अतः किसी !!a{elimination} नियम के ऊपर कभी
-!!{introduction} नियम प्रस्तुत नहीं करते।
+!!{introduction} नियमों को अनूदित प्रमाणों के अंत में जोड़ते हैं। बाएँ
+नियमों के अनुवाद से आने वाले निष्कासन-नियमों का मुख्य आधार-वाक्य नई मान्यता
+है, और उनसे जोड़े गए अनूदित प्रमाण गौण आधार-वाक्यों के स्थानों पर आते हैं।
+अतः किसी प्रवेश-नियम या \FalseInt का निष्कर्ष निष्कासन की मुख्य
+आधार-वाक्य-शृंखला पर नहीं आता, और स्थितिवार निष्कासन का कोई खंड कट नहीं
+बनता। फलित प्रमाण प्रसामान्य है.
 \end{proof}
 
 किंतु \olref[nat][tgi]{prop:G2i-to-N2i} में दिया गया \Cut{} नियम का अनुवाद
-\Log{N2i}-!!{proof}~$\delta$ में कट प्रस्तुत कर सकता है। यदि कोई \Log{G2i}
+\Log{N2i}-!!{proof}~$\delta$ में कट प्रस्तुत कर सकता है। यदि कोई $\Log{G2i}+\Cut$
 !!{proof},~\Cut{} पर समाप्त होता है और उसके निकटस्थ उप-!!{proof}s $\pi_1$ तथा
 $\pi_2$ क्रमशः $\Gamma_1 \Sequent !A$ और $!A, \Gamma_2 \Sequent \Delta_2$
 के हैं, तो हम~$\pi_1$ के अनुवाद $\delta_1$ को~$\pi_2$ के अनुवाद~$\delta_2$
@@ -49,13 +53,15 @@ $\pi_2$ क्रमशः $\Gamma_1 \Sequent !A$ और $!A, \Gamma_2 \Sequent 
 
 \Log{N2i} के !!{proof}s का~\Log{G2i} के !!{proof}s में अनुवाद भी संभव है।
 \olref[nat][tni]{prop:N2-to-G2} के प्रमाण में \Elim{\land}, \Elim{\lif},
-\Elim{\lnot}, \Elim{\lforall} के अनुवाद से परिणामी \Log{G2i} !!{proof} में
+\Elim{\lnot}, \Elim{\lforall} के अनुवाद से परिणामी $\Log{G2i}+\Cut$ !!{proof} में
 ~\Cut{} अनुमान बनते हैं। किंतु जिस \Log{N2i}-!!{proof} से हम आरंभ करते हैं वह
 प्रसामान्य हो, तो इससे बचा जा सकता है।
 
-किसी \Log{N2i}-!!{proof}~$\delta$ में अनुक्रमों की आवृत्तियों की सूची $S_1$,
-\dots,~$S_n$ को \emph{शाखा} कहें, यदि $S_1$ अभिगृहीत हो और जब भी $S_i$ किसी
-अनुमान का मुख्य आधार-वाक्य हो, $S_{i+1}$ उसका निष्कर्ष हो। दूसरे शब्दों में,
+किसी \Log{N2i}-!!{proof} $\delta$ में अनुक्रमों की उपस्थितियों की महत्तम
+सूची $S_1$, \dots,~$S_n$ को \emph{शाखा} कहें, यदि $S_1$ अभिगृहीत हो और
+हर $i<n$ के लिए $S_i$ उस अनुमान का मुख्य आधार-वाक्य हो जिसका निष्कर्ष
+$S_{i+1}$ है। अतः $S_n$ अंतिम अनुक्रम या किसी निष्कासन अनुमान का गौण
+आधार-वाक्य है। दूसरे शब्दों में,
 शाखा~$\delta$ में अनुक्रमों को अभिगृहीतों से नीचे की ओर अनुसरित करती है, किंतु
 !!{elimination} नियमों के गौण आधार-वाक्यों पर रुक जाती है।~$\delta$ की
 \emph{मुख्य शाखा} ऐसी शाखा है जिसमें $S_n$ अंतिम अनुक्रम है। प्रत्येक
@@ -63,17 +69,28 @@ $\pi_2$ क्रमशः $\Gamma_1 \Sequent !A$ और $!A, \Gamma_2 \Sequent 
 कम-से-कम एक मुख्य आधार-वाक्य है (केवल \Intro{\land} के दो हैं)।
 
 
+चिरसम्मत \Log{N2c} के लिए प्रसामान्यता की मान्यता के बिना भी कट-मुक्त
+\Log{G2c} प्रमाण मिलता है: \olref[nat][tni]{prop:N2-to-G2} और चिरसम्मत
+कट-विलोपन उपयोग करें। \Log{G2c} तथा \Log{G3c} के बीच संरचनात्मक अनुकरणों
+से वह प्रमेय यहाँ लागू होता है; ये अनुकरण शिथिलन और संकुचन जोड़ते हैं,
+कर्तन नहीं। अब अंतःप्रज्ञात्मक प्रसामान्य प्रमाणों के लिए सीधी रचना देते हैं.
+
 \begin{prop}\ollabel{prop:normal-N2i-to-G2i} यदि $\delta$,~$\Gamma \Sequent
-!A$ का कोई प्रसामान्य $\Log{N2c}$ या $\Log{N2i}$-!!{proof} है, तो $\Gamma'
-\Sequent \Delta$ का कोई (कट-मुक्त) $\Log{G2c}$-!!{proof}
-($\Log{G2i}$-!!{proof})~$\pi$ है, जहाँ $\Gamma'$ चिह्न हटाकर $\Gamma$ से
+!A$ का कोई प्रसामान्य $\Log{N2i}$-!!{proof} है, तो $\Gamma'
+\Sequent \Delta$ का कोई (कट-मुक्त) $\Log{G2i}$-!!{proof}~$\pi$ है, जहाँ $\Gamma'$ चिह्न हटाकर $\Gamma$ से
 प्राप्त !!{formula}s का बहुसमुच्चय है; और यदि $!A$,~$\lfalse$ नहीं है तो
 $\Delta = \{!A\}$, अन्यथा $\Delta = \emptyset$।
 \end{prop}
 
 \begin{proof}
 इस बार आगमन $\Gamma \Sequent !A$ के !!{proof}~$\delta$ में अनुमानों की संख्या
-पर है। यदि~$\delta$ में कोई अनुमान नहीं है, तो वह अभिगृहीत $x:!A \Sequent
+पर है। मुख्य शाखा में प्रतिस्थापन से पहले, $\delta$ की समग्रतः खुली
+मान्यताओं की अलग-अलग उपस्थितियों को अलग ताज़े चिह्न दें और नियमों के
+आधार-वाक्यों से प्रसंगों की फिर गणना करें। मोचित उपस्थितियाँ और उनके
+बंधक यथावत् रखें। इससे कोई सूत्र या अनुमान-संख्या नहीं बदलती और
+प्रसामान्यता बनी रहती है। अंत में, मूलतः एक ही चिह्न वाली उपस्थितियों
+से मिली अतिरिक्त अचिह्नित प्रतियों का संकुचन कर ठीक $\Gamma'$ प्राप्त
+करें। यदि~$\delta$ में कोई अनुमान नहीं है, तो वह अभिगृहीत $x:!A \Sequent
 !A$ है और $\pi$ संगत अभिगृहीत $!A \Sequent !A$, अथवा $!A \ident \lfalse$
 होने पर $\lfalse \Sequent \ $, है।
 
@@ -84,7 +101,7 @@ $\Delta = \{!A\}$, अन्यथा $\Delta = \emptyset$।
   \olref[nat][tni]{prop:N2-to-G2} के प्रमाण की तरह ठीक उसी प्रकार आगे बढ़ता
   है और~\Cut की आवश्यकता नहीं होती।
 
-  यदि~$\delta$ का अंतिम नियम~$R$ कोई !!a{elimination} नियम है, तो निम्न बातों
+  \item यदि~$\delta$ का अंतिम नियम~$R$ कोई !!a{elimination} नियम है, तो निम्न बातों
   पर ध्यान दें:
   \begin{enumerate}
     \item~$\delta$ की मुख्य शाखा किसी !!{introduction} नियम से नहीं गुजरती,
@@ -101,7 +118,8 @@ $\Delta = \{!A\}$, अन्यथा $\Delta = \emptyset$।
     मुख्य आधार-वाक्य है; क्रम-विनिमय रूपांतरण संभव होने से प्रमाण प्रसामान्य
     न होता।)
   \item \Elim{\lor} और \Elim{\lexists} के अतिरिक्त कोई !!{elimination} नियम
-  मान्यताएँ मुक्त नहीं करता, अर्थात् अनुक्रमों का बायाँ प्रसंग नहीं बदलता।
+  मान्यताएँ मुक्त नहीं करता, अर्थात् बाएँ प्रसंग से सूत्र नहीं हटाता।
+  अन्य निष्कासन अपने गौण आधार-वाक्यों की खुली मान्यताएँ जोड़ सकते हैं।
   \Elim{\lor} और \Elim{\lexists} केवल किसी गौण आधार-वाक्य के ऊपर की मान्यताएँ
   मुक्त करते हैं, अर्थात् केवल अपने गौण आधार-वाक्यों का बायाँ प्रसंग बदलते
   हैं। दूसरे शब्दों में, यदि~$\delta$ की मुख्य शाखा के अनुक्रम $S_i$ का
@@ -145,32 +163,23 @@ $\Delta = \{!A\}$, अन्यथा $\Delta = \emptyset$।
   \DisplayProof
   \]
   आगमन परिकल्पना $\delta_1$ पर लागू होती है, क्योंकि $\delta$ में अनुमानों की
-  संख्या $\delta'$ के अनुमानों की संख्या से~$1$ अधिक है।
+  संख्या $\delta_1$ के अनुमानों की संख्या से~$1$ अधिक है।
 
-  आगमन परिकल्पना से $x:!D, \Gamma_1 \Sequent !A$ का कोई
+  आगमन परिकल्पना से $!D, \Gamma_1' \Sequent \Delta$ का कोई
   \Log{G2i}-!!{proof} $\pi_1$ है। \LeftR{\land} लगाकर हमें !!{proof}~$\pi$
   मिलता है:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter !A$
+  \Deduce$!D, \Gamma_1' \fCenter \Delta$
   \RightLabel{\LeftR{\land}}
-  \UnaryInf$!D \land !E, \Gamma_1' \fCenter !A$
+  \UnaryInf$!D \land !E, \Gamma_1' \fCenter \Delta$
   \DisplayProof
   \]
-  यदि $!A \ident \lfalse$, तो हम कोई \RightR{\Weakening} जोड़ते हैं,
-  उदाहरणतः
-  \[
-  \AxiomC{}
-  \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter $
-  \RightLabel{\LeftR{\land}}
-  \UnaryInf$!D \land !E, \Gamma_1' \fCenter $
-  \RightLabel{\RightR{\Weakening}}
-  \UnaryInf$!D \land !E, \Gamma_1' \fCenter !A$
-  \DisplayProof
-  \]
-  \item यदि $!C \ident !D \lor !E$, तो उसे \Elim{\lor} का मुख्य आधार-वाक्य
+  यदि $!A\ident\lfalse$, तो $\Delta$ रिक्त है; दायाँ शिथिलन आवश्यक
+  नहीं, क्योंकि अपेक्षित अंतिम दक्षिणांश पहले ही रिक्त है.
+  
+\item यदि $!C \ident !D \lor !E$, तो उसे \Elim{\lor} का मुख्य आधार-वाक्य
   होना चाहिए और यह अनुमान मुख्य शाखा का अंतिम अनुमान~$R$ होना चाहिए। दूसरे
   शब्दों में, $\delta$ का रूप है:
   \[
@@ -186,42 +195,27 @@ $\Delta = \{!A\}$, अन्यथा $\Delta = \emptyset$।
   \DisplayProof
   \]
   आगमन परिकल्पना !!{proof}s $\delta_1$ और $\delta_2$ पर लागू होती है; हमें
-  $!D, \Gamma_1' \Sequent !A$ और $!E, \Gamma_2' \Sequent !A$ के
+  $!D, \Gamma_1' \Sequent \Delta$ और $!E, \Gamma_2' \Sequent \Delta$ के
   \Log{G2i}-!!{proof}s $\pi_1$ और $\pi_2$ मिलते हैं।~$\pi$ पाने के लिए हम
-  $\LeftR{\lor}$ लगाते हैं:
+  $\LeftR{\lor}$ लगाते हैं, जिसके दोनों आधार-वाक्यों का दक्षिणांश समान है।
+  यदि दर्शाई गई कोई मोचित मान्यता अनुपस्थित थी, तो पहले उसे
+  \LeftR{\Weakening} से जोड़ें:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter !A$
+  \Deduce$!D, \Gamma_1' \fCenter \Delta$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter !A$
+  \Deduce$!E, \Gamma_2' \fCenter \Delta$
   \RightLabel{\LeftR{\lor}}
-  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter \Delta$
   \DisplayProof
   \]
-  यदि $\Elim{\lor}$, $y: !D$ या $z: !E$ को मुक्त न करे (अर्थात् वे गौण
-  आधार-वाक्यों के प्रसंग में उपस्थित न हों), अथवा~$!A$, $\lfalse$ हो, तो हमें
-  कुछ \LeftR{\Weakening} और \RightR{\Weakening} जोड़ने होंगे। उदाहरणतः
-  \[
-  \AxiomC{}
-  \RightLabel{$\pi_1$}
-  \Deduce$\Gamma_1' \fCenter $
-  \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!D, \Gamma_1' \fCenter $
-  \AxiomC{}
-  \RightLabel{$\pi_2$}
-  \Deduce$\Gamma_2' \fCenter $
-  \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!E, \Gamma_2' \fCenter $
-  \RightLabel{\LeftR{\lor}}
-  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter $
-  \RightLabel{\RightR{\Weakening}}
-  \UnaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
-  \DisplayProof
-  \]
+  यह $!A\ident\lfalse$ और रिक्त $\Delta$ होने पर भी लागू होता है।
+  ऊपर बताए अनुसार अतिरिक्त पूर्वांश-प्रतियों का संकुचन करें.
   
-  \item $!C \ident !D \lif !E$। तब $\delta$ का रूप है
+  
+\item $!C \ident !D \lif !E$। तब $\delta$ का रूप है
   \[
   \Axiom$x:!D \lif !E \fCenter !D \lif !E$
   \AxiomC{}
@@ -259,40 +253,28 @@ $\Delta = \{!A\}$, अन्यथा $\Delta = \emptyset$।
   आगमन परिकल्पना $\delta_1$ और $\delta_2'$ पर लागू होती है, क्योंकि $\delta$
   में अनुमानों की संख्या $\delta_1$ और~$\delta_2$ के अनुमानों की संख्याओं का
   योग, और मुख्य शाखा के आरंभ में \Elim{\lif} अनुमान के लिए~$1$, है। (यदि वह
-  अनुमान~$\delta$ का अंतिम अनुमान~$R$ भी है, तो $\delta_1$ में $0$ अनुमान
+  अनुमान~$\delta$ का अंतिम अनुमान~$R$ भी है, तो $\delta_2$ में $0$ अनुमान
   हैं।)
 
-  आगमन परिकल्पना से $\Gamma_1 \Sequent !D$ और $!E, \Gamma_1' \Sequent !A$
-  के \Log{G2i}-!!{proof}s क्रमशः $\pi_1$ और $\pi_2$ हैं। \LeftR{\lif}
-  लगाकर हमें !!{proof}~$\pi$ मिलता है:
+  आगमन परिकल्पना से $\Gamma_1' \Sequent !D$ का $\pi_1$ (यदि
+  $!D\ident\lfalse$, तो दक्षिणांश रिक्त) और
+  $!E, \Gamma_2' \Sequent \Delta$ का $\pi_2$, दोनों \Log{G2i}-!!{proof},
+  मिलते हैं। $!D\ident\lfalse$ होने पर पहले $\pi_1$ में
+  \RightR{\Weakening} से सक्रिय सूत्र~$!D$ जोड़ें। फिर \LeftR{\lif} से
+  !!{proof}~$\pi$ मिलता है:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
   \Deduce$\Gamma_1' \fCenter !D$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter !A$
+  \Deduce$!E, \Gamma_2' \fCenter \Delta$
   \RightLabel{\LeftR{\lif}}
-  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter \Delta$
   \DisplayProof
   \]
-  यदि $!D$ और/या $!A \ident \lfalse$, तो हम एक या दो
-  \RightR{\Weakening} जोड़ते हैं, उदाहरणतः
-  \[
-  \AxiomC{}
-  \RightLabel{$\pi_1$}
-  \Deduce$\Gamma_1' \fCenter $
-  \RightLabel{\RightR{\Weakening}}
-  \UnaryInf$\Gamma_1' \fCenter !D$
-  \AxiomC{}
-  \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter $
-  \RightLabel{\RightR{\Weakening}}
-  \UnaryInf$!E, \Gamma_2' \fCenter !A$
-  \RightLabel{\LeftR{\lif}}
-  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
-  \DisplayProof
-  \]
+  $!A\ident\lfalse$ होने पर अंतिम दक्षिणांश रिक्त रहता है। ऊपर बताए
+  अनुसार अतिरिक्त पूर्वांश-प्रतियों का संकुचन करें.
 
 \end{enumerate}
 शेष स्थितियों का उपचार इसी प्रकार होता है और उन्हें अभ्यास के लिए छोड़ा जाता
@@ -300,16 +282,22 @@ $\Delta = \{!A\}$, अन्यथा $\Delta = \emptyset$।
 \end{proof}
 
 \begin{cor}
-किसी प्रसामान्य \Log{N1i} या \Log{N2i}-!!{proof} में आने वाला प्रत्येक
-!!{formula}, अंतिम !!{formula} या अंतिम अनुक्रम का उप-!!{formula} है।
+किसी प्रसामान्य \Log{N1i}-!!{proof} में आने वाला प्रत्येक !!{formula},
+उसके अंतिम !!{formula} या किसी खुली मान्यता का उप-!!{formula} है, जहाँ
+परिमाणित उप-!!{formula}s के आव्यूहों के दृष्टांत अनुमत हैं, पहले से
+मुक्त प्राचलों को अपरिवर्तित रखते हुए; तार्किक स्थिरांक~$\lfalse$ भी
+अनुमत है। प्रसामान्य \Log{N2i}-!!{proof} का अंतिम अनुक्रम पहले ही खुली
+मान्यताओं को सम्मिलित करता है, और यही योग्यताएँ लागू होती हैं.
 \end{cor}
 
 \begin{proof}
   \olref{prop:normal-N2i-to-G2i} से प्रत्येक प्रसामान्य \Log{N2i}-!!{proof}
-  का किसी \Log{G2i}-!!{proof} में अनुवाद किया जा सकता है। प्रमाण के निरीक्षण
-  से दिखता है कि \Log{N2i}-!!{proof} में आने वाला प्रत्येक !!{formula},
-  \Log{G2i}-!!{proof} में भी आता है। \Log{G2i} में \Cut{} नियम न होने के कारण
-  उप-!!{formula} गुण है।
+  का किसी \Log{G2i}-!!{proof} में अनुवाद किया जा सकता है। रचना के निरीक्षण
+  से दिखता है कि \Log{N2i}-!!{proof} का प्रत्येक गैर-$\lfalse$ सूत्र
+  \Log{G2i}-!!{proof} में भी आता है। असत्यता-निष्कर्ष वहाँ रिक्त दक्षिणांश
+  से निरूपित हो सकता है। कट-मुक्त \Log{G2i} में परिमाणित आव्यूहों के
+  सामान्य दृष्टांतों सहित उप-!!{formula} गुण है। इससे कथित योग्यताओं
+  सहित सीमा सिद्ध होती है.
 \end{proof}
 
 \end{document}

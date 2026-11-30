@@ -58,7 +58,7 @@ $\LeftR{\land}_1$ और $\LeftR{\land}_2$ के अतिरिक्त ह�
 \RightLabel{$\LeftR{\land}_2$}
 \UnaryInf$!A \land !B, !A \land !B, \Gamma \fCenter \Delta$
 \RightLabel{\LeftR{\Contraction}}
-\UnaryInf$!A \land !B \Gamma \fCenter \Delta$
+\UnaryInf$!A \land !B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
 \end{ex}
@@ -109,7 +109,7 @@ $\LeftR{\land}_3$ के आधार-वाक्यों को आरंभ�
 \item \Axiom$\Gamma, !A, !B \fCenter \Delta$
 \Axiom$\Gamma \fCenter \Delta, !A, !B$
 \RightLabel{\LeftR{\liff}}
-\BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
+\BinaryInf$!A \liff !B, \Gamma \fCenter \Delta$
 \DisplayProof
 \item
 \Axiom$!A, \Gamma \fCenter \Delta, !B$
@@ -118,7 +118,8 @@ $\LeftR{\land}_3$ के आधार-वाक्यों को आरंभ�
 \BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \end{enumerate}
-(क)~\Log{G1c} और (ख)~\Log{G3c} में व्युत्पाद्य हैं।
+\Log{G1c} में व्युत्पाद्य हैं। \Log{G3c} में दिखाएँ कि दक्षिण नियम
+व्युत्पाद्य है और दोनों नियम ग्राह्य हैं।
 \end{prob}
 
 
@@ -131,9 +132,10 @@ $\LeftR{\land}_3$ के आधार-वाक्यों को आरंभ�
 \DisplayProof
 \]
 \Log{G3c} में ग्राह्य है। प्रमाण का विचार सरल है: मान लें कि \Log{G3c} में
-आधार-वाक्य $\Gamma \Sequent \Delta$ का कोई !!a{proof}~$\pi$ है। $\pi$ के
+आधार-वाक्य $\Gamma \Sequent \Delta$ का कोई !!a{proof}~$\pi$ है। पहले $\pi$ के अभिलाक्षणिक चरों का, उसकी
+ऊँचाई बदले बिना, ऐसा नाम-परिवर्तन करें कि कोई भी $!A$ में न आए। $\pi$ के
 हर अनुक्रम के अनुवर्ती में !!{formula}~$!A$ जोड़ दें। अभिगृहीतियाँ अभिगृहीतियाँ
-रहती हैं; सही निगमन सही निगमन रहते हैं। नए !!{proof} का अंतिम-!!{formula}
+रहती हैं; सही निगमन सही निगमन रहते हैं। नए !!{proof} का अंतिम अनुक्रम
 $\Gamma \Sequent \Delta, !A$ है।
 
 किंतु नियम $\RightR{\Weakening}$, \Log{G3c} में व्युत्पाद्य नहीं है। मान लें
@@ -198,7 +200,7 @@ $\pheight{\pi} = \pheight{\pi_1}$ है, किंतु यह आवश्य
   \Delta, !A$ का कोई \Log{G3c}-!!{proof} $\pi'$ है जिसके लिए
   $\pheight{\pi'} = n$। हम इसे~$n$ पर आगमन द्वारा सिद्ध करते हैं। यदि $n=0$,
   तो $\pi$ केवल अभिगृहीति $\Gamma \Sequent \Delta$ है (अर्थात कोई परमाण्विक
-  $!C$, $\Gamma$ और~$\Delta$ दोनों में आता है), और $\Gamma \Sequent \Delta,
+  $!C$, $\Gamma$ और~$\Delta$ दोनों में आता है, अथवा $\lfalse$,~$\Gamma$ में आता है), और $\Gamma \Sequent \Delta,
   !A$ भी अभिगृहीति है। यदि $n = \pheight{\pi} >0$, तो !!{proof}~$\pi$ का कोई
   अंतिम निगमन है। उपयोग हुए नियम के अनुसार स्थितियाँ अलग करते हैं। केवल एक
   उदाहरण दें: मान लें कि अंतिम निगमन $\RightR{\land}$ था। तब $\Delta =

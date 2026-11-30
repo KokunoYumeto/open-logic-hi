@@ -39,7 +39,7 @@ $\Th{PA}$,~$!G_\Th{PA}$ को !!{derive} नहीं करता।'' यद�
 \OCon[\Th{PA}] \lif \lnot \OProv[\Th{PA}](\gn{!G_\Th{PA}}).
 \]
 अब मान लें $\Th{PA}$,~$\OCon[\Th{PA}]$ को !!{derive} करता है। तब वह
-$\lnot \Prov[\Th{PA}](\gn{!G_\Th{PA}})$ को !!{derive} करता है। किंतु
+$\lnot \OProv[\Th{PA}](\gn{!G_\Th{PA}})$ को !!{derive} करता है। किंतु
 चूँकि $!G_\Th{PA}$ ग्योडेल (G\"odel) वाक्य है, यह $!G_\Th{PA}$ के समतुल्य है। अतः
 $\Th{PA}$,~$!G_\Th{PA}$ को !!{derive} करता है।
 
@@ -53,6 +53,9 @@ $\OCon[\Th{PA}]$ को !!{derive} नहीं कर सकता।
 इससे दिखेगा कि $\Th{PA}$,~$\OCon[\Th{PA}]$ को !!{derive} नहीं करता। यहाँ
 $\Th{PA}$ के भीतर प्रमाण की रूपरेखा है। (सरलता के लिए हम $\Th{PA}$ के
 अधोलेख हटा देते हैं।)
+चूँकि $\Th{PA}$, $\eq[0][1]\liff\lfalse$ को सिद्ध करता है, प्रतिबंध P1
+और P2 उनके सिद्धता-कथनों की संगत समतुल्यता देते हैं। अतः $\Th{PA}$,
+$\OCon\liff\lnot\OProv(\gn{\lfalse})$ को सिद्ध करता है।
 \begin{align}
 & {}!G \liff \lnot \OProv(\gn{!G}) \ollabel{G2-1}\\
 & \qquad\text{$!G$ ग्योडेल (G\"odel) वाक्य है}\notag \\
@@ -79,8 +82,8 @@ $\Th{PA}$ के भीतर प्रमाण की रूपरेखा �
 & \OProv(\gn{!G}) \lif \OProv(\gn{\lfalse}) \ollabel{G2-8}\\
   & \qquad \text{\olref{G2-6} और \olref{G2-7} से, तर्क द्वारा}\notag\\
 & \OCon \lif \lnot \OProv(\gn{!G}) \ollabel{G2-9}\\
-  & \qquad\text{\olref{G2-8} का प्रतिधनात्मक रूप और
-  $\OCon \ident \lnot \OProv(\gn{\lfalse})$}\notag \\
+  & \qquad\text{\olref{G2-8} का प्रतिधनात्मक रूप और सिद्ध समतुल्यता}\notag \\
+  & \qquad\text{$\OCon \liff \lnot \OProv(\gn{\lfalse})$}\notag \\
 & \OCon \lif !G \notag\\
   & \qquad\text{\olref{G2-1} और \olref{G2-9} से, तर्क द्वारा।}\notag
 \end{align}
@@ -93,7 +96,7 @@ $!A \lif (!B \lif !C), !A \lif !B \Proves !A \lif !C$ का।
 $\OProv(\gn{!A \lif !B}) \lif
 (\OProv(\gn{!A}) \lif \OProv(\gn{!B}))$ पर निर्भर करता है। पहले में
 $!A \ident !G$ और $!B \ident \OProv(\gn{!G}) \lif \lfalse$; दूसरे में
-$!A \ident \OProv(\gn{G})$ और $!B \ident \lfalse$।
+$!A \ident \OProv(\gn{!G})$ और $!B \ident \lfalse$।
 
 द्वितीय अपूर्णता-प्रमेय का अधिक अमूर्त रूप यह है:
 

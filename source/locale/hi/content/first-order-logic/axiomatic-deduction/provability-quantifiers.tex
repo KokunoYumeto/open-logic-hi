@@ -27,12 +27,13 @@ $\Gamma$ या $!A(x)$ में नहीं आता, और $\Gamma \Proves
 \begin{proof}
 निगमन प्रमेय से $\Gamma \Proves \ltrue \lif !A(c)$। चूँकि $c$, $\Gamma$
 या~$\top$ में नहीं आता, इसलिए $\Gamma \Proves
-\ltrue \lif \lforall[x][!A(x)]$ मिलता है। निगमन प्रमेय से फिर $\Gamma \Proves
-\lforall[x][!A(x)]$।
+\ltrue \lif \lforall[x][!A(x)]$ मिलता है। \olref[prp]{ax:ltrue} से $\Proves \ltrue$ है, इसलिए \olref[ded]{prop:mp} से
+$\Gamma \Proves \lforall[x][!A(x)]$ मिलता है।
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
+किसी भी बंद पद~$t$ के लिए:
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
 

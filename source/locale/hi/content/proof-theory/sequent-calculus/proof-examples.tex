@@ -11,7 +11,7 @@
 \olsection{प्रमाणों के उदाहरण}
 
 अनुक्रमों के !!{proof}s देने के लिए सामान्यतः अंतिम अनुक्रम से ऊपर की ओर काम
-करना सुविधाजनक होता है: उसमें किसी !!a{formula} को सक्रिय !!{formula} चुनें,
+करना सुविधाजनक होता है: उसमें किसी !!a{formula} को प्रमुख !!{formula} चुनें,
 अनुक्रम के ऊपर अनुरूपी नियम के आधार-वाक्य लिखें, और अभिगृहीतियों तक पहुँचने
 तक यही प्रक्रिया दोहराएँ। उदाहरणतः, मान लें कि हमें यह अनुक्रम सिद्ध करना है:
 \[(!C \land !D) \lif !E \Sequent !C \lif (!D \lif !E)\]
@@ -22,14 +22,14 @@ $!C \lif (!D \lif !E)$ पर विचार करें: यह $!A \lif !B$ 
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \Gamma \fCenter \Delta, !A \lif !B $
 \DisplayProof\]
-यह संकेत मिलता है कि हमें $\Gamma = \{!C \lif (!D \lif !E)\}$, $\Delta =
+यह संकेत मिलता है कि हमें $\Gamma = \{(!C \land !D) \lif !E\}$, $\Delta =
 \emptyset$, $!A \ident !C$ और $!B \ident !D \lif !E$ लेना चाहिए। अतः प्रमाण
 का अंतिम निगमन यह हो सकता है:
 \[\Axiom$ !C, (!C \land !D) \lif !E \fCenter !D \lif !E$
 \RightLabel{\RightR{\lif}}
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof\]
-यदि हम $!D \lif !E$ को सक्रिय सूत्र मानकर यही विचार दोहराएँ, तो मिलता है:
+यदि हम $!D \lif !E$ को प्रमुख सूत्र मानकर यही विचार दोहराएँ, तो मिलता है:
 \[\Axiom$ !D, !C, (!C \land !D) \lif !E \fCenter !E$
 \RightLabel{\RightR{\lif}}
 \UnaryInf$!C, (!C \land !D) \lif !E \fCenter !D \lif !E$
@@ -61,7 +61,7 @@ $\RightR{\land}$ नियम उपयोग करने पर हमें �
 \RightLabel{\RightR{\land}}
 \BinaryInf$!D, !C \fCenter !E, !C \land !D$
 \Axiom$!D, !C, !E \fCenter !E$
-\RightLabel{\RightR{\lif}}
+\RightLabel{\LeftR{\lif}}
 \BinaryInf$ !D, !C, (!C \land !D) \lif !E \fCenter !E$
 \RightLabel{\RightR{\lif}}
 \UnaryInf$!C, (!C \land !D) \lif !E \fCenter !D \lif !E$
@@ -84,6 +84,7 @@ $\RightR{\land}$ नियम उपयोग करने पर हमें �
 \UnaryInf$!D, !C \fCenter !C$
 \RightLabel{\RightR{\Weakening}}
 \UnaryInf$!D, !C \fCenter !E, !C$
+\DisplayProof
 \]
 कुल मिलाकर, \Log{G1c} में हमारा !!a{proof} इस प्रकार दिखता है:
 \[
@@ -101,7 +102,7 @@ $\RightR{\land}$ नियम उपयोग करने पर हमें �
 \BinaryInf$!D, !C \fCenter !E, !C \land !D$
 \Axiom$!E \fCenter !E$
 \RightLabel{\LeftR{\Weakening}}
-\UnaryInf$!C, !E \fCenter !C$
+\UnaryInf$!C, !E \fCenter !E$
 \RightLabel{\LeftR{\Weakening}}
 \UnaryInf$!D, !C, !E \fCenter !E$
 \RightLabel{\LeftR{\lif}}
@@ -120,12 +121,12 @@ $\RightR{\land}$ नियम उपयोग करने पर हमें �
 \Log{G3c} में अभिगृहीतियाँ $!A, \Gamma \Sequent \Delta, !A$ रूप के अनुक्रम
 हैं, जहाँ $!A$ परमाण्विक होना चाहिए। अतः यद्यपि $!D, !C \Sequent !E, !C$,
 \Log{G3c} की अभिगृहीति जैसा दिखता है ($\Gamma = \{!D\}$; $\Delta = \{!E\}$),
-वह \emph{वास्तव में} तभी अभिगृहीति है जब $!C$ सचमुच परमाण्विक हो। हमारा
-प्रमाण-खंड \Log{G3c} में तभी पूरा प्रमाण है जब $!C$, $!D$ और $!E$ परमाण्विक
+यदि $!C$ सचमुच परमाण्विक है, तो वह निश्चित रूप से अभिगृहीति है। हमारा
+प्रमाण-खंड \Log{G3c} में पूरा प्रमाण है यदि $!C$, $!D$ और $!E$ परमाण्विक
 !!{formula}s हों।
 
 यद्यपि कठोर अर्थ में हमने यह नहीं दिखाया कि
-\[\Log{G1c} \Proves (!C \land !D) \lif !E \fCenter !C \lif (!D \lif
+\[\Log{G3c} \Proves (!C \land !D) \lif !E \fCenter !C \lif (!D \lif
 !E),\] फिर भी व्यवहार में हमें इतना ही करना है (और हम इतना ही कर सकते हैं)।
 कारण यह है कि $!A, \Gamma \Sequent \Delta, !A$ रूप का हर अनुक्रम \Log{G3c}
 में सिद्ध किया जा सकता है, भले ही स्वयं $!A$ परमाण्विक न हो। इसे हम $!A$ की
@@ -135,16 +136,17 @@ $\RightR{\land}$ नियम उपयोग करने पर हमें �
 !!a{formula} की \emph{गहराई}~$\depth{!A}$ इस प्रकार परिभाषित है:
 \begin{enumerate}
   \item यदि $!A$ परमाण्विक है, तो $\depth{!A} = 0$।
-  \item यदि $!A \ident \lnot !B$, $!A \ident \lforall[x][A]$, अथवा
-  $!A \ident \lexists[x][A]$, तो $\depth{!A} = \depth{!B} + 1$।
+  \item यदि $!A \ident \lnot !B$, $!A \ident \lforall[x][!B]$, अथवा
+  $!A \ident \lexists[x][!B]$, तो $\depth{!A} = \depth{!B} + 1$।
   \item यदि $!A \ident (!B \land !C)$, $(!B \lor !C)$, अथवा $(!B \lif
   !C)$, तो $\depth{!A} = \max(\depth{!B},\depth{!C}) + 1$।
 \end{enumerate}
 \end{defn}
 
 यह सिद्ध करना कठिन नहीं कि किसी भी पद~$t$ के लिए $\depth{A(x)} =
-\depth{A(t)}$। हमारे लिए महत्त्वपूर्ण तथ्य यह है कि किसी भी नियम में प्रमुख
-!!{formula} की गहराई सक्रिय !!{formula}s की गहराई से सदैव अधिक होती है।
+\depth{A(t)}$। हमारे लिए महत्त्वपूर्ण तथ्य यह है कि किसी भी तार्किक नियम में प्रमुख
+!!{formula} की गहराई, प्रमुख !!{formula} की ज्यों-की-त्यों रखी गई प्रतियों
+के अलावा अन्य सक्रिय !!{formula}s की गहराई से अधिक होती है।
 उदाहरणतः हमारे पास है:
 \begin{align*}
 \depth{P(x)} = \depth{P(a)} & = 0,\\
@@ -164,7 +166,7 @@ $\RightR{\land}$ नियम उपयोग करने पर हमें �
   और $!A \Sequent !A$ पहले से अपेक्षित रूप का \Log{G1c}-!!{proof} है। यदि
   $\depth{!A} > 0$, तो $!A$ कम गहराई वाले !!{formula}s से बना है, जैसे
   $!A \ident \lnot !B$, $!A \ident (!B \land !C)$, अथवा $!A \ident
-  \lforall[x][A(x)]$। आगमन परिकल्पना है कि $\depth{!D} < \depth{!A}$ वाले
+  \lforall[x][!B(x)]$। आगमन परिकल्पना है कि $\depth{!D} < \depth{!A}$ वाले
   सभी $!D$ के लिए परमाण्विक अभिगृहीतियों से $\Log{G1c} \Proves !D \Sequent
   !D$।
 
@@ -191,26 +193,26 @@ $\RightR{\land}$ नियम उपयोग करने पर हमें �
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!B, \fCenter !B$
+  \Deduce$!B \fCenter !B$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !B$
+  \UnaryInf$!B, !C \fCenter !B$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C\fCenter !B$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !B \land !C \fCenter !B$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!C, \fCenter !C$
+  \Deduce$!C \fCenter !C$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !C$
+  \UnaryInf$!B, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !B \land !C \fCenter !C$
   \RightLabel{\RightR{\land}}
-  \BinaryInf$!B \land !C \fCenter !B \land !C$
+  \BinaryInf$!B \land !C, !B \land !C \fCenter !B \land !C$
   \RightLabel{\LeftR{\Contraction}}
-  \UnaryInf$!B \land !C \fCenter !B$
+  \UnaryInf$!B \land !C \fCenter !B \land !C$
   \DisplayProof
   \]
 
@@ -253,13 +255,15 @@ $\RightR{\land}$ नियम उपयोग करने पर हमें �
 \DisplayProof
 \]
 फिर भी, कुछ अनुक्रम प्रणालियों में यह काम नहीं करता। अंतःप्रज्ञात्मक अनुक्रम
-कलन \Log{G1i}, \Log{G1c} जैसा है, बस उसमें हर अनुक्रम की दाईं ओर अधिकतम एक
-!!{formula} होने का प्रतिबंध है। यदि $\Delta = \emptyset$, तो पहला !!{proof}
+कलन \Log{G1i} में हर अनुक्रम की दाईं ओर अधिकतम एक !!{formula} होने का
+प्रतिबंध है। इसमें $\LeftR{\lif}$ का पहला आधार-वाक्य भी पार्श्व अनुवर्ती
+के बिना $\Gamma \Sequent !A$ कर दिया जाता है। यदि उप-!!{proof}~$\pi_1$
+के प्रत्येक अनुवर्ती में अधिकतम एक !!{formula} हो, तो पहला !!{proof}
 \Log{G1i} में भी !!a{proof} होगा, किंतु दूसरा नहीं, क्योंकि एक अनुक्रम की
 दाईं ओर $!B$ और~$\lnot !B$ दोनों हैं।
 
 ध्यान दें कि $!A \ident \lforall[x][!B(x)]$ की स्थिति में \Log{G1c} में भी
-हम नियमों का वैकल्पिक क्रम उपयोग नहीं कर सकते थे। निम्न \emph{!!a{proof}
+हम नियमों का वैकल्पिक क्रम उपयोग नहीं कर सकते थे। यदि $x$,~$!B(x)$ में मुक्त आता है, तो निम्न \emph{!!a{proof}
 नहीं है}:
   \[
   \AxiomC{}
@@ -271,7 +275,7 @@ $\RightR{\land}$ नियम उपयोग करने पर हमें �
   \UnaryInf$\lforall[x][!B(x)] \fCenter \lforall[x][!B(x)]$
   \DisplayProof
 \]
-क्योंकि~$\RightR{\lforall}$ का आइगेनचर प्रतिबंध भंग होता है।
+क्योंकि तब~$\RightR{\lforall}$ का आइगेनचर प्रतिबंध भंग होता है।
 
 \begin{prop}\ollabel{prop:G3c-axioms}
 $!A, \Gamma \Sequent \Delta, !A$ रूप का प्रत्येक अनुक्रम ($!A$ का परमाण्विक
@@ -285,12 +289,12 @@ $!A, \Gamma \Sequent \Delta, !A$ रूप का प्रत्येक अ�
 \Log{G3c} की अभिगृहीति है।
 
 अब मान लें कि $n>0$। फिर हम स्थितियाँ अलग करते हैं। आगमन परिकल्पना है: ऐसे
-सभी $D!$ के लिए जिनमें $\depth{!D} < n$, और सभी $\Pi$ तथा $\Lambda$ के लिए,
+सभी $!D$ के लिए जिनमें $\depth{!D} < n$, और सभी $\Pi$ तथा $\Lambda$ के लिए,
 $\Log{G3c} \Proves !D, \Pi \Sequent \Lambda, !D$। यहाँ $!A \ident (!B
 \land !C)$ की स्थिति है। हम आगमन परिकल्पना का दो बार उपयोग करते हैं: एक बार
 $!D = !B$, $\Pi = !C, \Gamma$ और $\Lambda = \Delta$ के लिए, जिससे $!B, !C,
 \Gamma \Sequent \Delta, !B$ का !!a{proof}~$\pi_1$ मिलता है; और एक बार $!D
-= !C$, $\Pi = !B, \Lambda$ और $\Lambda = \Delta$ के लिए, जिससे $!B, !C,
+= !C$, $\Pi = !B, \Gamma$ और $\Lambda = \Delta$ के लिए, जिससे $!B, !C,
 \Gamma \Sequent \Delta, !C$ का !!a{proof}~$\pi_2$ मिलता है। यह~$!B \land
 !C, \Gamma \Sequent \Delta, !B \land !C$ का !!{proof} है:
 \[
@@ -309,7 +313,7 @@ $!D = !B$, $\Pi = !C, \Gamma$ और $\Lambda = \Delta$ के लिए, जि
 \DisplayProof
 \]
 
-$!A \ident \lforall[x][!B(x)]$ के लिए ऐसा !!a{constant} चुनें जो
+$!A \ident \lforall[x][!B(x)]$ के लिए ऐसा !!a{constant}~$c$ चुनें जो
 ~$\lforall[x][!B(x)]$, $\Gamma$ या~$\Delta$ में न आता हो। $!D = !B(c)$,
 $\Pi = \lforall[x][!B(x)], \Gamma$ और $\Lambda = \Delta$ के लिए आगमन
 परिकल्पना लागू करें। इससे $!B(c), \lforall[x][!B(x)], \Gamma \Sequent

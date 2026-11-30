@@ -12,7 +12,7 @@
 
 \begin{explain}
   पूर्णता प्रमेय का प्रमाण केवल यह नहीं दिखाता कि यदि $\Entails !A$, तो
-  $\Proves !A$; यदि $\Entails/ A$, तो वह हमें $!A$ के प्रतिप्रतिरूप बनाने
+  $\Proves !A$; यदि $\Entails/ !A$, तो वह हमें $!A$ के प्रतिप्रतिरूप बनाने
   की विधि भी देता है। $\Log{K}$ की स्थिति में यह विधि एक \emph{निर्णय
     प्रक्रिया} बनाती है। मान लें $\Entails/ !A$। तब
   \olref[cpl]{prop:complete-tableau} का प्रमाण पूर्ण !!{tableau} बनाने की
@@ -23,9 +23,9 @@
   केवल
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     और }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}
-  \iftag{notprvBox,notprvDiamond}{नियम}{नियमों} से उत्पन्न होते हैं; और
-  \iftag{notprvBox,notprvDiamond}{उसे}{उन्हें} भी केवल एक बार लगाना होता
-  है (और एक ही नया उपसर्ग उत्पन्न होता है)।
+  \iftag{notprvBox,notprvDiamond}{नियम}{नियमों} से उत्पन्न होते हैं। प्रत्येक
+  लागू होने वाले नियम को केवल एक बार लगाना पर्याप्त है (और वह एक ही नया
+  उपसर्ग उत्पन्न करता है)।
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     और }\iftag{prvDiamond}{$\TRule{\False}{\Diamond}$}{} को संभवतः अनेक
   बार लगाना होता है, किंतु प्रत्येक उपसर्ग के लिए केवल एक बार; और केवल
@@ -36,8 +36,8 @@
   \olref[cpl]{thm:tableau-completeness} का प्रमाण हमें ऐसा स्पष्ट प्रतिरूप
   देता है जो उपसर्गयुक्त !!{formula}ों के मूल समुच्चय को संतुष्ट करता है।
   अतः केवल यही नहीं कि यदि $\Gamma \Entails !A$, तो कोई संवृत !!{tableau}
-  है और $\Gamma \Proves !A$; यदि हम संवृत !!{tableau} उचित ढंग से खोजें और
-  अंत में कोई ``पूर्ण'' !!{tableau} पाएँ, तो हमें केवल $\Gamma \Entails/
+  है और $\Gamma \Proves !A$; बल्कि यदि हम परिमित $\Gamma$ के लिए संवृत
+  !!{tableau} उचित ढंग से खोजें और कोई खुली पूर्ण शाखा पाएँ, तो हमें केवल $\Gamma \Entails/
   !A$ का ज्ञान ही नहीं होगा, बल्कि हम वास्तव में प्रतिप्रतिरूप बना सकेंगे।
 \end{explain}
 
@@ -70,7 +70,7 @@
   \end{oltableau}
   निस्संदेह !!{tableau} अभी पूरा नहीं हुआ है। अगले चरण में हम बिना सही-चिह्न
   वाली एकमात्र पंक्ति पर विचार करते हैं: पंक्ति~$2$ का उपसर्गयुक्त
-  !!{formula} $\sFmla{\True}{\Box(p \lor q)}[1]$। संवृत टैब्लो का निर्माण
+  !!{formula} $\sFmla{\True}{\Box(p \lor q)}[1]$। पूर्ण टैब्लो का निर्माण
   कहता है कि शाखा पर प्रयुक्त प्रत्येक उपसर्ग, अर्थात् $1.1$ और $1.2$
   दोनों, के लिए $\TRule{\True}{\Box}$ नियम लगाएँ:
   \begin{oltableau}
@@ -199,11 +199,11 @@
   \end{oltableau}
   निस्संदेह !!{tableau} अभी पूरा नहीं हुआ है। अगले चरण में हम बिना सही-चिह्न
   वाली एकमात्र पंक्ति पर विचार करते हैं: पंक्ति~$3$ का उपसर्गयुक्त
-  !!{formula} $\sFmla{\True}{\Diamond(p \land q)}[1]$। संवृत टैब्लो का
+  !!{formula} $\sFmla{\False}{\Diamond(p \land q)}[1]$। पूर्ण टैब्लो का
   निर्माण कहता है कि शाखा पर प्रयुक्त प्रत्येक उपसर्ग, अर्थात् $1.1$ और
-  $1.2$ दोनों, के लिए $\TRule{\True}{\Diamond}$ नियम लगाएँ:
+  $1.2$ दोनों, के लिए $\TRule{\False}{\Diamond}$ नियम लगाएँ:
   \begin{oltableau}
-    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
+    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -278,7 +278,7 @@
   उपसर्ग), अभिगम्यता संबंध $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$,
   तथा नियतन $V(p) = \{1.1\}$ (क्योंकि पंक्ति~6 में
   $\sFmla{\True}{p}[1.1]$ है) और $V(q) = \{1.2\}$ (क्योंकि पंक्ति~7
-  में $\sFmla{\True}{q}[1.1]$ है) हैं। प्रतिरूप को
+  में $\sFmla{\True}{q}[1.2]$ है) हैं। प्रतिरूप को
   \olref{fig:counter-Diamond} में चित्रित किया गया है, और आप सत्यापित कर
   सकते हैं कि वह $(\Diamond p \land \Diamond q) \lif \Diamond (p \land
   q)$ का प्रतिप्रतिरूप है।

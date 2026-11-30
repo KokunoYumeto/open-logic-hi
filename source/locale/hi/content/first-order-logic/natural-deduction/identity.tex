@@ -64,7 +64,8 @@ $\lforall[x][\lforall[y][(\eq[x][y] \lif
 \intertext{और जिस !!{sentence} से इसे व्युत्पन्न करते हैं, वह है:}
 & \lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]
 \end{align*}
-हम !!{derivation} को पीछे की ओर निर्मित करते हैं:
+ऐसे अलग-अलग स्थिरांक $a$, $b$, $c$ चुनें जो प्रदर्शित पूर्वाधार में या
+$!A(x)$ में न आते हों। हम !!{derivation} को पीछे की ओर निर्मित करते हैं:
 \begin{prooftree}
 \AxiomC{$\lexists[x][\lforall[y][(!A(y) \lif \eq[y][x])]]
 \quad \Discharge{!A(a) \land !A(b)}{1}$}

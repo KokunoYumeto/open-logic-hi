@@ -1,6 +1,6 @@
 % Part: first-order-logic
 % Chapter: syntax-and-semantics
-% Section: substitution
+% Section: extensionality
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -14,7 +14,7 @@
 विस्तारात्मकता, जिसे कभी-कभी प्रासंगिकता भी कहते हैं, अनौपचारिक रूप से इस
 प्रकार कही जा सकती है: किसी !!{formula}~$!A$ की, किसी
 !!a{structure}~$\Struct M$ में किसी !!a{variable} नियतन~$s$ के सापेक्ष
-संतुष्टि को प्रभावित करने वाले एकमात्र कारक !!{domain} का आकार और वे नियतन हैं जो~$\Struct M$
+संतुष्टि को प्रभावित करने वाले एकमात्र कारक !!{domain} और वे नियतन हैं जो~$\Struct M$
 और~$s$,~$!A$ में वास्तव में आने वाले भाषा के अवयवों को देते हैं।
 
 विस्तारात्मकता का एक तात्कालिक परिणाम यह है कि जहाँ दो !!{structure}s
@@ -37,7 +37,7 @@
 \end{prop}
 
 \begin{proof}
-  पहले ($t$ पर आगमन द्वारा) सिद्ध कीजिए कि प्रत्येक पद के लिए
+  पहले ($t$ पर आगमन द्वारा) सिद्ध कीजिए कि प्रत्येक ऐसे पद के लिए जिसके अचर और फलन-चिह्न~$!A$ में आते हैं
   $\Value{t}{M_1}[s] = \Value{t}{M_2}[s]$। फिर अभी सिद्ध दावे का उपयोग
   आगमन के आधार में (जहाँ~$!A$ परमाण्विक है) करते हुए~$!A$ पर आगमन से
   प्रतिज्ञप्ति सिद्ध कीजिए।
@@ -88,7 +88,7 @@
 
 \item यदि $t \ident \Atom{f}{t_1,\dots,t_n}$, तो हमारे पास:
 \begin{multline*}
-  \Value{\Subst{t}{t'}{x}}{M}[s]  = \\
+  \Value{\Subst{t}{t'}{x}}{M}[s]  \\
   \begin{aligned}[b]
 & = \Value{\Atom{f}{\Subst{t_1}{t'}{x}, \dots, \Subst{t_n}{t'}{x}}}{M}[s]\\
 & \qquad    \text{$\Subst{t}{t'}{x}$ की परिभाषा से}\\

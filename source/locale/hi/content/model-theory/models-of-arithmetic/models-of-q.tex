@@ -1,6 +1,6 @@
 % Part: model-theory
 % Chapter: models-of-arithmetic
-% Section: non-standard-models
+% Section: models-of-q
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -108,7 +108,7 @@ $\Sat{K}{\lforall[x][\lforall[y][\eq[(x + y')][(x + y)']]]}$ थोड़ा अ
 (x \nsplus a^\nssucc) & = (x \nsplus a) = a = a^\nssucc = (x \nsplus a)^\nssucc
 \intertext{शेष स्थिति तब है जब $y \in \Domain{K}$, किंतु $x =
   a$। यहाँ हमें इस आधार पर स्थितियाँ अलग करनी होंगी कि $y =
-  n$ मानक है या $y = b$:}
+  n$ मानक है या $y = a$:}
 (a \nsplus n^\nssucc) & = (a \nsplus (n+1)) = a = a^\nssucc = (a \nsplus n)^\nssucc\\
 (a \nsplus a^\nssucc) & = (a \nsplus a) = a = a^\nssucc = (a \nsplus a)^\nssucc
 \end{align*}
@@ -142,7 +142,7 @@ $\Struct{K}$,~$\Th{Q}$ के शेष अभिगृहीतों को �
 \begin{ex}
 \ollabel{ex:model-L-of-Q} उस !!{structure}~$\Struct{L}$ पर विचार करें जिसका
 प्रांत $\Domain{L} = \Nat \cup \{a, b\}$ है और जिसकी व्याख्याएँ
-$\Assign{\prime}{L} = \nssucc$, $\Assign{+}{L} = \nsplus$ निम्न से दी
+$\Assign{\Obj{0}}{L} = 0$, $\Assign{\prime}{L} = \nssucc$, $\Assign{+}{L} = \nsplus$ निम्न से दी
 गई हैं:
 \[
 \begin{array}{c|c}
@@ -175,7 +175,7 @@ x^\nssucc = (x \nsplus y)^\nssucc$। यदि $x$ और $y$ दोनों �
 \begin{align*}
 &  a \nsplus a^\nssucc  = b = b^\nssucc = (a \nsplus a)^\nssucc\\
 &  b \nsplus b^\nssucc  = a = a^\nssucc = (b \nsplus b)^\nssucc\\
-&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus y)^\nssucc\\
+&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus a)^\nssucc\\
 &  a \nsplus b^\nssucc  = a = a^\nssucc = (a \nsplus b)^\nssucc\\
 \intertext{यदि $x$ मानक, किंतु $y$ अमानक हो, तो हमारे पास}
 &  n \nsplus a^\nssucc  = n \nsplus a = b = b^\nssucc = (n \nsplus a)^\nssucc\\

@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: models-of-arithmetic
 % Section: models-of-pa
 
@@ -54,7 +54,7 @@ $\Th{PA}$ निम्न को सिद्ध करता है:
 \begin{enumerate}
 \item $\lforall[x][\lnot x < x]$
 \item $\lforall[x][\lforall[y][\lforall[z][((x < y \land y < z) \lif x < z)]]]$
-\item $\lforall[x][\lforall[y][((x < y \lor y < x) \lor \eq[x][y]))]]$
+\item $\lforall[x][\lforall[y][((x < y \lor y < x) \lor \eq[x][y])]]$
 \end{enumerate}
 \end{proof}
 
@@ -62,7 +62,7 @@ $\Th{PA}$ निम्न को सिद्ध करता है:
 \ollabel{prop:M-discrete} $\nszero$,~$\Domain{M}$ का $\nsless$-क्रम में
 सबसे छोटा !!{element} है। किसी भी $x$ के लिए $x \nsless
 x^\nssucc$, और
-$x^\nssucc$ इस गुण वाला $\nsless$-सबसे छोटा !!{element} है। किसी भी $x$
+$x^\nssucc$ इस गुण वाला $\nsless$-सबसे छोटा !!{element} है। $\nszero$ से भिन्न किसी भी $x$
 के लिए एक अद्वितीय $y$ ऐसा है कि $y^\nssucc = x$। (हम~$y$ को
 ~$x$ का,~$\Struct{M}$ में, “पूर्ववर्ती” कहते हैं और इसे~$^\nssucc x$ से
 निरूपित करते हैं।)
@@ -113,9 +113,9 @@ $y \in \Domain{M}$ के समुच्चय के रूप में अ�
 \end{prop}
 
 \begin{proof}
-स्पष्टतः ऐसा समुच्चय~$[x]$ सदैव अस्तित्व में है, क्योंकि प्रत्येक
-!!{element}~$y$,~$\Domain{M}$ में, एक अद्वितीय परवर्ती~$y^\nssucc$ और एक अद्वितीय
-पूर्ववर्ती~$^\nssucc y$ है। क्रमागत !!{element}s $y$, $y^\nssucc$ के लिए
+स्पष्टतः ऐसा समुच्चय~$[x]$ सदैव अस्तित्व में है, क्योंकि $\Domain{M}$ के प्रत्येक अमानक
+!!{element}~$y$ का एक अद्वितीय परवर्ती~$y^\nssucc$ और एक अद्वितीय
+पूर्ववर्ती~$^\nssucc y$ है; ये दोनों भी अमानक हैं। क्रमागत !!{element}s $y$, $y^\nssucc$ के लिए
 $y \nsless y^\nssucc$, और $y^\nssucc$ वह $\nsless$-सबसे छोटा
 !!{element} है~$\Domain{M}$ का, जिससे $y$, $\nsless$-छोटा है। चूँकि
 सदैव $^\nssucc y \nsless y$ और $y \nsless y^\nssucc$, इसलिए $[x]$ में
@@ -176,7 +176,7 @@ $u \nsless v$।
 
 \begin{explain}
 इसका अर्थ है कि स्वयं खंडों को ऐसे क्रमित किया जा सकता है जो $\nsless$ का
-सम्मान करे: $[x] \nsless [y]$ तभी और केवल तभी जब $x \nsless y$, अथवा
+सम्मान करे: $[x] \nsless [y]$ तभी और केवल तभी जब $[x] \neq [y]$ और $x \nsless y$, अथवा
 समतुल्य रूप से, जब $u \nsless v$ किसी भी $u \in [x]$ और $v \in [y]$ के
 लिए। स्पष्टतः मानक खंड $[0]$ सबसे छोटा खंड है। वह किसी अमानक खंड
 को प्रतिच्छेद नहीं करता, और कोई दो अमानक खंड भी परस्पर प्रतिच्छेद नहीं करते।
@@ -217,7 +217,7 @@ $\Th{PA} \Proves \lforall[x][\lexists[y][(\eq[(y+y)][x] \lor
 \end{proof}
 
 \begin{prop}
-कोई सबसे बड़ा खंड नहीं है।
+यदि $\Struct{M}$ अमानक है, तो कोई सबसे बड़ा खंड नहीं है।
 \end{prop}
 
 \begin{proof}
@@ -237,7 +237,7 @@ $\Th{PA} \Proves \lforall[x][\lexists[y][(\eq[(y+y)][x] \lor
 \begin{proof}
 मान लें कि $x \nsless y$। पहले की तरह $x \nsplus y$ दो से विभाज्य है
 (संभवतः शेषफल सहित): कोई $z \in \Domain{M}$ ऐसा है कि या तो
-$x \oplus y = z \oplus z$ या $x \oplus y = (z \oplus
+$x \nsplus y = z \nsplus z$ या $x \nsplus y = (z \nsplus
 z)^\nssucc$। अवयव $z$,~$x$ और~$y$ का “औसत” है, और $x
 \nsless z$ तथा
 $z \nsless y$।
@@ -252,8 +252,9 @@ $[x] \neq [z]$ और $[z]
 \end{prob}
 
 \begin{explain}
-इसलिए अमानक खंड परिमेय संख्याओं की तरह क्रमित हैं: वे अंतबिंदु-रहित
-!!a{denumerable} सघन रैखिक क्रम बनाते हैं। यह दिखाया जा सकता है कि ऐसे कोई
+यदि $\Struct{M}$ अमानक है, तो उसके अमानक खंड अंतबिंदु-रहित सघन रैखिक
+क्रम बनाते हैं। यदि $\Struct{M}$ !!{enumerable} भी है, तो यह क्रम
+!!{denumerable} है और इसलिए परिमेय संख्याओं की तरह क्रमित है। यह दिखाया जा सकता है कि ऐसे कोई
 भी दो !!{denumerable} क्रम समरूपी होते हैं। इससे निष्कर्ष निकलता है
 कि सत्य अंकगणित के किन्हीं दो !!{enumerable} अमानक प्रतिरूपों $\Struct{M}_1$ और
 $\Struct{M_2}$ के, केवल $<$ और $=$ वाली भाषा तक न्यूनीकृत रूप समरूपी होते
