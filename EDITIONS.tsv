@@ -1,0 +1,3 @@
+langid	name	language_tag	repository	newest_release	format	file	url
+hi	Hindi	hi-Deva-IN	https://github.com/KokunoYumeto/open-logic-hi	HI-OLP-PUB-0011	PDF	00_OpenLogic_hi-Deva-IN_reader.pdf	https://github.com/KokunoYumeto/open-logic-hi/releases/download/HI-OLP-PUB-0011/00_OpenLogic_hi-Deva-IN_reader.pdf
+hi	Hindi	hi-Deva-IN	https://github.com/KokunoYumeto/open-logic-hi	HI-OLP-PUB-0011	ZIP	01_OpenLogic_hi-Deva-IN_sources_and_provenance.zip	https://github.com/KokunoYumeto/open-logic-hi/releases/download/HI-OLP-PUB-0011/01_OpenLogic_hi-Deva-IN_sources_and_provenance.zip

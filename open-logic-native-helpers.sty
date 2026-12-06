@@ -1,0 +1,14 @@
+% Native helper names; new adapter code MIT. Existing native words retain their source licence.
+\providecommand*\OLPNativeHelperNames{}
+\renewcommand*\OLPNativeHelperNames{%
+\renewcommand*\stageshier{\emph{चरण मूलभूत हैं}}%
+\renewcommand*\stagesord{\emph{चरण क्रमित हैं}}%
+\renewcommand*\stagesacc{\emph{चरण संचयी हैं}}%
+\renewcommand*\stagessucc{\emph{चरण आगे बढ़ते रहते हैं}}%
+\renewcommand*\stagesinf{\emph{चरण अनंतता तक पहुँचते हैं}}%
+\renewcommand*\limofsize{\emph{आकार-परिसीमन}}%
+\renewcommand*\stagesinex{\emph{चरण अक्षय हैं}}%
+\renewcommand*\stagescofin{\emph{समुच्चय द्वारा सूचकांकित हर चरण-परिवार से आगे चरण हैं}}%
+}
+\AddToHook{begindocument/end}[olp-native-helper-names]{\OLPNativeHelperNames}
+\expandafter\addto\csname extrashindi\endcsname{\OLPNativeHelperNames}

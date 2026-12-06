@@ -1,0 +1,246 @@
+{
+  "language": "hi",
+  "bindings": [
+    {
+      "helper": "stageshier",
+      "english": "Stages-are-key",
+      "translation": "चरण मूलभूत हैं",
+      "macro_body": "\\emph{चरण मूलभूत हैं}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "05cb333c075aedf0853c85aaf984b2761d5df94eeecac026fb84d051cf63ce9a",
+        "line": 12,
+        "excerpt": "\\item[] \\stageshier. प्रत्येक समुच्चय किसी चरण पर बनता है।\n",
+        "origin": "source/locale/hi/content/set-theory/z/story.tex",
+        "origin_sha256": "05cb333c075aedf0853c85aaf984b2761d5df94eeecac026fb84d051cf63ce9a"
+      },
+      "components": {
+        "stage_noun": "चरण",
+        "source_phrase_components": "stage(s); foundational role in the displayed account of set formation",
+        "native_label": "चरण मूलभूत हैं"
+      },
+      "mapping": "The same \\stageshier control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesord",
+      "english": "Stages-are-ordered",
+      "translation": "चरण क्रमित हैं",
+      "macro_body": "\\emph{चरण क्रमित हैं}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "05cb333c075aedf0853c85aaf984b2761d5df94eeecac026fb84d051cf63ce9a",
+        "line": 13,
+        "excerpt": "\\item[] \\stagesord. चरण क्रमित हैं: कुछ दूसरे चरणों से \\emph{पहले} आते\nहैं।\\footnote{वास्तव में हम मौन रूप से यह मानेंगे कि चरण \\emph{सुव्यवस्थित}\nहैं। इसका अर्थ \\olref[ordinals][]{chap} में समझाया गया है। यह एक ठोस मान्यता\nहै। वास्तव में \\citet{Scott1974} की अत्यंत चतुर तकनीक से इस मान्यता से\n\\emph{बचा} जा सकता है और फिर इसे \\emph{व्युत्पन्न} किया जा सकता है। (यह यह\nभी समझाएगा कि हमें आरंभिक चरण क्यों मानना चाहिए।) यहाँ हम इसका विवेचन नहीं\nकर सकते; अधिक के लिए \\citet{ButtonLT1} देखें।}\n",
+        "origin": "source/locale/hi/content/set-theory/z/story.tex",
+        "origin_sha256": "05cb333c075aedf0853c85aaf984b2761d5df94eeecac026fb84d051cf63ce9a"
+      },
+      "components": {
+        "stage_noun": "चरण",
+        "source_phrase_components": "stage(s); ordered, with the displayed before/after relation",
+        "native_label": "चरण क्रमित हैं"
+      },
+      "mapping": "The same \\stagesord control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesacc",
+      "english": "Stages-accumulate",
+      "translation": "चरण संचयी हैं",
+      "macro_body": "\\emph{चरण संचयी हैं}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "05cb333c075aedf0853c85aaf984b2761d5df94eeecac026fb84d051cf63ce9a",
+        "line": 20,
+        "excerpt": "\\item[] \\stagesacc. किसी भी चरण $S$ और चरण~$S$ से \\emph{पहले} बने किन्हीं\nभी समुच्चयों के लिए: चरण~$S$ पर ऐसा समुच्चय बनता है जिसके सदस्य ठीक वही\nसमुच्चय हैं। चरण~$S$ पर और कुछ नहीं बनता।\n",
+        "origin": "source/locale/hi/content/set-theory/z/story.tex",
+        "origin_sha256": "05cb333c075aedf0853c85aaf984b2761d5df94eeecac026fb84d051cf63ce9a"
+      },
+      "components": {
+        "stage_noun": "चरण",
+        "source_phrase_components": "stage(s); accumulation of the displayed collections of earlier sets",
+        "native_label": "चरण संचयी हैं"
+      },
+      "mapping": "The same \\stagesacc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagessucc",
+      "english": "Stages-keep-going",
+      "translation": "चरण आगे बढ़ते रहते हैं",
+      "macro_body": "\\emph{चरण आगे बढ़ते रहते हैं}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/pairs.tex",
+        "sha256": "b40758b879e8e6d152b875083cd7b07978dff9efd0509329091228ac5d4dc3f3",
+        "line": 27,
+        "excerpt": "\\item[] \\stagessucc. कोई अंतिम चरण नहीं है।\r\n",
+        "origin": "source/locale/hi/content/set-theory/z/pairs.tex",
+        "origin_sha256": "b40758b879e8e6d152b875083cd7b07978dff9efd0509329091228ac5d4dc3f3"
+      },
+      "components": {
+        "stage_noun": "चरण",
+        "source_phrase_components": "stage(s); continuation, expressed by the source as absence of a last stage",
+        "native_label": "चरण आगे बढ़ते रहते हैं"
+      },
+      "mapping": "The same \\stagessucc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinf",
+      "english": "Stages-hit-infinity",
+      "translation": "चरण अनंतता तक पहुँचते हैं",
+      "macro_body": "\\emph{चरण अनंतता तक पहुँचते हैं}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/infinity-again.tex",
+        "sha256": "bf9d104cb6d6deb0d12a87ba67421a7ee84037a21b225c958775cb04dedc4cbb",
+        "line": 106,
+        "excerpt": "\\item[] \\stagesinf. कोई अनंत चरण है। अर्थात ऐसा चरण है जो (a) पहला चरण\n\tनहीं है, (b) जिसके पहले कुछ चरण हैं, किंतु (c) जिसका कोई तात्कालिक\n\tपूर्ववर्ती नहीं है।\n",
+        "origin": "source/locale/hi/content/set-theory/z/infinity-again.tex",
+        "origin_sha256": "bf9d104cb6d6deb0d12a87ba67421a7ee84037a21b225c958775cb04dedc4cbb"
+      },
+      "components": {
+        "stage_noun": "चरण",
+        "source_phrase_components": "stage(s); reaching infinity, with the displayed definition of an infinite stage",
+        "native_label": "चरण अनंतता तक पहुँचते हैं"
+      },
+      "mapping": "The same \\stagesinf control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "limofsize",
+      "english": "Limitation-of-size",
+      "translation": "आकार-परिसीमन",
+      "macro_body": "\\emph{आकार-परिसीमन}",
+      "status": "exact_native_section_title",
+      "source": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "7709c5c533b4f2c8b1895d6f4cf87b8e1125ee770e4dfe33c4f585826a622d63",
+        "line": 6,
+        "excerpt": "\\olsection{आकार-परिसीमन}",
+        "origin": "source/locale/hi/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "7709c5c533b4f2c8b1895d6f4cf87b8e1125ee770e4dfe33c4f585826a622d63"
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "7709c5c533b4f2c8b1895d6f4cf87b8e1125ee770e4dfe33c4f585826a622d63",
+        "line": 6,
+        "excerpt": "\\olsection{आकार-परिसीमन}",
+        "origin": "source/locale/hi/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "7709c5c533b4f2c8b1895d6f4cf87b8e1125ee770e4dfe33c4f585826a622d63"
+      },
+      "components": {
+        "stage_noun": "चरण",
+        "source_phrase_components": "size; limitation; exact native section heading",
+        "native_label": "आकार-परिसीमन"
+      },
+      "mapping": "The same \\limofsize control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinex",
+      "english": "Stages-are-inexhaustible",
+      "translation": "चरण अक्षय हैं",
+      "macro_body": "\\emph{चरण अक्षय हैं}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "642d861a383b6f3658a1730997ed3be8498052c28f375fb3ba30f2f58bb702bc",
+        "line": 21,
+        "excerpt": "\\item[] \\stagesinex. निरपेक्ष रूप से अनंततः अनेक चरण हैं; पदानुक्रम\r\n\tउतना ऊँचा है जितना संभवतः हो सकता है।\r\n",
+        "origin": "source/locale/hi/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "642d861a383b6f3658a1730997ed3be8498052c28f375fb3ba30f2f58bb702bc"
+      },
+      "components": {
+        "stage_noun": "चरण",
+        "source_phrase_components": "stage(s); inexhaustibility, retaining the source statement about absolute infinity",
+        "native_label": "चरण अक्षय हैं"
+      },
+      "mapping": "The same \\stagesinex control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagescofin",
+      "english": "Stages-are-super-cofinal",
+      "translation": "समुच्चय द्वारा सूचकांकित हर चरण-परिवार से आगे चरण हैं",
+      "macro_body": "\\emph{समुच्चय द्वारा सूचकांकित हर चरण-परिवार से आगे चरण हैं}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "642d861a383b6f3658a1730997ed3be8498052c28f375fb3ba30f2f58bb702bc",
+        "line": 70,
+        "excerpt": "\\item[] \\stagescofin. यदि $A$ समुच्चय है और प्रत्येक $x \\in A$ के लिए\r\n\t$\\tau(x)$ कोई चरण है, तो ऐसा चरण है जो प्रत्येक $x \\in A$ के लिए\r\n\t$\\tau(x)$ के बाद आता है।\r\n",
+        "origin": "source/locale/hi/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "642d861a383b6f3658a1730997ed3be8498052c28f375fb3ba30f2f58bb702bc"
+      },
+      "components": {
+        "stage_noun": "चरण",
+        "source_phrase_components": "stage(s); beyond every family of stages indexed by a set, retaining the exact displayed A/tau(x) statement",
+        "native_label": "समुच्चय द्वारा सूचकांकित हर चरण-परिवार से आगे चरण हैं"
+      },
+      "mapping": "The same \\stagescofin control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "indcase*",
+      "english": "is atomic",
+      "translation": "$#3$ परमाण्विक है: ",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "99f881e65b4b3b198b3c88b7f0a395df7e054a895f693cd667dc39006c653715",
+        "line": 84,
+        "excerpt": "\\RenewDocumentCommand \\indcase { s t{!} m m +m }{%\n  \\DeclareDocumentMacro \\indfrm {#3}%\n  \\DeclareDocumentMacro \\indfrmp {#3}%\n  \\DeclareDocumentMacro \\indcomplex {#4}%\n  \\IfBooleanTF{#1}\n     {$#3$ परमाण्विक है: }{$#3 \\ident #4$: }\n  \\IfBooleanTF{#2}\n     {अभ्यास।}\n     {#5}}",
+        "origin": "source/locale/hi/open-logic-config.sty",
+        "origin_sha256": "94e5662e376c55e14abda8f932f939f662a06b5c05fd0ff49fa9621e0017432d"
+      },
+      "components": "Exact supplied native branch body; #3 remains the formula argument."
+    },
+    {
+      "helper": "indcase!",
+      "english": "exercise.",
+      "translation": "अभ्यास।",
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-config.sty",
+        "sha256": "99f881e65b4b3b198b3c88b7f0a395df7e054a895f693cd667dc39006c653715",
+        "line": 84,
+        "excerpt": "\\RenewDocumentCommand \\indcase { s t{!} m m +m }{%\n  \\DeclareDocumentMacro \\indfrm {#3}%\n  \\DeclareDocumentMacro \\indfrmp {#3}%\n  \\DeclareDocumentMacro \\indcomplex {#4}%\n  \\IfBooleanTF{#1}\n     {$#3$ परमाण्विक है: }{$#3 \\ident #4$: }\n  \\IfBooleanTF{#2}\n     {अभ्यास।}\n     {#5}}",
+        "origin": "source/locale/hi/open-logic-config.sty",
+        "origin_sha256": "94e5662e376c55e14abda8f932f939f662a06b5c05fd0ff49fa9621e0017432d"
+      },
+      "components": "Exact supplied native exercise branch, including punctuation."
+    },
+    {
+      "helper": "equation",
+      "english": "equation",
+      "translation": "समीकरण",
+      "forms": {
+        "singular": "समीकरण",
+        "plural": "समीकरण",
+        "capital_singular": "समीकरण",
+        "capital_plural": "समीकरण"
+      },
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-reference-ui.sty",
+        "sha256": "4c67e3c3edf1aca8faec61371aae65eb915dadf39a4a04a3beeff71074d66f7e",
+        "line": 1,
+        "excerpt": "",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact existing native singular/plural declarations, both reference interfaces.",
+      "mapping": "Only cleveref equation name strings change. Existing equation labels, equation counter values and reference targets retain their exact bytes."
+    }
+  ],
+  "indcase_signature": " s t{!} m m +m ",
+  "content_files": 722,
+  "content_hash_mapping_identity": true,
+  "content_manifest_sha256": "adb1a421051cd1f5619c1af574da3cf27adad4de18095c54239c2af288f9becf",
+  "scope": "Configuration-only bindings. Native labels are preserved where supplied. Newly authored labels are identified individually and map to the exact same displayed source principle and macro. No assertion about a different theorem or about unexecuted native rendering is made.",
+  "validation": "Pending native fixture execution; this report records construction and exact source evidence."
+}

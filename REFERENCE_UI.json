@@ -1,0 +1,62 @@
+{
+  "language": "hi",
+  "witnesses": [
+    {
+      "path": "open-logic-config.sty",
+      "sha256": "99f881e65b4b3b198b3c88b7f0a395df7e054a895f693cd667dc39006c653715",
+      "name_bindings": 4,
+      "caption_keys": [],
+      "conjunction_keys": []
+    },
+    {
+      "path": "open-logic-locale.sty",
+      "sha256": "63b26708522c430d15a8623cce9c60728def1092646859b9c57cd603e69f3e5e",
+      "name_bindings": 19,
+      "caption_keys": [
+        "photocredits",
+        "history",
+        "reading",
+        "appendix",
+        "appendices",
+        "theorem",
+        "example",
+        "definition",
+        "lemma",
+        "proposition",
+        "corollary",
+        "problem",
+        "problems",
+        "remark",
+        "axiom",
+        "note",
+        "case",
+        "convention",
+        "OLP",
+        "OLT",
+        "OLTlink",
+        "license",
+        "instigator",
+        "editorialboard",
+        "contributors"
+      ],
+      "conjunction_keys": []
+    }
+  ],
+  "exact_name_bindings": 40,
+  "caption_fallback_keys": [
+    "probd"
+  ],
+  "conjunctions": {
+    "crefpairconjunction": " और ",
+    "crefmiddleconjunction": ", ",
+    "creflastconjunction": " और ",
+    "crefpairgroupconjunction": " और ",
+    "crefmiddlegroupconjunction": ", ",
+    "creflastgroupconjunction": " और ",
+    "crefrangeconjunction": "--"
+  },
+  "new_pair_word": " और ",
+  "derived_forms": {},
+  "structural_reference_decisions": [],
+  "scope": "Names, finite source-derived structural formats and conjunction initialization only; labels, counters, target selection and translated source bytes are unchanged. Complete and standalone native fixtures test the emitted interface."
+}

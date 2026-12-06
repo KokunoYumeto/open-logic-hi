@@ -1,0 +1,98 @@
+{
+  "schema": "olp-bounded-syntax-repairs/1",
+  "language": "hi",
+  "repairs": [
+    {
+      "path": "content/incompleteness/theories-computability/inseparability.tex",
+      "origin": "source/locale/hi/content/incompleteness/theories-computability/inseparability.tex",
+      "attached_sha256": "2bcdd9add3d1d59f985a33fd36780a8da365ad0a7989d23ae7234417861224d1",
+      "sha256_before": "2bcdd9add3d1d59f985a33fd36780a8da365ad0a7989d23ae7234417861224d1",
+      "sha256_after": "ac6b17e4be0951e15b01ebc708eee9f27d483f4c0fad97521aebfed51ac56c84",
+      "old": "{}!D_S(\\num n) \\not\\in C।",
+      "new": "{}!D_S(\\num n) \\not\\in C\\text{।}",
+      "occurrences": 1,
+      "source_lines": [
+        42
+      ],
+      "reason": "Render the existing sentence punctuation with the locale text font inside mathematics; preserve its exact Unicode code point",
+      "evidence": {
+        "codepoint": "U+0964",
+        "punctuation_before": "।",
+        "punctuation_after": "।",
+        "math_font_in_failed_log": "pplr7t",
+        "native_full_log_warnings": 8,
+        "note": "AMS align/gather measurement can emit the warning twice for one source occurrence"
+      }
+    },
+    {
+      "path": "content/second-order-logic/syntax-and-semantics/satisfaction.tex",
+      "origin": "source/locale/hi/content/second-order-logic/syntax-and-semantics/satisfaction.tex",
+      "attached_sha256": "8338806544268018a145ea07498b103364e3f5d323cd77d32e2047d3a399709d",
+      "sha256_before": "8338806544268018a145ea07498b103364e3f5d323cd77d32e2047d3a399709d",
+      "sha256_after": "56520a1d08694b161b703073e46fb7e3de5fbc55d095a926054d302914c491ce",
+      "old": "s(y) & \\text{अन्यथा}।",
+      "new": "s(y) & \\text{अन्यथा}\\text{।}",
+      "occurrences": 2,
+      "source_lines": [
+        76,
+        83
+      ],
+      "reason": "Render the existing sentence punctuation with the locale text font inside mathematics; preserve its exact Unicode code point",
+      "evidence": {
+        "codepoint": "U+0964",
+        "punctuation_before": "।",
+        "punctuation_after": "।",
+        "math_font_in_failed_log": "pplr7t",
+        "native_full_log_warnings": 8,
+        "note": "AMS align/gather measurement can emit the warning twice for one source occurrence"
+      }
+    },
+    {
+      "path": "content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+      "origin": "source/locale/hi/content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+      "attached_sha256": "4add76fab5dbc1c94b159d27e6a94e64fef0b63957d1b4a7e3fda49956c19be5",
+      "sha256_before": "4add76fab5dbc1c94b159d27e6a94e64fef0b63957d1b4a7e3fda49956c19be5",
+      "sha256_after": "7ec8119ae8721583c45a43e79405c33ddf3e7947368b916143615c86e6a73f00",
+      "old": "&&\\text{\\olref[val]{defn:pValue} से}।",
+      "new": "&&\\text{\\olref[val]{defn:pValue} से}\\text{।}",
+      "occurrences": 2,
+      "source_lines": [
+        53,
+        62
+      ],
+      "reason": "Render the existing sentence punctuation with the locale text font inside mathematics; preserve its exact Unicode code point",
+      "evidence": {
+        "codepoint": "U+0964",
+        "punctuation_before": "।",
+        "punctuation_after": "।",
+        "math_font_in_failed_log": "pplr7t",
+        "native_full_log_warnings": 8,
+        "note": "AMS align/gather measurement can emit the warning twice for one source occurrence"
+      }
+    },
+    {
+      "path": "content/history/set-theory/limits.tex",
+      "origin": "source/locale/hi/content/history/set-theory/limits.tex",
+      "attached_sha256": "2d540940c5bb62354c8d3fa84e316545fd48b7c437ded19536c239515259bb7c",
+      "sha256_before": "2d540940c5bb62354c8d3fa84e316545fd48b7c437ded19536c239515259bb7c",
+      "sha256_after": "8a2d908617a8deb91b0b1f822edf572b5b52c973027c12d2eeed59c218c62896",
+      "old": "\\text{ जहाँ सीमा अस्तित्व में है}।",
+      "new": "\\text{ जहाँ सीमा अस्तित्व में है}\\text{।}",
+      "occurrences": 1,
+      "source_lines": [
+        64
+      ],
+      "reason": "Render the existing sentence punctuation with the locale text font inside mathematics; preserve its exact Unicode code point",
+      "evidence": {
+        "codepoint": "U+0964",
+        "punctuation_before": "।",
+        "punctuation_after": "।",
+        "math_font_in_failed_log": "pplr7t",
+        "native_full_log_warnings": 8,
+        "note": "AMS align/gather measurement can emit the warning twice for one source occurrence"
+      }
+    }
+  ],
+  "source_punctuation_codepoints_preserved": true,
+  "scope": "Finite source/native macro repairs. Actual TeX execution and PDF extraction are separately recorded."
+}

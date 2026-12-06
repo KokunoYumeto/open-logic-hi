@@ -1,0 +1,18 @@
+{
+  "edition": "hi",
+  "count_method": "Number of current content files containing the exact written rendering, after TeX line comments are removed. Token rows separately count exact token syntax, including its article/capital modifiers. No case folding, Unicode normalization or synonym expansion is performed.",
+  "registers": [
+    {
+      "path": "terminology/TERM_WEB.tsv",
+      "sha256": "c9a92ea3aaa2fc6d67ba3cfd895f2a9297ae7331f12cd0e7b2809832839815ae",
+      "bytes": 88498,
+      "provenance": "supplied",
+      "records": 357,
+      "term_records": 357,
+      "new_rows": 342,
+      "identifier_joins": 0,
+      "non_term_records": [],
+      "records_without_pair": []
+    }
+  ]
+}

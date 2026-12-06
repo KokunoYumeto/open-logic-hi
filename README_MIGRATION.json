@@ -1,0 +1,71 @@
+{
+  "schema": "olp-readme-migration/1",
+  "language": "hi",
+  "identity": "GPT-6 Astra, ChatGPT Pro mode, OLP_WHOLE_FINISH",
+  "guide_source": "CONTRIBUTING.md",
+  "guide_sha256": "d6305542bc7ded02dfdcecbb265654fc230919973ff5cc1041be770425e3d322",
+  "primary_original_name": "README.md",
+  "originals": [
+    {
+      "old_path": "README.md",
+      "path": "edition/README.original.md",
+      "sha256": "cde6bbaedd7aa8b6bcfcc3ff05306dec707ed51ddde643377b42ee8e9d41cb1c",
+      "bytes": 12329,
+      "exact_original_move": true
+    }
+  ],
+  "prior_delivered": [
+    {
+      "former_path": "README.en.md",
+      "path": "edition/README.en.before-instruction-migration.md",
+      "sha256": "bdab429d3e62f9b1abfc1982cb443341725e1c999f49b4aee0792a7050cdff7d",
+      "bytes": 1237,
+      "original_move_claimed": false
+    },
+    {
+      "former_path": "README.md",
+      "path": "edition/README.before-instruction-migration.md",
+      "sha256": "59aa04f6a8a4c02a80a872e0aa263040f4ebb9ff5d48ffff9b3ae6e50bf59a49",
+      "bytes": 13107,
+      "original_move_claimed": false
+    }
+  ],
+  "current": [
+    {
+      "path": "README.en.md",
+      "sha256": "74d494ab6fc412c8ccd3305854e51a04719e4d13d2bede298be989805955d1dc",
+      "bytes": 1988
+    },
+    {
+      "path": "README.md",
+      "sha256": "7d6bf909671c7b5976c91d188e8eb8f7632f92badda5a8f9dcae41da3de518f7",
+      "bytes": 2850
+    }
+  ],
+  "prior_live_path_files": {
+    "LIVE_PATHS.tsv": {
+      "sha256": "5b7f1ad9f49a9d5f476d086f9f02cdd82800530e5b6a127f1c769cd779b9b403",
+      "utf8": "inventory\told_path\tnew_path\tdisposition\tsha256_before\tsha256_after\tedits\tdetail\nPATH_MENTIONS.tsv\tREADME.md\tREADME.md\tlive-documentation\tcde6bbaedd7aa8b6bcfcc3ff05306dec707ed51ddde643377b42ee8e9d41cb1c\t59aa04f6a8a4c02a80a872e0aa263040f4ebb9ff5d48ffff9b3ae6e50bf59a49\t2\tCurrent build/source instructions; prose and release URLs are preserved\nPATH_MENTIONS.tsv\tbuild/BUILD.md\tbuild/BUILD.md\tlive-documentation\te12ba782976f568775f830283c4f9da3217a856d8c78276d4d1b50845e0d18e4\te12ba782976f568775f830283c4f9da3217a856d8c78276d4d1b50845e0d18e4\t0\tCurrent build/source instructions; prose and release URLs are preserved\nadditional-live-reference-or-driver\tsource/locale/hi/Makefile\tedition/previous-drivers/source/locale/hi/Makefile\tarchived-driver\t316bf26fe304e78b7757b942cabc5b4c990b964d113c90673a8a868d7c4361db\t316bf26fe304e78b7757b942cabc5b4c990b964d113c90673a8a868d7c4361db\t1\tReplaced native driver/preamble retained byte for byte\n"
+    },
+    "LIVE_PATH_EDITS.tsv": {
+      "sha256": "db0fb3513a543f35967cd941f234096632453268b918109932a9f34e62df57ad",
+      "utf8": "file\tline\tkind\tbefore\tafter\treason\nedition/previous-drivers/source/locale/hi/Makefile\t0\tarchive\tsource/locale/hi/Makefile\tedition/previous-drivers/source/locale/hi/Makefile\tCommon complete/debug/standalone drivers replace this reader or preamble\nREADME.md\t70\tpath\tsource/locale/hi/fonts/OFL.txt\tfonts/OFL.txt\tExact origin map or verified uniform directory move\nREADME.md\t0\tdirectory-link\tsource/locale/hi/\t./\tEditable locale is the repository root; 2 links\n"
+    },
+    "LIVE_PATHS.json": {
+      "sha256": "d47ece53e1a22d2e5549a5bebdb931f2b39660e1a321795aa5fdbef010263a66",
+      "utf8": "{\n  \"schema\": \"olp-live-paths/1\",\n  \"language\": \"hi\",\n  \"inventory_rows\": 2,\n  \"audit_rows\": 3,\n  \"dispositions\": {\n    \"live-documentation\": 2,\n    \"archived-driver\": 1\n  },\n  \"changed_live_files\": [\n    \"README.md\"\n  ],\n  \"archived_drivers\": [\n    {\n      \"old_path\": \"source/locale/hi/Makefile\",\n      \"new_path\": \"edition/previous-drivers/source/locale/hi/Makefile\",\n      \"sha256\": \"316bf26fe304e78b7757b942cabc5b4c990b964d113c90673a8a868d7c4361db\"\n    }\n  ],\n  \"historical_evidence_changed\": [],\n  \"unresolved_live_content_references\": [],\n  \"release_urls_policy\": \"All HTTP(S) URL bytes retained; local active paths are mapped independently\",\n  \"execution_scope\": \"Path/hash/source preservation checks only; these records do not claim execution of every legacy packaging tool\"\n}\n"
+    }
+  },
+  "scope": "Exact attached originals move separately from exact snapshots of earlier modified guidance. Current native and English command blocks are preserved from CONTRIBUTING.md. No native source/runtime input is edited.",
+  "changed_paths_before_receipt": [
+    "LIVE_PATHS.json",
+    "LIVE_PATHS.tsv",
+    "LIVE_PATH_EDITS.tsv",
+    "README.en.md",
+    "README.md",
+    "edition/README.before-instruction-migration.md",
+    "edition/README.en.before-instruction-migration.md",
+    "edition/README.original.md"
+  ],
+  "all_other_bytes_exact": true
+}

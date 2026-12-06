@@ -1,0 +1,424 @@
+english	translation	forms	token	set_in	uses	decision
+height	ऊँचाई	"{""singular"": ""ऊँचाई"", ""plural"": ""ऊँचाइयाँ"", ""capital singular"": ""ऊँचाई"", ""capital plural"": ""ऊँचाइयाँ"", ""article"": """", ""capital article"": """"}"	height	open-logic-config.sty:196	11	
+hp	ऊँ.सं.	"{""singular"": ""ऊँ.सं."", ""plural"": ""ऊँ.सं."", ""capital singular"": ""ऊँ.सं."", ""capital plural"": ""ऊँ.सं."", ""article"": """", ""capital article"": """"}"	hp	open-logic-config.sty:198	2	
+depth	गहराई	"{""singular"": ""गहराई"", ""plural"": ""गहराइयाँ"", ""capital singular"": ""गहराई"", ""capital plural"": ""गहराइयाँ"", ""article"": """", ""capital article"": """"}"	depth	open-logic-config.sty:197	1	
+language	भाषा	"{""singular"": ""भाषा"", ""plural"": ""भाषाओं"", ""capital singular"": ""भाषा"", ""capital plural"": ""भाषाओं"", ""article"": """", ""capital article"": """"}"	language	open-logic-config.sty:35	17	
+formula	सूत्र	"{""singular"": ""सूत्र"", ""plural"": ""सूत्रों"", ""capital singular"": ""सूत्र"", ""capital plural"": ""सूत्रों"", ""article"": """", ""capital article"": """"}"	formula	open-logic-config.sty:13	248	terminology/TERM_WEB.tsv:113
+subformula	उपसूत्र	"{""singular"": ""उपसूत्र"", ""plural"": ""उपसूत्रों"", ""capital singular"": ""उपसूत्र"", ""capital plural"": ""उपसूत्रों"", ""article"": """", ""capital article"": """"}"	subformula	open-logic-config.sty:14	4	
+sentence	वाक्य	"{""singular"": ""वाक्य"", ""plural"": ""वाक्यों"", ""capital singular"": ""वाक्य"", ""capital plural"": ""वाक्यों"", ""article"": """", ""capital article"": """"}"	sentence	open-logic-config.sty:20	120	
+variable	चर	"{""singular"": ""चर"", ""plural"": ""चरों"", ""capital singular"": ""चर"", ""capital plural"": ""चरों"", ""article"": """", ""capital article"": """"}"	variable	open-logic-config.sty:16	42	
+propositional variable	प्रतिज्ञप्ति चर	"{""singular"": ""प्रतिज्ञप्ति चर"", ""plural"": ""प्रतिज्ञप्ति चरों"", ""capital singular"": ""प्रतिज्ञप्ति चर"", ""capital plural"": ""प्रतिज्ञप्ति चरों"", ""article"": """", ""capital article"": """"}"	propositional variable	open-logic-config.sty:98	38	
+constant symbol	अचर	"{""singular"": ""अचर"", ""plural"": ""अचरों"", ""capital singular"": ""अचर"", ""capital plural"": ""अचरों"", ""article"": """", ""capital article"": """"}"	constant	open-logic-config.sty:15	76	
+predicate symbol	विधेय-चिह्न	"{""singular"": ""विधेय-चिह्न"", ""plural"": ""विधेय-चिह्नों"", ""capital singular"": ""विधेय-चिह्न"", ""capital plural"": ""विधेय-चिह्नों"", ""article"": """", ""capital article"": """"}"	predicate	open-logic-config.sty:33	50	terminology/TERM_WEB.tsv:180
+function symbol	फलन-चिह्न	"{""singular"": ""फलन-चिह्न"", ""plural"": ""फलन-चिह्नों"", ""capital singular"": ""फलन-चिह्न"", ""capital plural"": ""फलन-चिह्नों"", ""article"": """", ""capital article"": """"}"	function	open-logic-config.sty:32	46	terminology/TERM_WEB.tsv:179
+logical operator	संक्रियक	"{""singular"": ""संक्रियक"", ""plural"": ""संक्रियकों"", ""capital singular"": ""संक्रियक"", ""capital plural"": ""संक्रियकों"", ""article"": """", ""capital article"": """"}"	operator	open-logic-config.sty:113	5	
+main operator	प्रधान संक्रियक	"{""singular"": ""प्रधान संक्रियक"", ""plural"": ""प्रधान संक्रियकों"", ""capital singular"": ""प्रधान संक्रियक"", ""capital plural"": ""प्रधान संक्रियकों"", ""article"": """", ""capital article"": """"}"	main operator	open-logic-config.sty:114	11	
+free for	मुक्त	"{""singular"": ""मुक्त"", ""plural"": ""मुक्त"", ""capital singular"": ""मुक्त"", ""capital plural"": ""मुक्त""}"	free for	open-logic-config.sty:17	4	terminology/TERM_WEB.tsv:177
+identity predicate	तादात्म्य	"{""singular"": ""तादात्म्य"", ""plural"": ""तादात्म्य"", ""capital singular"": ""तादात्म्य"", ""capital plural"": ""तादात्म्य"", ""article"": """", ""capital article"": """"}"	identity	open-logic-config.sty:19	17	
+conditional	आपादन	"{""singular"": ""आपादन"", ""plural"": ""आपादनों"", ""capital singular"": ""आपादन"", ""capital plural"": ""आपादनों"", ""article"": """", ""capital article"": """"}"	conditional	open-logic-config.sty:111	8	
+biconditional	द्विशर्त	"{""singular"": ""द्विशर्त"", ""plural"": ""द्विशर्तों"", ""capital singular"": ""द्विशर्त"", ""capital plural"": ""द्विशर्तों"", ""article"": """", ""capital article"": """"}"	biconditional	open-logic-config.sty:112	10	
+falsity	असत्यता	"{""singular"": ""असत्यता"", ""plural"": ""असत्यताओं"", ""capital singular"": ""असत्यता"", ""capital plural"": ""असत्यताओं"", ""article"": """", ""capital article"": """"}"	falsity	open-logic-config.sty:109	8	
+truth	सत्यता	"{""singular"": ""सत्यता"", ""plural"": ""सत्यताओं"", ""capital singular"": ""सत्यता"", ""capital plural"": ""सत्यताओं"", ""article"": """", ""capital article"": """"}"	truth	open-logic-config.sty:110	7	
+structure	संरचना	"{""singular"": ""संरचना"", ""plural"": ""संरचनाएँ"", ""capital singular"": ""संरचना"", ""capital plural"": ""संरचनाएँ"", ""article"": """", ""capital article"": """"}"	structure	open-logic-config.sty:30	91	terminology/TERM_WEB.tsv:184
+valuation	सत्य-मूल्यांकन	"{""singular"": ""सत्य-मूल्यांकन"", ""plural"": ""सत्य-मूल्यांकनों"", ""capital singular"": ""सत्य-मूल्यांकन"", ""capital plural"": ""सत्य-मूल्यांकनों"", ""article"": """", ""capital article"": """"}"	valuation	open-logic-config.sty:99	27	
+domain	प्रांत	"{""singular"": ""प्रांत"", ""plural"": ""प्रांतों"", ""capital singular"": ""प्रांत"", ""capital plural"": ""प्रांतों"", ""article"": """", ""capital article"": """"}"	domain	open-logic-config.sty:34	32	terminology/TERM_WEB.tsv:71
+value	मान	"{""singular"": ""मान"", ""plural"": ""मानों"", ""capital singular"": ""मान"", ""capital plural"": ""मानों"", ""article"": """", ""capital article"": """"}"	value	open-logic-config.sty:36	4	
+relational model	संबंधपरक निदर्श	"{""singular"": ""संबंधपरक निदर्श"", ""plural"": ""संबंधपरक निदर्श"", ""capital singular"": ""संबंधपरक निदर्श"", ""capital plural"": ""संबंधपरक निदर्श"", ""article"": """", ""capital article"": """"}"	relational model	open-logic-config.sty:227	3	
+derivation	व्युत्पत्ति	"{""singular"": ""व्युत्पत्ति"", ""plural"": ""व्युत्पत्तियाँ"", ""capital singular"": ""व्युत्पत्ति"", ""capital plural"": ""व्युत्पत्तियाँ"", ""article"": """", ""capital article"": """"}"	derivation	open-logic-config.sty:18	121	terminology/TERM_WEB.tsv:114
+derive	व्युत्पन्न	"{""singular"": ""व्युत्पन्न"", ""plural"": ""व्युत्पन्न"", ""capital singular"": ""व्युत्पन्न"", ""capital plural"": ""व्युत्पन्न"", ""article"": """", ""capital article"": """"}"	derive	open-logic-config.sty:21	37	
+derivable	व्युत्पन्न	"{""singular"": ""व्युत्पन्न"", ""plural"": ""व्युत्पन्न"", ""capital singular"": ""व्युत्पन्न"", ""capital plural"": ""व्युत्पन्न"", ""article"": """", ""capital article"": """"}"	derivable	open-logic-config.sty:22	40	
+derivability	व्युत्पन्नता	"{""singular"": ""व्युत्पन्नता"", ""plural"": ""व्युत्पन्नताओं"", ""capital singular"": ""व्युत्पन्नता"", ""capital plural"": ""व्युत्पन्नताओं"", ""article"": """", ""capital article"": """"}"	derivability	open-logic-config.sty:23	31	
+non-derivability	अव्युत्पन्नता	"{""singular"": ""अव्युत्पन्नता"", ""plural"": ""अव्युत्पन्नताएँ"", ""capital singular"": ""अव्युत्पन्नता"", ""capital plural"": ""अव्युत्पन्नताएँ"", ""article"": """", ""capital article"": """"}"	nonderivability	open-logic-config.sty:24	4	
+derivation	प्रमाण	"{""singular"": ""प्रमाण"", ""plural"": ""प्रमाण"", ""capital singular"": ""प्रमाण"", ""capital plural"": ""प्रमाण"", ""article"": """", ""capital article"": """"}"	proof	open-logic-config.sty:190	37	
+derive	सिद्ध	"{""singular"": ""सिद्ध"", ""plural"": ""सिद्ध"", ""capital singular"": ""सिद्ध"", ""capital plural"": ""सिद्ध"", ""article"": """", ""capital article"": """"}"	prove	open-logic-config.sty:191	13	
+deriving	सिद्ध	"{""singular"": ""सिद्ध"", ""plural"": ""सिद्ध"", ""capital singular"": ""सिद्ध"", ""capital plural"": ""सिद्ध"", ""article"": """", ""capital article"": """"}"	proving	open-logic-config.sty:192	3	
+derivable	सिद्ध-योग्य	"{""singular"": ""सिद्ध-योग्य"", ""plural"": ""सिद्ध-योग्य"", ""capital singular"": ""सिद्ध-योग्य"", ""capital plural"": ""सिद्ध-योग्य"", ""article"": """", ""capital article"": """"}"	provable	open-logic-config.sty:193	5	
+derivability	सिद्धता	"{""singular"": ""सिद्धता"", ""plural"": ""सिद्धता"", ""capital singular"": ""सिद्धता"", ""capital plural"": ""सिद्धता"", ""article"": """", ""capital article"": """"}"	provability	open-logic-config.sty:194	0	
+non-derivability	असिद्धता	"{""singular"": ""असिद्धता"", ""plural"": ""असिद्धता"", ""capital singular"": ""असिद्धता"", ""capital plural"": ""असिद्धता"", ""article"": """", ""capital article"": """"}"	nonprovability	open-logic-config.sty:195	0	
+introduction	प्रवेशन	"{""singular"": ""प्रवेशन"", ""plural"": ""प्रवेशन"", ""capital singular"": ""प्रवेशन"", ""capital plural"": ""प्रवेशन"", ""article"": """", ""capital article"": """"}"	introduction	open-logic-config.sty:199	8	
+elimination	विलोपन	"{""singular"": ""विलोपन"", ""plural"": ""विलोपन"", ""capital singular"": ""विलोपन"", ""capital plural"": ""विलोपन"", ""article"": """", ""capital article"": """"}"	elimination	open-logic-config.sty:200	9	
+tableau	सत्य-वृक्ष	"{""singular"": ""सत्य-वृक्ष"", ""plural"": ""सत्य-वृक्ष"", ""capital singular"": ""सत्य-वृक्ष"", ""capital plural"": ""सत्य-वृक्ष"", ""article"": """", ""capital article"": """"}"	tableau	open-logic-config.sty:28	27	terminology/TERM_WEB.tsv:212
+signed formula	चिह्नित सूत्र	"{""singular"": ""चिह्नित सूत्र"", ""plural"": ""चिह्नित सूत्रों"", ""capital singular"": ""चिह्नित सूत्र"", ""capital plural"": ""चिह्नित सूत्रों"", ""article"": """", ""capital article"": """"}"	signed formula	open-logic-config.sty:29	14	terminology/TERM_WEB.tsv:213
+complete	पूर्ण	"{""singular"": ""पूर्ण"", ""plural"": ""पूर्ण"", ""capital singular"": ""पूर्ण"", ""capital plural"": ""पूर्ण"", ""article"": """", ""capital article"": """"}"	complete	open-logic-config.sty:31	10	
+axiomatizable	अभिगृहीतीकरणीय	"{""singular"": ""अभिगृहीतीकरणीय"", ""plural"": ""अभिगृहीतीकरणीय"", ""capital singular"": ""अभिगृहीतीकरणीय"", ""capital plural"": ""अभिगृहीतीकरणीय"", ""article"": """", ""capital article"": """"}"	axiomatizable	open-logic-config.sty:169	11	
+axiomatized	अभिगृहीतीकृत	"{""singular"": ""अभिगृहीतीकृत"", ""plural"": ""अभिगृहीतीकृत"", ""capital singular"": ""अभिगृहीतीकृत"", ""capital plural"": ""अभिगृहीतीकृत"", ""article"": """", ""capital article"": """"}"	axiomatized	open-logic-config.sty:170	1	terminology/TERM_WEB.tsv:195
+axiomatizability	अभिगृहीतीकरणीयता	"{""singular"": ""अभिगृहीतीकरणीयता"", ""plural"": ""अभिगृहीतीकरणीयता"", ""capital singular"": ""अभिगृहीतीकरणीयता"", ""capital plural"": ""अभिगृहीतीकरणीयता"", ""article"": """", ""capital article"": """"}"	axiomatizability	open-logic-config.sty:171	2	
+represents	निरूपित करता है	"{""singular"": ""निरूपित करता है"", ""plural"": ""निरूपित करते हैं"", ""capital singular"": ""निरूपित करता है"", ""capital plural"": ""निरूपित करते हैं"", ""article"": """", ""capital article"": """"}"	represents	open-logic-config.sty:172	3	
+representable		"{""singular"": ""representable"", ""plural"": ""representable""}"	representable		0	Inherited English definition; current token occurrence count is in uses
+discharge	मुक्त	"{""singular"": ""मुक्त"", ""plural"": ""मुक्त"", ""capital singular"": ""मुक्त"", ""capital plural"": ""मुक्त""}"	discharge	open-logic-config.sty:25	5	
+discharged	मुक्त	"{""singular"": ""मुक्त"", ""plural"": ""मुक्त"", ""capital singular"": ""मुक्त"", ""capital plural"": ""मुक्त""}"	discharged	open-logic-config.sty:26	8	
+undischarged	अमुक्त	"{""singular"": ""अमुक्त"", ""plural"": ""अमुक्त"", ""capital singular"": ""अमुक्त"", ""capital plural"": ""अमुक्त""}"	undischarged	open-logic-config.sty:27	12	
+enumerable	गणनीय	"{""singular"": ""गणनीय"", ""plural"": ""गणनीय"", ""capital singular"": ""गणनीय"", ""capital plural"": ""गणनीय"", ""article"": """", ""capital article"": """"}"	enumerable	open-logic-config.sty:153	35	
+non-enumerable	अगणनीय	"{""singular"": ""अगणनीय"", ""plural"": ""अगणनीय"", ""capital singular"": ""अगणनीय"", ""capital plural"": ""अगणनीय"", ""article"": """", ""capital article"": """"}"	nonenumerable	open-logic-config.sty:154	18	
+denumerable	गणनीय अनंत	"{""singular"": ""गणनीय अनंत"", ""plural"": ""गणनीय अनंत"", ""capital singular"": ""गणनीय अनंत"", ""capital plural"": ""गणनीय अनंत"", ""article"": """", ""capital article"": """"}"	denumerable	open-logic-config.sty:108	23	
+element	अवयव	"{""singular"": ""अवयव"", ""plural"": ""अवयव"", ""capital singular"": ""अवयव"", ""capital plural"": ""अवयव"", ""article"": """", ""capital article"": """"}"	element	open-logic-config.sty:7	112	terminology/TERM_WEB.tsv:3
+injective	एकैकी	"{""singular"": ""एकैकी"", ""plural"": ""एकैकी"", ""capital singular"": ""एकैकी"", ""capital plural"": ""एकैकी"", ""article"": """", ""capital article"": """"}"	injective	open-logic-config.sty:134	20	
+injection	एकैकी प्रतिचित्रण	"{""singular"": ""एकैकी प्रतिचित्रण"", ""plural"": ""एकैकी प्रतिचित्रण"", ""capital singular"": ""एकैकी प्रतिचित्रण"", ""capital plural"": ""एकैकी प्रतिचित्रण"", ""article"": """", ""capital article"": """"}"	injection	open-logic-config.sty:135	15	terminology/TERM_WEB.tsv:155
+surjective	आच्छादक	"{""singular"": ""आच्छादक"", ""plural"": ""आच्छादक"", ""capital singular"": ""आच्छादक"", ""capital plural"": ""आच्छादक"", ""article"": """", ""capital article"": """"}"	surjective	open-logic-config.sty:132	18	
+surjection	आच्छादक प्रतिचित्रण	"{""singular"": ""आच्छादक प्रतिचित्रण"", ""plural"": ""आच्छादक प्रतिचित्रण"", ""capital singular"": ""आच्छादक प्रतिचित्रण"", ""capital plural"": ""आच्छादक प्रतिचित्रण"", ""article"": """", ""capital article"": """"}"	surjection	open-logic-config.sty:133	7	terminology/TERM_WEB.tsv:153
+bijective	एकैकी आच्छादक	"{""singular"": ""एकैकी आच्छादक"", ""plural"": ""एकैकी आच्छादक"", ""capital singular"": ""एकैकी आच्छादक"", ""capital plural"": ""एकैकी आच्छादक"", ""article"": """", ""capital article"": """"}"	bijective	open-logic-config.sty:136	7	
+bijection	एकैकी आच्छादक प्रतिचित्रण	"{""singular"": ""एकैकी आच्छादक प्रतिचित्रण"", ""plural"": ""एकैकी आच्छादक प्रतिचित्रण"", ""capital singular"": ""एकैकी आच्छादक प्रतिचित्रण"", ""capital plural"": ""एकैकी आच्छादक प्रतिचित्रण"", ""article"": """", ""capital article"": """"}"	bijection	open-logic-config.sty:137	23	terminology/TERM_WEB.tsv:157
+decidable	निर्णेय	"{""singular"": ""निर्णेय"", ""plural"": ""निर्णेय"", ""capital singular"": ""निर्णेय"", ""capital plural"": ""निर्णेय"", ""article"": """", ""capital article"": """"}"	decidable	open-logic-config.sty:168	4	terminology/TERM_WEB.tsv:275
+computably enumerable	संगणनीयतः परिगणनीय	"{""singular"": ""संगणनीयतः परिगणनीय"", ""plural"": ""संगणनीयतः परिगणनीय"", ""capital singular"": ""संगणनीयतः परिगणनीय"", ""capital plural"": ""संगणनीयतः परिगणनीय"", ""article"": """", ""capital article"": """"}"	computably enumerable	open-logic-config.sty:162	4	
+c.e.\@	संगणनीयतः परिगणनीय	"{""singular"": ""संगणनीयतः परिगणनीय"", ""plural"": ""संगणनीयतः परिगणनीय"", ""capital singular"": ""संगणनीयतः परिगणनीय"", ""capital plural"": ""संगणनीयतः परिगणनीय"", ""article"": """", ""capital article"": """"}"	c.e.	open-logic-config.sty:167	5	
+argument		"{""singular"": ""argument"", ""plural"": ""arguments""}"	argument		0	Inherited English definition; current token occurrence count is in uses
+parameter	प्राचल	"{""singular"": ""प्राचल"", ""plural"": ""प्राचल"", ""capital singular"": ""प्राचल"", ""capital plural"": ""प्राचल"", ""article"": """", ""capital article"": """"}"	parameter	open-logic-config.sty:228	1	
+$\lambd$-define	लैम्ब्डा-परिभाषित	"{""singular"": ""लैम्ब्डा-परिभाषित"", ""plural"": ""लैम्ब्डा-परिभाषित"", ""capital singular"": ""लैम्ब्डा-परिभाषित"", ""capital plural"": ""लैम्ब्डा-परिभाषित"", ""article"": """", ""capital article"": """"}"	lambda define	open-logic-config.sty:229	11	
+$\lambd$-defined	लैम्ब्डा-परिभाषित	"{""singular"": ""लैम्ब्डा-परिभाषित"", ""plural"": ""लैम्ब्डा-परिभाषित"", ""capital singular"": ""लैम्ब्डा-परिभाषित"", ""capital plural"": ""लैम्ब्डा-परिभाषित"", ""article"": """", ""capital article"": """"}"	lambda defined	open-logic-config.sty:230	7	
+$\lambd$-definable	लैम्ब्डा-परिभाष्य	"{""singular"": ""लैम्ब्डा-परिभाष्य"", ""plural"": ""लैम्ब्डा-परिभाष्य"", ""capital singular"": ""लैम्ब्डा-परिभाष्य"", ""capital plural"": ""लैम्ब्डा-परिभाष्य"", ""article"": """", ""capital article"": """"}"	lambda definable	open-logic-config.sty:231	12	
+red	लाल	"{""singular"": ""लाल"", ""plural"": ""लाल"", ""capital singular"": ""लाल"", ""capital plural"": ""लाल"", ""article"": """", ""capital article"": """"}"	colorC	open-logic-config.sty:232	3	
+blue	नीले	"{""singular"": ""नीले"", ""plural"": ""नीले"", ""capital singular"": ""नीले"", ""capital plural"": ""नीले"", ""article"": """", ""capital article"": """"}"	colorD	open-logic-config.sty:233	1	
+green	हरा	"{""singular"": ""हरा"", ""plural"": ""हरे"", ""capital singular"": ""हरा"", ""capital plural"": ""हरे"", ""article"": """", ""capital article"": """"}"	colorE	open-logic-config.sty:234	1	
+set	समुच्चय				394	terminology/TERM_WEB.tsv:2
+member	सदस्य				38	terminology/TERM_WEB.tsv:4
+empty set	रिक्त समुच्चय				28	terminology/TERM_WEB.tsv:5
+extensionality	विस्तारात्मकता				3	terminology/TERM_WEB.tsv:6
+element-determined equality	अवयव-निर्धारित समानता				1	terminology/TERM_WEB.tsv:7
+perfect number	परिपूर्ण संख्या				0	terminology/TERM_WEB.tsv:8
+proper divisor	उचित भाजक				1	terminology/TERM_WEB.tsv:9
+if and only if	तभी और केवल तभी				181	terminology/TERM_WEB.tsv:10
+problem	प्रश्न				66	terminology/TERM_WEB.tsv:11
+definition	परिभाषा				267	terminology/TERM_WEB.tsv:12
+example	उदाहरण				300	terminology/TERM_WEB.tsv:13
+subset	उपसमुच्चय				79	terminology/TERM_WEB.tsv:14
+proper subset	उचित उपसमुच्चय				3	terminology/TERM_WEB.tsv:15
+power set	घात समुच्चय				9	terminology/TERM_WEB.tsv:16
+criterion	निकष				2	terminology/TERM_WEB.tsv:17
+proposition	प्रतिज्ञप्ति				100	terminology/TERM_WEB.tsv:18
+natural number	प्राकृत संख्या				27	terminology/TERM_WEB.tsv:19
+integer	पूर्णांक				29	terminology/TERM_WEB.tsv:20
+rational number	परिमेय संख्या				20	terminology/TERM_WEB.tsv:21
+real number	वास्तविक संख्या				21	terminology/TERM_WEB.tsv:22
+infinite set	अनंत समुच्चय				17	terminology/TERM_WEB.tsv:23
+positive integer	धन पूर्णांक				12	terminology/TERM_WEB.tsv:24
+continuum	सातत्य				7	terminology/TERM_WEB.tsv:25
+alphabet	वर्णमाला				16	terminology/TERM_WEB.tsv:26
+finite string	परिमित वर्ण-शृंखला				0	terminology/TERM_WEB.tsv:27
+empty string	रिक्त वर्ण-शृंखला				1	terminology/TERM_WEB.tsv:28
+string length	वर्ण-शृंखला की लंबाई				0	terminology/TERM_WEB.tsv:29
+infinite sequence	अनंत अनुक्रम				9	terminology/TERM_WEB.tsv:30
+union	सम्मिलन				27	terminology/TERM_WEB.tsv:31
+intersection	सर्वनिष्ठ				16	terminology/TERM_WEB.tsv:32
+common element	उभयनिष्ठ अवयव				0	terminology/TERM_WEB.tsv:33
+disjoint sets	असंयुक्त समुच्चय				2	terminology/TERM_WEB.tsv:34
+set difference	समुच्चय-अंतर				1	terminology/TERM_WEB.tsv:35
+operation	संक्रिया				41	terminology/TERM_WEB.tsv:36
+index	सूचकांक				28	terminology/TERM_WEB.tsv:37
+dual operation	द्वैत संक्रिया				0	terminology/TERM_WEB.tsv:38
+ordered pair	क्रमित युग्म				12	terminology/TERM_WEB.tsv:39
+unordered pair	अक्रमित युग्म				2	terminology/TERM_WEB.tsv:40
+triple	त्रिक				55	terminology/TERM_WEB.tsv:41
+quadruple	चतुष्टय				2	terminology/TERM_WEB.tsv:42
+ordered n-tuple	क्रमित n-अवयवी समूह				0	terminology/TERM_WEB.tsv:43
+Cartesian product	कार्तीय गुणनफल				6	terminology/TERM_WEB.tsv:44
+recursive definition	पुनरावर्ती परिभाषा				15	terminology/TERM_WEB.tsv:45
+induction	आगमन				179	terminology/TERM_WEB.tsv:46
+grid	जालिका				1	terminology/TERM_WEB.tsv:47
+word over an alphabet	वर्णमाला पर बना शब्द				0	terminology/TERM_WEB.tsv:48
+Russell's paradox	रसेल का विरोधाभास				6	terminology/TERM_WEB.tsv:49
+set-builder form / comprehension	समुच्चय-निर्माण				13	terminology/TERM_WEB.tsv:50
+property	गुणधर्म				32	terminology/TERM_WEB.tsv:51
+contradiction	विरोधाभास				73	terminology/TERM_WEB.tsv:52
+non-self-membered	स्वयं का अवयव न होने वाला				0	terminology/TERM_WEB.tsv:53
+axiom	अभिगृहीत				154	terminology/TERM_WEB.tsv:54
+inconsistent	असंगत				72	terminology/TERM_WEB.tsv:55
+naive set theory	अनौपचारिक समुच्चय सिद्धान्त				0	terminology/TERM_WEB.tsv:56
+relation	संबंध				287	terminology/TERM_WEB.tsv:57
+binary relation	द्वयी संबंध				1	terminology/TERM_WEB.tsv:58
+order relation	क्रम-संबंध				3	terminology/TERM_WEB.tsv:59
+identity relation	तत्समक संबंध				3	terminology/TERM_WEB.tsv:60
+less-than relation	‘से छोटा है’ संबंध				1	terminology/TERM_WEB.tsv:61
+greater-than relation	‘से बड़ा है’ संबंध				1	terminology/TERM_WEB.tsv:62
+less-than-or-equal relation	‘से छोटा या बराबर है’ संबंध				0	terminology/TERM_WEB.tsv:63
+greater-than-or-equal relation	‘से बड़ा या बराबर है’ संबंध				1	terminology/TERM_WEB.tsv:64
+order	क्रम				357	terminology/TERM_WEB.tsv:65
+irreflexive	अस्वतुल्य				4	terminology/TERM_WEB.tsv:66
+strict order	प्रबल क्रम				3	terminology/TERM_WEB.tsv:67
+empty relation	रिक्त संबंध				2	terminology/TERM_WEB.tsv:68
+universal relation	सार्वत्रिक संबंध				2	terminology/TERM_WEB.tsv:69
+diagonal	विकर्ण				14	terminology/TERM_WEB.tsv:70
+reflexivity	स्वतुल्यता				13	terminology/TERM_WEB.tsv:72
+reflexive	स्वतुल्य				24	terminology/TERM_WEB.tsv:73
+transitivity	संक्रामकता				21	terminology/TERM_WEB.tsv:74
+transitive	संक्रामक				41	terminology/TERM_WEB.tsv:75
+symmetry	सममिति				9	terminology/TERM_WEB.tsv:76
+symmetric	सममित				37	terminology/TERM_WEB.tsv:77
+anti-symmetry	प्रति-सममिति				1	terminology/TERM_WEB.tsv:78
+anti-symmetric	प्रति-सममित				4	terminology/TERM_WEB.tsv:79
+connectivity	संबद्धता				2	terminology/TERM_WEB.tsv:80
+connected	संबद्ध				46	terminology/TERM_WEB.tsv:81
+equivalence relation	तुल्यता संबंध				15	terminology/TERM_WEB.tsv:82
+irreflexivity	अस्वतुल्यता				1	terminology/TERM_WEB.tsv:83
+asymmetry	असममिति				2	terminology/TERM_WEB.tsv:84
+asymmetric	असममित				4	terminology/TERM_WEB.tsv:85
+equivalence class	तुल्यता वर्ग				12	terminology/TERM_WEB.tsv:86
+R-equivalent	R-तुल्य				0	terminology/TERM_WEB.tsv:87
+partition	विभाजन				14	terminology/TERM_WEB.tsv:88
+quotient set	विभाग समुच्चय				1	terminology/TERM_WEB.tsv:89
+modular arithmetic	मापांक अंकगणित				1	terminology/TERM_WEB.tsv:90
+remainder	शेषफल				6	terminology/TERM_WEB.tsv:91
+preorder	पूर्वक्रम				2	terminology/TERM_WEB.tsv:92
+partial order	आंशिक क्रम				11	terminology/TERM_WEB.tsv:93
+total order	संपूर्ण क्रम				2	terminology/TERM_WEB.tsv:94
+linear order	रैखिक क्रम				9	terminology/TERM_WEB.tsv:95
+comparable	तुलनीय				6	terminology/TERM_WEB.tsv:96
+strict linear order	प्रबल रैखिक क्रम				2	terminology/TERM_WEB.tsv:97
+strict total order	प्रबल संपूर्ण क्रम				1	terminology/TERM_WEB.tsv:98
+divisibility without remainder	निःशेष विभाज्यता				1	terminology/TERM_WEB.tsv:99
+extension relation	विस्तार संबंध				2	terminology/TERM_WEB.tsv:100
+initial segment	आरंभिक खंड				20	terminology/TERM_WEB.tsv:101
+reflexive closure	स्वतुल्य संवरक				2	terminology/TERM_WEB.tsv:102
+graph	आलेख				8	terminology/TERM_WEB.tsv:103
+directed graph	दिष्ट आलेख				1	terminology/TERM_WEB.tsv:104
+vertex	शीर्ष				27	terminology/TERM_WEB.tsv:105
+node	संधि-बिंदु				3	terminology/TERM_WEB.tsv:106
+edge	कोर				2	terminology/TERM_WEB.tsv:107
+isolated vertex	पृथक शीर्ष				1	terminology/TERM_WEB.tsv:108
+diagram	आरेख				16	terminology/TERM_WEB.tsv:109
+graphical representation	आलेखी निरूपण				0	terminology/TERM_WEB.tsv:110
+discrete mathematics	विविक्त गणित				1	terminology/TERM_WEB.tsv:111
+computer science	संगणक विज्ञान				1	terminology/TERM_WEB.tsv:112
+syntax tree	वाक्यविन्यास-वृक्ष				1	terminology/TERM_WEB.tsv:115
+tree	वृक्ष				39	terminology/TERM_WEB.tsv:116
+root	मूल				236	terminology/TERM_WEB.tsv:117
+ancestor	पूर्वज				2	terminology/TERM_WEB.tsv:118
+least element	न्यूनतम अवयव				2	terminology/TERM_WEB.tsv:119
+well-ordered	सुक्रमित				1	terminology/TERM_WEB.tsv:120
+successor	उत्तरवर्ती				25	terminology/TERM_WEB.tsv:121
+predecessor	पूर्ववर्ती				43	terminology/TERM_WEB.tsv:122
+parent	जनक				60	terminology/TERM_WEB.tsv:123
+child	संतान				3	terminology/TERM_WEB.tsv:124
+branch	शाखा				37	terminology/TERM_WEB.tsv:125
+maximal chain	अधिकतम शृंखला				1	terminology/TERM_WEB.tsv:126
+finitely branching	परिमित-शाखी				1	terminology/TERM_WEB.tsv:127
+binary tree	द्विआधारी वृक्ष				1	terminology/TERM_WEB.tsv:128
+subtree	उपवृक्ष				4	terminology/TERM_WEB.tsv:129
+lemma	उपप्रमेय				14	terminology/TERM_WEB.tsv:130
+computability theory	संगणनीयता सिद्धांत				3	terminology/TERM_WEB.tsv:131
+inverse relation	प्रतिलोम संबंध				0	terminology/TERM_WEB.tsv:132
+relative product	सापेक्ष गुणनफल				3	terminology/TERM_WEB.tsv:133
+restriction of a relation	प्रतिबंधन				2	terminology/TERM_WEB.tsv:134
+application of a relation	अनुप्रयोग				50	terminology/TERM_WEB.tsv:135
+transitive closure	संक्रामक संवरक				3	terminology/TERM_WEB.tsv:136
+reflexive transitive closure	स्वतुल्य संक्रामक संवरक				2	terminology/TERM_WEB.tsv:137
+function	फलन				253	terminology/TERM_WEB.tsv:138
+mapping	प्रतिचित्रण				21	terminology/TERM_WEB.tsv:139
+codomain	सहप्रांत				7	terminology/TERM_WEB.tsv:140
+range of a function	परिसर				14	terminology/TERM_WEB.tsv:141
+image under a function	प्रतिबिंब				15	terminology/TERM_WEB.tsv:142
+input	निवेश				22	terminology/TERM_WEB.tsv:143
+output	निर्गम				6	terminology/TERM_WEB.tsv:144
+argument of a function	फलन-कोणांक				2	terminology/TERM_WEB.tsv:145
+value of a function	फलन का मान				3	terminology/TERM_WEB.tsv:146
+black box	काली पेटी				1	terminology/TERM_WEB.tsv:147
+piecewise definition	खंडशः परिभाषा				0	terminology/TERM_WEB.tsv:148
+exhaustive cases	सर्वसमावेशी स्थितियाँ				0	terminology/TERM_WEB.tsv:149
+mutually exclusive cases	परस्पर अपवर्जी स्थितियाँ				0	terminology/TERM_WEB.tsv:150
+successor of a number	परवर्ती				9	terminology/TERM_WEB.tsv:151
+surjective function	आच्छादक फलन				5	terminology/TERM_WEB.tsv:152
+injective function	एकैकी फलन				1	terminology/TERM_WEB.tsv:154
+bijective function	एकैकी आच्छादक फलन				0	terminology/TERM_WEB.tsv:156
+one-to-one correspondence	एकैकी संगति				1	terminology/TERM_WEB.tsv:158
+graph of a function	फलन का आलेख				2	terminology/TERM_WEB.tsv:159
+functional relation	फलनात्मक संबंध				1	terminology/TERM_WEB.tsv:160
+well-defined	सुपरिभाषित				6	terminology/TERM_WEB.tsv:161
+restriction of a function	प्रतिबंधन				2	terminology/TERM_WEB.tsv:162
+application of a function to a set	अनुप्रयोग				50	terminology/TERM_WEB.tsv:163
+image of a set under a function	प्रतिबिंब				15	terminology/TERM_WEB.tsv:164
+inverse of a function	फलन का प्रतिलोम				0	terminology/TERM_WEB.tsv:165
+invertible function	व्युत्क्रमणीय फलन				0	terminology/TERM_WEB.tsv:166
+left inverse	वाम प्रतिलोम				1	terminology/TERM_WEB.tsv:167
+right inverse	दक्षिण प्रतिलोम				1	terminology/TERM_WEB.tsv:168
+composition of functions	फलन-संयोजन				0	terminology/TERM_WEB.tsv:169
+partial function	आंशिक फलन				18	terminology/TERM_WEB.tsv:170
+total function	पूर्ण फलन				5	terminology/TERM_WEB.tsv:171
+serial relation	क्रमिक संबंध				0	terminology/TERM_WEB.tsv:172
+enumeration	गणन				142	terminology/TERM_WEB.tsv:173
+enumerable set	गणनीय समुच्चय				13	terminology/TERM_WEB.tsv:174
+non-enumerable set	अगणनीय समुच्चय				0	terminology/TERM_WEB.tsv:175
+ceiling function	लघुतम पूर्णांक फलन (छत फलन)				0	terminology/TERM_WEB.tsv:176
+complete set	पूर्ण समुच्चय				5	terminology/TERM_WEB.tsv:178
+formal language	भाषा				339	terminology/TERM_WEB.tsv:181
+term value	पद का मान				6	terminology/TERM_WEB.tsv:182
+semantics	अर्थविज्ञान				55	terminology/TERM_WEB.tsv:183
+model	प्रतिरूप				155	terminology/TERM_WEB.tsv:185
+satisfaction	संतुष्टि				29	terminology/TERM_WEB.tsv:186
+variable assignment	चर-नियतन				21	terminology/TERM_WEB.tsv:187
+x-variant	x-परिवर्ती				0	terminology/TERM_WEB.tsv:188
+validity	वैधता				22	terminology/TERM_WEB.tsv:189
+semantic consequence	अर्थगत तात्पर्य				3	terminology/TERM_WEB.tsv:190
+satisfiable	संतुष्टनीय				40	terminology/TERM_WEB.tsv:191
+covered structure	आच्छादित संरचना				0	terminology/TERM_WEB.tsv:192
+theory	सिद्धांत				165	terminology/TERM_WEB.tsv:193
+axiom system	अभिगृहीत-तंत्र				7	terminology/TERM_WEB.tsv:194
+closure	संवरण				6	terminology/TERM_WEB.tsv:196
+closed	संवृत				66	terminology/TERM_WEB.tsv:197
+intended structure	अभीष्ट संरचना				0	terminology/TERM_WEB.tsv:198
+definability	परिभाषणीयता				3	terminology/TERM_WEB.tsv:199
+induction schema	आगमन-योजना				3	terminology/TERM_WEB.tsv:200
+naive comprehension scheme	अनौपचारिक समुच्चय-निर्माण योजना				0	terminology/TERM_WEB.tsv:201
+extensional	विस्तारात्मक				6	terminology/TERM_WEB.tsv:202
+mereology	भागमीमांसा				1	terminology/TERM_WEB.tsv:203
+parthood	भाग-संबंध				1	terminology/TERM_WEB.tsv:204
+co-finite	सहपरिमित				3	terminology/TERM_WEB.tsv:205
+separation principle	पृथक्करण सिद्धांत				1	terminology/TERM_WEB.tsv:206
+derivation system	व्युत्पत्ति-तंत्र				0	terminology/TERM_WEB.tsv:207
+sequent	अनुक्रम				154	terminology/TERM_WEB.tsv:208
+sequent calculus	अनुक्रम-कलन				11	terminology/TERM_WEB.tsv:209
+natural deduction	स्वाभाविक निगमन				10	terminology/TERM_WEB.tsv:210
+truth tree	सत्य-वृक्ष				12	terminology/TERM_WEB.tsv:211
+axiomatic derivation	अभिगृहीतीय व्युत्पत्ति				2	terminology/TERM_WEB.tsv:214
+axiom schema	अभिगृहीत-प्रतिरूप				3	terminology/TERM_WEB.tsv:215
+inference rule	अनुमान-नियम				39	terminology/TERM_WEB.tsv:216
+soundness	सुदृढ़ता				21	terminology/TERM_WEB.tsv:217
+completeness	पूर्णता				95	terminology/TERM_WEB.tsv:218
+consistency	संगतता				28	terminology/TERM_WEB.tsv:219
+introduction rule	प्रवेश-नियम				6	terminology/TERM_WEB.tsv:220
+elimination rule	निरसन-नियम				4	terminology/TERM_WEB.tsv:221
+discharge an assumption	मान्यता को मुक्त करना				0	terminology/TERM_WEB.tsv:222
+undischarged assumption	अमुक्त मान्यता				1	terminology/TERM_WEB.tsv:223
+proof by cases	स्थिति-भेद से प्रमाण				1	terminology/TERM_WEB.tsv:224
+conditional proof	आपादन-प्रमाण				1	terminology/TERM_WEB.tsv:225
+indirect proof	अप्रत्यक्ष प्रमाण				3	terminology/TERM_WEB.tsv:226
+proof-theoretic semantics	प्रमाण-सैद्धांतिक अर्थविज्ञान				1	terminology/TERM_WEB.tsv:227
+modus ponens	मोडस पोनेन्स				16	terminology/TERM_WEB.tsv:228
+many-sorted logic	बहु-वर्गीय तर्कशास्त्र				3	terminology/TERM_WEB.tsv:229
+sort	वर्ग				67	terminology/TERM_WEB.tsv:230
+second-order logic	द्वितीय-कोटि तर्कशास्त्र				21	terminology/TERM_WEB.tsv:231
+higher-order logic	उच्चतर-कोटि तर्कशास्त्र				3	terminology/TERM_WEB.tsv:232
+type	प्रकार				375	terminology/TERM_WEB.tsv:233
+comprehension schema	परिग्रहण-योजना				1	terminology/TERM_WEB.tsv:234
+full semantics	पूर्ण अर्थविज्ञान				1	terminology/TERM_WEB.tsv:235
+weak semantics	दुर्बल अर्थविज्ञान				0	terminology/TERM_WEB.tsv:236
+predicative	विधेयात्मक				3	terminology/TERM_WEB.tsv:237
+impredicative	अविधेयात्मक				3	terminology/TERM_WEB.tsv:238
+intuitionistic logic	अंतःप्रज्ञावादी तर्कशास्त्र				21	terminology/TERM_WEB.tsv:239
+law of excluded middle	मध्यनिषेध नियम				2	terminology/TERM_WEB.tsv:240
+double-negation translation	द्विनिषेध अनुवाद				1	terminology/TERM_WEB.tsv:241
+possible world	संभावित जगत				1	terminology/TERM_WEB.tsv:242
+accessibility relation	अभिगम्यता-संबंध				0	terminology/TERM_WEB.tsv:243
+forcing relation	बलन-संबंध				1	terminology/TERM_WEB.tsv:244
+monotone assignment	क्रम-संरक्षी नियतन				0	terminology/TERM_WEB.tsv:245
+modal logic	विधात्मक तर्कशास्त्र				1	terminology/TERM_WEB.tsv:246
+default logic	पूर्वकल्पना-आधारित तर्कशास्त्र				1	terminology/TERM_WEB.tsv:247
+nonmonotonic logic	अ-एकदिशी तर्कशास्त्र				0	terminology/TERM_WEB.tsv:248
+deontic logic	कर्तव्यात्मक तर्कशास्त्र				0	terminology/TERM_WEB.tsv:249
+model theory	प्रतिरूप सिद्धांत				1	terminology/TERM_WEB.tsv:250
+reduct	न्यूनीकृत रूप				5	terminology/TERM_WEB.tsv:251
+expansion	विस्तार				121	terminology/TERM_WEB.tsv:252
+extension	विस्तार				121	terminology/TERM_WEB.tsv:253
+substructure	उपसंरचना				3	terminology/TERM_WEB.tsv:254
+overspill	अतिप्रवाह				1	terminology/TERM_WEB.tsv:255
+elementarily equivalent	प्राथमिकतः तुल्य				5	terminology/TERM_WEB.tsv:256
+isomorphism	समरूपता				13	terminology/TERM_WEB.tsv:257
+isomorphic	समरूपी				10	terminology/TERM_WEB.tsv:258
+automorphism	स्वसमरूपता				1	terminology/TERM_WEB.tsv:259
+partial isomorphism	आंशिक समरूपता				3	terminology/TERM_WEB.tsv:260
+back-and-forth	आगे-पीछे				5	terminology/TERM_WEB.tsv:261
+quantifier rank	परिमाणक-कोटि				2	terminology/TERM_WEB.tsv:262
+concatenation	संलग्नन				6	terminology/TERM_WEB.tsv:263
+dense linear order without endpoints	अंतबिंदु-रहित सघन रैखिक क्रम				1	terminology/TERM_WEB.tsv:264
+range	परिसर				14	terminology/TERM_WEB.tsv:265
+arithmetic	अंकगणित				72	terminology/TERM_WEB.tsv:266
+standard model	मानक प्रतिरूप				15	terminology/TERM_WEB.tsv:267
+non-standard model	अमानक प्रतिरूप				4	terminology/TERM_WEB.tsv:268
+standard numeral	मानक संख्यांक				2	terminology/TERM_WEB.tsv:269
+standard number	मानक संख्या				7	terminology/TERM_WEB.tsv:270
+non-standard number	अमानक संख्या				4	terminology/TERM_WEB.tsv:271
+Peano arithmetic	पियानो अंकगणित				8	terminology/TERM_WEB.tsv:272
+computable model	संगणनीय प्रतिरूप				1	terminology/TERM_WEB.tsv:273
+computable	संगणनीय				82	terminology/TERM_WEB.tsv:274
+primitive recursion	आदिम पुनरावर्तन				27	terminology/TERM_WEB.tsv:276
+block (non-standard arithmetic)	खंड				86	terminology/TERM_WEB.tsv:277
+standard part	मानक भाग				2	terminology/TERM_WEB.tsv:278
+cancellation law	निरसन नियम				2	terminology/TERM_WEB.tsv:279
+Tennenbaum's theorem	टेनेनबाउम का प्रमेय				1	terminology/TERM_WEB.tsv:280
+interpolation theorem	अंतर्वेशन प्रमेय				7	terminology/TERM_WEB.tsv:281
+interpolant	अंतर्वेशक				5	terminology/TERM_WEB.tsv:282
+separation (of theories or sentence sets)	पृथक्करण				18	terminology/TERM_WEB.tsv:283
+inseparable	अपृथक्करणीय				2	terminology/TERM_WEB.tsv:284
+explicit definition	स्पष्ट परिभाषा				8	terminology/TERM_WEB.tsv:285
+implicit definition	अंतर्निहित परिभाषा				0	terminology/TERM_WEB.tsv:286
+joint consistency theorem	संयुक्त संगतता प्रमेय				1	terminology/TERM_WEB.tsv:287
+compactness	संहतता				28	terminology/TERM_WEB.tsv:288
+abstract logic	अमूर्त तर्क				2	terminology/TERM_WEB.tsv:289
+normal logic	प्रसामान्य तर्क				2	terminology/TERM_WEB.tsv:290
+monotonicity	एकदिशता				3	terminology/TERM_WEB.tsv:291
+expansion property	विस्तार गुण				2	terminology/TERM_WEB.tsv:292
+renaming property	पुनर्नामकरण गुण				1	terminology/TERM_WEB.tsv:293
+Boolean property	बूलीय गुण				1	terminology/TERM_WEB.tsv:294
+quantifier property	परिमाणक गुण				1	terminology/TERM_WEB.tsv:295
+relativization	सापेक्षीकरण				3	terminology/TERM_WEB.tsv:296
+at least as expressive	कम-से-कम उतना ही अभिव्यंजक				1	terminology/TERM_WEB.tsv:297
+downward Löwenheim–Skolem property	अवरोही लोवेनहाइम--स्कोलेम गुण				0	terminology/TERM_WEB.tsv:298
+Lindström's theorem	लिंडस्ट्रॉम का प्रमेय				0	terminology/TERM_WEB.tsv:299
+characterization	अभिलक्षणन				3	terminology/TERM_WEB.tsv:300
+primitive recursive function	आदिम पुनरावर्ती फलन				27	terminology/TERM_WEB.tsv:301
+primitive recursive relation	आदिम पुनरावर्ती संबंध				8	terminology/TERM_WEB.tsv:302
+computable function	संगणनीय फलन				47	terminology/TERM_WEB.tsv:303
+composition (of functions)	संयोजन				80	terminology/TERM_WEB.tsv:304
+projection function	प्रक्षेपण फलन				3	terminology/TERM_WEB.tsv:305
+arity	स्थान-संख्या				8	terminology/TERM_WEB.tsv:306
+characteristic function	अभिलाक्षणिक फलन				12	terminology/TERM_WEB.tsv:307
+bounded quantification	परिबद्ध परिमाणीकरण				5	terminology/TERM_WEB.tsv:308
+bounded minimization	परिबद्ध न्यूनीकरण				5	terminology/TERM_WEB.tsv:309
+unbounded search	अपरिबद्ध खोज				9	terminology/TERM_WEB.tsv:310
+partial recursive function	आंशिक पुनरावर्ती फलन				12	terminology/TERM_WEB.tsv:311
+course-of-values recursion	मान-क्रम पुनरावर्तन				1	terminology/TERM_WEB.tsv:312
+normal form	प्रसामान्य रूप				20	terminology/TERM_WEB.tsv:313
+halting problem	विराम समस्या				16	terminology/TERM_WEB.tsv:314
+general recursive function	सामान्य पुनरावर्ती फलन				6	terminology/TERM_WEB.tsv:315
+computable set	संगणनीय समुच्चय				7	terminology/TERM_WEB.tsv:316
+computably enumerable set	संगणनीयतः परिगणनीय समुच्चय				6	terminology/TERM_WEB.tsv:317
+recursively enumerable set	पुनरावर्ततः परिगणनीय समुच्चय				0	terminology/TERM_WEB.tsv:318
+semi-decidable	अर्ध-निर्णेय				3	terminology/TERM_WEB.tsv:319
+enumeration	परिगणन				34	terminology/TERM_WEB.tsv:320
+reducibility	अपचयनीयता				7	terminology/TERM_WEB.tsv:321
+many-one reduction	अनेक-एक अपचयन				3	terminology/TERM_WEB.tsv:322
+one-one reducible	एक-एक अपचयनीय				1	terminology/TERM_WEB.tsv:323
+Turing reducibility	ट्यूरिंग अपचयनीयता				2	terminology/TERM_WEB.tsv:324
+complete computably enumerable set	पूर्ण संगणनीयतः परिगणनीय समुच्चय				2	terminology/TERM_WEB.tsv:325
+fixed-point theorem	नियत-बिंदु प्रमेय				2	terminology/TERM_WEB.tsv:326
+index set	सूचकांक समुच्चय				1	terminology/TERM_WEB.tsv:327
+diagonalization	विकर्णीकरण				8	terminology/TERM_WEB.tsv:328
+oracle	दैवज्ञ				1	terminology/TERM_WEB.tsv:329
+greatest common divisor	महत्तम समापवर्तक				2	terminology/TERM_WEB.tsv:330
+arithmetical hierarchy	अंकगणितीय पदानुक्रम				1	terminology/TERM_WEB.tsv:331
+self-reference	स्व-संदर्भ				2	terminology/TERM_WEB.tsv:332
+Turing machine	ट्यूरिंग मशीन				34	terminology/TERM_WEB.tsv:333
+tape	पट्टी				16	terminology/TERM_WEB.tsv:334
+tape alphabet	पट्टी-वर्णमाला				2	terminology/TERM_WEB.tsv:335
+read-write head	पठन-लेखन शीर्ष				4	terminology/TERM_WEB.tsv:336
+state	अवस्था				23	terminology/TERM_WEB.tsv:337
+state diagram	अवस्था आरेख				2	terminology/TERM_WEB.tsv:338
+configuration	विन्यास				57	terminology/TERM_WEB.tsv:339
+transition function	संक्रमण फलन				8	terminology/TERM_WEB.tsv:340
+instruction set	निर्देश-समुच्चय				5	terminology/TERM_WEB.tsv:341
+Turing-machine input	आगत				33	terminology/TERM_WEB.tsv:342
+Turing-machine output	निर्गत				26	terminology/TERM_WEB.tsv:343
+end marker	अंत-चिह्नक				1	terminology/TERM_WEB.tsv:344
+halting state	विराम-अवस्था				5	terminology/TERM_WEB.tsv:345
+disciplined Turing machine	अनुशासित ट्यूरिंग मशीन				2	terminology/TERM_WEB.tsv:346
+unary representation	एकाधारी निरूपण				2	terminology/TERM_WEB.tsv:347
+doubler machine	द्विगुणक मशीन				3	terminology/TERM_WEB.tsv:348
+nondeterministic	अनियतात्मक				1	terminology/TERM_WEB.tsv:349
+Church--Turing thesis	चर्च--ट्यूरिंग अभिधारणा				3	terminology/TERM_WEB.tsv:350
+undecidability	अनिर्णेयता				9	terminology/TERM_WEB.tsv:351
+decision problem	निर्णय समस्या				8	terminology/TERM_WEB.tsv:352
+halting function	विराम फलन				2	terminology/TERM_WEB.tsv:353
+universal Turing machine	सार्वत्रिक ट्यूरिंग मशीन				1	terminology/TERM_WEB.tsv:354
+simulation	अनुकरण				16	terminology/TERM_WEB.tsv:355
+finite model	परिमित प्रतिरूप				9	terminology/TERM_WEB.tsv:356
+finite satisfiability	परिमित संतुष्टनीयता				2	terminology/TERM_WEB.tsv:357
+Trakhtenbrot's theorem	ट्राख्टेनब्रॉट का प्रमेय				1	terminology/TERM_WEB.tsv:358
+Stages-are-key	चरण मूलभूत हैं	"{""macro_body"": ""\\emph{चरण मूलभूत हैं}""}"	\stageshier	open-logic-native-helpers.sty	6	NATIVE_HELPERS.json:stageshier; new_editorial_rendering
+Stages-are-ordered	चरण क्रमित हैं	"{""macro_body"": ""\\emph{चरण क्रमित हैं}""}"	\stagesord	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:stagesord; new_editorial_rendering
+Stages-accumulate	चरण संचयी हैं	"{""macro_body"": ""\\emph{चरण संचयी हैं}""}"	\stagesacc	open-logic-native-helpers.sty	7	NATIVE_HELPERS.json:stagesacc; new_editorial_rendering
+Stages-keep-going	चरण आगे बढ़ते रहते हैं	"{""macro_body"": ""\\emph{चरण आगे बढ़ते रहते हैं}""}"	\stagessucc	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagessucc; new_editorial_rendering
+Stages-hit-infinity	चरण अनंतता तक पहुँचते हैं	"{""macro_body"": ""\\emph{चरण अनंतता तक पहुँचते हैं}""}"	\stagesinf	open-logic-native-helpers.sty	4	NATIVE_HELPERS.json:stagesinf; new_editorial_rendering
+Limitation-of-size	आकार-परिसीमन	"{""macro_body"": ""\\emph{आकार-परिसीमन}""}"	\limofsize	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:limofsize; exact_native_section_title
+Stages-are-inexhaustible	चरण अक्षय हैं	"{""macro_body"": ""\\emph{चरण अक्षय हैं}""}"	\stagesinex	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:stagesinex; new_editorial_rendering
+Stages-are-super-cofinal	समुच्चय द्वारा सूचकांकित हर चरण-परिवार से आगे चरण हैं	"{""macro_body"": ""\\emph{समुच्चय द्वारा सूचकांकित हर चरण-परिवार से आगे चरण हैं}""}"	\stagescofin	open-logic-native-helpers.sty	1	NATIVE_HELPERS.json:stagescofin; new_editorial_rendering
+is atomic	$#3$ परमाण्विक है: 	"{""macro_body"": ""$#3$ परमाण्विक है: ""}"	\indcase*	open-logic-config.sty	2	NATIVE_HELPERS.json:indcase*; preserved_active_definition
+exercise.	अभ्यास।	"{""macro_body"": ""अभ्यास।""}"	\indcase!	open-logic-config.sty	3	NATIVE_HELPERS.json:indcase!; preserved_active_definition
+equation	समीकरण	"{""singular"": ""समीकरण"", ""plural"": ""समीकरण"", ""capital_singular"": ""समीकरण"", ""capital_plural"": ""समीकरण""}"	\equation	open-logic-reference-ui.sty	7	NATIVE_HELPERS.json:equation; preserved_active_definition

@@ -1,0 +1,37 @@
+{
+  "schema": "olp-live-paths/1",
+  "language": "hi",
+  "inventory_rows": 2,
+  "audit_rows": 6,
+  "dispositions": {
+    "archived-modified-documentation": 1,
+    "live-documentation": 3,
+    "archived-driver": 1,
+    "archived-original-documentation": 1
+  },
+  "changed_live_files": [
+    "README.en.md",
+    "README.md"
+  ],
+  "archived_drivers": [
+    {
+      "old_path": "source/locale/hi/Makefile",
+      "new_path": "edition/previous-drivers/source/locale/hi/Makefile",
+      "sha256": "316bf26fe304e78b7757b942cabc5b4c990b964d113c90673a8a868d7c4361db"
+    }
+  ],
+  "historical_evidence_changed": [],
+  "unresolved_live_content_references": [],
+  "release_urls_policy": "All HTTP(S) URL bytes retained; local active paths are mapped independently",
+  "execution_scope": "Path/hash/source preservation checks only; these records do not claim execution of every legacy packaging tool",
+  "archived_documentation": [
+    {
+      "old_path": "README.md",
+      "path": "edition/README.original.md",
+      "sha256": "cde6bbaedd7aa8b6bcfcc3ff05306dec707ed51ddde643377b42ee8e9d41cb1c",
+      "bytes": 12329,
+      "exact_original_move": true
+    }
+  ],
+  "readme_migration": "README_MIGRATION.json"
+}

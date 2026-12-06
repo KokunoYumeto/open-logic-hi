@@ -1,0 +1,12 @@
+english	translation	forms	token	set_in	uses	decision
+Stages-are-key	चरण मूलभूत हैं	"{""macro_body"": ""\\emph{चरण मूलभूत हैं}""}"	\stageshier	open-logic-native-helpers.sty	6	NATIVE_HELPERS.json:stageshier; new_editorial_rendering
+Stages-are-ordered	चरण क्रमित हैं	"{""macro_body"": ""\\emph{चरण क्रमित हैं}""}"	\stagesord	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:stagesord; new_editorial_rendering
+Stages-accumulate	चरण संचयी हैं	"{""macro_body"": ""\\emph{चरण संचयी हैं}""}"	\stagesacc	open-logic-native-helpers.sty	7	NATIVE_HELPERS.json:stagesacc; new_editorial_rendering
+Stages-keep-going	चरण आगे बढ़ते रहते हैं	"{""macro_body"": ""\\emph{चरण आगे बढ़ते रहते हैं}""}"	\stagessucc	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagessucc; new_editorial_rendering
+Stages-hit-infinity	चरण अनंतता तक पहुँचते हैं	"{""macro_body"": ""\\emph{चरण अनंतता तक पहुँचते हैं}""}"	\stagesinf	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagesinf; new_editorial_rendering
+Limitation-of-size	आकार-परिसीमन	"{""macro_body"": ""\\emph{आकार-परिसीमन}""}"	\limofsize	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:limofsize; exact_native_section_title
+Stages-are-inexhaustible	चरण अक्षय हैं	"{""macro_body"": ""\\emph{चरण अक्षय हैं}""}"	\stagesinex	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:stagesinex; new_editorial_rendering
+Stages-are-super-cofinal	समुच्चय द्वारा सूचकांकित हर चरण-परिवार से आगे चरण हैं	"{""macro_body"": ""\\emph{समुच्चय द्वारा सूचकांकित हर चरण-परिवार से आगे चरण हैं}""}"	\stagescofin	open-logic-native-helpers.sty	1	NATIVE_HELPERS.json:stagescofin; new_editorial_rendering
+is atomic	$#3$ परमाण्विक है: 	"{""macro_body"": ""$#3$ परमाण्विक है: ""}"	\indcase*	open-logic-config.sty	2	NATIVE_HELPERS.json:indcase*; preserved_active_definition
+exercise.	अभ्यास।	"{""macro_body"": ""अभ्यास।""}"	\indcase!	open-logic-config.sty	3	NATIVE_HELPERS.json:indcase!; preserved_active_definition
+equation	समीकरण	"{""singular"": ""समीकरण"", ""plural"": ""समीकरण"", ""capital_singular"": ""समीकरण"", ""capital_plural"": ""समीकरण""}"	\equation	open-logic-reference-ui.sty	7	NATIVE_HELPERS.json:equation; preserved_active_definition

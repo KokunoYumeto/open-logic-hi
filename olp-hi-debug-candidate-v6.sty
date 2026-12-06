@@ -1,0 +1,94 @@
+% 19 source-bound Hindi debug entry reserves. New code MIT.
+% Original source bytes, command arguments and environment bodies are retained.
+\ProvidesFile{hi-debug-entry-reserve-v6.sty}[2026/12/03 OLP Hindi debug entry reserve V6]
+\makeatletter
+\newcount\OLPHiDebugHilbertQuote
+\newcount\OLPHiDebugDedekindProof
+\newcount\OLPHiDebugValuationDefinition
+\newcount\OLPHiDebugRuleTable
+\newcount\OLPHiDebugRuleTableau
+\newcount\OLPHiDebugProofExample
+\newcount\OLPHiDebugInfinityProof
+\newcount\OLPHiDebugFoundationAxiom
+\newcount\OLPHiDebugUnionProof
+\newcount\OLPHiDebugChoiceProof
+\newcount\OLPHiDebugMoreRuleExample
+\newcommand*\OLPHiDebugUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+  test {\ifdefstring{\theolchapter}{#2}} and
+  test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPHiDebugReserve[2]{%
+ \typeout{OLP-HI-DEBUG-ENTRY #1 page=\thepage}%
+ \Needspace{#2\baselineskip}}
+\AddToHook{begindocument/end}[olp-hi-debug-entry-reserve]{%
+ \@ifpackageloaded{marginnote}{%
+  \NewCommandCopy\OLPHiDebugOriginalSection\olsection
+  \RenewDocumentCommand\olsection{o m}{%
+   \OLPHiDebugUnitTF{nml}{com}{ccs}{\OLPHiDebugReserve{nml:com:ccs:section}{12}}{}%
+   \OLPHiDebugUnitTF{nml}{tab}{int}{\OLPHiDebugReserve{nml:tab:int:section}{14}}{}%
+   \OLPHiDebugUnitTF{sth}{replacement}{ref}{\OLPHiDebugReserve{sth:replacement:ref:section}{12}}{}%
+   \OLPHiDebugUnitTF{sth}{replacement}{absinf}{\OLPHiDebugReserve{sth:replacement:absinf:section}{20}}{}%
+   \IfNoValueTF{#1}{\OLPHiDebugOriginalSection{#2}}{\OLPHiDebugOriginalSection[#1]{#2}}}%
+  \NewCommandCopy\OLPHiDebugOriginalChapter\olchapter
+  \RenewDocumentCommand\olchapter{o m m m}{%
+   \ifboolexpr{test {\ifstrequal{#2}{nml}} and test {\ifstrequal{#3}{fil}}}
+    {\OLPHiDebugReserve{nml:fil:chapter}{24}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{sth}} and test {\ifstrequal{#3}{z}}}
+    {\OLPHiDebugReserve{sth:z:chapter}{24}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{sth}} and test {\ifstrequal{#3}{ordinals}}}
+    {\OLPHiDebugReserve{sth:ordinals:chapter}{24}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{sth}} and test {\ifstrequal{#3}{spine}}}
+    {\OLPHiDebugReserve{sth:spine:chapter}{24}}{}%
+   \IfNoValueTF{#1}{\OLPHiDebugOriginalChapter{#2}{#3}{#4}}{\OLPHiDebugOriginalChapter[#1]{#2}{#3}{#4}}}%
+  \BeforeBeginEnvironment{defn}{%
+   \OLPHiDebugUnitTF{pl}{syn}{val}{%
+    \global\advance\OLPHiDebugValuationDefinition by1
+    \ifnum\OLPHiDebugValuationDefinition=3 \OLPHiDebugReserve{pl:syn:val:defn:3}{10}\fi}{}%
+  }%
+  \BeforeBeginEnvironment{ex}{%
+   \OLPHiDebugUnitTF{nml}{tab}{prk}{%
+    \global\advance\OLPHiDebugProofExample by1
+    \ifnum\OLPHiDebugProofExample=2 \OLPHiDebugReserve{nml:tab:prk:ex:2}{20}\fi}{}%
+  }%
+  \BeforeBeginEnvironment{ex}{%
+   \OLPHiDebugUnitTF{nml}{tab}{mru}{%
+    \global\advance\OLPHiDebugMoreRuleExample by1
+    \ifnum\OLPHiDebugMoreRuleExample=1 \OLPHiDebugReserve{nml:tab:mru:ex:1}{14}\fi}{}%
+  }%
+  \AfterEndEnvironment{quote}{%
+   \OLPHiDebugUnitTF{sfr}{infinite}{hilbert}{%
+    \global\advance\OLPHiDebugHilbertQuote by1
+    \ifnum\OLPHiDebugHilbertQuote=1 \OLPHiDebugReserve{sfr:infinite:hilbert:after-quote:1}{12}\fi}{}%
+  }%
+  \AfterEndEnvironment{table}{%
+   \OLPHiDebugUnitTF{nml}{tab}{rul}{%
+    \global\advance\OLPHiDebugRuleTable by1
+    \ifnum\OLPHiDebugRuleTable=2 \OLPHiDebugReserve{nml:tab:rul:after-table:2}{16}\fi}{}%
+  }%
+  \AfterEndEnvironment{oltableau}{%
+   \OLPHiDebugUnitTF{nml}{tab}{rul}{%
+    \global\advance\OLPHiDebugRuleTableau by1
+    \ifnum\OLPHiDebugRuleTableau=1 \OLPHiDebugReserve{nml:tab:rul:after-oltableau:1}{14}\fi}{}%
+  }%
+  \AfterEndEnvironment{axiom}{%
+   \OLPHiDebugUnitTF{sth}{spine}{foundation}{%
+    \global\advance\OLPHiDebugFoundationAxiom by1
+    \ifnum\OLPHiDebugFoundationAxiom=1 \OLPHiDebugReserve{sth:spine:foundation:after-axiom:1}{12}\fi}{}%
+  }%
+  \AfterEndEnvironment{proof}{%
+   \OLPHiDebugUnitTF{sfr}{infinite}{dedekind}{%
+    \global\advance\OLPHiDebugDedekindProof by1
+    \ifnum\OLPHiDebugDedekindProof=1 \OLPHiDebugReserve{sfr:infinite:dedekind:after-proof:1}{12}\fi}{}%
+   \OLPHiDebugUnitTF{sth}{z}{infinity-again}{%
+    \global\advance\OLPHiDebugInfinityProof by1
+    \ifnum\OLPHiDebugInfinityProof=1 \OLPHiDebugReserve{sth:z:infinity-again:after-proof:1}{10}\fi}{}%
+   \OLPHiDebugUnitTF{sth}{card-arithmetic}{simp}{%
+    \global\advance\OLPHiDebugUnionProof by1
+    \ifnum\OLPHiDebugUnionProof=4 \OLPHiDebugReserve{sth:card-arithmetic:simp:after-proof:4}{12}\fi}{}%
+   \OLPHiDebugUnitTF{sth}{choice}{countablechoice}{%
+    \global\advance\OLPHiDebugChoiceProof by1
+    \ifnum\OLPHiDebugChoiceProof=3 \OLPHiDebugReserve{sth:choice:countablechoice:after-proof:3}{24}\fi}{}%
+  }%
+ }{}%
+}
+\makeatother

@@ -1,0 +1,5 @@
+file	line	kind	before	after	reason
+edition/previous-drivers/source/locale/hi/Makefile	0	archive	source/locale/hi/Makefile	edition/previous-drivers/source/locale/hi/Makefile	Common complete/debug/standalone drivers replace this reader or preamble
+edition/README.before-instruction-migration.md	70	path	source/locale/hi/fonts/OFL.txt	fonts/OFL.txt	Exact origin map or verified uniform directory move
+edition/README.before-instruction-migration.md	0	directory-link	source/locale/hi/	./	Editable locale is the repository root; 2 links
+edition/README.original.md	0	readme-original-archive	README.md	edition/README.original.md	Exact original SHA256 cde6bbaedd7aa8b6bcfcc3ff05306dec707ed51ddde643377b42ee8e9d41cb1c
