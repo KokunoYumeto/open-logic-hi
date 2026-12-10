@@ -233,7 +233,7 @@ def main():
     machine_occurrences=[{k:x[k] for k in machine_occurrence_fields} for x in occurrences]
     machine={'schema_version':SCHEMA_VERSION,'generated_utc':datetime.now(timezone.utc).isoformat(),
       'edition':{'locale':'hi-Deva-IN','script':'Devanagari','region':'India','source_repository':'OpenLogicProject/OpenLogic','source_commit':SOURCE_COMMIT,
-        'reader_pdf':PDF.relative_to(R).as_posix(),'reader_sha256':sha(PDF),'reader_pages':975,'publication_lineage':{'github':'https://github.com/KokunoYumeto/open-logic-hi','zenodo_concept_doi':'10.5281/zenodo.21920511'}},
+        'reader_pdf':PDF.relative_to(R).as_posix(),'reader_sha256':sha(PDF),'reader_pages':975,'publication_lineage':{'github':'https://github.com/KokunoYumeto/open-logic-hi','zenodo_concept_doi':''}},
       'coverage':{'decision_records':len(decisions),'occurrence_rows':len(occurrences),'source_target_graph_paths':722,'terminology_decisions':sum(d['kind']=='terminology' for d in decisions),
         'correction_or_config_decisions':sum(d['kind']!='terminology' for d in decisions),'priority_counts':dict(Counter(d['review_priority'] for d in decisions)),
         'pdf_exact_occurrence_pages':exact,'pdf_candidate_page_rows':candidate,'pdf_unmapped_rows':len(occurrences)-exact-candidate,

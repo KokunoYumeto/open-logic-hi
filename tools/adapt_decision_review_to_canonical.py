@@ -102,7 +102,7 @@ def main():
     edition={'edition_id':'openlogic-hi','language_tag':'hi-Deva-IN','language_name':'Hindi','script':'Deva','territory':'India','locale':'hi-IN',
       'register_or_variant':'मानक आधुनिक हिंदी का विश्वविद्यालय-स्तरीय तर्कशास्त्रीय रजिस्टर',
       'notation_profile':'international mathematical notation; formal syntax preserved','layer_type':'semantic_translation','parent_semantic_edition_id':None}
-    release={'edition':edition,'release_tag':'HI-OLP-PUB-0008','repository':'https://github.com/KokunoYumeto/open-logic-hi','doi':'10.5281/zenodo.21920511',
+    release={'edition':edition,'release_tag':'HI-OLP-PUB-0008','repository':'https://github.com/KokunoYumeto/open-logic-hi','doi':'',
       'source_revision':SOURCE_COMMIT,'coverage_state':'complete','source_units':722,'reader_units':722}
     evidence_refs=[
       {'path_or_uri':'terminology/SUBSTANTIVE_DECISION_LOG.jsonl','bytes':ledger_path.stat().st_size,'sha256':ledger_hash,'version_or_ref':'Hindi retrospective decision ledger 2026-09-04'},
