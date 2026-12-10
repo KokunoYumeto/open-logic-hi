@@ -6,7 +6,6 @@
 - पाठक: 842 A4 पृष्ठ
 - PDF SHA-256: `DB3018D15BC9AA597A3DCC71495A9C3D7E7071272BDCCBA85C3205FF17E93BE0`
 - स्रोत कमिट: `9620cc73f9c8e0ad003c514a5d3748f29611c4c0`
-- संस्करण DOI: <https://doi.org/10.5281/zenodo.21987019>
 
 कोई अगला translation cursor नहीं है। पुरानी 158/722 या 902-पृष्ठीय स्थिति
 वर्तमान नहीं है। `REFLOW_ACCEPTANCE_20260818.json` typesetting सीमा नियंत्रित
