@@ -1615,7 +1615,7 @@ hi	content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex	C:
       \end{align*}}
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
       \begin{align*}
-   "	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the negation induction case under indcase A=not B; its guard is still prvFalse although the displayed equivalence treats negation. Change only this guard to prvNot; the atom and conjunction cases remain distinct.
+   "	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the negation induction case under indcase A=not B; its guard is still prvFalse although the displayed equivalence treats negation. Change only this guard to prvNot; the atom and conjunction cases remain distinct.
 hi	content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex	C:50:content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex:2	applied	\text{$\pSat{v}{}$ की परिभाषा से}.	\text{$\mSat{M}{}[w]$ की परिभाषा से}.	The last negation-case equivalence is justified by modal satisfaction at w, whereas its first step still correctly uses propositional satisfaction.
 hi	content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex	C:50:content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex:3	applied	"\begin{align*}
         \pSat{v}{!B \lif !C} \Leftrightarrow {} &
@@ -1655,17 +1655,17 @@ hi	content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex	C:
         \mSat{M}{\SSubst{(!B \liff !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
         &\qquad \text{$\mSat{M}{}[w]$ की परिभाषा से}.
-      \end{align*}"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the prvIff case with the both-true/both-false alternatives. Its initial pSat line incorrectly says B implies C, while the case header and final substituted formula already say biconditional. Correct the initial line at that case, preserving the preceding prvIf derivation.
+      \end{align*}"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the prvIff case with the both-true/both-false alternatives. Its initial pSat line incorrectly says B implies C, while the case header and final substituted formula already say biconditional. Correct the initial line at that case, preserving the preceding prvIf derivation.
 hi	content/second-order-logic/metatheory/second-order-arithmetic.tex	C:51:content/second-order-logic/metatheory/second-order-arithmetic.tex:1	applied	"\[
 !A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u
  (x)'] \land u(y)=z)]
 \]"	"\[
 !A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(w')=u
  (w)'] \land u(y)=z)]
-\]"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The Hindi prose specifies u(0)=k and u(n-prime)=u(n)-prime for every n. In its defining addition formula the universal binder is w but both body arguments are x. Replace exactly those two arguments by w; the initial u(0)=x and final u(y)=z remain.
+\]"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The Hindi prose specifies u(0)=k and u(n-prime)=u(n)-prime for every n. In its defining addition formula the universal binder is w but both body arguments are x. Replace exactly those two arguments by w; the initial u(0)=x and final u(y)=z remain.
 hi	content/second-order-logic/syntax-and-semantics/introduction.tex	C:52:content/second-order-logic/syntax-and-semantics/introduction.tex:1	applied	"$\lforall[\Obj{v_0}][(\Obj{V^1_0}(\Obj v_0) \lor \lnot
   \Obj{V^1_0}(v_0))]$"	"$\lforall[\Obj{v_0}][(\Obj{V^1_0}(\Obj{v_0}) \lor \lnot
-  \Obj{V^1_0}(\Obj{v_0}))]$"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the repeated second-order excluded-middle formula after the explanation of subset interpretations. The bound object variable is v_0; both occurrences in the displayed predicate applications must carry Obj braces. The earlier quantified examples already show the intended notation.
+  \Obj{V^1_0}(\Obj{v_0}))]$"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the repeated second-order excluded-middle formula after the explanation of subset interpretations. The bound object variable is v_0; both occurrences in the displayed predicate applications must carry Obj braces. The earlier quantified examples already show the intended notation.
 hi	content/second-order-logic/syntax-and-semantics/satisfaction.tex	C:52:content/second-order-logic/syntax-and-semantics/satisfaction.tex:1	applied	"\Subst{s}{m}{y} =
 [... edit ...]
 \Subst{s}{M}{y} =
@@ -1680,7 +1680,7 @@ hi	content/second-order-logic/metatheory/compactness.tex	C:54:content/second-ord
 [... edit ...]
 $!A^{\ge n} \in \Gamma$"	"$!A^{\ge k} \in \Gamma_0$
 [... edit ...]
-$!A^{\ge n} \in \Gamma_0$"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The finite-satisfiability paragraph fixes Gamma_0 subset Gamma, then incorrectly states its largest size requirement belongs to Gamma twice. Both membership occurrences refer to Gamma_0; retain all native spacing. The later correction handles the possible empty set of size requirements.
+$!A^{\ge n} \in \Gamma_0$"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The finite-satisfiability paragraph fixes Gamma_0 subset Gamma, then incorrectly states its largest size requirement belongs to Gamma twice. Both membership occurrences refer to Gamma_0; retain all native spacing. The later correction handles the possible empty set of size requirements.
 hi	content/second-order-logic/metatheory/introduction.tex	C:54:content/second-order-logic/metatheory/introduction.tex:1	applied	होता है (यदि $\Gamma$ का कोई अनंत मॉडल है, तो उसका कोई !!a{denumerable}	होता है (यदि किसी !!a{enumerable} !!{language} के !!{sentence} का समुच्चय~$\Gamma$ कोई अनंत मॉडल रखता है, तो उसका कोई !!a{denumerable}	Added the enumerable-language and sentence-set restriction to the Löwenheim–Skolem parenthesis, preserving the existing denumerable-model conclusion.
 hi	content/second-order-logic/sol-and-set-theory/power-of-continuum.tex	C:55:content/second-order-logic/sol-and-set-theory/power-of-continuum.tex:1	applied	"\begin{multline*}
   \fn{Pow}(Y, R, X) \ident \\
@@ -1692,7 +1692,7 @@ hi	content/second-order-logic/sol-and-set-theory/power-of-continuum.tex	C:55:con
   \lforall[Z][(Z \subseteq X \lif \lexists[x][(Y(x) \land
     \fn{Codes}(x, R, Z))])] \land {} \\ \lforall[x][(Y(x) \lif
   \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)])]
-\end{multline*}"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the Pow relation: its second conjunction universally quantifies x and states Y(x) implies the universally quantified Codes-subset condition. The closing parenthesis for that outer implication is missing; insert it before the final bracket, leaving the Codes formula and first conjunct unchanged.
+\end{multline*}"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the Pow relation: its second conjunction universally quantifies x and states Y(x) implies the universally quantified Codes-subset condition. The closing parenthesis for that outer implication is missing; insert it before the final bracket, leaving the Codes formula and first conjunct unchanged.
 hi	content/second-order-logic/sol-and-set-theory/power-of-continuum.tex	C:55:content/second-order-logic/sol-and-set-theory/power-of-continuum.tex:2	applied	"करता है कि $s(R)$ के माध्यम से $s(Y)$ के अवयवों और $s(Z)$ के उपसमुच्चयों
 [... edit ...]
 \begin{multline*}
@@ -1705,8 +1705,8 @@ hi	content/second-order-logic/sol-and-set-theory/power-of-continuum.tex	C:55:con
           \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land \lforall[x][Y(u(x))])])]}.
         \end{multline*}"	Reviewed both the proof and following cardinality proposition. Proof codes subsets of X, not Z; the proposition now requires Cont(Y), an injective u on the whole domain, and range inclusion in Y. The old only-surjectivity-onto-Y condition did not bound the domain.
 hi	content/second-order-logic/syntax-and-semantics/inf-count.tex	C:56:content/second-order-logic/syntax-and-semantics/inf-count.tex:1	applied	बार न आए। $f(m_k) = m_{k+1}$ परिभाषित करें और $s(z) = m_0$ तथा $s(u) = f$	बार न आए। $f(m_k) = m_{k+1}$ परिभाषित करें (या यदि $m_k$ परिगणन का अंतिम अवयव है, तो $f(m_k) = m_k$) और $s(z) = m_0$ तथा $s(u) = f$	The enumeration may be finite. Added the final-element fixed-point clause so f is total on the domain; the induction proof is unchanged.
-hi	content/normal-modal-logic/frame-definability/second-order-definability.tex	C:57:content/normal-modal-logic/frame-definability/second-order-definability.tex:1	applied	$\mModel{M'}$	$\Struct{M'}$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The proof quantifies over a first/second-order structure M-prime with predicate assignments, before moving to a modal model based on F. Replace only that initial mModel macro by Struct; later genuine modal model and frame macros remain.
-hi	content/normal-modal-logic/frame-definability/second-order-definability.tex	C:57:content/normal-modal-logic/frame-definability/second-order-definability.tex:2	applied	\Atom{X}{x}}$	\Atom{X}{x}}[s]$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The paragraph explicitly fixes an assignment s with s(x) in W and a chosen s(X), then evaluates the residual formula under that assignment. The first satisfaction statement lacks [s]; the next transformed statement already has it. Add [s] only to the first, retaining native line breaks.
+hi	content/normal-modal-logic/frame-definability/second-order-definability.tex	C:57:content/normal-modal-logic/frame-definability/second-order-definability.tex:1	applied	$\mModel{M'}$	$\Struct{M'}$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The proof quantifies over a first/second-order structure M-prime with predicate assignments, before moving to a modal model based on F. Replace only that initial mModel macro by Struct; later genuine modal model and frame macros remain.
+hi	content/normal-modal-logic/frame-definability/second-order-definability.tex	C:57:content/normal-modal-logic/frame-definability/second-order-definability.tex:2	applied	\Atom{X}{x}}$	\Atom{X}{x}}[s]$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The paragraph explicitly fixes an assignment s with s(x) in W and a chosen s(X), then evaluates the residual formula under that assignment. The first satisfaction statement lacks [s]; the next transformed statement already has it. Add [s] only to the first, retaining native line breaks.
 hi	content/normal-modal-logic/sequent-calculus/introduction.tex	C:58:content/normal-modal-logic/sequent-calculus/introduction.tex:1	applied	"बिना परिभाषित किया जा सकता है), के लिए भी \Log{LK} से मिलने वाला ऐसा
 सीक्वेंट कलन ज्ञात नहीं है जो नियम~\Cut{} के बिना पूर्ण हो। किंतु उसका एक"	"बिना परिभाषित किया जा सकता है), नीचे $\Log{LK}$ से प्राप्त सीक्वेंट
 कलन में नियम~\Cut{} के बिना पूर्ण नहीं है; उसके लिए कर्तन-मुक्त पूर्ण
@@ -1730,7 +1730,7 @@ hi	content/normal-modal-logic/sequent-calculus/more-rules.tex	C:58:content/norma
 \RightLabel{\RightR{\Exchange}}
 \UnaryInf$\Diamond!A, \Diamond\lnot\Diamond!A\fCe"	"Inf$\Diamond\lnot\Diamond!A , \Diamond!A\fCenter$
 \RightLabel{\LeftR{\Exchange}}
-\UnaryInf$\Diamond!A, \Diamond\lnot\Diamond!A\fCe"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The 5-Diamond derivation swaps the two formulas in the antecedent while its succedent remains empty. The exchange label must therefore be LeftR, not RightR; the surrounding negation and 5 rules identify the exact step.
+\UnaryInf$\Diamond!A, \Diamond\lnot\Diamond!A\fCe"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The 5-Diamond derivation swaps the two formulas in the antecedent while its succedent remains empty. The exchange label must therefore be LeftR, not RightR; the surrounding negation and 5 rules identify the exact step.
 hi	content/normal-modal-logic/syntax-and-semantics/entailment.tex	C:59:content/normal-modal-logic/syntax-and-semantics/entailment.tex:1	applied	$\mModel{M'} = \{W', R', V'\}$	$\mModel{M'} = \tuple{W', R', V'}$	The one-world countermodel must be an ordered triple W-prime,R-prime,V-prime, matching the model definition and the earlier counterexample.
 hi	content/many-valued-logic/three-valued-logics/multiple-designation.tex	C:60:content/many-valued-logic/three-valued-logics/multiple-designation.tex:1	applied	"$\pValue v(!A)[\LogKs] = \pAssign v(p) =
     \pValue {v'}(!A)[\LogCL]$, जिससे (a) और (b) दोनों निष्कर्ष निकलते हैं।"	"$\pValue v(!A)[\LogKs] = \pAssign v(p)$ और
@@ -1753,7 +1753,7 @@ hi	content/many-valued-logic/three-valued-logics/multiple-designation.tex	C:60:c
 से
       $\pValue v(!B)[\LogKs] = \True$ और
       $\pValue v(!C)[\LogKs] = \True$। आगमन-परिकल्पना के (b) मामले से
-      $\pValue {v"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the conjunction induction case, both false and true subcases repeat the B truth-value premise twice. The second premise in each must be C, as the subsequent induction-hypothesis conclusions already say. Keep the first B occurrence and the native spacing.
+      $\pValue {v"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the conjunction induction case, both false and true subcases repeat the B truth-value premise twice. The second premise in each must be C, as the subsequent induction-hypothesis conclusions already say. Keep the first B occurrence and the native spacing.
 hi	content/many-valued-logic/three-valued-logics/multiple-designation.tex	C:60:content/many-valued-logic/three-valued-logics/multiple-designation.tex:3	applied	    \item सत्य-फलन लुकासिएविच तर्कशास्त्र~$\LogLuk[3]$ के समान हैं।	"    \item $\lif$ का सत्य-फलन निम्न प्रकार दिया गया है:
     \[
     \begin{array}{c|ccc}
@@ -1777,8 +1777,8 @@ hi	content/many-valued-logic/syntax-and-semantics/sublogics.tex	C:61:content/man
 [... edit ...]
 $\pAssign v \Entails/[\Log L] !B$"	"$\pSat{v}{\Gamma}[\Log L]$
 [... edit ...]
-$\pSat/{v}{!B}[\Log L]$"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the classical countervaluation transferred to logic L: it gives designated True to every Gamma formula and undesignated False to B. The conclusion must say this valuation satisfies Gamma and falsifies B; valuation-as-entails notation is wrong. Replace those two expressions by pSat and negative pSat while retaining the final entailment failure between Gamma and B.
-hi	content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex	C:62:content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex:1	applied	\olref[fol][seq][ptn]{prop:incons}	\olref{prop:incons}	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The exercise asks to prove the inconsistency proposition in this many-valued proof-theoretic unit. Its reference wrongly points into first-order sequent calculus; remove those three path components and retain the local prop:incons label.
+$\pSat/{v}{!B}[\Log L]$"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the classical countervaluation transferred to logic L: it gives designated True to every Gamma formula and undesignated False to B. The conclusion must say this valuation satisfies Gamma and falsifies B; valuation-as-entails notation is wrong. Replace those two expressions by pSat and negative pSat while retaining the final entailment failure between Gamma and B.
+hi	content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex	C:62:content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex:1	applied	\olref[fol][seq][ptn]{prop:incons}	\olref{prop:incons}	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The exercise asks to prove the inconsistency proposition in this many-valued proof-theoretic unit. Its reference wrongly points into first-order sequent calculus; remove those three path components and retain the local prop:incons label.
 hi	content/proof-theory/cut-elimination/ce-largest.tex	C:63:content/proof-theory/cut-elimination/ce-largest.tex:1	applied	"!!a{element} है और $\Gamma \Sequent \Delta$ स्वयं अभिगृहीत है। यदि $!A$
 प्रमुख है, तो $\Delta = \Delta, !A$।"	"!!a{element} है और $\Gamma \Sequent \Delta$ स्वयं अभिगृहीत है। यदि
 $!A \ident \lfalse$ प्रमुख है, तो अभिगृहीत \LeftR{\lfalse} का उदाहरण है;
@@ -1825,7 +1825,7 @@ $[w] = \Setabs{!B \in \Sigma}{\mSat{M}{!B}[w]}$
 [... edit ...]
 प्रत्येक $!B \in \Sigma$ के लिए
 $\mSat{M,w}{!B}$ तभी और केवल तभी जब $\mSat{M',[w]}{!B}$।"	Replaced atom profiles by truth profiles of all subformulas Sigma, changed the truth-preservation induction to B in Sigma, and updated the exercise to that same restricted equivalence. The displayed if-and-only-if is explicit in Hindi.
-hi	content/turing-machines/machines-computations/unary-numbers.tex	C:65:content/turing-machines/machines-computations/unary-numbers.tex:1	applied	\olref[tur][mac][una]{fig:doubler-disc}	\olref[tur][mac][rep]{ex:doubler}	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The unary-number exercise combines the doubler and mover and asks about empty input. Its doubler reference still names the obsolete una figure. Point that one reference to tur/mac/rep ex:doubler; the mover references retain their separate correct role.
+hi	content/turing-machines/machines-computations/unary-numbers.tex	C:65:content/turing-machines/machines-computations/unary-numbers.tex:1	applied	\olref[tur][mac][una]{fig:doubler-disc}	\olref[tur][mac][rep]{ex:doubler}	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The unary-number exercise combines the doubler and mover and asks about empty input. Its doubler reference still names the obsolete una figure. Point that one reference to tur/mac/rep ex:doubler; the mover references retain their separate correct role.
 hi	content/model-theory/basics/partial-iso.tex	C:66:content/model-theory/basics/partial-iso.tex:1	applied	है: यदि $a_1$, \dots, $a_n$, $p$ के प्रांत में हैं, तो	"है: यदि $a_1$, \dots, $a_n$ और $\Assign f M(a_1,\dots,a_n)$,
     $p$ के प्रांत में हैं, तो"	The partial-isomorphism function clause now requires both the argument tuple and its M-function value to lie in dom(p); otherwise its left-hand p application is undefined.
 hi	content/model-theory/basics/partial-iso.tex	C:66:content/model-theory/basics/partial-iso.tex:2	applied	और $b_1$, \dots, $b_n$ ऐसे हैं कि कोई आंशिक समरूपता $p$ प्रत्येक $a_i$	और $b_1$, \dots, $b_n$ ऐसे हैं कि कोई आंशिक समरूपता $p \in I$, जहाँ $I$ ऐसा समुच्चय है जैसा \olref{defn:partialisom} में है, प्रत्येक $a_i$	The formula-induction witness must belong to the back-and-forth family I of defn:partialisom, not merely be an arbitrary partial isomorphism.
@@ -1839,8 +1839,8 @@ hi	content/sets-functions-relations/sets/important-sets.tex	C:69:content/sets-fu
 [... edit ...]
 \olref[arith][real]{realline}"	"\oliflabeldef{sfr:arith:real:sec}
 [... edit ...]
-\olref[arith][real]{sec}"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the irrational-real-number sentence and its guarded forward reference. Both the label-existence test and the actual real-number section reference still use realline. Change both to sec, preserving the Hindi conditional prose and inclusion chain.
-hi	content/sets-functions-relations/sets/important-sets.tex	C:69:content/sets-functions-relations/sets/important-sets.tex:2	English wording only			Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The Hindi sentence already separates the x-in-A-star formula from the following n-symbol description with a comma and a space: it says that if x is a string of n symbols, its length is n. It never has the English missing space before is.
+\olref[arith][real]{sec}"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the irrational-real-number sentence and its guarded forward reference. Both the label-existence test and the actual real-number section reference still use realline. Change both to sec, preserving the Hindi conditional prose and inclusion chain.
+hi	content/sets-functions-relations/sets/important-sets.tex	C:69:content/sets-functions-relations/sets/important-sets.tex:2	English wording only			Independent Hindi automatic occurrence audit by edit_arabic_pashto: The Hindi sentence already separates the x-in-A-star formula from the following n-symbol description with a comma and a space: it says that if x is a string of n symbols, its length is n. It never has the English missing space before is.
 hi	content/sets-functions-relations/sets/pairs-and-products.tex	C:69:content/sets-functions-relations/sets/pairs-and-products.tex:1	applied	"कंप्यूटर विज्ञान में अत्यंत महत्त्वपूर्ण हैं। परिपाटी के अनुसार हम $A$
 के !!{element}ों को लंबाई~$1$ के अनुक्रम और $\emptyset$ को लंबाई~$0$
 का अनुक्रम मानते हैं।
@@ -1857,7 +1857,7 @@ hi	content/sets-functions-relations/sets/russells-paradox.tex	C:69:content/sets-
 [... edit ...]
 \olref[cumul][][]{part}"	"\oliflabeldef{sth:::part}
 [... edit ...]
-\olref[sth][][]{part}"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The digression reserves rigorous axiomatic set theory for the later set-theory part. Its label guard and visible part reference both use the old cumul prefix; update only those two to sth. The Russell-paradox warning and informal current scope remain.
+\olref[sth][][]{part}"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The digression reserves rigorous axiomatic set theory for the later set-theory part. Its label guard and visible part reference both use the old cumul prefix; update only those two to sth. The Russell-paradox warning and informal current scope remain.
 hi	content/sets-functions-relations/sets/unions-and-intersections.tex	C:69:content/sets-functions-relations/sets/unions-and-intersections.tex:1	English wording only			The union figure caption already grammatically defines the set of elements belonging to A or B (उन सभी अवयवों का समुच्चय जो A या B में हैं); the inserted English article requires no local edit.
 hi	content/sets-functions-relations/relations/reflections.tex	C:70:content/sets-functions-relations/relations/reflections.tex:1	applied	"\oliflabeldef{cumul:::part}
 [... edit ...]
@@ -1867,7 +1867,7 @@ hi	content/sets-functions-relations/relations/reflections.tex	C:70:content/sets-
 [... edit ...]
 \olref[sth][][]{part}
 [... edit ...]
-\olref[sth][z][sep]{thm:NoUniversalSet}"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the membership-relation-as-a-set argument. The guarded later set-theory part reference and its guard must use sth, and the footnote contradiction cites NoUniversalSet in sth/z/sep rather than sfr/z/sep. The double-union calculation and fallback Hindi paragraph are unchanged.
+\olref[sth][z][sep]{thm:NoUniversalSet}"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the membership-relation-as-a-set argument. The guarded later set-theory part reference and its guard must use sth, and the footnote contradiction cites NoUniversalSet in sth/z/sep rather than sfr/z/sep. The double-union calculation and fallback Hindi paragraph are unchanged.
 hi	content/sets-functions-relations/relations/special-properties.tex	C:70:content/sets-functions-relations/relations/special-properties.tex:1	English wording only			The explanation already uses a grammatical plural predicate (सत्य हों) for Rxy and Ryx and correctly says antisymmetry does not require either on the diagonal. English hold/holds agreement is the only change.
 hi	content/sets-functions-relations/size-of-sets/enumerability-alt.tex	C:71:content/sets-functions-relations/size-of-sets/enumerability-alt.tex:1	English wording only			The opening prose already grammatically says a finite set can be specified by listing its elements (हम किसी परिमित समुच्चय ... गिनाकर उसे निर्दिष्ट कर सकते हैं); the removed English stray is/article error requires no local change.
 hi	content/sets-functions-relations/size-of-sets/enumerability.tex	C:71:content/sets-functions-relations/size-of-sets/enumerability.tex:1	applied	"!!{element} से ठीक पहले एक ही !!{element} हो। दूसरे
@@ -1891,7 +1891,7 @@ f(1) & f(2) & f(3) & f(4) & f(5) & f(6) & f(7) & \dots \\ \\
 \rceil & - \lceil \tfrac{6}{2} \rceil & \dots \\ \\
 0 & 1 & -1 & 2 & -2 & 3 & -3 & \dots
 \end{array}
-\]"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The array has columns f(1) through f(7), and its penultimate calculation is minus ceiling(6/2). The final value row omits the resulting -3. Insert -3 before the ellipsis; the alternating-sign formula and case definition already agree.
+\]"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The array has columns f(1) through f(7), and its penultimate calculation is minus ceiling(6/2). The final value row omits the resulting -3. Insert -3 before the ellipsis; the alternating-sign formula and case definition already agree.
 hi	content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex	C:71:content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex:1	applied	"आखिर यह कहना कि $A$ !!{nonenumerable} है
 [... edit ...]
 किसी समुच्चय को !!{nonenumerable} सिद्ध करने"	"आखिर यह कहना कि अनंत समुच्चय $A$ !!{nonenumerable} है
@@ -1934,7 +1934,7 @@ hi	content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex	C:71:
 hi	content/sets-functions-relations/arithmetization/cauchy.tex	C:72:content/sets-functions-relations/arithmetization/cauchy.tex:1	English wording only			Reviewed the affected Cauchy-construction prose: the local phrase थोड़ा परिवर्तन करना होगा already expresses the intended grammatical statement. This hunk changes only English article/verb/agreement wording; the formulas and mathematical claim are unchanged.
 hi	content/sets-functions-relations/arithmetization/cauchy.tex	C:72:content/sets-functions-relations/arithmetization/cauchy.tex:2	English wording only			Reviewed the affected Cauchy-construction prose: the local phrase अनुक्रम में भी समान रूप से कूटित किया जा सकता है already expresses the intended grammatical statement. This hunk changes only English article/verb/agreement wording; the formulas and mathematical claim are unchanged.
 hi	content/sets-functions-relations/arithmetization/cauchy.tex	C:72:content/sets-functions-relations/arithmetization/cauchy.tex:3	English wording only			Reviewed the affected Cauchy-construction prose: the local phrase इसे देखने का एक सरल ढंग यह है already expresses the intended grammatical statement. This hunk changes only English article/verb/agreement wording; the formulas and mathematical claim are unchanged.
-hi	content/sets-functions-relations/arithmetization/cauchy.tex	C:72:content/sets-functions-relations/arithmetization/cauchy.tex:4	applied	$f \sim_\Real g$	$f \Realequiv g$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The exercise states that the zero sequence and 1/(n+1)^2 are Cauchy and both tend to zero. Its final real-equivalence notation must use the defined Realequiv macro, replacing sim_Real at exactly that conclusion.
+hi	content/sets-functions-relations/arithmetization/cauchy.tex	C:72:content/sets-functions-relations/arithmetization/cauchy.tex:4	applied	$f \sim_\Real g$	$f \Realequiv g$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The exercise states that the zero sequence and 1/(n+1)^2 are Cauchy and both tend to zero. Its final real-equivalence notation must use the defined Realequiv macro, replacing sim_Real at exactly that conclusion.
 hi	content/sets-functions-relations/arithmetization/cauchy.tex	C:72:content/sets-functions-relations/arithmetization/cauchy.tex:5	English wording only			Reviewed the affected Cauchy-construction prose: the local phrase में से प्रत्येक कौशी अनुक्रम होता है already expresses the intended grammatical statement. This hunk changes only English article/verb/agreement wording; the formulas and mathematical claim are unchanged.
 hi	content/sets-functions-relations/arithmetization/cauchy.tex	C:72:content/sets-functions-relations/arithmetization/cauchy.tex:6	applied	$q_{\Real} < r$	$q_{\Real} < \equivrep{r}{}$	The rational real q_Real is compared with the real equivalence class of the Cauchy sequence r, not with the sequence itself. The later prose already describes f approaching from above and g from below grammatically.
 hi	content/sets-functions-relations/arithmetization/cauchy.tex	C:72:content/sets-functions-relations/arithmetization/cauchy.tex:7	applied	हर चरण में $f$ और $g$ के बीच का अंतर आधा हो जाता है	हर चरण में $f$ और $g$ के बीच का अंतर पिछले अंतर के अधिकतम आधे के बराबर रह जाता है	The two midpoint conditions may both hold, collapsing the gap to zero. State the gap is at most half its previous value, rather than exactly half.
@@ -1955,7 +1955,7 @@ hi	content/sets-functions-relations/arithmetization/cuts.tex	C:72:content/sets-f
 		\mathord{-}(\mathord{-}\alpha \times \beta) &\text{यदि }\alpha < 0_\Real \text{ और }\beta \geq 0_\Real\\
 		\mathord{-}(\alpha \times \mathord{-}\beta) &\text{यदि }\alpha \geq 0_\Real \text{ और }\beta < 0_\Real
 	\end{cases}
-\end{align*}"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the signed-cut multiplication cases. The negative/negative case is already separate; each mixed-sign case must include a zero other factor. Change beta>0 to beta>=0 in the negative-alpha case and alpha>0 to alpha>=0 in the negative-beta case, preserving the Hindi text and all products.
+\end{align*}"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the signed-cut multiplication cases. The negative/negative case is already separate; each mixed-sign case must include a zero other factor. Change beta>0 to beta>=0 in the negative-alpha case and alpha>0 to alpha>=0 in the negative-beta case, preserving the Hindi text and all products.
 hi	content/sets-functions-relations/arithmetization/reals.tex	C:72:content/sets-functions-relations/arithmetization/reals.tex:1	applied	%\footnote{Now: ``$\sqrt{2}$'' equally refers to both the positive and the negative roots; but in the next few pages, I'll forget about this, and consider only the positive root.}	%\footnote{Now: ``$\sqrt{2}$'' refers to the positive square root; in the next few pages, this is the root we consider.}	Corrected the disabled footnote’s mathematical assertion: sqrt(2) denotes the positive square root. Kept the footnote disabled and its existing language.
 hi	content/sets-functions-relations/arithmetization/reals.tex	C:72:content/sets-functions-relations/arithmetization/reals.tex:2	applied	"		%\t(2q)^{2} &= 2n^{2}\\
 [... edit ...]
@@ -1981,7 +1981,7 @@ hi	content/sets-functions-relations/infinite/card-sb.tex	C:73:content/sets-funct
 प्रत्येक समुच्चय~$B \subseteq U$ और फलन~$f\colon U \to U$ के लिए।
 [... edit ...]
 किसी भी फलन $f\colon U \to U$ और किसी भी $B \subseteq U$ के लिए:"	Bounded the closure intersection by the ambient set U and required f:U→U with B subset U in both definition and lemma. Preserved the local prose’s set-before-function order, avoiding mechanically swapping the mathematical types.
-hi	content/sets-functions-relations/infinite/card-sb.tex	C:73:content/sets-functions-relations/infinite/card-sb.tex:2	applied	$\cardeq{}{C}$	$\cardeq{B}{C}$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The sbhelper proposition assumes A subset B subset C with A equinumerous to C, and concludes A equinumerous to B and a second cardeq with its first argument empty. Supply B in exactly that second conclusion, giving B equinumerous to C.
+hi	content/sets-functions-relations/infinite/card-sb.tex	C:73:content/sets-functions-relations/infinite/card-sb.tex:2	applied	$\cardeq{}{C}$	$\cardeq{B}{C}$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The sbhelper proposition assumes A subset B subset C with A equinumerous to C, and concludes A equinumerous to B and a second cardeq with its first argument empty. Supply B in exactly that second conclusion, giving B equinumerous to C.
 hi	content/sets-functions-relations/infinite/dedekind-algebra.tex	C:73:content/sets-functions-relations/infinite/dedekind-algebra.tex:1	applied	प्राकृत संख्याएँ वह लघुतम समुच्चय हैं जो	प्राकृत संख्याएँ $0$ को समाविष्ट करने वाला वह लघुतम समुच्चय हैं जो	Added containment of zero to the least successor-closed set characterization, excluding the empty closed set.
 hi	content/sets-functions-relations/infinite/dedekind-algebra.tex	C:73:content/sets-functions-relations/infinite/dedekind-algebra.tex:2	applied	"किसी भी फलन $f$ के लिए समुच्चय $X$,
 [... edit ...]
@@ -1998,11 +1998,11 @@ hi	content/sets-functions-relations/infinite/dedekind-algebra.tex	C:73:content/s
 	"	"egin{lem}\ollabel{closureproperties}
 	किसी भी फलन $f\colon A \to A$ और किसी भी $o \in A$ के लिए:
 	\begin{enumerate}
-	"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The closureproperties lemma discusses the least f-closed subset containing o in A, but its introductory quantifier only says any function f. Supply the endofunction type f:A→A at that occurrence; all three closure properties and their labels remain unchanged.
+	"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The closureproperties lemma discusses the least f-closed subset containing o in A, but its introductory quantifier only says any function f. Supply the endofunction type f:A→A at that occurrence; all three closure properties and their labels remain unchanged.
 hi	content/sets-functions-relations/infinite/hilberts-hotel.tex	C:73:content/sets-functions-relations/infinite/hilberts-hotel.tex:1	English wording only			The local introduction already grammatically states the task of characterizing infinitude without presupposing natural numbers (लक्षण निर्धारित करना होना चाहिए); the English be/to repair requires no local edit.
 hi	content/propositional-logic/propositional-logic.tex	C:74:content/propositional-logic/propositional-logic.tex:1	English wording only			A semicolon already separates listing definitions/results from proofs left as exercises. The corrected English punctuation does not change the local meaning or layout.
-hi	content/propositional-logic/syntax-and-semantics/completeness.tex	C:75:content/propositional-logic/syntax-and-semantics/completeness.tex:1	already so			Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the maximal-consistency proof where neither A nor its negation is present. It already cites pl/axd/prv prop:provability-exhaustive to make one of the two extensions consistent; there is no obsolete prop:phi reference at this occurrence.
-hi	content/propositional-logic/syntax-and-semantics/completeness.tex	C:75:content/propositional-logic/syntax-and-semantics/completeness.tex:2	already so			Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the Gamma_n construction and its first listed verification: consistency for each n is already justified by induction and the exact pl/axd/prv prop:provability-exhaustive reference. Preserve this correctly repaired occurrence.
+hi	content/propositional-logic/syntax-and-semantics/completeness.tex	C:75:content/propositional-logic/syntax-and-semantics/completeness.tex:1	already so			Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the maximal-consistency proof where neither A nor its negation is present. It already cites pl/axd/prv prop:provability-exhaustive to make one of the two extensions consistent; there is no obsolete prop:phi reference at this occurrence.
+hi	content/propositional-logic/syntax-and-semantics/completeness.tex	C:75:content/propositional-logic/syntax-and-semantics/completeness.tex:2	already so			Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the Gamma_n construction and its first listed verification: consistency for each n is already justified by induction and the exact pl/axd/prv prop:provability-exhaustive reference. Preserve this correctly repaired occurrence.
 hi	content/propositional-logic/syntax-and-semantics/completeness.tex	C:75:content/propositional-logic/syntax-and-semantics/completeness.tex:3	already so			The corollary proof already cites the fully qualified pl/axd/prv/prop:prov-incons statement for consistency of Gamma plus not A.
 hi	content/propositional-logic/syntax-and-semantics/formation-sequences.tex	C:75:content/propositional-logic/syntax-and-semantics/formation-sequences.tex:1	applied	% Part: first-order-logic	% Part: propositional-logic	Corrected the file’s part metadata to match its propositional-logic path and pl/syn/fseq file ID; segment comments remain unchanged.
 hi	content/propositional-logic/syntax-and-semantics/formation-sequences.tex	C:75:content/propositional-logic/syntax-and-semantics/formation-sequences.tex:2	applied	"\end{enumerate}
@@ -2018,7 +2018,7 @@ hi	content/propositional-logic/syntax-and-semantics/formation-sequences.tex	C:75
 \begin{ex}
 \[
 \tuple{
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the formation-sequence example after the definition. It explicitly contains negation, conjunction and implication, so its new conditional wrapper must exclude profiles missing any of those primitives. Insert the opening guard before this example; the separately reviewed next hunk already closes it immediately after the example, before the general proposition.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the formation-sequence example after the definition. It explicitly contains negation, conjunction and implication, so its new conditional wrapper must exclude profiles missing any of those primitives. Insert the opening guard before this example; the separately reviewed next hunk already closes it immediately after the example, before the general proposition.
 hi	content/propositional-logic/syntax-and-semantics/formation-sequences.tex	C:75:content/propositional-logic/syntax-and-semantics/formation-sequences.tex:3	applied	" निर्माण अनुक्रमों में ``अनावश्यक अंश'' हो सकते
 हैं: ऐसे सूत्र जो अतिरिक्त हों या निर्माण में कोई योगदान न दें।
 \end{ex}"	" निर्माण अनुक्रमों में ``अनावश्यक अंश'' हो सकते
@@ -2028,7 +2028,7 @@ hi	content/propositional-logic/syntax-and-semantics/formation-sequences.tex	C:75
 hi	content/propositional-logic/syntax-and-semantics/formation-sequences.tex	C:75:content/propositional-logic/syntax-and-semantics/formation-sequences.tex:4	applied	परिकल्पना है कि लंबाई $m < n$ वाला निर्माण अनुक्रम	परिकल्पना है कि अंतिम सूचकांक $m < n$ वाला निर्माण अनुक्रम	The sequence A_0,...,A_n has length n+1; the strong-induction hypothesis is on final index, not sequence length.
 hi	content/propositional-logic/syntax-and-semantics/formation-sequences.tex	C:75:content/propositional-logic/syntax-and-semantics/formation-sequences.tex:5	applied	इन दोनों की लंबाई~$n$ से कम है	इन दोनों के अंतिम सूचकांक~$n$ से कम हैं	Initial segments can have length n; their final indices j,k are the quantities strictly less than n required by induction.
 hi	content/propositional-logic/syntax-and-semantics/formulas.tex	C:75:content/propositional-logic/syntax-and-semantics/formulas.tex:1	applied	\iftag{prvTrue}{\iftag{prvFalse}{ तथा}{}	\iftag{prvTrue}{\iftag{prvFalse}{ तथा}{ तथा}	Added the localized conjunction in the false branch of the inner prvFalse test, so the sentence remains grammatical when truth is primitive but falsity is not.
-hi	content/propositional-logic/syntax-and-semantics/formulas.tex	C:75:content/propositional-logic/syntax-and-semantics/formulas.tex:2	applied	\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}	\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The defined-symbol list in the propositional formula unit lists only propositional connectives and truth constants. Remove defEx/defAll from its opening guard; no quantifier entries occur in this list, and all listed native connective names remain.
+hi	content/propositional-logic/syntax-and-semantics/formulas.tex	C:75:content/propositional-logic/syntax-and-semantics/formulas.tex:2	applied	\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}	\iftag{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The defined-symbol list in the propositional formula unit lists only propositional connectives and truth constants. Remove defEx/defAll from its opening guard; no quantifier entries occur in this list, and all listed native connective names remain.
 hi	content/propositional-logic/syntax-and-semantics/formulas.tex	C:75:content/propositional-logic/syntax-and-semantics/formulas.tex:3	applied	"\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
 \begin{explain}"	"\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{explain}"	The explanation’s tagblock now depends only on propositional defined connectives. The preceding nested iftag braces and period were already repaired.
@@ -2039,7 +2039,7 @@ hi	content/propositional-logic/syntax-and-semantics/formulas.tex	C:75:content/pr
 \begin{defn}
 [... edit ...]
 \begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff}"	Removed the quantifier-only defEx/defAll feature tags from the defined-propositional-operator block and its list, keeping both wrapper and enumeration consistent.
-hi	content/propositional-logic/syntax-and-semantics/formulas.tex	C:75:content/propositional-logic/syntax-and-semantics/formulas.tex:5	applied	$\lnot !A \lor !B)$	$(\lnot !A \lor !B)$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The defIf abbreviation uses the primitive-disjunction branch not A or B. That branch has a closing round parenthesis but lacks its opening partner. Add only the opening parenthesis; the alternative not(A and not B) branch is already balanced.
+hi	content/propositional-logic/syntax-and-semantics/formulas.tex	C:75:content/propositional-logic/syntax-and-semantics/formulas.tex:5	applied	$\lnot !A \lor !B)$	$(\lnot !A \lor !B)$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The defIf abbreviation uses the primitive-disjunction branch not A or B. That branch has a closing round parenthesis but lacks its opening partner. Add only the opening parenthesis; the alternative not(A and not B) branch is already balanced.
 hi	content/propositional-logic/syntax-and-semantics/introduction.tex	C:75:content/propositional-logic/syntax-and-semantics/introduction.tex:1	applied	"किसी !!{propositional variable} का ``सत्य-मूल्य''
 किसी !!a{formula} में निर्धारित होते ही,"	"किसी !!a{formula} में सभी !!{propositional variable}ों के सत्य-मूल्य
 निर्धारित होते ही,"	Truth functionality requires the truth values of all propositional variables, not a single variable; made the universal scope and plural values explicit.
@@ -2063,7 +2063,7 @@ hi	content/first-order-logic/proof-systems/sequent-calculus.tex	C:76:content/fir
 !A_1, \dots, !A_m \Sequent !B_1, \dots, !B_m,
 \]"	"\[
 !A_1, \dots, !A_m \Sequent !B_1, \dots, !B_n,
-\]"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the introductory sequent and the Hindi description of two independently sized formula sequences. The antecedent ends at A_m; the succedent must end at B_n. Correct only that displayed succedent index, preserving the later empty-sequence allowance.
+\]"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the introductory sequent and the Hindi description of two independently sized formula sequences. The antecedent ends at A_m; the succedent must end at B_n. Correct only that displayed succedent index, preserving the later empty-sequence allowance.
 hi	content/first-order-logic/proof-systems/sequent-calculus.tex	C:76:content/first-order-logic/proof-systems/sequent-calculus.tex:3	English wording only			Read the paragraph on the relationship of derivations to ordinary proofs. Its native singular relationship construction is grammatical; English are/is agreement has no translated counterpart.
 hi	content/first-order-logic/proof-systems/tableaux.tex	C:76:content/first-order-logic/proof-systems/tableaux.tex:1	applied	"वह कई \emph{मान्यताओं} से शुरू होता है और ऐसे !!{signed formula}s से आगे
 बढ़ता है जो अपने ऊपर के !!{signed formula}s में से किसी एक पर अनुमान-नियम
@@ -2159,7 +2159,7 @@ hi	content/first-order-logic/sequent-calculus/proving-things.tex	C:77:content/fi
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the first partial derivation of the implication example, the Exchange step swaps not A or B with A in the antecedent while B stays in the succedent. Its right-side rule label is wrong; replace it with LeftR Exchange at the first derivation.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the first partial derivation of the implication example, the Exchange step swaps not A or B with A in the antecedent while B stays in the succedent. Its right-side rule label is wrong; replace it with LeftR Exchange at the first derivation.
 hi	content/first-order-logic/sequent-calculus/proving-things.tex	C:77:content/first-order-logic/sequent-calculus/proving-things.tex:2	applied	" !B \fCenter !B$
 \RightLabel{\LeftR{\Exchange}}
 \UnaryInf$!B, !A \fCenter !B$
@@ -2182,7 +2182,7 @@ hi	content/first-order-logic/sequent-calculus/proving-things.tex	C:77:content/fi
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
 \end{prooftree}
 
-अब बाईं श"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the following expanded derivation, after the added right branch and LeftR disjunction, the analogous step again swaps only antecedent formulas. Correct this second Exchange label to LeftR; retain the separate already correct Exchange on the newly expanded branch.
+अब बाईं श"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the following expanded derivation, after the added right branch and LeftR disjunction, the analogous step again swaps only antecedent formulas. Correct this second Exchange label to LeftR; retain the separate already correct Exchange on the newly expanded branch.
 hi	content/first-order-logic/sequent-calculus/proving-things.tex	C:77:content/first-order-logic/sequent-calculus/proving-things.tex:3	applied	"\begin{prooftree}
 \AxiomC{}
 \UnaryInf$ !A \fCenter !B, !A$
@@ -2215,7 +2215,7 @@ hi	content/first-order-logic/sequent-calculus/proving-things.tex	C:77:content/fi
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
-\end{prooftree}"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Automatic no-edit completion was false: the third displayed implication derivation still labels its final antecedent swap RightR. Read the full tree after introducing the left negation step; replace only the Exchange after LeftR disjunction, using the unique complete tree as anchor.
+\end{prooftree}"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Automatic no-edit completion was false: the third displayed implication derivation still labels its final antecedent swap RightR. Read the full tree after introducing the left negation step; replace only the Exchange after LeftR disjunction, using the unique complete tree as anchor.
 hi	content/first-order-logic/sequent-calculus/proving-things.tex	C:77:content/first-order-logic/sequent-calculus/proving-things.tex:4	applied	"\begin{prooftree}
 \Axiom$!A \fCenter !A$
 \RightLabel{\RightR{\Weakening}}
@@ -2254,7 +2254,7 @@ hi	content/first-order-logic/sequent-calculus/proving-things.tex	C:77:content/fi
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
-\end{prooftree}"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Automatic no-edit completion was false again in the fourth completed derivation. Its first RightR Exchange genuinely swaps two succedent formulas and must stay. The later exchange after LeftR disjunction swaps only antecedent formulas and must be LeftR; the complete tree anchor distinguishes both steps and earlier displays.
+\end{prooftree}"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Automatic no-edit completion was false again in the fourth completed derivation. Its first RightR Exchange genuinely swaps two succedent formulas and must stay. The later exchange after LeftR disjunction swaps only antecedent formulas and must be LeftR; the complete tree anchor distinguishes both steps and earlier displays.
 hi	content/first-order-logic/sequent-calculus/proving-things.tex	C:77:content/first-order-logic/sequent-calculus/proving-things.tex:5	applied	"$!A,
 \lnot !A \lor !B \Sequent \quad$
 [... edit ...]
@@ -2263,7 +2263,7 @@ $!B, \lnot !A
 \lnot !A \lor \lnot !B \Sequent \quad$
 [... edit ...]
 $!B, \lnot !A
-\lor \lnot !B \Sequent \quad$"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the De Morgan derivation discussion. Its two proposed upper sequents must retain not A or not B from the lower sequent, but both prose formulas omit the negation before B. Insert those two negations; the following actual proof trees already contain the corrected disjunction.
+\lor \lnot !B \Sequent \quad$"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the De Morgan derivation discussion. Its two proposed upper sequents must retain not A or not B from the lower sequent, but both prose formulas omit the negation before B. Insert those two negations; the following actual proof trees already contain the corrected disjunction.
 hi	content/first-order-logic/sequent-calculus/proving-things.tex	C:77:content/first-order-logic/sequent-calculus/proving-things.tex:6	applied	(इन सभी में $\RightR{\Contraction}$~नियम आवश्यक है।)	(इनके लिए $\RightR{\Contraction}$~नियम उपयोगी है।)	Exercise hint now says right contraction is useful, without asserting it is necessary for every listed derivation.
 hi	content/first-order-logic/sequent-calculus/rules-and-proofs.tex	C:77:content/first-order-logic/sequent-calculus/rules-and-proofs.tex:1	applied	\olsection{नियम और \usetoken{p}{derivation}}	"\olsection{नियम और \usetoken{p}{derivation}}
 
@@ -2333,7 +2333,7 @@ hi	content/first-order-logic/natural-deduction/quantifier-rules.tex	C:78:content
 में जो \Intro{\lforall} या \Elim{\lexists} अनुमान के पूर्वाधारों तक पहुँचने
 वाली !!{derivation}s में हो—इस शर्त को \emph{अभिलाक्षणिक-चर शर्त} कहते हैं।"	"\Intro{\lforall} और \Elim{\lexists} के लिए अभी बताई गई संबंधित अनुपस्थिति
 की पाबंदियों को \emph{अभिलाक्षणिक-चर शर्तें} कहते हैं।"	Replaces the incorrect uniform ban on occurrence in premises with the respective preceding restrictions for universal introduction and existential elimination.
-hi	content/first-order-logic/natural-deduction/quantifier-rules.tex	C:78:content/first-order-logic/natural-deduction/quantifier-rules.tex:2	applied	\RightLabel{\Elim{\lexists}}	\DischargeRule{\Elim{\lexists}}{1}	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the counterexample to dropping the eigenconstant condition, A(a) is marked as discharged with label1. The existential elimination step must display that same discharge label; replace its bare RightLabel with DischargeRule(Elim exists,1). The deliberately starred invalid universal introduction remains as the example requires.
+hi	content/first-order-logic/natural-deduction/quantifier-rules.tex	C:78:content/first-order-logic/natural-deduction/quantifier-rules.tex:2	applied	\RightLabel{\Elim{\lexists}}	\DischargeRule{\Elim{\lexists}}{1}	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the counterexample to dropping the eigenconstant condition, A(a) is marked as discharged with label1. The existential elimination step must display that same discharge label; replace its bare RightLabel with DischargeRule(Elim exists,1). The deliberately starred invalid universal introduction remains as the example requires.
 hi	content/first-order-logic/natural-deduction/rules-and-proofs.tex	C:78:content/first-order-logic/natural-deduction/rules-and-proofs.tex:1	applied	"\olsection{नियम और \usetoken{p}{derivation}}
 [... edit ...]
 मान्यताओं को \Intro{\lnot}, \Intro{\lif}, \iftag{FOL}
@@ -2514,7 +2514,7 @@ hi	content/first-order-logic/tableaux/proving-things-quant.tex	C:79:content/firs
 शाखाएँ बंद करने के लिए पंक्ति~$1$ और~$3$ के !!{signed formula}s का प्रयोग
 करना होगा। संगत "	"d{oltableau}
 शाखाएँ बंद करने के लिए पंक्ति~$1$ और~$4$ के !!{signed formula}s का प्रयोग
-करना होगा। संगत "	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The tableau prose says to use lines1 and3, but line3 is the negated existential and its rule produces the false existential on line4. Closing via True-forall and False-exists therefore uses lines1 and4; change only that prose line number, retaining the diagram rule justifications.
+करना होगा। संगत "	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The tableau prose says to use lines1 and3, but line3 is the negated existential and its rule produces the false existential on line4. Closing via True-forall and False-exists therefore uses lines1 and4; change only that prose line number, retaining the diagram rule justifications.
 hi	content/first-order-logic/tableaux/rules-and-proofs.tex	C:79:content/first-order-logic/tableaux/rules-and-proofs.tex:1	applied	"!!^a{tableau} इस बात का क्रमबद्ध सर्वेक्षण है कि !!a{sentence} किसी
 !!a{structure} में"	"!!^a{tableau} इस बात का क्रमबद्ध सर्वेक्षण है कि !!a{sentence} किसी
 \iftag{FOL}{!!a{structure}}{!!a{valuation}} में"	The introductory semantic interpretation now selects structure in FOL and valuation in PL, with native inflection outside the conditional.
@@ -2633,7 +2633,7 @@ $\Gamma$ से मिलता है; अतः हर !!{derivation} के�
 को संदर्भित करते हैं, \olref[qua]{} के परिमाणक-नियमों को नहीं।
 \end{editorial}"	Fully translates the separate classical Ax0–Ax3 presentation, universal closures including primitive exists duality, sole MP rule, finite premise usage, and distinction from the QR presentation.
 hi	content/first-order-logic/axiomatic-deduction/provability.tex	C:80:content/first-order-logic/axiomatic-deduction/provability.tex:2	applied	\begin{prop} \begin{enumerate}	\begin{prop}\ollabel{prop:provability-properties} \begin{enumerate}	Labels the multi-property proposition separately from the preceding provability/inconsistency equivalence.
-hi	content/first-order-logic/axiomatic-deduction/provability.tex	C:80:content/first-order-logic/axiomatic-deduction/provability.tex:3	applied	$\Gamma \cup \{ !A \} \Proves \lfalse$	$\Gamma_0 \cup \{ !A \} \Proves \lfalse$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The exhaustive-consistency proof has first premise Gamma_0 union A deriving falsity in its displayed derivation and second premise Gamma_1 union not A. The introductory sentence still says Gamma for the first finite support. Change it to Gamma_0 at that sentence, leaving the proposition’s original whole-Gamma statement intact.
+hi	content/first-order-logic/axiomatic-deduction/provability.tex	C:80:content/first-order-logic/axiomatic-deduction/provability.tex:3	applied	$\Gamma \cup \{ !A \} \Proves \lfalse$	$\Gamma_0 \cup \{ !A \} \Proves \lfalse$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The exhaustive-consistency proof has first premise Gamma_0 union A deriving falsity in its displayed derivation and second premise Gamma_1 union not A. The introductory sentence still says Gamma for the first finite support. Change it to Gamma_0 at that sentence, leaving the proposition’s original whole-Gamma statement intact.
 hi	content/first-order-logic/axiomatic-deduction/provability.tex	C:80:content/first-order-logic/axiomatic-deduction/provability.tex:4	applied	"\tagitem{defIf}{}{ \iftag{probIf}{अभ्यास।}{ मान लें $\Gamma_0 \Proves !A$
 और $\Gamma_0 \Proves !A \lif !B $ दोनों।"	"\tagitem{defIf}{}{ \iftag{probIf}{अभ्यास।}{ ऐसा उभयनिष्ठ परिमित
 $\Gamma_0 \subseteq \Gamma$ चुनें कि $\Gamma_0 \Proves !A$ और
@@ -2650,7 +2650,7 @@ hi	content/first-order-logic/axiomatic-deduction/provability.tex	C:80:content/fi
 चूँकि $\Gamma_0 \subseteq \Gamma$, इसका अर्थ है कि $\Gamma
 \Proves !B$।}}
 
-% prop:p"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the complete native MP case after the earlier hunk: it explicitly chooses one common finite Gamma_0 supporting both A and A implies B, and its derivation uses only Gamma_0. The final subset sentence still unnecessarily mentions Gamma_1. Remove that union term only in this MP conclusion; the earlier two-support contradiction cases correctly keep their unions.
+% prop:p"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the complete native MP case after the earlier hunk: it explicitly chooses one common finite Gamma_0 supporting both A and A implies B, and its derivation uses only Gamma_0. The final subset sentence still unnecessarily mentions Gamma_1. Remove that union term only in this MP conclusion; the earlier two-support contradiction cases correctly keep their unions.
 hi	content/first-order-logic/axiomatic-deduction/provability.tex	C:80:content/first-order-logic/axiomatic-deduction/provability.tex:6	applied	\olref[fol][axd][prv]{prop:provability}	\olref[fol][axd][prv-alt]{prop:provability-properties}	The exercise refers to the newly labelled list of properties. Hindi’s actual file ID is fol:axd:prv-alt (both FOL and PL branches already use prv-alt), so the reference follows that local namespace instead of producing an unresolved prv reference.
 hi	content/first-order-logic/axiomatic-deduction/provability.tex	C:80:content/first-order-logic/axiomatic-deduction/provability.tex:7	applied	"
 $i=1,\ldots,n$ के
@@ -2658,7 +2658,7 @@ $i=1,\ldots,n$ के
 $\Subst{!A_i}{x}{c}$ भी; \ite"	"
 $i=1,\ldots,n$ के
 लिए: \begin{itemize} \item यदि $!A_i$ कोई अभिगृहीत है, तो
-$\Subst{!A_i}{x}{c}$ भी; \ite"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The generalization proof checks every substituted line A_i, for i=1,...,n. Its first bullet incorrectly tests the final formula A as an axiom while concluding that substituted A_i is an axiom. Add subscript i to that bullet’s assumption; the final conclusion A and the other line-indexed cases stay distinct.
+$\Subst{!A_i}{x}{c}$ भी; \ite"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The generalization proof checks every substituted line A_i, for i=1,...,n. Its first bullet incorrectly tests the final formula A as an axiom while concluding that substituted A_i is an axiom. Add subscript i to that bullet’s assumption; the final conclusion A and the other line-indexed cases stay distinct.
 hi	content/first-order-logic/axiomatic-deduction/proving-things-quant.tex	C:80:content/first-order-logic/axiomatic-deduction/proving-things-quant.tex:1	applied	"\begin{ex}
 $(\lforall[x][!A(x)] \land
 \lforall[y][!B(y)]) \lif \lforall[x][(!A(x) \land !B(x))]$ की
@@ -2672,7 +2672,7 @@ hi	content/first-order-logic/axiomatic-deduction/proving-things-quant.tex	C:80:c
 hi	content/first-order-logic/axiomatic-deduction/proving-things.tex	C:80:content/first-order-logic/axiomatic-deduction/proving-things.tex:1	applied	"हमारा
 एकमात्र नियम~MP है"	"यहाँ आवश्यक
 एकमात्र नियम~MP है"	Restricts the only-rule assertion to the present propositional derivation, allowing quantifier rules elsewhere.
-hi	content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex	C:80:content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex:1	applied	$A_i$	$!A_i$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The definition of an inference step refers to the schematic line A_i. Add the formula-placeholder marker ! at this prose occurrence, matching the edition’s surrounding derivation notation.
+hi	content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex	C:80:content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex:1	applied	$A_i$	$!A_i$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The definition of an inference step refers to the schematic line A_i. Add the formula-placeholder marker ! at this prose occurrence, matching the edition’s surrounding derivation notation.
 hi	content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex	C:80:content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex:2	applied	"\begin{defn}[!!^{derivability}]
 !!{formula}~$!A$, $\Gamma$ से \emph{!!{derivable}} है, जिसे
 $\Gamma \Proves !A$ लिखते हैं, यदि~$\Gamma$ से ऐसी !!a{derivation} हो जो
@@ -2826,14 +2826,14 @@ hi	content/first-order-logic/completeness/construction-of-model.tex	C:81:content
 hi	content/first-order-logic/completeness/downward-ls.tex	C:81:content/first-order-logic/completeness/downward-ls.tex:1	applied	भाषा~$\Lang L'$ के पदों के समुच्चय	भाषा~$\Lang L'$ के बंद पदों के समुच्चय	The term-model domain consists of closed terms.
 hi	content/first-order-logic/completeness/henkin-expansions.tex	C:81:content/first-order-logic/completeness/henkin-expansions.tex:1	applied	"ों को समाहित करें}{}\iftag{defAll,defEx}{}{
   और }\iftag{prvAll}{वे किसी अस्तित्ववाची !!{sentence} को तभी और केवल "	"ों को समाहित करें}{}\iftag{defAll,defEx}{}{
-  और }\iftag{prvEx}{वे किसी अस्तित्ववाची !!{sentence} को तभी और केवल "	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The explanation has separate universal and existential membership clauses. The second clause explicitly says an existential sentence belongs iff at least one instance belongs, but is incorrectly guarded by prvAll. Change only that second guard to prvEx; the first universal clause stays prvAll.
+  और }\iftag{prvEx}{वे किसी अस्तित्ववाची !!{sentence} को तभी और केवल "	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The explanation has separate universal and existential membership clauses. The second clause explicitly says an existential sentence belongs iff at least one instance belongs, but is incorrectly guarded by prvAll. Change only that second guard to prvEx; the first universal clause stays prvAll.
 hi	content/first-order-logic/completeness/identity.tex	C:81:content/first-order-logic/completeness/identity.tex:1	applied	"\[
 \Gamma^* \Proves
 \eq[\Atom{f}{t_1,\dots,t_{i-1},t,t_{i+1},,\dots,t_n}][\Atom{f}{t_1,\dots,t_{i-1},t',t_{i+1},\dots,t_n}]
 \]"	"\[
 \Gamma^* \Proves
 \eq[\Atom{f}{t_1,\dots,t_{i-1},t,t_{i+1},\dots,t_n}][\Atom{f}{t_1,\dots,t_{i-1},t',t_{i+1},\dots,t_n}]
-\]"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The congruence proof compares function applications differing only at position i. Its left argument list has two adjacent commas after t_(i+1), unlike the right list and predicate case. Remove that duplicated comma at the function-congruence display.
+\]"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The congruence proof compares function applications differing only at position i. Its left argument list has two adjacent commas after t_(i+1), unlike the right list and predicate case. Remove that duplicated comma at the function-congruence display.
 hi	content/first-order-logic/completeness/identity.tex	C:81:content/first-order-logic/completeness/identity.tex:2	applied	"\begin{defn}
 मान लें कि $\Gamma^*$, भाषा~$\Lang L$ में संगत और !!{complete} समुच्चय है,
 $t$ बंद पद है, और $\approx$ पिछली परिभाषा जैसा है। तब:
@@ -2849,8 +2849,8 @@ $t$ बंद पद है, और $\approx$ पिछली परिभाष
 \]
 और $\equivclass{T_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T_0}$।
 \end{defn}"	Defined T0 as closed L-terms and used it in both equivalence-class set builders.
-hi	content/first-order-logic/completeness/identity.tex	C:81:content/first-order-logic/completeness/identity.tex:3	applied	$\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$	$\Domain{\equivclass{M}{\approx}} = \equivclass{T_0}{\approx}$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The preceding native definition now explicitly names T_0 as the closed terms and forms its quotient classes. The term-model-factor domain still uses all terms Trm[L]. Change that domain to the quotient of T_0; the interpretations of constants, functions and relations remain.
-hi	content/first-order-logic/completeness/identity.tex	C:81:content/first-order-logic/completeness/identity.tex:4	applied	$\equivclass{\Trm[L]}{\approx}$	$\equivclass{T_0}{\approx}$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the following well-definedness explanation, the carrier for function/relation interpretation must likewise be the closed-term quotient T_0/approx. Correct this separate prose math occurrence, preserving the representative-choice argument.
+hi	content/first-order-logic/completeness/identity.tex	C:81:content/first-order-logic/completeness/identity.tex:3	applied	$\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$	$\Domain{\equivclass{M}{\approx}} = \equivclass{T_0}{\approx}$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The preceding native definition now explicitly names T_0 as the closed terms and forms its quotient classes. The term-model-factor domain still uses all terms Trm[L]. Change that domain to the quotient of T_0; the interpretations of constants, functions and relations remain.
+hi	content/first-order-logic/completeness/identity.tex	C:81:content/first-order-logic/completeness/identity.tex:4	applied	$\equivclass{\Trm[L]}{\approx}$	$\equivclass{T_0}{\approx}$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the following well-definedness explanation, the carrier for function/relation interpretation must likewise be the closed-term quotient T_0/approx. Correct this separate prose math occurrence, preserving the representative-choice argument.
 hi	content/first-order-logic/completeness/introduction.tex	C:81:content/first-order-logic/completeness/introduction.tex:1	applied	"\iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!{valuation}{~$\pAssign{v}$}
 अवश्य है जिसमें $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$}"	"\iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
 अवश्य है जिसमें $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$"	Fixed valuation token and tag/group bracing, so the existence and satisfaction question renders in both FOL and propositional branches.
@@ -2913,7 +2913,7 @@ $s_2' =
       \Subst{s}{m}{x}$"	"$s_1' = \Subst{s_1}{m}{x}$
 [... edit ...]
 $s_2' =
-      \Subst{s_2}{m}{x}$"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the universal-quantifier assignment-invariance case. Its proof begins with assignments s_1 and s_2, so the displayed variants s_1-prime and s_2-prime must modify s_1 and s_2 respectively. Correct both generic s arguments; their subsequent agreement and induction-hypothesis reasoning already use the indexed assignments.
+      \Subst{s_2}{m}{x}$"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the universal-quantifier assignment-invariance case. Its proof begins with assignments s_1 and s_2, so the displayed variants s_1-prime and s_2-prime must modify s_1 and s_2 respectively. Correct both generic s arguments; their subsequent agreement and induction-hypothesis reasoning already use the indexed assignments.
 hi	content/first-order-logic/syntax-and-semantics/assignments.tex	C:83:content/first-order-logic/syntax-and-semantics/assignments.tex:2	English wording only			Native definition already introduces Gamma once as a set of sentences; Hindi subsequent इस~Gamma के लिए is grammatical anaphora, not a duplicate set name.
 hi	content/first-order-logic/syntax-and-semantics/assignments.tex	C:83:content/first-order-logic/syntax-and-semantics/assignments.tex:3	applied	"जिसमें !!{function} नहीं हैं। किसी
 [... edit ...]
@@ -2953,14 +2953,14 @@ hi	content/first-order-logic/syntax-and-semantics/semantic-notions.tex	C:83:cont
 \begin{enumerate}
 \item दिखाइए कि $\Gamma \Entails \bot$ तभी और केवल तभी जब~$\Gamma$"	Added the exercise convention for defined falsity as the negation of a universally closed tautology; all free variables are bound.
 hi	content/first-order-logic/syntax-and-semantics/structures.tex	C:83:content/first-order-logic/syntax-and-semantics/structures.tex:1	English wording only			The example already says one set and one binary relation; the English single-two hyphenation error is absent in the native sentence.
-hi	content/first-order-logic/syntax-and-semantics/terms-formulas.tex	C:83:content/first-order-logic/syntax-and-semantics/terms-formulas.tex:1	applied	$\lnot !A \lor !B)$	$(\lnot !A \lor !B)$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The first-order defined-conditional abbreviation has the same unbalanced primitive-disjunction branch as the propositional unit: not A or B has a closing parenthesis without an opening one. Insert only the missing opening parenthesis.
-hi	content/first-order-logic/syntax-and-semantics/terms-formulas.tex	C:83:content/first-order-logic/syntax-and-semantics/terms-formulas.tex:2	applied	$f^1_0(t)$	$\Obj f^1_0(t)$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The paragraph distinguishes informal infix/postfix notation from formal symbol notation. Its final unary-function expression lacks Obj while the listed binary function and predicates carry it. Add Obj to f^1_0(t) at that final list item.
+hi	content/first-order-logic/syntax-and-semantics/terms-formulas.tex	C:83:content/first-order-logic/syntax-and-semantics/terms-formulas.tex:1	applied	$\lnot !A \lor !B)$	$(\lnot !A \lor !B)$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The first-order defined-conditional abbreviation has the same unbalanced primitive-disjunction branch as the propositional unit: not A or B has a closing parenthesis without an opening one. Insert only the missing opening parenthesis.
+hi	content/first-order-logic/syntax-and-semantics/terms-formulas.tex	C:83:content/first-order-logic/syntax-and-semantics/terms-formulas.tex:2	applied	$f^1_0(t)$	$\Obj f^1_0(t)$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The paragraph distinguishes informal infix/postfix notation from formal symbol notation. Its final unary-function expression lacks Obj while the listed binary function and predicates carry it. Add Obj to f^1_0(t) at that final list item.
 hi	content/first-order-logic/syntax-and-semantics/unique-readability.tex	C:83:content/first-order-logic/syntax-and-semantics/unique-readability.tex:1	English wording only			The opening explanation already spells and expresses reading/interpretation correctly (पाठ या अर्थ-निर्णय / વાંચન અથવા અર્થઘટન / வாசிப்பு அல்லது பொருள்படுத்தல்); English intepretation typo has no native counterpart.
 hi	content/first-order-logic/syntax-and-semantics/unique-readability.tex	C:83:content/first-order-logic/syntax-and-semantics/unique-readability.tex:2	applied	!!{formula} का कोई \emph{फलन} हो; अर्थात् प्रत्येक !!{formula} में	अपरमाण्विक !!{formula} का कोई \emph{फलन} हो; अर्थात् प्रत्येक अपरमाण्विक !!{formula} में	Restricted both the function domain and unique-main-operator assertion to non-atomic formulas, since atomic formulas have no main operator.
 hi	content/first-order-logic/models-theories/expressing-props-of-structures.tex	C:84:content/first-order-logic/models-theories/expressing-props-of-structures.tex:1	applied	का कोई ऐसा वाक्य नहीं जो	का कोई ऐसा संतुष्टनीय वाक्य नहीं जो	Excluded the vacuous counterexample of an unsatisfiable sentence by restricting the undefinability claim to satisfiable sentences.
 hi	content/first-order-logic/models-theories/expressing-relations.tex	C:84:content/first-order-logic/models-theories/expressing-relations.tex:1	applied	"$\lexists[\Obj
   v_3][\eq[(\Obj v_1 + {\Obj v_3}')][v_2]]$"	"$\lexists[\Obj
-  v_3][\eq[(\Obj v_1 + {\Obj v_3}')][\Obj v_2]]$"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The second existential formula defining strict order uses object variables v_1 and v_3 but leaves the equality’s right-hand v_2 unmarked. Add Obj to that v_2, preserving the separate predecessor/successor examples and the first order-defining formula.
+  v_3][\eq[(\Obj v_1 + {\Obj v_3}')][\Obj v_2]]$"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The second existential formula defining strict order uses object variables v_1 and v_3 but leaves the equality’s right-hand v_2 unmarked. Add Obj to that v_2, preserving the separate predecessor/successor examples and the first order-defining formula.
 hi	content/first-order-logic/models-theories/set-theory.tex	C:84:content/first-order-logic/models-theories/set-theory.tex:1	English wording only			The native ZFC apposition is already grammatical: Hindi/Tamil build the name into the noun phrase, Gujarati brackets the apposition with commas; the added English comma has no missing native counterpart.
 hi	content/first-order-logic/models-theories/set-theory.tex	C:84:content/first-order-logic/models-theories/set-theory.tex:2	applied	"वास्तव में अभी हम यह नहीं जानते कि ये
 संबंध कभी संतुष्ट होते भी हैं, अर्थात् यह नहीं जानते कि सम्मिलन और घात
@@ -2991,7 +2991,7 @@ hi	content/first-order-logic/beyond/intuitionistic-logic.tex	C:85:content/first-
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the complete negative-translation display. It has atomic, conjunction, disjunction, implication and quantifier clauses but no primitive negation or biconditional cases. Insert exactly those two mathematical clauses between implication and universal quantification; native explanatory prose remains untouched.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the complete negative-translation display. It has atomic, conjunction, disjunction, implication and quantifier clauses but no primitive negation or biconditional cases. Insert exactly those two mathematical clauses between implication and universal quantification; native explanatory prose remains untouched.
 hi	content/first-order-logic/beyond/intuitionistic-logic.tex	C:85:content/first-order-logic/beyond/intuitionistic-logic.tex:3	applied	"सत्य ज्ञात किया जाता है। तब
 बलन-संबंध"	"सत्य ज्ञात किया जाता है। नीचे के बलन-खंडों में $\lnot !A$ को $!A\lif\lfalse$,
 $!A\liff !B$ को $(!A\lif !B)\land(!B\lif !A)$, और $\ltrue$ को
@@ -3031,7 +3031,7 @@ hi	content/proof-theory/proof-search/completeness.tex	C:87:content/proof-theory/
 प्रत्येक गैर-अंतिम स्थान पर
 ऐसा आधार-वाक्य स्पष्टतः होना चाहिए, अन्यथा खोज का वह उपवृक्ष पहले ही बंद हो
 चुका होता।"	Restricted the completeness argument to finite equality-free sentence sequents, made Theta/Xi sets, allowed finite or infinite failure branches, and required successors only at nonterminal positions; closure refers to that search subtree. Native A∈Delta and final Lambda_n were already correct; Gujarati historical correction notes retained.
-hi	content/proof-theory/proof-search/completeness.tex	C:87:content/proof-theory/proof-search/completeness.tex:2	applied	अनुवादकीय टिप्पणी: स्रोत में आरंभिक	अनुवादकीय टिप्पणी: स्रोत के पूर्व संस्करण में आरंभिक	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Both native m-ary interpretation definitions already end at t_m and use Domain(M)^m; the later generic R(t_1,...,t_n) explanation has a different local role and is retained. Under D012, date only the translator note’s opening to the previous source version so its recorded former n/m error is not asserted of the now-correct English.
+hi	content/proof-theory/proof-search/completeness.tex	C:87:content/proof-theory/proof-search/completeness.tex:2	applied	अनुवादकीय टिप्पणी: स्रोत में आरंभिक	अनुवादकीय टिप्पणी: स्रोत के पूर्व संस्करण में आरंभिक	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Both native m-ary interpretation definitions already end at t_m and use Domain(M)^m; the later generic R(t_1,...,t_n) explanation has a different local role and is retained. Under D012, date only the translator note’s opening to the previous source version so its recorded former n/m error is not asserted of the now-correct English.
 hi	content/proof-theory/proof-search/completeness.tex	C:87:content/proof-theory/proof-search/completeness.tex:3	applied	यदि $!A$ परमाण्विक है और $!A \in \Pi_n$	किसी गैर-अंतिम स्थान पर, यदि $!A$ परमाण्विक है और $!A \in \Pi_n$	Atomic persistence compares n and n+1 only at nonterminal positions of a possibly finite failure branch.
 hi	content/proof-theory/proof-search/completeness.tex	C:87:content/proof-theory/proof-search/completeness.tex:4	applied	"पहले ध्यान दें कि जब $!A^i$, $\Pi_n \Sequent \Lambda_n$ में आता है, तब वह
 $\Pi_{n+1} \Sequent \Lambda_{n+1}$ में भी आता है, जब तक कि $i$, $\Pi_n
@@ -3066,8 +3066,8 @@ $\Pi_{n+1} \Sequent \Lambda_{n+1}$ में भी आता है, जब त
   \LeftR{\land} का संगत आधार-वाक्य है, अर्थात् $\Pi_{n+1} = \Pi_n', !B^{k+1},
   !C^{k+2}$। फलतः $!B, !C \in \Theta$। आगमन परिकल्पना से $\Sat{M}{!B}$ और
   $\Sat{M}{!C}$। $\Sat{M}{}$ की परिभाषा से $\Sat{M}{!B \land !C}$।"	Rechecked fairness: only eligible non-atomic occurrences compete; retained copies receive fresh indices, finitely many earlier eligible occurrences exist, and a finite branch cannot terminate with one remaining. Hindi/Gujarati k is the current maximum and new indices are k+1,k+2. Tamil search-algorithm.tex defines k as first fresh index (maximum+1), explicitly retained here, so its k,k+1 formulas remain equivalent. Complete override also prevents the erroneous provisional mapping of a sequent to $i$.
-hi	content/proof-theory/proof-search/completeness.tex	C:87:content/proof-theory/proof-search/completeness.tex:5	applied	\Lambda_n', !B^k$ या $\Lambda_{n+1} = \Lambda_n', !C^k$	\Lambda_n', !B^{k+1}$ या $\Lambda_{n+1} = \Lambda_n', !C^{k+1}$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The Hindi search-algorithm defines k as the maximum existing sequent index (original lines62–63). In the right-conjunction failure branch, whichever premise is chosen receives the next index k+1. Replace B^k and C^k by their k+1 forms at this branch, retaining the native line wrapping.
-hi	content/proof-theory/proof-search/completeness.tex	C:87:content/proof-theory/proof-search/completeness.tex:6	applied	$\Pi_{n+1} = \Pi_n', !B(c)^k$	$\Pi_{n+1} = \Pi_n', !B(c)^{k+1}$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The local search convention uses k as the current maximum index. The existential-left instance B(c) introduced on the failure branch therefore receives k+1. Correct that one superscript; the fresh witness c and satisfaction argument remain.
+hi	content/proof-theory/proof-search/completeness.tex	C:87:content/proof-theory/proof-search/completeness.tex:5	applied	\Lambda_n', !B^k$ या $\Lambda_{n+1} = \Lambda_n', !C^k$	\Lambda_n', !B^{k+1}$ या $\Lambda_{n+1} = \Lambda_n', !C^{k+1}$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The Hindi search-algorithm defines k as the maximum existing sequent index (original lines62–63). In the right-conjunction failure branch, whichever premise is chosen receives the next index k+1. Replace B^k and C^k by their k+1 forms at this branch, retaining the native line wrapping.
+hi	content/proof-theory/proof-search/completeness.tex	C:87:content/proof-theory/proof-search/completeness.tex:6	applied	$\Pi_{n+1} = \Pi_n', !B(c)^k$	$\Pi_{n+1} = \Pi_n', !B(c)^{k+1}$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The local search convention uses k as the current maximum index. The existential-left instance B(c) introduced on the failure branch therefore receives k+1. Correct that one superscript; the fresh witness c and satisfaction argument remain.
 hi	content/proof-theory/proof-search/introduction.tex	C:87:content/proof-theory/proof-search/introduction.tex:1	applied	\olsection{परिचय}	"\olsection{परिचय}
 
 प्रमाण-खोज के लिए, कलन-विधि या उसके जटिलता-माप लगाने से पहले $\ltrue$ को
@@ -3175,7 +3175,7 @@ hi	content/proof-theory/sequent-calculus/admissible-derivable.tex	C:87:content/p
 \DisplayProof
 \item
 \Axiom$!A, \Gamma \fCenter \Delta, !B$
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read both biconditional rules in the exercise. The first is explicitly LeftR iff, with the truth-agreement alternatives as premises, so its principal biconditional belongs in the antecedent. Move it only in that first BinaryInf conclusion; the second RightR iff conclusion correctly keeps it in the succedent.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read both biconditional rules in the exercise. The first is explicitly LeftR iff, with the truth-agreement alternatives as premises, so its principal biconditional belongs in the antecedent. Move it only in that first BinaryInf conclusion; the second RightR iff conclusion correctly keeps it in the succedent.
 hi	content/proof-theory/sequent-calculus/admissible-derivable.tex	C:87:content/proof-theory/sequent-calculus/admissible-derivable.tex:3	applied	(क)~\Log{G1c} और (ख)~\Log{G3c} में व्युत्पाद्य हैं।	"\Log{G1c} में व्युत्पाद्य हैं। \Log{G3c} में दिखाएँ कि दक्षिण नियम
 व्युत्पाद्य है और दोनों नियम ग्राह्य हैं।"	Distinguished G1c derivability from G3c: only the right biconditional rule is asserted derivable there, while both are admissible.
 hi	content/proof-theory/sequent-calculus/admissible-derivable.tex	C:87:content/proof-theory/sequent-calculus/admissible-derivable.tex:4	applied	"का कोई !!a{proof}~$\pi$ है। $\pi$ के
@@ -3251,7 +3251,7 @@ hi	content/proof-theory/sequent-calculus/invertibility.tex	C:87:content/proof-th
 अभिगृहीति बचती है।"	Contraction height-zero proof covers bottom in context and contraction of two left bottom occurrences. Gujarati main text explicitly handles identity case and OLMD-312 proves at least one bottom survives, already covering both sides.
 hi	content/proof-theory/sequent-calculus/invertibility.tex	C:87:content/proof-theory/sequent-calculus/invertibility.tex:6	applied	हम $\pi_1'$ को नियमित मान सकते हैं; अतः	"हम $\pi_1'$ को नियमित तथा उसका कोई भी अभिलाक्षणिक चर $a$ या~$c$
 के बराबर न होना मान सकते हैं; अतः"	Before contraction substitution, eigenvariables explicitly avoid a,c. Gujarati already renames to fresh constants distinct from both and keeps regularity; preserved.
-hi	content/proof-theory/sequent-calculus/invertibility.tex	C:87:content/proof-theory/sequent-calculus/invertibility.tex:7	English wording only			Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The Hindi existential-contraction paragraph already says there is one proof pi_1-prime of the displayed sequent and uses !!a{proof} without an English plural suffix. The diagram and singular native sentence need no change.
+hi	content/proof-theory/sequent-calculus/invertibility.tex	C:87:content/proof-theory/sequent-calculus/invertibility.tex:7	English wording only			Independent Hindi automatic occurrence audit by edit_arabic_pashto: The Hindi existential-contraction paragraph already says there is one proof pi_1-prime of the displayed sequent and uses !!a{proof} without an English plural suffix. The diagram and singular native sentence need no change.
 hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-theory/sequent-calculus/proof-examples.tex:1	applied	किसी !!a{formula} को सक्रिय !!{formula} चुनें	किसी !!a{formula} को प्रमुख !!{formula} चुनें	Backward search chooses a principal conclusion formula, not an active premise formula. Gujarati already uses મુખ્ય, with OLMD-315; Hindi/Tamil corrected using own principal-formula terminology.
 hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-theory/sequent-calculus/proof-examples.tex:2	applied	"$\Gamma = \{!C \lif (!D \lif !E)\}$
 [... edit ...]
@@ -3272,7 +3272,7 @@ hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-t
 \BinaryInf$ !D, !C, (!C \land !D) \lif !E \fCenter !E$
 \RightLabel{\RightR{\lif}}
 \UnaryInf$!C, (!C \land !D) \lif !E \fCenter !D \lif !E$
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the expanded conjunction-to-curried-implication example, the binary inference combines a succedent C-and-D premise with an E antecedent premise to introduce (C-and-D) implies E on the left. Correct only that BinaryInf rule label to LeftR implication; the two following UnaryInf right-implication labels are correct.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the expanded conjunction-to-curried-implication example, the binary inference combines a succedent C-and-D premise with an E antecedent premise to introduce (C-and-D) implies E on the left. Correct only that BinaryInf rule label to LeftR implication; the two following UnaryInf right-implication labels are correct.
 hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-theory/sequent-calculus/proof-examples.tex:4	applied	"\[
 \Axiom$!C \fCenter !C$
 \RightLabel{\LeftR{\Weakening}}
@@ -3286,7 +3286,7 @@ hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-t
 \RightLabel{\RightR{\Weakening}}
 \UnaryInf$!D, !C \fCenter !E, !C$
 \DisplayProof
-\]"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The short standalone weakening derivation of D,C⇒E,C ends directly at the display delimiter, so it lacks DisplayProof. Insert that command at this standalone display boundary, not inside the subsequent larger proof with the same first branch.
+\]"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The short standalone weakening derivation of D,C⇒E,C ends directly at the display delimiter, so it lacks DisplayProof. Insert that command at this standalone display boundary, not inside the subsequent larger proof with the same first branch.
 hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-theory/sequent-calculus/proof-examples.tex:5	applied	"\BinaryInf$!D, !C \fCenter !E, !C \land !D$
 \Axiom$!E \fCenter !E$
 \RightLabel{\LeftR{\Weakening}}
@@ -3301,7 +3301,7 @@ hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-t
 \RightLabel{\LeftR{\Weakening}}
 \UnaryInf$!D, !C, !E \fCenter !E$
 \RightLabel{\LeftR{\lif}}
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the full G1c proof, the branch begins at E⇒E and weakens on the left by C. Its next succedent incorrectly becomes C. Retain E there; the following weakening by D and the left-implication inference already use succedent E.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the full G1c proof, the branch begins at E⇒E and weakens on the left by C. Its next succedent incorrectly becomes C. Retain E there; the following weakening by D and the left-implication inference already use succedent E.
 hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-theory/sequent-calculus/proof-examples.tex:6	applied	"वह \emph{वास्तव में} तभी अभिगृहीति है जब $!C$ सचमुच परमाण्विक हो। हमारा
 प्रमाण-खंड \Log{G3c} में तभी पूरा प्रमाण है जब $!C$, $!D$ और $!E$ परमाण्विक
 [... edit ...]
@@ -3325,7 +3325,7 @@ $!A \ident \lexists[x][!B]$
 के अलावा अन्य सक्रिय !!{formula}s की गहराई से अधिक होती है।"	Quantifier depth matrices must match B: Hindi corrected, Gujarati B and Tamil B(x) already consistent local notation. Strict decrease limited to logical rules and excludes retained principal copies. Gujarati decomposition-subformula prose plus OLMD-323 already explicitly excludes structural rules and retained copies.
 hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-theory/sequent-calculus/proof-examples.tex:8	applied	"$!A \ident
   \lforall[x][A(x)]$"	"$!A \ident
-  \lforall[x][!B(x)]$"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The induction introduction decomposes A into smaller formulas B/C. The universal example mistakenly writes forall x A(x), reusing the whole formula name and omitting its marker. Replace its matrix by !B(x), preserving the native line break.
+  \lforall[x][!B(x)]$"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The induction introduction decomposes A into smaller formulas B/C. The universal example mistakenly writes forall x A(x), reusing the whole formula name and omitting its marker. Replace its matrix by !B(x), preserving the native line break.
 hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-theory/sequent-calculus/proof-examples.tex:9	applied	"  \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -3378,7 +3378,7 @@ hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-t
   \DisplayProof
   \]
 
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the entire conjunction identity derivation. Remove stray antecedent commas in both induction-hypothesis subproofs and weakenings. Both right-conjunction premises carry two copies of B-and-C, so its conclusion must retain both copies; then LeftR Contraction removes one while preserving succedent B-and-C. Correct exactly these six source changes.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the entire conjunction identity derivation. Remove stray antecedent commas in both induction-hypothesis subproofs and weakenings. Both right-conjunction premises carry two copies of B-and-C, so its conclusion must retain both copies; then LeftR Contraction removes one while preserving succedent B-and-C. Correct exactly these six source changes.
 hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-theory/sequent-calculus/proof-examples.tex:10	applied	"कलन \Log{G1i}, \Log{G1c} जैसा है, बस उसमें हर अनुक्रम की दाईं ओर अधिकतम एक
 !!{formula} होने का प्रतिबंध है। यदि $\Delta = \emptyset$, तो पहला !!{proof}
 [... edit ...]
@@ -3395,7 +3395,7 @@ hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-t
 [... edit ...]
 $\Pi = !B, \Lambda$"	"$!D$
 [... edit ...]
-$\Pi = !B, \Gamma$"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the G3c identity induction, the schematic formula marker must precede D. In the second use of the induction hypothesis, Pi is B,Gamma, matching the displayed second premise; using Lambda there conflates the metavariable for the succedent. Correct those two separate prose math expressions.
+$\Pi = !B, \Gamma$"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the G3c identity induction, the schematic formula marker must precede D. In the second use of the induction hypothesis, Pi is B,Gamma, matching the displayed second premise; using Lambda there conflates the metavariable for the succedent. Correct those two separate prose math expressions.
 hi	content/proof-theory/sequent-calculus/proof-examples.tex	C:87:content/proof-theory/sequent-calculus/proof-examples.tex:13	applied	के लिए ऐसा !!a{constant} चुनें जो	के लिए ऐसा !!a{constant}~$c$ चुनें जो	Names the freshly chosen constant c used immediately in the induction instantiation and eigenvariable explanation; absence from quantified formula and both contexts unchanged.
 hi	content/proof-theory/sequent-calculus/quantifiers.tex	C:87:content/proof-theory/sequent-calculus/quantifiers.tex:1	applied	और $t$ ऐसा पद है	और $t$ ऐसा बंद पद है	Regular-proof substitution requires a closed term, to respect the chapter quantifier-instance convention and avoid capture. Gujarati already says બંધ પદ and explains condition in OLMD-329.
 hi	content/proof-theory/sequent-calculus/quantifiers.tex	C:87:content/proof-theory/sequent-calculus/quantifiers.tex:2	applied	"    \AxiomC{}
@@ -3412,7 +3412,7 @@ hi	content/proof-theory/sequent-calculus/quantifiers.tex	C:87:content/proof-theo
     \UnaryInf$\lforall[x][!A(x,c)], \Gamma(c) \fCenter \Delta'(c)$
     \DisplayProof
     \]
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the regular-proof substitution case explicitly introduced as LeftR forall in G3c. Its original c-parameter diagram removes the antecedent instance A(s(c),c) while retaining the universal formula. Therefore that diagram’s RightR forall label must be LeftR; the preceding genuine right-universal case stays unchanged.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the regular-proof substitution case explicitly introduced as LeftR forall in G3c. Its original c-parameter diagram removes the antecedent instance A(s(c),c) while retaining the universal formula. Therefore that diagram’s RightR forall label must be LeftR; the preceding genuine right-universal case stays unchanged.
 hi	content/proof-theory/sequent-calculus/quantifiers.tex	C:87:content/proof-theory/sequent-calculus/quantifiers.tex:3	applied	"    \AxiomC{}
     \RightLabel{$\Subst{\pi'}{t}{c}$}
     \Deduce$!A(s(t),t), \lforall[x][!A(x,t)], \Gamma(t) \fCenter \Delta'(t)$
@@ -3427,7 +3427,7 @@ hi	content/proof-theory/sequent-calculus/quantifiers.tex	C:87:content/proof-theo
     \UnaryInf$\lforall[x][!A(x,t)], \Gamma(t) \fCenter \Delta'(t)$
     \DisplayProof
     \]
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: After the preceding corrected c-parameter diagram, the substituted t-parameter diagram in the same LeftR forall case still has a RightR label. It removes A(s(t),t) from the antecedent while keeping the universal formula there, so change this separate label to LeftR. The genuine right-universal case earlier in the proof remains RightR.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: After the preceding corrected c-parameter diagram, the substituted t-parameter diagram in the same LeftR forall case still has a RightR label. It removes A(s(t),t) from the antecedent while keeping the universal formula there, so change this separate label to LeftR. The genuine right-universal case earlier in the proof remains RightR.
 hi	content/proof-theory/sequent-calculus/quantifiers.tex	C:87:content/proof-theory/sequent-calculus/quantifiers.tex:4	already so			Hindi closing paragraph already has separate grammatical statements: original/substituted proofs share eigenvariables; t contains none; hence new end-sequent has none and proof is regular. Broken English sentence ordering absent.
 hi	content/proof-theory/sequent-calculus/quantifiers.tex	C:87:content/proof-theory/sequent-calculus/quantifiers.tex:5	applied	"पर आगमन द्वारा दिखाते हैं कि $\pi$
 [... edit ...]
@@ -3462,7 +3462,7 @@ hi	content/proof-theory/sequent-calculus/rules-G3c.tex	C:87:content/proof-theory
 \RightLabel{\LeftR{\lforall}}
 \UnaryInf$ \lforall[x][!A(x)],\Gamma \fCenter \Delta$
 \DisplayProof
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the G3c rule table, the retained universal antecedent and the context Gamma are written without their separating comma in the LeftR forall premise. Insert that comma; the rule conclusion and neighboring right-universal rule already separate their contexts.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the G3c rule table, the retained universal antecedent and the context Gamma are written without their separating comma in the LeftR forall premise. Insert that comma; the rule conclusion and neighboring right-universal rule already separate their contexts.
 hi	content/proof-theory/sequent-calculus/rules-G3i.tex	C:87:content/proof-theory/sequent-calculus/rules-G3i.tex:1	applied	% Section: rules-G3c	% Section: rules-G3i	Read actual header: Section metadata must match this rule-table file rules-G3i.tex; existing correctly named headers preserved.
 hi	content/proof-theory/sequent-calculus/rules-G3i.tex	C:87:content/proof-theory/sequent-calculus/rules-G3i.tex:2	applied	"\DisplayProof
 &
@@ -3492,7 +3492,7 @@ hi	content/proof-theory/sequent-calculus/rules-G3i.tex	C:87:content/proof-theory
 \DisplayProof\\[3ex]
 \end{tabular}
 \\[4ex]
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The G3i caption says Delta is empty or a singleton. Each right-disjunction alternative has its active formula as the sole succedent, so the extra Delta must disappear from both premises and both conclusions. The left-disjunction rule and other Delta contexts remain.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The G3i caption says Delta is empty or a singleton. Each right-disjunction alternative has its active formula as the sole succedent, so the extra Delta must disappear from both premises and both conclusions. The left-disjunction rule and other Delta contexts remain.
 hi	content/proof-theory/sequent-calculus/rules-G3i.tex	C:87:content/proof-theory/sequent-calculus/rules-G3i.tex:3	applied	"\UnaryInf$ \Gamma \fCenter !A \lif !B $
 \DisplayProof
 \\[4ex]
@@ -3507,14 +3507,14 @@ hi	content/proof-theory/sequent-calculus/rules-G3i.tex	C:87:content/proof-theory
 \RightLabel{\LeftR{\lforall}}
 \UnaryInf$ \lforall[x][!A(x)],\Gamma \fCenter \Delta$
 \DisplayProof
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the G3i table’s universal-left premise, insert the comma separating the retained universal formula from Gamma. This is a separate occurrence from the G3c table and from the right-disjunction repairs immediately above.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the G3i table’s universal-left premise, insert the comma separating the retained universal formula from Gamma. This is a separate occurrence from the G3c table and from the right-disjunction repairs immediately above.
 hi	content/proof-theory/sequent-calculus/rules-G3i.tex	C:87:content/proof-theory/sequent-calculus/rules-G3i.tex:4	applied	"\Log{G1m},
 \Log{G1i} में से $\lfalse, \Gamma \Sequent \Delta$ अभिगृहीतियाँ हटाने पर
 मिलता है।"	"न्यूनतम कलन \Log{G3m}, \Log{G3i} के रिक्तेतर अनुवर्ती वाले अंश का
 उपयोग करता है, $\lnot !A$ को $!A\lif\lfalse$ का संक्षेप मानता है,
 और आदिम निषेध नियमों तथा असत्यता की अभिगृहीतियों
 $\lfalse,\Gamma\Sequent\Delta$ को हटा देता है।"	Replaces the old G1 aside by intended minimal G3m construction: nonempty succedents, defined negation, removal of primitive negation and falsity axioms. Gujarati OLMD-336 historical explanation retained as history of original caption.
-hi	content/proof-theory/sequent-calculus/rules-LK.tex	C:87:content/proof-theory/sequent-calculus/rules-LK.tex:1	applied	\ollabel{tab:G1c}	\ollabel{tab:LK}	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The table caption and file identify the LK calculus, but its label still says tab:G1c. Change the table’s label to tab:LK only; all displayed LK rules and eigenconstant conditions remain.
+hi	content/proof-theory/sequent-calculus/rules-LK.tex	C:87:content/proof-theory/sequent-calculus/rules-LK.tex:1	applied	\ollabel{tab:G1c}	\ollabel{tab:LK}	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The table caption and file identify the LK calculus, but its label still says tab:G1c. Change the table’s label to tab:LK only; all displayed LK rules and eigenconstant conditions remain.
 hi	content/proof-theory/sequent-calculus/rules-mG3i.tex	C:87:content/proof-theory/sequent-calculus/rules-mG3i.tex:1	applied	% Section: rules-G3c	% Section: rules-mG3i	Read actual header: Section metadata must match this rule-table file rules-mG3i.tex; existing correctly named headers preserved.
 hi	content/proof-theory/sequent-calculus/rules-mG3i.tex	C:87:content/proof-theory/sequent-calculus/rules-mG3i.tex:2	applied	"\UnaryInf$ \Gamma \fCenter \Delta, !A \lif !B $
 \DisplayProof
@@ -3544,7 +3544,7 @@ hi	content/proof-theory/sequent-calculus/rules-mG3i.tex	C:87:content/proof-theor
 \DisplayProof
 \\[4ex]
 \Axiom$ !A(a), \Gamma \fCenter \Delta $
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the multi-conclusion mG3i universal rules. Add the missing comma in the universal-left premise, and restore Delta in the universal-right conclusion, as the surrounding multi-conclusion rules and caption require. The right-universal premise remains single-conclusion A(a), preserving that rule’s restriction.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the multi-conclusion mG3i universal rules. Add the missing comma in the universal-left premise, and restore Delta in the universal-right conclusion, as the surrounding multi-conclusion rules and caption require. The right-universal premise remains single-conclusion A(a), preserving that rule’s restriction.
 hi	content/proof-theory/sequent-calculus/rules-mG3i.tex	C:87:content/proof-theory/sequent-calculus/rules-mG3i.tex:3	applied	"\Log{mG1m}, \Log{mG1i} में से $\lfalse, \Gamma \Sequent \Delta$
 अभिगृहीतियाँ हटाने पर मिलता है।
 [... edit ...]
@@ -3557,10 +3557,10 @@ $\lfalse,\Gamma\Sequent\Delta$ को हटा देता है।
 hi	content/proof-theory/sequent-calculus/rules-proofs.tex	C:87:content/proof-theory/sequent-calculus/rules-proofs.tex:1	applied	"यह अंतिम अनुक्रम और किसी आरंभिक
 अनुक्रम के बीच अनुक्रमों की अधिकतम संख्या है।"	"यह अंतिम अनुक्रम से किसी आरंभिक
 अनुक्रम तक निगमन चरणों की अधिकतम संख्या है।"	Height counts inference steps along a branch, so an axiom has height zero. Gujarati already says અનુમાન-પગલાંની મહત્તમ સંખ્યા; Tamil already says path maximum number of inferences. Hindi sequent count corrected; inductive definition unchanged.
-hi	content/proof-theory/sequent-calculus/rules-proofs.tex	C:87:content/proof-theory/sequent-calculus/rules-proofs.tex:2	applied	$!E, !D \Sequent !D$	$!E, !D \Sequent !E$	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The explanatory parenthesis invokes permutation of an antecedent multiset only. Its first sequent has succedent E; the purportedly identical second sequent incorrectly ends in D. Change that second succedent to E, leaving the earlier separate D-identity example intact.
+hi	content/proof-theory/sequent-calculus/rules-proofs.tex	C:87:content/proof-theory/sequent-calculus/rules-proofs.tex:2	applied	$!E, !D \Sequent !D$	$!E, !D \Sequent !E$	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The explanatory parenthesis invokes permutation of an antecedent multiset only. Its first sequent has succedent E; the purportedly identical second sequent incorrectly ends in D. Change that second succedent to E, leaving the earlier separate D-identity example intact.
 hi	content/proof-theory/sequent-calculus/translations.tex	C:87:content/proof-theory/sequent-calculus/translations.tex:1	applied	"ति है (प्रसंग $\Gamma$, $\Delta$ को रिक्त लें)।
   \Log{G3c} में केवल परमाण्विक ही नहीं, मनमाने~$!A$ के साथ अभ"	"ति है (प्रसंग $\Gamma$, $\Delta$ को रिक्त लें)।
-  \Log{G1c} में केवल परमाण्विक ही नहीं, मनमाने~$!A$ के साथ अभ"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the translation proof’s axiom base case. Falsity-left is indeed a G3c axiom and its first G3c mention stays. The next sentence allowing arbitrary, not merely atomic, A⇒A describes G1c; change exactly that second calculus name. The following claim that these sequents are provable in G3c remains correct.
+  \Log{G1c} में केवल परमाण्विक ही नहीं, मनमाने~$!A$ के साथ अभ"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the translation proof’s axiom base case. Falsity-left is indeed a G3c axiom and its first G3c mention stays. The next sentence allowing arbitrary, not merely atomic, A⇒A describes G1c; change exactly that second calculus name. The following claim that these sequents are provable in G3c remains correct.
 hi	content/proof-theory/sequent-calculus/translations.tex	C:87:content/proof-theory/sequent-calculus/translations.tex:2	applied	"जो नियम \Log{G3c} के भी नियम नहीं हैं, उन्हें
   हम पहले ही कम-से-कम ग्राह्य दिखा चुके हैं। अतः यदि नियम~$R$
   $\LeftR{\land}$ या $\RightR{\lor}$ था, तो
@@ -3599,7 +3599,7 @@ hi	content/proof-theory/cut-elimination/ce-largest.tex	C:88:content/proof-theory
 जाने वाले प्रमाणों—पर आगमन परिकल्पना लगाई और फिर परिणामों पर वही नियम~$R$
 लगाया। नए प्रमाण के निकटस्थ उप-!!{proof}s के लिए "	"pi$ के निकटस्थ उप-!!{proof}s—अर्थात् अंतिम अनुमान~$S$ के आधार-वाक्य(यों) तक
 जाने वाले प्रमाणों—पर आगमन परिकल्पना लगाई और फिर परिणामों पर वही नियम~$S$
-लगाया। नए प्रमाण के निकटस्थ उप-!!{proof}s के लिए "	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The inversion argument first treats a proof ending in the target rule R directly. In the other cases, its last rule is a different S and is reapplied after induction. Change the two R references in that other-cases sentence to S while retaining the earlier target-rule R.
+लगाया। नए प्रमाण के निकटस्थ उप-!!{proof}s के लिए "	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The inversion argument first treats a proof ending in the target rule R directly. In the other cases, its last rule is a different S and is reapplied after induction. Change the two R references in that other-cases sentence to S while retaining the earlier target-rule R.
 hi	content/proof-theory/cut-elimination/ce-largest.tex	C:88:content/proof-theory/cut-elimination/ce-largest.tex:3	applied	"$\pheight{\pi_2}$ पर आगमन
 से हम दिखाते हैं कि
 [... edit ...]
@@ -3642,7 +3642,7 @@ hi	content/proof-theory/cut-elimination/ce-largest.tex	C:88:content/proof-theory
 
 
 \olref{lem:max-cut-red-G3c} स्थापित करता है कि किसी !!a{proof} में सर्वोच्च
-क"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The final explanatory paragraph describes replacing a maximum-rank CutCS by lower-rank cuts, then iterating on topmost maximum cuts. It must cite the local max-cut-red-G3c lemma, not the earlier top/cut-adm result. Correct that exact introductory reference.
+क"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The final explanatory paragraph describes replacing a maximum-rank CutCS by lower-rank cuts, then iterating on topmost maximum cuts. It must cite the local max-cut-red-G3c lemma, not the earlier top/cut-adm result. Correct that exact introductory reference.
 hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory/cut-elimination/ce-topmost.tex:1	applied	"स्थितियाँ C--D में समेटी गई
 हैं।"	"स्थितियाँ C--E में समेटी गई
 हैं।
@@ -3675,7 +3675,7 @@ hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory
 \RightLabel{$R$}
 \UnaryInf$\Gamma \fCenter \Delta', !D, !D$
 \DisplayProof
-\]"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the displayed permutation where R follows the shared-context cut, the final antecedent is Gamma alone; the comma immediately before fCenter is dangling. Remove that comma only. The preceding Gamma,Pi premises and the duplicated D in the succedent remain as required by this permutation.
+\]"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the displayed permutation where R follows the shared-context cut, the final antecedent is Gamma alone; the comma immediately before fCenter is dangling. Remove that comma only. The preceding Gamma,Pi premises and the duplicated D in the succedent remain as required by this permutation.
 hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory/cut-elimination/ce-topmost.tex:4	applied	"\[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -3702,7 +3702,7 @@ hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory
 \RightLabel{\CutCS}
 \BinaryInf$\lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \DisplayProof
-\]"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the existential-left Case C tree and following induction tree. The cut removes A; the common antecedent existential B(x),Gamma-prime must survive. Restore that existential only in the original cut conclusion, matching both original premises and the subsequent contraction argument.
+\]"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the existential-left Case C tree and following induction tree. The cut removes A; the common antecedent existential B(x),Gamma-prime must survive. Restore that existential only in the original cut conclusion, matching both original premises and the subsequent contraction argument.
 hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory/cut-elimination/ce-topmost.tex:5	applied	"\[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
@@ -3717,7 +3717,7 @@ hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory
 \AxiomC{}
 \RightLabel{$\pi_4'$}
 \Deduce$!A, \Gamma \fCenter \Delta', !B \land !C, !C$
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The second induction tree in Case D is the C branch, labelled pi_1-double-prime. Its other premise and conclusion both use Delta-prime with the retained conjunction and C. Add the missing prime to its first premise, without altering the earlier original cut conclusion Gamma=>Delta.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The second induction tree in Case D is the C branch, labelled pi_1-double-prime. Its other premise and conclusion both use Delta-prime with the retained conjunction and C. Add the missing prime to its first premise, without altering the earlier original cut conclusion Gamma=>Delta.
 hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory/cut-elimination/ce-topmost.tex:6	applied	"\[
 \AxiomC{}
 \RightLabel{$\pi_5$}
@@ -3738,7 +3738,7 @@ hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory
 \RightLabel{\RightR{\land}}
 \BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !B \land !C$
 \DisplayProof
-\]"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: After the two induction trees, the prose says the right-conjunction rule combines pi_5 and pi_6 into Gamma=>Delta-prime,B-and-C,B-and-C. Both displayed premises have Delta-prime; add the missing prime to this displayed conclusion. The following contraction recovers Gamma=>Delta as the text explains.
+\]"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: After the two induction trees, the prose says the right-conjunction rule combines pi_5 and pi_6 into Gamma=>Delta-prime,B-and-C,B-and-C. Both displayed premises have Delta-prime; add the missing prime to this displayed conclusion. The following contraction recovers Gamma=>Delta as the text explains.
 hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory/cut-elimination/ce-topmost.tex:7	applied	उप-!!{formula}s पर एक या अधिक कटों में बदलते हैं; अर्थात् उन अनुमानों के	"उचित उप-!!{formula}s या उसके परिमाणित अंतःसूत्र के प्रतिस्थापन-उदाहरणों
 पर एक या अधिक कटों में बदलते हैं, जिनकी गहराई कम होती है; अर्थात् उन अनुमानों के"	Principal reductions use proper subformulas or substitution instances of a quantified matrix, all smaller depth; quantifier instance need not be literal subformula.
 hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory/cut-elimination/ce-topmost.tex:8	applied	"\RightLabel{$\pi_1'$}
@@ -3757,7 +3757,7 @@ hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Inspected the exact selected occurrence in the lower-rank conditional reduction, after the original implication-left tree. To cut on C with shared context B,Gamma, weaken pi_2-double-prime by B: its label gains [B=>{}] and its antecedent gains B. The original implication-left premise C,Gamma=>Delta above is preserved; only the later reduction tree changes.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Inspected the exact selected occurrence in the lower-rank conditional reduction, after the original implication-left tree. To cut on C with shared context B,Gamma, weaken pi_2-double-prime by B: its label gains [B=>{}] and its antecedent gains B. The original implication-left premise C,Gamma=>Delta above is preserved; only the later reduction tree changes.
 hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory/cut-elimination/ce-topmost.tex:9	applied	चूँकि $c$,~$\pi_2$ में नहीं आता, वह~$t$ में भी नहीं आ सकता।	"यदि $x$,~$!B(x)$ में मुक्त नहीं आता, तो $t$ को नया अचर चुनें;
 इससे~$!B(t)$ नहीं बदलता। $\pi_1'$ के~$t$ में आने वाले अभिलाक्षणिक चरों
 को नए अचरों से नामांतरित करें, जिससे अंतिम अनुक्रम और ऊँचाई न बदलें।"	Repairs vacuous-quantifier instance argument: may choose fresh constant t when x not free, without changing B(t); rename internal eigenvariables away from t preserving end-sequent and height before substitution. Gujarati uses its local સ્વચલ term here.
@@ -3806,7 +3806,7 @@ hi	content/proof-theory/cut-elimination/ce-topmost.tex	C:88:content/proof-theory
 आवश्यक नहीं है।"	Implication reduction diagram weakens pi2 double-prime by B and removes B in final cut conclusion. Lower-cut height may increase because eliminating upper cut increases ordinary proof height. Gujarati diagram and ordinary-height/lower-cut explanation already correct; complete override suppresses spurious provisional pi1-double-prime to !!{height} replacement.
 hi	content/proof-theory/cut-elimination/interpolation.tex	C:88:content/proof-theory/cut-elimination/interpolation.tex:1	applied	"शन प्रमेय कहता है कि यदि $!A \Entails !B$, तो ऐसा
 !!a{sentence}~$!C$ (\emph{अंतर्वेशक}) है कि $!A \Entails !C$ और"	"शन प्रमेय कहता है कि यदि $!A \Entails !B$, तो ऐसा
-!!a{formula}~$!C$ (\emph{अंतर्वेशक}) है कि $!A \Entails !C$ और"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The Hindi opening says Craig interpolation supplies a C between A and B and later restricts the constants and predicates it contains; it currently calls C a !!a{sentence}. General A,B can have free variables, so replace that exact glossary token with !!a{formula}, retaining the local term अंतर्वेशक and the rest of the explanation.
+!!a{formula}~$!C$ (\emph{अंतर्वेशक}) है कि $!A \Entails !C$ और"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The Hindi opening says Craig interpolation supplies a C between A and B and later restricts the constants and predicates it contains; it currently calls C a !!a{sentence}. General A,B can have free variables, so replace that exact glossary token with !!a{formula}, retaining the local term अंतर्वेशक and the rest of the explanation.
 hi	content/proof-theory/cut-elimination/interpolation.tex	C:88:content/proof-theory/cut-elimination/interpolation.tex:2	applied	\maeh{\Delta_1}{\Delta_2}$ अभिगृहीत है और कोई परमाण्विक !!{formula}~$!A$,	"\maeh{\Delta_1}{\Delta_2}$ अभिगृहीत है। पहले इसे परमाण्विक तादात्म्य-
   अभिगृहीति मानें; तब कोई परमाण्विक !!{formula}~$!A$,"	Maehara base case first assumes atomic identity axiom; falsity axioms remain separate cases below, so no assertion that every axiom has common atomic formula.
 hi	content/proof-theory/cut-elimination/interpolation.tex	C:88:content/proof-theory/cut-elimination/interpolation.tex:3	applied	"सुनिश्चित करने का एकमात्र विकल्प
@@ -3879,7 +3879,7 @@ hi	content/proof-theory/cut-elimination/introduction.tex	C:88:content/proof-theo
 \BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The surrounding Hindi explicitly introduces प्रसंग-साझा कट, with equal Gamma and Delta contexts in both premises, and contrasts it with ordinary Cut. Change the sole rule label of that demonstration to CutCS. The prose mentions of ordinary Cut remain valid and unchanged.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The surrounding Hindi explicitly introduces प्रसंग-साझा कट, with equal Gamma and Delta contexts in both premises, and contrasts it with ordinary Cut. Change the sole rule label of that demonstration to CutCS. The prose mentions of ordinary Cut remain valid and unchanged.
 hi	content/proof-theory/cut-elimination/intuitionistic.tex	C:88:content/proof-theory/cut-elimination/intuitionistic.tex:1	applied	"\[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
@@ -3938,7 +3938,7 @@ hi	content/proof-theory/cut-elimination/intuitionistic.tex	C:88:content/proof-th
 \AxiomC{}
 \RightLabel{$\pi_2''$}
 \Deduce$!C, \Pi \fCenter \Lambda$
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The second lower-rank conditional-reduction tree has the malformed formula marker B! in its pi_1-prime premise. Restore !B there; the first analogous tree already has !B and the lower cut conclusion correctly retains B in its antecedent.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The second lower-rank conditional-reduction tree has the malformed formula marker B! in its pi_1-prime premise. Restore !B there; the first analogous tree already has !B and the lower cut conclusion correctly retains B in its antecedent.
 hi	content/proof-theory/cut-elimination/intuitionistic.tex	C:88:content/proof-theory/cut-elimination/intuitionistic.tex:3	applied	"$!B, \Gamma, \Pi, \Pi \fCenter \Delta, \Lambda,
 \Lambda$ का \Log{G3c}-!!{proof}"	$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$ का \Log{G3c}-!!{proof}	Inductive-result prose must match third derivation end-sequent with one Pi,Lambda. Gujarati OLMD-216 and Tamil already have single contexts; Hindi duplicates removed.
 hi	content/proof-theory/cut-elimination/intuitionistic.tex	C:88:content/proof-theory/cut-elimination/intuitionistic.tex:4	applied	"\[
@@ -4005,7 +4005,7 @@ hi	content/proof-theory/cut-elimination/midsequent.tex	C:88:content/proof-theory
 \Deduce$!C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$
 \RightLabel{\LeftR{\lif}}
 \BinaryInf$!B \lif !C, \Gamma' \fCenter \Delta', \lforall[x][!A(x)], !A(c)$
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Verified the selected occurrence is in the transformed pi_1-prime tree, whose second premise has the additionally weakened universal formula and A(c). Label that transformed subproof pi_3-prime. The original pi_3 in the preceding tree and its eigenvariable explanation remain unchanged.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Verified the selected occurrence is in the transformed pi_1-prime tree, whose second premise has the additionally weakened universal formula and A(c). Label that transformed subproof pi_3-prime. The original pi_3 in the preceding tree and its eigenvariable explanation remain unchanged.
 hi	content/proof-theory/cut-elimination/midsequent.tex	C:88:content/proof-theory/cut-elimination/midsequent.tex:6	applied	किया जाता है। (इससे कोई अनुमान नहीं जुड़ता,	"किया जाता है, और~$\pi_3$ से दाईं ओर $\lforall[x][!A(x)]$ द्वारा
 दुर्बलीकरण करके $\pi_3'$ मिलता है। (इससे कोई अनुमान नहीं जुड़ता,"	Permutation diagram also weakens companion pi3 by universal formula on right; explicitly identifies pi3-prime, complementing existing pi2-prime weakening explanation.
 hi	content/proof-theory/cut-elimination/midsequent.tex	C:88:content/proof-theory/cut-elimination/midsequent.tex:7	applied	"कोटि नहीं बदली:
@@ -4029,7 +4029,7 @@ hi	content/proof-theory/cut-elimination/midsequent.tex	C:88:content/proof-theory
 \AxiomC{}
 \RightLabel{$\pi_3$}
 \Deduce$\Gamma' \fCenter \Delta', \lexists[x][!A(x)], !C$
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the original exists-right followed by conjunction-right permutation, the antecedent is Gamma-prime. Remove only the stray ! before the Gamma macro in the intermediate unary conclusion. Formula placeholders A,B,C and the subsequent transformed proof retain their markers.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the original exists-right followed by conjunction-right permutation, the antecedent is Gamma-prime. Remove only the stray ! before the Gamma macro in the intermediate unary conclusion. Formula placeholders A,B,C and the subsequent transformed proof retain their markers.
 hi	content/proof-theory/natural-deduction/grafting.tex	C:89:content/proof-theory/natural-deduction/grafting.tex:1	applied	"\AxiomC{$\Discharge{!B}{x}$}
 \DeduceC{$!A$}
 \DischargeRule{\Intro{\lif}}{x}
@@ -4044,7 +4044,7 @@ hi	content/proof-theory/natural-deduction/grafting.tex	C:89:content/proof-theory
 \AxiomC{}
 \DeduceC{$!B$}
 \RightLabel{\Elim{\lif}}
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The Hindi grafting paragraph describes introducing B implies A from a proof of A under B, then applying it to a proof of B to recover A. The displayed introduction incorrectly ends in B implies C; change that consequent to A, matching both the premise and final elimination conclusion.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The Hindi grafting paragraph describes introducing B implies A from a proof of A under B, then applying it to a proof of B to recover A. The displayed introduction incorrectly ends in B implies C; change that consequent to A, matching both the premise and final elimination conclusion.
 hi	content/proof-theory/natural-deduction/grafting.tex	C:89:content/proof-theory/natural-deduction/grafting.tex:2	applied	"बशर्ते $\delta_1$ और $\delta_2$ में एक ही चिह्न वाले भिन्न मान्यता
 !!{formula}s न हों और~$\delta_2$ की किसी खुली मान्यता में~$\delta_1$ का कोई
 आइगेनचर न हो, फलित $\Subst{\delta_1}{\delta_2}{!B^x}$ एक सही !!{proof} है
@@ -4193,7 +4193,7 @@ hi	content/proof-theory/natural-deduction/rules-proofs.tex	C:89:content/proof-th
 \DischargeRule{\Intro{\lif}}{y}
 \UnaryInfC{$!A \lif (!B \lif !A)$}
 \DisplayProof
-\]"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The example explicitly says its first implication introduction discharges no assumption, and the only initial assumption is A with label y. Replace the first rule DischargeRule(...){x} with the unlabelled RightLabel introduction. Preserve the second introduction that genuinely discharges y, consistent with the following Hindi sentence about omitted discharge labels.
+\]"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The example explicitly says its first implication introduction discharges no assumption, and the only initial assumption is A with label y. Replace the first rule DischargeRule(...){x} with the unlabelled RightLabel introduction. Preserve the second introduction that genuinely discharges y, consistent with the following Hindi sentence about omitted discharge labels.
 hi	content/proof-theory/natural-deduction/rules-proofs.tex	C:89:content/proof-theory/natural-deduction/rules-proofs.tex:3	applied	"\Log{N1c} और~\Log{N1i} में !!^{proof}, अनुक्रमों के परिमित वृक्ष हैं जिन्हें
 अनुमान नियमों से अभिगृहीतों से आगमनात्मक रूप से उत्पन्न किया जाता है।
 [... edit ...]
@@ -4216,14 +4216,14 @@ hi	content/proof-theory/natural-deduction/rules-proofs.tex	C:89:content/proof-th
   \RightLabel{$R$}
   \TrinaryInfC{$!A$}
   \DisplayProof
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the recursive proof definition, the ternary schema labels its three immediate subproofs delta_1,delta_2,delta_3. The prose assigns them conclusions A_1,A_2,A_3 respectively. Change only the third displayed conclusion A_2 to A_3, beneath delta_3; preserve the binary schema and its valid A_2.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the recursive proof definition, the ternary schema labels its three immediate subproofs delta_1,delta_2,delta_3. The prose assigns them conclusions A_1,A_2,A_3 respectively. Change only the third displayed conclusion A_2 to A_3, beneath delta_3; preserve the binary schema and its valid A_2.
 hi	content/proof-theory/natural-deduction/rules-proofs.tex	C:89:content/proof-theory/natural-deduction/rules-proofs.tex:6	applied	"तो \Intro{\lif}
   और~\Intro{\lnot} के लिए"	तो \Intro{\lif}, \Intro{\lnot} और (\Log{N1c} में) \FalseCl के लिए	Classical falsity rule also discharges all open x-labelled assumptions in its single subproof; N1i does not contain it.
 hi	content/proof-theory/natural-deduction/rules-proofs.tex	C:89:content/proof-theory/natural-deduction/rules-proofs.tex:7	applied	"\Log{N2c}
 [... edit ...]
 \Log{N2i}"	"\Log{N1c}
 [... edit ...]
-\Log{N1i}"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The Hindi paragraph defines immediate subproofs and points to tab:N1 for the rules just presented. Correct the two system names N2c,N2i in that sentence to N1c,N1i. This is the ordinary proof-tree section, before the later sequent-style N2 presentation.
+\Log{N1i}"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The Hindi paragraph defines immediate subproofs and points to tab:N1 for the rules just presented. Correct the two system names N2c,N2i in that sentence to N1c,N1i. This is the ordinary proof-tree section, before the later sequent-style N2 presentation.
 hi	content/proof-theory/natural-deduction/rules-proofs.tex	C:89:content/proof-theory/natural-deduction/rules-proofs.tex:8	applied	यदि किसी अनुक्रम~$S$	यदि किसी !!a{formula}~$S$	Height-bounded N1 derivability applies to a formula S, not a sequent; surrounding height recursion checked.
 hi	content/proof-theory/natural-deduction/rules-proofs.tex	C:89:content/proof-theory/natural-deduction/rules-proofs.tex:9	English wording only			Native conjunction-elimination example already refers to two versions/forms in plural; English singular typo requires no change.
 hi	content/proof-theory/natural-deduction/rules-proofs.tex	C:89:content/proof-theory/natural-deduction/rules-proofs.tex:10	applied	$\pheight{\delta_1} = \pheight{\delta_2} = 1$	$\pheight{\delta_2} = \pheight{\delta_3} = 1$	Both immediate subproofs are the same A∧B assumption; native agreement already correct. Hindi one-step proof heights corrected to delta2/delta3. Gujarati OLMD-236 and Tamil explicit delta1=0 already correct.
@@ -4232,7 +4232,7 @@ hi	content/proof-theory/natural-deduction/sequents.tex	C:89:content/proof-theory
 [... edit ...]
 \Log{G1i}"	"\Log{N1c}
 [... edit ...]
-\Log{N1i}"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The opening Hindi paragraph describes a proof with a final formula and open assumptions, then introduces sequent-style natural deduction and names the resulting systems N2c/N2i. Its starting systems must be N1c/N1i, so replace only the opening G1c/G1i pair; preserve the later N2 names.
+\Log{N1i}"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The opening Hindi paragraph describes a proof with a final formula and open assumptions, then introduces sequent-style natural deduction and names the resulting systems N2c/N2i. Its starting systems must be N1c/N1i, so replace only the opening G1c/G1i pair; preserve the later N2 names.
 hi	content/proof-theory/natural-deduction/sequents.tex	C:89:content/proof-theory/natural-deduction/sequents.tex:2	applied	में उपस्थित न हों।	"में उपस्थित न हों। यही परिपाटी \Log{N2c} के \FalseCl पर भी लागू होती
 है: उसकी निर्दिष्ट निषेधित मान्यता आधार-वाक्य के प्रसंग में अनुपस्थित हो सकती है।"	Explicitly permits vacuous discharge for classical N2 falsity rule: indicated negated assumption may be absent from premise context.
 hi	content/proof-theory/natural-deduction/sequents.tex	C:89:content/proof-theory/natural-deduction/sequents.tex:3	applied	"  \[
@@ -4249,7 +4249,7 @@ hi	content/proof-theory/natural-deduction/sequents.tex	C:89:content/proof-theory
   \RightLabel{\Intro{\lif}}
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: In the implication-introduction translation with discharged B^x, the preceding prose explicitly identifies the premise as x:!B,Gamma=>!C. Restore the missing ! on B in the matching displayed Deduce premise. The alternative non-discharging branch is unchanged.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: In the implication-introduction translation with discharged B^x, the preceding prose explicitly identifies the premise as x:!B,Gamma=>!C. Restore the missing ! on B in the matching displayed Deduce premise. The alternative non-discharging branch is unchanged.
 hi	content/proof-theory/natural-deduction/sequents.tex	C:89:content/proof-theory/natural-deduction/sequents.tex:4	applied	"  आगमन परिकल्पना से~\Log{N1c} (\Log{N1i}) में~$!C$ का कोई !!a{proof} है।
   पहली स्थिति में $!B^x$,~$\delta'$ की खुली मान्यता है; दूसरी में नहीं।
 [... edit ...]
@@ -4297,7 +4297,7 @@ hi	content/proof-theory/natural-deduction/sequents.tex	C:89:content/proof-theory
   \RightLabel{\Intro{\lif}}
   \UnaryInfC{$!B \lif !C$}
   \DisplayProof
-  \]"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Verified the exact selected tree is the second N1 proof constructed after the induction hypothesis, not either preceding N2 source tree. Its prose names the induction proof delta_1-prime; add prime to the no-discharge alternative label to match the already-primed discharge alternative.
+  \]"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Verified the exact selected tree is the second N1 proof constructed after the induction hypothesis, not either preceding N2 source tree. Its prose names the induction proof delta_1-prime; add prime to the no-discharge alternative label to match the already-primed discharge alternative.
 hi	content/proof-theory/natural-deduction/translation-G2i.tex	C:89:content/proof-theory/natural-deduction/translation-G2i.tex:1	applied	"% Part: proof-theory
 % Chapter: natural-deduction
 % Section: translation-G2i"	"% Part: proof-theory
@@ -4336,7 +4336,7 @@ hi	content/proof-theory/natural-deduction/translation-G2i.tex	C:89:content/proof
     \UnaryInf$!A, \Gamma \fCenter \Delta$
     \DisplayProof
     \]
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read both weakening cases. The first genuinely adds A to an empty succedent and correctly keeps RightR. In the second case the Hindi says LeftR Weakening and the displayed conclusion adds A to the antecedent. Change only that second displayed RightR label to LeftR.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read both weakening cases. The first genuinely adds A to an empty succedent and correctly keeps RightR. In the second case the Hindi says LeftR Weakening and the displayed conclusion adds A to the antecedent. Change only that second displayed RightR label to LeftR.
 hi	content/proof-theory/natural-deduction/translation-G2i.tex	C:89:content/proof-theory/natural-deduction/translation-G2i.tex:5	applied	"    $\pi_1$ पर लागू आगमन परिकल्पना~$\Pi, \Gamma' \Sequent !C$ का कोई
     !!a{proof} देती है, जहाँ $\Pi \subseteq \{x : !A, y:!A\}$। यदि $\Pi =
     \{x : !A, y:!A\}$, तो~$\pi_1$ के सभी चिह्नित !!{formula}s $y:!A$ को
@@ -4357,7 +4357,7 @@ hi	content/proof-theory/natural-deduction/translation-G2i.tex	C:89:content/proof
     ~ $\delta$ हो सकता है। अन्यथा हम~$\pi_1$ के सभी सूत्रों और मुक्तिकरण
     चिह्नों को पुनः च"	"lta_2$ स्वयं
     ~ $\delta$ हो सकता है। अन्यथा हम~$\delta_1$ के सभी सूत्रों और मुक्तिकरण
-    चिह्नों को पुनः च"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The implication-left translation first obtains delta_1 and delta_2 by induction. It then relabels formulas and discharge labels so those two natural-deduction proofs have disjoint labels. Change the prose reference pi_1 to delta_1 in that relabelling instruction; the preceding source sequent proof pi_1 and later constructed delta_3 remain correctly named.
+    चिह्नों को पुनः च"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The implication-left translation first obtains delta_1 and delta_2 by induction. It then relabels formulas and discharge labels so those two natural-deduction proofs have disjoint labels. Change the prose reference pi_1 to delta_1 in that relabelling instruction; the preceding source sequent proof pi_1 and later constructed delta_3 remain correctly named.
 hi	content/proof-theory/natural-deduction/translation-G2i.tex	C:89:content/proof-theory/natural-deduction/translation-G2i.tex:8	applied	"\BinaryInf$x: !A \lif !B \fCenter !B$
 [... edit ...]
 और~$\delta_2$ में $x:!B$ की प्रत्येक उपस्थिति को $x:!A \lif !B$ से
@@ -4382,7 +4382,7 @@ hi	content/proof-theory/natural-deduction/translation-G2i.tex	C:89:content/proof
 \end{proof}"	Completes remaining logical cases with matching introductions/eliminations and grafting, distinguishes unused active assumption/vacuous discharge, and states eigenvariable/label freshness.
 hi	content/proof-theory/natural-deduction/translation-N2i.tex	C:89:content/proof-theory/natural-deduction/translation-N2i.tex:1	applied	"$\Log{G2c}\ (\Log{N2i}) + \Cut \Proves \Gamma'
 \Sequent \Delta$"	"$\Log{G2c}\ (\Log{G2i}) + \Cut \Proves \Gamma'
-\Sequent \Delta$"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The proposition translates N2c/N2i derivations to sequent-calculus derivations with Cut. Its conclusion currently repeats N2i after G2c. Correct that conclusion system to G2i, preserving N2i in the hypothesis and the described removal of assumption labels.
+\Sequent \Delta$"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The proposition translates N2c/N2i derivations to sequent-calculus derivations with Cut. Its conclusion currently repeats N2i after G2c. Correct that conclusion system to G2i, preserving N2i in the hypothesis and the described removal of assumption labels.
 hi	content/proof-theory/natural-deduction/translation-N2i.tex	C:89:content/proof-theory/natural-deduction/translation-N2i.tex:2	applied	"  आगमन परिकल्पना $\Gamma' \Sequent !C$ का कोई !!a{proof}~$\pi_1$ देती है,
   जिससे हम~$!B$ सहित \LeftR{\Weakening}, और फिर~\RightR{\lif} लागू करके
   $\pi$ प्राप्त करते हैं।"	"  आगमन परिकल्पना $\Gamma' \Sequent !C$ का, या $!C\ident\lfalse$ होने पर
@@ -4446,7 +4446,7 @@ hi	content/proof-theory/normalization/introduction.tex	C:90:content/proof-theory
 \DeduceC{$!A$}
 \RightLabel{\Elim{\lif}}
 \BinaryInfC{$!B$}
-"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The Hindi introduction assigns delta_1 to the independent proof of A and delta_2 to the proof of B under A. Inspected the selected occurrence: it is the right premise DeduceC A in the final elimination, so change its label to delta_1. Preserve delta_2 above the conditional-introduction branch.
+"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The Hindi introduction assigns delta_1 to the independent proof of A and delta_2 to the proof of B under A. Inspected the selected occurrence: it is the right premise DeduceC A in the final elimination, so change its label to delta_1. Preserve delta_2 above the conditional-introduction branch.
 hi	content/proof-theory/normalization/introduction.tex	C:90:content/proof-theory/normalization/introduction.tex:3	applied	"उप-!!{formula} गुण—कि किसी परिणाम को सदा ऐसे !!{proof} से !!{prove} किया जा
 सकता है जिसमें केवल उस परिणाम के उप-!!{formula}s प्रयुक्त हों—प्राकृतिक निगमन
 के लिए प्रसामान्यीकरण से वैसे ही मिलता है जैसे अनुक्रम कलन के लिए कट-विलोपन
@@ -4464,7 +4464,7 @@ hi	content/proof-theory/normalization/normalization-thm.tex	C:90:content/proof-t
 निपटना"	Normalization strategy chooses earliest FIRST occurrence under postorder with minor premises before major; endpoints/topmost-rightmost alone fail for duplicated crossing cuts. Tamil preexisting zero-rank qualification preserved.
 hi	content/proof-theory/normalization/permutations.tex	C:90:content/proof-theory/normalization/permutations.tex:1	applied	"$!A \ident !B
 \lor !C$"	"$!A \ident !B
-\land !C$"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: The permutation combines disjunction elimination with conjunction elimination. Both minor branches and the major-premise conclusion display B-and-C; the Hindi prose therefore must identify A as B-and-C, not B-or-C. Change the connective only and preserve the existing newline within the inline formula.
+\land !C$"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: The permutation combines disjunction elimination with conjunction elimination. Both minor branches and the major-premise conclusion display B-and-C; the Hindi prose therefore must identify A as B-and-C, not B-or-C. Change the connective only and preserve the existing newline within the inline formula.
 hi	content/proof-theory/normalization/permutations.tex	C:90:content/proof-theory/normalization/permutations.tex:2	applied	"अर्थात् प्रत्येक की लंबाई~$1$ घटी है।
 [... edit ...]
 इसलिए नए !!{proof} की कट कोटि नहीं बढ़ी,
@@ -4692,7 +4692,7 @@ hi	content/proof-theory/normalization/reductions.tex	C:90:content/proof-theory/n
 \RightLabel{\FalseInt}
 \UnaryInfC{$!D$}
 \DisplayProof
-\]"	Independent Hindi automatic occurrence audit by /root/edit_arabic_pashto: Read the falsity-to-disjunction reduction example. Its two branches assume B^x and C but mistakenly give C the same x label. Give the C branch y, and change the disjunction-elimination label to DischargeRule with x,y so both assumptions are discharged. The compared direct-falsity proof and subsequent B/C alternatives remain unchanged.
+\]"	Independent Hindi automatic occurrence audit by edit_arabic_pashto: Read the falsity-to-disjunction reduction example. Its two branches assume B^x and C but mistakenly give C the same x label. Give the C branch y, and change the disjunction-elimination label to DischargeRule with x,y so both assumptions are discharged. The compared direct-falsity proof and subsequent B/C alternatives remain unchanged.
 hi	content/proof-theory/normalization/segments.tex	C:90:content/proof-theory/normalization/segments.tex:1	applied	% Section: introduction	% Section: segments	Section metadata matches this segments unit; Tamil already segments, Hindi/Gujarati stale introduction comment corrected.
 hi	content/proof-theory/normalization/segments.tex	C:90:content/proof-theory/normalization/segments.tex:2	applied	"अनुक्रम है जिसमें $\Elim{\lor}$ या $\Elim{\lexists}$ का गौण आधार-वाक्य उसके
 निष्कर्ष के बाद आता है।"	"अनुक्रम है जिसमें $\Elim{\lor}$ या $\Elim{\lexists}$ का निष्कर्ष उसके

@@ -7,7 +7,7 @@
   "absent_paths": [],
   "hash_mismatches": [],
   "pdf": {
-    "path": "C:\\Users\\[commissioning user]\\Documents\\interlanguage\\03_projects\\language_management\\south_asian\\hindi_complete_open_math_20260812\\06_build\\openlogic_hi_9620cc7\\HI-OLP-READER-RECONCILED-20260904\\open-logic-complete-hi-reconciled.pdf",
+    "path": "reader/00_OpenLogic_hi-Deva-IN_reader.pdf",
     "sha256": "91279E723A58ACDEDCDF85432D59C6CEFD17D954FBD6F342A70BFF31C1AA5253",
     "bytes": 7501574,
     "pages": 975,

@@ -6,3 +6,25 @@
  \xpatchcmd{\ifgitinfo}{\href{\OLTlinkname/commits/master}}%
   {\href{https://github.com/OpenLogicProject/OpenLogic/commits/master}}%
   {}{\PackageError{olp-hi-standalone-footer}{Revision URL witness mismatch}{Review the exact original revision URL before adapting it.}}}
+
+% Standalone source links name the real input rather than the output job.
+% The two named sets examples share this accepted English source directory.
+\edef\olfilename{\oljobname.tex}
+\ifdefstring{\oljobname}{sets}{%
+ \def\olfilebase{content/sets-functions-relations/sets/}}{}
+\ifdefstring{\oljobname}{basics}{%
+ \def\olfilebase{content/sets-functions-relations/sets/}}{}
+
+% Credit and bibliography headings are printed only when there is content.
+\newif\ifOLPHiStandalonePhotoUsed
+\NewCommandCopy\OLPHiStandalonePhotoCredits\photocredits
+\AddToHook{begindocument/end}[olp-hi-standalone-photo-use]{%
+ \NewCommandCopy\OLPHiStandaloneOriginalPhoto\olphoto
+ \renewcommand*\olphoto{%
+  \global\OLPHiStandalonePhotoUsedtrue\OLPHiStandaloneOriginalPhoto}}
+\renewcommand*\photocredits{%
+ \ifOLPHiStandalonePhotoUsed\OLPHiStandalonePhotoCredits\fi}
+\NewCommandCopy\OLPHiStandaloneBibliography\thebibliography
+\renewcommand*\thebibliography[1]{%
+ \ifstrequal{#1}{0}{\let\bibsection\relax}{}%
+ \OLPHiStandaloneBibliography{#1}}

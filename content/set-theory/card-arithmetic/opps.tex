@@ -62,6 +62,37 @@ $\cardeq{(\cardfont{a}\times\cardfont{b})}{(\cardfont{b}\times
 सिद्ध कीजिए कि $\cardplus$ और $\cardtimes$ साहचर्यात्मक हैं।
 \end{prob}
 
+\begin{prop}\ollabel{cardopsmonotone}
+मान लें कि $\cardfont{a}, \cardfont{b}, \cardfont{c}$ कार्डिनल हैं।
+\begin{enumerate}
+	\item\ollabel{cardopsmonotone1} यदि $\cardfont{b} \leq \cardfont{c}$,
+	तो $\cardfont{a} \cardplus \cardfont{b} \leq \cardfont{a}
+	\cardplus \cardfont{c}$ और $\cardfont{a} \cardtimes \cardfont{b}
+	\leq \cardfont{a} \cardtimes \cardfont{c}$।
+	\item\ollabel{cardopsmonotone2} यदि $2 \leq \cardfont{b} \leq
+	\cardfont{a}$, तो $\cardfont{a} \cardplus \cardfont{b} \leq
+	\cardfont{a} \cardtimes \cardfont{b}$।
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+\olref{cardopsmonotone1} के लिए मान लें कि $\cardfont{b} \leq
+\cardfont{c}$। चूँकि कार्डिनल क्रमसूचक होते हैं, $\cardfont{b} \subseteq
+\cardfont{c}$, इसलिए $\cardfont{a} \disjointsum \cardfont{b}
+\subseteq \cardfont{a} \disjointsum \cardfont{c}$ और $\cardfont{a}
+\times \cardfont{b} \subseteq \cardfont{a} \times \cardfont{c}$। दावा
+\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} से निष्पन्न होता है।
+
+\olref{cardopsmonotone2} के लिए मान लें कि $2 \leq \cardfont{b} \leq
+\cardfont{a}$। \olref{cardopsmonotone1} से, $\cardfont{a} \cardplus
+\cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a}$। चूँकि
+$2 = \{0, 1\}$, हमें $\cardfont{a} \disjointsum \cardfont{a} =
+\cardfont{a} \times 2$ मिलता है, इसलिए $\cardfont{a} \cardplus \cardfont{a} =
+\cardfont{a} \cardtimes 2$। अंततः, पुनः \olref{cardopsmonotone1} से,
+$\cardfont{a} \cardtimes 2 \leq \cardfont{a} \cardtimes
+\cardfont{b}$।
+\end{proof}
+
 \begin{prop}
 $A$ अनंत है तभी जब
 $\card{A}\cardplus 1=1\cardplus\card{A}=\card{A}$।

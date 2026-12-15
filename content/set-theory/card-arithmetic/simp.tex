@@ -100,7 +100,8 @@ $\cardle{\alpha}{\alpha\times\alpha}$, परिणाम श्रेडर--�
 अंततः हम अपने सरलीकरण परिणाम पर पहुँचते हैं:
 
 \begin{thm}\ollabel{cardplustimesmax}
-यदि $\cardfont{a},\cardfont{b}$ अनंत कार्डिनल हैं, तो:
+यदि $\cardfont{a}, \cardfont{b}$, $0$ से भिन्न कार्डिनल हैं और उनमें से
+कम-से-कम एक अनंत है, तो:
 \[
 	\cardfont{a}
 \cardtimes \cardfont{b} = \cardfont{a} \cardplus \cardfont{b} =
@@ -110,10 +111,17 @@ $\cardle{\alpha}{\alpha\times\alpha}$, परिणाम श्रेडर--�
 
 \begin{proof}
 व्यापकता खोए बिना मान लें $\cardfont{a}=\max(\cardfont{a},
-\cardfont{b})$। तब \olref{alphatimesalpha} का उपयोग करके,
-$\cardfont{a}\cardtimes\cardfont{a} = \cardfont{a} \leq \cardfont{a}
-\cardplus \cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a} \leq
-\cardfont{a}\cardtimes\cardfont{a}$। \end{proof}\noindent इसी प्रकार,
+\cardfont{b})$। तब $\cardfont{a}$ अनंत है और $1 \leq \cardfont{b}
+\leq \cardfont{a}$। अतः \olref[opps]{cardopsmonotone} और
+\olref{alphatimesalpha} का उपयोग करने पर:
+\begin{align*}
+	\cardfont{a} &\leq \cardfont{a} \cardplus \cardfont{b} \leq
+	\cardfont{a} \cardplus \cardfont{a} \leq \cardfont{a} \cardtimes
+	\cardfont{a} = \cardfont{a}\\
+	\cardfont{a} &= \cardfont{a} \cardtimes 1 \leq \cardfont{a} \cardtimes \cardfont{b} \leq
+	\cardfont{a} \cardtimes \cardfont{a} = \cardfont{a}
+\end{align*}
+\end{proof}\noindent इसी प्रकार,
 यदि $\cardfont{a}$ अनंत है, तो $\leq\cardfont{a}$ आकार वाले समुच्चयों के
 $\cardfont{a}$-आकार वाले सम्मिलन का आकार $\leq\cardfont{a}$ है:
 
