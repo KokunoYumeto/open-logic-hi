@@ -11,7 +11,7 @@ Open Logic Text [कई भाषाओं](https://builds.openlogicproject.org/
 - [Open Logic Text, संपूर्ण पाठ](open-logic-complete-hi.pdf): सारी सामग्री की एक बड़ी PDF, बिना अतिरिक्त चिह्नों के।
 - [Open Logic Text, डिबग संस्करण](open-logic-debug-hi.pdf): एक बड़ी PDF, जिसमें अतिरिक्त चिह्न स्रोत फ़ाइलें और Open Logic Text के अपने कमांड दिखाते हैं।
 
-अनुवाद कृत्रिम बुद्धि ने किया है (KokunoYumeto संग्रह)।
+अनुवाद कृत्रिम बुद्धिमत्ता ने किया है (KokunoYumeto संग्रह)।
 
 ---
 title: 'Open Logic Project हिंदी में'

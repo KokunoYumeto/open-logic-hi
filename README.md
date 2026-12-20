@@ -23,17 +23,19 @@ latexmk -r ../../../latexmkrc completeness
 
 अंतिम दो पंक्तियाँ एक अध्याय का संकलन करती हैं। अनुभाग या भाग का संकलन भी इसी तरह होता है।
 
-*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/hi` of an OpenLogic checkout and run `latexmk` (XeLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue.
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/hi` of an OpenLogic checkout and run `latexmk` (XeLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue. This text still contains corrections of ours that the English text does not have yet (pull requests 470 to 484 and others). They are being taken out; [list](https://github.com/KokunoYumeto/open-logic-hi/blob/archive/edition-2026-12/PROPOSED_CORRECTIONS_CARRIED.tsv).
 
 ## सुधार
 
 पाठ के सुधार `content/` की फ़ाइलों पर *pull request* के रूप में भेजें। यदि किसी शब्द का दूसरा अनुवाद होना चाहिए, तो *issue* खोलें: “X का अनुवाद Y होना चाहिए”। पारिभाषिक शब्द `open-logic-config.sty` और [TERMS.tsv](TERMS.tsv) में हैं।
 
+इस अनुवाद में हमारे वे सुधार अभी भी हैं जो हमने अंग्रेज़ी पाठ के लिए प्रस्तावित किए हैं और जो वहाँ अभी नहीं आए हैं (*pull request* 470–484 आदि)। इन्हें हटाया जा रहा है; [सूची](https://github.com/KokunoYumeto/open-logic-hi/blob/archive/edition-2026-12/PROPOSED_CORRECTIONS_CARRIED.tsv) अभिलेख शाखा में है।
+
 ## श्रेय और लाइसेंस
 
 मूल पाठ [Open Logic Project](https://openlogicproject.org/) और उसके योगदानकर्ताओं की कृति है। हर भाग का स्रोत `content/` की फ़ाइलों में दिया है।
 
-अनुवाद, पुनरीक्षण और अक्षर-संयोजन कृत्रिम बुद्धि ने किया है (KokunoYumeto संग्रह); किसी मनुष्य ने इसकी समीक्षा नहीं की है। अनुवाद: OpenAI Codex, GPT-5.6 Sol (Ultra)। दिसंबर 2026 के अंग्रेज़ी पाठ से मिलान: GPT-6 Astra (ChatGPT का Pro मोड)। वर्तमान व्यवस्था: Claude Opus 5.5 (Anthropic, effort max)। पहले के संस्करण, उनकी टिप्पणियाँ और अभिलेख [archive/edition-2026-12](https://github.com/KokunoYumeto/open-logic-hi/tree/archive/edition-2026-12) शाखा और [प्रकाशनों](https://github.com/KokunoYumeto/open-logic-hi/releases) में हैं।
+अनुवाद, पुनरीक्षण और अक्षर-संयोजन कृत्रिम बुद्धिमत्ता ने किया है (KokunoYumeto संग्रह); किसी मनुष्य ने इसकी समीक्षा नहीं की है। अनुवाद: OpenAI Codex, GPT-5.6 Sol (Ultra)। दिसंबर 2026 के अंग्रेज़ी पाठ से मिलान: GPT-6 Astra (ChatGPT का Pro मोड)। वर्तमान व्यवस्था: Claude Opus 5.5 (Anthropic, effort max)। पहले के संस्करण, उनकी टिप्पणियाँ और अभिलेख [archive/edition-2026-12](https://github.com/KokunoYumeto/open-logic-hi/tree/archive/edition-2026-12) शाखा और [प्रकाशनों](https://github.com/KokunoYumeto/open-logic-hi/releases) में हैं।
 
 यह पाठ [क्रिएटिव कॉमन्स एट्रिब्यूशन 4.0 अंतरराष्ट्रीय लाइसेंस](https://creativecommons.org/licenses/by/4.0/deed.hi) के अधीन है। [चित्रों](https://github.com/OpenLogicProject/photos) की अपनी शर्तें हैं, जो पुस्तक के अंत में चित्र-श्रेय में दी गई हैं। फ़ॉन्ट SIL Open Font License के अधीन हैं (`fonts/OFL.txt`)।
 
