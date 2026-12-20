@@ -1,14 +1,12 @@
-# Engine for हिन्दी; give the engine explicitly in content subdirectories.
+# संपूर्ण पाठ, पाठ्यपुस्तकों और अंशों के लिए latexmk की सेटिंग
 $pdf_mode = 5;
 
-# BEGIN OLP COVERAGE PREFLIGHT
-# A clone needs Python 3.11+ and the unchanged upstream beside locale/<langid>.
-if (-e 'tools/update_coverage.py' && -e '../../sty/open-logic.sty') {
-  my $olp_coverage_python = $ENV{'PYTHON'} || 'python3';
-  system($olp_coverage_python, 'tools/update_coverage.py', '--upstream', '../..') == 0
-    or die "Open Logic coverage preflight failed; no build was started.\n";
-}
-# END OLP COVERAGE PREFLIGHT
-
-# Keep source filenames; identify this language on every output.
+# PDF के नाम में भाषा जोड़ें: open-logic-complete-hi.pdf
 $jobname = '%A-hi';
+
+# पाठ्यपुस्तकों की शब्दावली
+add_cus_dep('glo','gls',0,'olgloss');
+sub olgloss {
+  my ($base)=@_;
+  return system('makeindex','-s',"$base.ist",'-t',"$base.glg",'-o',"$base.gls","$base.glo");
+}

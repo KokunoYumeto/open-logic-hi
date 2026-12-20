@@ -15,27 +15,17 @@
 % babel language name of your translation
 \newcommand*{\ollangid}{hi}
 \newcommand*{\ollanguage}{hindi}
-
+% cleveref has no names for Hindi. They are in open-logic-locale.sty.
 \newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\input{\olpath/locale/\ollangid/open-logic-jobname.sty}
+
+\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 \input{\olpath/sty/open-logic-debug.sty}
 
 \def\thechapter{\theolchapter}
 
 \pagestyle{openlogic}
 
-% Standalone chapter identifiers must exist before the printed heading.
-% New code MIT; the existing chapter text and optional title are preserved.
-\NewCommandCopy\OLPHiStandaloneChapter\olchapter
-\RenewDocumentCommand\olchapter{o m m m}{%
- \olchapterid[hi]{#2}{#3}%
- \IfNoValueTF{#1}{\OLPHiStandaloneChapter{#2}{#3}{#4}}%
-                 {\OLPHiStandaloneChapter[#1]{#2}{#3}{#4}}}
-
-\input{\olpath/locale/\ollangid/open-logic-standalone-footer-url.sty}
 \begin{document}
 
 This file should not be compiled on its own. It is merely a template to

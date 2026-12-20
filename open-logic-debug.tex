@@ -1,5 +1,3 @@
-\synctex=1
-\input{olp-hi-debug-candidate-v6.sty}
 % open-logic-debug.tex
 % master file to produce debug version
 % includes all references, markup, etc.
@@ -18,14 +16,16 @@
 % babel language name of your translation
 \newcommand*{\ollangid}{hi}
 \newcommand*{\ollanguage}{hindi}
+% cleveref has no names for Hindi. They are in open-logic-locale.sty.
+\newcommand*{\olreferencelanguage}{english}
+
+\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
+
+\newcommand*{\oljobname}{open-logic-debug}
 
 \usepackage{gitinfo2}
 
-\newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\providecommand*{\oljobname}{open-logic-debug}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 \input{\olpath/sty/open-logic-debug.sty}
 
 % all sections have filename & link to GitHub printed
@@ -51,15 +51,16 @@
 \MakeUppercase{\OLTname}
 \vskip 3ex
 \normalfont\huge
-हिन्दी — डिबग संस्करण
+डिबग संस्करण
 \ifdefined\ollangid
-  \quad (\texttt{\ollangid})
+  \quad (हिन्दी~/ \ollangid)
 \fi
 \vskip 4ex
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-संशोधन~\gitDescribe{} (\gitBranch)\\
+कृत्रिम बुद्धिमत्ता द्वारा अनुवाद (KokunoYumeto संग्रह)\\
+संशोधन\gitRel: \gitAbbrevHash{} (\gitBranch)\\
 \gitAuthorDate
 
 \end{raggedleft}
@@ -73,7 +74,7 @@
 % make links red green
 \hypersetup{urlcolor=[rgb]{0.5,0,0}}
 
-\pagestyle{headings}
+\pagestyle{giheadings}
 
 \tableofcontents*
 

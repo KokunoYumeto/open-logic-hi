@@ -1,10 +1,25 @@
 cff-version: 1.2.0
-message: "कृपया मूल लेखक और हिंदी संस्करण दोनों का उल्लेख करें।"
-type: book
-title: "ओपन लॉजिक परियोजना — संपूर्ण हिंदी संस्करण"
+message: "इस अनुवाद का उल्लेख करते समय लेखक के रूप में Open Logic Project और प्रयुक्त संस्करण लिखें।"
+title: "Open Logic Text: हिंदी अनुवाद"
+type: software
 authors:
   - name: "Open Logic Project"
-version: "2026-09-05"
-date-released: "2026-09-05"
-url: "https://github.com/KokunoYumeto/open-logic-hi"
+repository-code: "https://github.com/KokunoYumeto/open-logic-hi"
 license: CC-BY-4.0
+abstract: >-
+  Open Logic Text का हिंदी अनुवाद, OpenLogic के स्थानीयकरणों की व्यवस्था में। अनुवाद, पुनरीक्षण और अक्षर-संयोजन कृत्रिम बुद्धि ने किया है; किसी मनुष्य ने इसकी समीक्षा नहीं की है।
+preferred-citation:
+  type: book
+  title: "Open Logic Text: हिंदी अनुवाद"
+  authors:
+    - name: "Open Logic Project"
+  translators:
+    - name: "OpenAI Codex, GPT-5.6 Sol (Ultra)"
+  year: 2026
+  url: "https://github.com/KokunoYumeto/open-logic-hi"
+references:
+  - type: book
+    title: "Open Logic Text"
+    authors:
+      - name: "Open Logic Project"
+    url: "https://openlogicproject.org/"

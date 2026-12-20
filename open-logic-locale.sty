@@ -1,5 +1,4 @@
-% Open Logic Project localization for Hindi (hi-Deva-IN).
-% Reader-facing translation; stable command and environment identifiers remain unchanged.
+% हिंदी अनुवाद के स्थायी पाठ
 
 \setlocalecaption{hindi}{photocredits}{चित्र-श्रेय}
 \setlocalecaption{hindi}{history}{ऐतिहासिक टिप्पणियाँ}
@@ -28,34 +27,254 @@
 \setlocalecaption{hindi}{instigator}{सूत्रधार}
 \setlocalecaption{hindi}{editorialboard}{संपादकीय मंडल}
 \setlocalecaption{hindi}{contributors}{योगदानकर्ता}
+\setlocalecaption{hindi}{proof}{प्रमाण}
+\setlocalecaption{hindi}{figure}{आकृति}
+\setlocalecaption{hindi}{table}{सारणी}
 
-\addto\extrashindi{%
-\crefname{section}{खंड}{खंड}%
-\Crefname{section}{खंड}{खंड}%
-\crefname{equation}{समीकरण}{समीकरण}%
-\Crefname{equation}{समीकरण}{समीकरण}%
-\Crefname{page}{पृष्ठ}{पृष्ठ}%
-\Crefname{thm}{प्रमेय}{प्रमेय}%
-\Crefname{ex}{उदाहरण}{उदाहरण}%
-\Crefname{defn}{परिभाषा}{परिभाषाएँ}%
-\Crefname{lem}{सहायक प्रमेय}{सहायक प्रमेय}%
-\Crefname{prop}{प्रतिज्ञप्ति}{प्रतिज्ञप्तियाँ}%
-\Crefname{prob}{प्रश्न}{प्रश्न}%
-\Crefname{rem}{टिप्पणी}{टिप्पणियाँ}%
-\Crefname{cor}{उपप्रमेय}{उपप्रमेय}%
-\Crefname{axiom}{अभिगृहीत}{अभिगृहीत}%
-\Crefname{note}{टिप्पण}{टिप्पण}%
-\Crefname{case}{स्थिति}{स्थितियाँ}%
-\Crefname{conv}{परिपाटी}{परिपाटियाँ}%
-\Crefname{figure}{आकृति}{आकृतियाँ}%
-\Crefname{table}{सारणी}{सारणियाँ}%
+% babel sets the fixed texts of a language that it loads from its locale files
+% inside a language switch. The address of the source has to stay without it.
+\babelensure[exclude=\OLTlinkname]{hindi}
+
+% Names for cross-references. The texts use \zcref and \zcpageref.
+\ifdefined\zcsetup
+% sty/open-logic.sty loads zref-clever.
+% Examples, lemmas, propositions, corollaries and definitions share the theorem
+% counter, and exercises restart in every chapter. Without this line, lists of
+% references to several chapters come out in the wrong order.
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter}}
+% In an appendix, a section keeps the name of a section.
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section}}}
+\zcDeclareLanguage[gender={m,f},variants={direct,oblique,vocative}]{hindi}
+\zcsetup{cap=false,lang=hindi}
+\zcLanguageSetup{hindi}{
+  namesep={\nobreakspace},
+  pairsep={ और },
+  listsep={, },
+  lastsep={ और },
+  tpairsep={ और },
+  tlistsep={, },
+  tlastsep={ और },
+  rangesep={--},
+  type=appendix,
+    gender=m,
+    variant=direct,
+    name-sg={परिशिष्ट},
+    name-pl={परिशिष्ट},
+    Name-sg={परिशिष्ट},
+    Name-pl={परिशिष्ट},
+  type=axiom,
+    gender=m,
+    variant=direct,
+    name-sg={अभिगृहीत},
+    name-pl={अभिगृहीत},
+    Name-sg={अभिगृहीत},
+    Name-pl={अभिगृहीत},
+  type=case,
+    gender=f,
+    variant=direct,
+    name-sg={स्थिति},
+    name-pl={स्थितियाँ},
+    Name-sg={स्थिति},
+    Name-pl={स्थितियाँ},
+  type=chapter,
+    gender=m,
+    variant=direct,
+    name-sg={अध्याय},
+    name-pl={अध्याय},
+    Name-sg={अध्याय},
+    Name-pl={अध्याय},
+  type=conv,
+    gender=f,
+    variant=direct,
+    name-sg={परिपाटी},
+    name-pl={परिपाटियाँ},
+    Name-sg={परिपाटी},
+    Name-pl={परिपाटियाँ},
+  type=corollary,
+    gender=m,
+    variant=direct,
+    name-sg={उपप्रमेय},
+    name-pl={उपप्रमेय},
+    Name-sg={उपप्रमेय},
+    Name-pl={उपप्रमेय},
+  type=definition,
+    gender=f,
+    variant=direct,
+    name-sg={परिभाषा},
+    name-pl={परिभाषाएँ},
+    Name-sg={परिभाषा},
+    Name-pl={परिभाषाएँ},
+  type=equation,
+    gender=m,
+    variant=direct,
+    name-sg={समीकरण},
+    name-pl={समीकरण},
+    Name-sg={समीकरण},
+    Name-pl={समीकरण},
+    refbounds-first-sg={,(,),},
+    refbounds={(,,,)},
+  type=example,
+    gender=m,
+    variant=direct,
+    name-sg={उदाहरण},
+    name-pl={उदाहरण},
+    Name-sg={उदाहरण},
+    Name-pl={उदाहरण},
+  type=figure,
+    gender=f,
+    variant=direct,
+    name-sg={आकृति},
+    name-pl={आकृतियाँ},
+    Name-sg={आकृति},
+    Name-pl={आकृतियाँ},
+  type=lemma,
+    gender=m,
+    variant=direct,
+    name-sg={सहायक प्रमेय},
+    name-pl={सहायक प्रमेय},
+    Name-sg={सहायक प्रमेय},
+    Name-pl={सहायक प्रमेय},
+  type=note,
+    gender=m,
+    variant=direct,
+    name-sg={टिप्पण},
+    name-pl={टिप्पण},
+    Name-sg={टिप्पण},
+    Name-pl={टिप्पण},
+  type=page,
+    gender=m,
+    variant=direct,
+    name-sg={पृष्ठ},
+    name-pl={पृष्ठ},
+    Name-sg={पृष्ठ},
+    Name-pl={पृष्ठ},
+  type=part,
+    gender=m,
+    variant=direct,
+    name-sg={भाग},
+    name-pl={भाग},
+    Name-sg={भाग},
+    Name-pl={भाग},
+  type=problem,
+    gender=m,
+    variant=direct,
+    name-sg={प्रश्न},
+    name-pl={प्रश्न},
+    Name-sg={प्रश्न},
+    Name-pl={प्रश्न},
+  type=proposition,
+    gender=f,
+    variant=direct,
+    name-sg={प्रतिज्ञप्ति},
+    name-pl={प्रतिज्ञप्तियाँ},
+    Name-sg={प्रतिज्ञप्ति},
+    Name-pl={प्रतिज्ञप्तियाँ},
+  type=remark,
+    gender=f,
+    variant=direct,
+    name-sg={टिप्पणी},
+    name-pl={टिप्पणियाँ},
+    Name-sg={टिप्पणी},
+    Name-pl={टिप्पणियाँ},
+  type=section,
+    gender=m,
+    variant=direct,
+    name-sg={खंड},
+    name-pl={खंड},
+    Name-sg={खंड},
+    Name-pl={खंड},
+  type=table,
+    gender=f,
+    variant=direct,
+    name-sg={सारणी},
+    name-pl={सारणियाँ},
+    Name-sg={सारणी},
+    Name-pl={सारणियाँ},
+  type=theorem,
+    gender=m,
+    variant=direct,
+    name-sg={प्रमेय},
+    name-pl={प्रमेय},
+    Name-sg={प्रमेय},
+    Name-pl={प्रमेय},
 }
+% keep the names declared here for the types that the style files set up without a name
+\AddToHook{begindocument/end}[olp-locale-reference-names]{%
+ \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{case}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
+}
+\else
+% sty/open-logic.sty loads cleveref: pass \zcref on to it.
+\makeatletter
+\DeclareRobustCommand*\zcref[2][]{%
+  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
+  \ifx\olzcreftype\olzcrefS \Cref{#2}%
+  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
+  \else \cref{#2}\fi\fi}
+\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
+\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
+\makeatother
+\newcommand*\olreferencenames{%
+  \Crefname{axiom}{अभिगृहीत}{अभिगृहीत}%
+  \Crefname{case}{स्थिति}{स्थितियाँ}%
+  \Crefname{chapter}{अध्याय}{अध्याय}%
+  \Crefname{conv}{परिपाटी}{परिपाटियाँ}%
+  \Crefname{cor}{उपप्रमेय}{उपप्रमेय}%
+  \Crefname{defn}{परिभाषा}{परिभाषाएँ}%
+  \Crefname{equation}{समीकरण}{समीकरण}%
+  \Crefname{ex}{उदाहरण}{उदाहरण}%
+  \Crefname{figure}{आकृति}{आकृतियाँ}%
+  \Crefname{lem}{सहायक प्रमेय}{सहायक प्रमेय}%
+  \Crefname{note}{टिप्पण}{टिप्पण}%
+  \Crefname{page}{पृष्ठ}{पृष्ठ}%
+  \Crefname{part}{भाग}{भाग}%
+  \Crefname{prob}{प्रश्न}{प्रश्न}%
+  \Crefname{probd}{प्रश्न}{प्रश्न}%
+  \Crefname{prop}{प्रतिज्ञप्ति}{प्रतिज्ञप्तियाँ}%
+  \Crefname{rem}{टिप्पणी}{टिप्पणियाँ}%
+  \Crefname{section}{खंड}{खंड}%
+  \Crefname{table}{सारणी}{सारणियाँ}%
+  \Crefname{thm}{प्रमेय}{प्रमेय}%
+  \crefname{axiom}{अभिगृहीत}{अभिगृहीत}%
+  \crefname{case}{स्थिति}{स्थितियाँ}%
+  \crefname{chapter}{अध्याय}{अध्याय}%
+  \crefname{conv}{परिपाटी}{परिपाटियाँ}%
+  \crefname{cor}{उपप्रमेय}{उपप्रमेय}%
+  \crefname{defn}{परिभाषा}{परिभाषाएँ}%
+  \crefname{equation}{समीकरण}{समीकरण}%
+  \crefname{ex}{उदाहरण}{उदाहरण}%
+  \crefname{figure}{आकृति}{आकृतियाँ}%
+  \crefname{lem}{सहायक प्रमेय}{सहायक प्रमेय}%
+  \crefname{note}{टिप्पण}{टिप्पण}%
+  \crefname{page}{पृष्ठ}{पृष्ठ}%
+  \crefname{part}{भाग}{भाग}%
+  \crefname{prob}{प्रश्न}{प्रश्न}%
+  \crefname{probd}{प्रश्न}{प्रश्न}%
+  \crefname{prop}{प्रतिज्ञप्ति}{प्रतिज्ञप्तियाँ}%
+  \crefname{rem}{टिप्पणी}{टिप्पणियाँ}%
+  \crefname{section}{खंड}{खंड}%
+  \crefname{table}{सारणी}{सारणियाँ}%
+  \crefname{thm}{प्रमेय}{प्रमेय}%
+  \def\crefpairconjunction{ और }%
+  \def\crefmiddleconjunction{, }%
+  \def\creflastconjunction{ और }%
+  \def\crefpairgroupconjunction{ और }%
+  \def\crefmiddlegroupconjunction{, }%
+  \def\creflastgroupconjunction{ और }%
+  \def\crefrangeconjunction{--}%
+  \crefname{appendix}{परिशिष्ट}{परिशिष्ट}\Crefname{appendix}{परिशिष्ट}{परिशिष्ट}%
+  \crefname{subappendix}{परिशिष्ट}{परिशिष्ट}\Crefname{subappendix}{परिशिष्ट}{परिशिष्ट}%
+}
+% here, so that cleveref prepares its formats for lists, and again after babel
+% has switched the language
+\olreferencenames
+\AddToHook{begindocument/end}{\olreferencenames}
+\fi
 
-\providecommand*{\olexplanationdebugname}{व्याख्या}
-\providecommand*{\oldigressiondebugname}{विषयांतर}
-\providecommand*{\olintrodebugname}{भूमिका}
-\providecommand*{\olpedanticdebugname}{सूक्ष्म टिप्पणी}
-
+% लाइसेंस, आवरण और आरंभिक पृष्ठों के पाठ
 \renewcommand*{\ollicensetext}[3]
   {\textit{#1}, #2 द्वारा रचित, #3 के अधीन उपलब्ध है।}
 \renewcommand*{\olshortlicensetext}[1]
@@ -84,11 +303,6 @@
 \renewcommand*{\olcolophon}
   {यह पाठ \LaTeX{} में अक्षर-संयोजित है। हिंदी पाठ नोटो सेरिफ देवनागरी में है।}
 \renewcommand*{\olbookrevision}
-  {\emph{\OLPbooktitle} का यह रूप संशोधन \gitAbbrevHash{} (\gitAuthorDate) है;
-  इसकी सामग्री \emph{मुक्त तर्क पाठ} संशोधन \OLPrevision{} से ली गई है।
-  निःशुल्क डाउनलोड: \\[.5ex]\url{\OLPsourcelink}}
-
-% Keep the repository URL directly expandable in footer hyperlinks.
-\usetikzlibrary{babel}
-\AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-\expandafter\addto\csname extrashindi\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
+  {\emph{\OLPbooktitle} का यह रूप हिंदी अनुवाद के संशोधन \gitAbbrevHash{}
+  (\gitAuthorDate) से बना है। निःशुल्क डाउनलोड:\\[.5ex]
+  \url{\OLPsourcelink}}

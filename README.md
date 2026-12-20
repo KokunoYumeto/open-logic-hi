@@ -1,67 +1,40 @@
-# Open Logic — हिन्दी
+# Open Logic Text: हिंदी अनुवाद
 
-## संकलन और सुधार
+यह [Open Logic Text](https://openlogicproject.org/) का हिंदी अनुवाद है। मूल पाठ तर्कशास्त्र की मुक्त और मॉड्यूलर पुस्तक है; यह उन विद्यार्थियों के लिए है जो आकारिक तर्कशास्त्र का आरंभिक पाठ्यक्रम पढ़ चुके हैं। विषय: समुच्चय, संबंध और फलन; प्रतिज्ञप्ति तर्कशास्त्र और प्रथम-क्रम तर्कशास्त्र; निदर्श सिद्धांत; संगणनीयता; ट्यूरिंग मशीनें; अपूर्णता; द्वितीय-क्रम तर्कशास्त्र; लैम्ब्डा कलन; बहुमूल्य, मोडल और अंतःप्रज्ञावादी तर्कशास्त्र तथा प्रतितथ्यात्मक सशर्त; प्रमाण सिद्धांत; समुच्चय सिद्धांत; प्रमाण की विधियाँ और तर्कशास्त्र का इतिहास।
 
-इस रिपॉज़िटरी को OpenLogic के locale/hi में क्लोन करें। नीचे दिए आदेश पूरा पाठ, डिबग संस्करण और एक अध्याय संकलित करते हैं। content/ की फ़ाइलों में सुधार के लिए पुल अनुरोध भेजें। शब्दावली TERMS.tsv में है; “शब्द X का अनुवाद Y होना चाहिए” शीर्षक से सुझाव भी दे सकते हैं।
+**[संपूर्ण पाठ डाउनलोड करें (PDF)](https://github.com/KokunoYumeto/open-logic-hi/releases/latest/download/open-logic-complete-hi.pdf)**
 
-```sh
-latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
-```
+## संकलन
 
-
-# Open Logic — Hindi
-
-Check out upstream OpenLogic at `a699128f`, then clone this repository as `OpenLogic/locale/hi`. Start the following commands in `locale/hi`. The root `latexmkrc` selects xelatex; a command started in a content subdirectory names its engine explicitly. Install TeX Live with the packages and fonts in BUILD.md.
+इस रिपॉज़िटरी की व्यवस्था OpenLogic के स्थानीयकरणों जैसी है ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): इसे OpenLogic की रिपॉज़िटरी के भीतर `locale/hi` के रूप में क्लोन करें। XeLaTeX और latexmk वाला नया TeX वितरण चाहिए। `latexmkrc` फ़ाइल XeLaTeX चुनती है और PDF के नाम में `-hi` जोड़ती है। देवनागरी के फ़ॉन्ट `fonts/` में हैं।
 
 ```sh
+git clone https://github.com/OpenLogicProject/OpenLogic
+cd OpenLogic/assets
+git clone https://github.com/OpenLogicProject/photos
+git clone https://github.com/OpenLogicProject/portraits
+cd ../locale
+git clone https://github.com/KokunoYumeto/open-logic-hi hi
+cd hi
 latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
+cd content/first-order-logic/completeness
+latexmk -r ../../../latexmkrc completeness
 ```
 
-Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
+अंतिम दो पंक्तियाँ एक अध्याय का संकलन करती हैं। अनुभाग या भाग का संकलन भी इसी तरह होता है।
 
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes. The accepted English is `a699128f273f258ed289b7219c29db3a037c4877`. The retained proposed corrections under upstream review are listed individually in [PROPOSED_CORRECTIONS_CARRIED.tsv](PROPOSED_CORRECTIONS_CARRIED.tsv).
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/hi` of an OpenLogic checkout and run `latexmk` (XeLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue.
 
-The original credits and licenses remain in this repository. This migration and its added documentation are AI-produced by GPT-6 Astra (ChatGPT Pro mode). No human review is claimed.
+## सुधार
 
-## Provenance and earlier instructions
+पाठ के सुधार `content/` की फ़ाइलों पर *pull request* के रूप में भेजें। यदि किसी शब्द का दूसरा अनुवाद होना चाहिए, तो *issue* खोलें: “X का अनुवाद Y होना चाहिए”। पारिभाषिक शब्द `open-logic-config.sty` और [TERMS.tsv](TERMS.tsv) में हैं।
 
-The supplied release instructions and credits are preserved byte for byte:
+## श्रेय और लाइसेंस
 
-- [README.md](edition/README.original.md)
+मूल पाठ [Open Logic Project](https://openlogicproject.org/) और उसके योगदानकर्ताओं की कृति है। हर भाग का स्रोत `content/` की फ़ाइलों में दिया है।
 
-The commands above use the current common layout. Historical release and packaging commands remain in those linked originals.
+अनुवाद, पुनरीक्षण और अक्षर-संयोजन कृत्रिम बुद्धि ने किया है (KokunoYumeto संग्रह); किसी मनुष्य ने इसकी समीक्षा नहीं की है। अनुवाद: OpenAI Codex, GPT-5.6 Sol (Ultra)। दिसंबर 2026 के अंग्रेज़ी पाठ से मिलान: GPT-6 Astra (ChatGPT का Pro मोड)। वर्तमान व्यवस्था: Claude Opus 5.5 (Anthropic, effort max)। पहले के संस्करण, उनकी टिप्पणियाँ और अभिलेख [archive/edition-2026-12](https://github.com/KokunoYumeto/open-logic-hi/tree/archive/edition-2026-12) शाखा और [प्रकाशनों](https://github.com/KokunoYumeto/open-logic-hi/releases) में हैं।
 
-[Contribution guide](CONTRIBUTING.md) · [Terminology](TERMS.tsv) · [Source status](STATUS.tsv) · [Exact migration record](README_MIGRATION.json)
+यह पाठ [क्रिएटिव कॉमन्स एट्रिब्यूशन 4.0 अंतरराष्ट्रीय लाइसेंस](https://creativecommons.org/licenses/by/4.0/deed.hi) के अधीन है। [चित्रों](https://github.com/OpenLogicProject/photos) की अपनी शर्तें हैं, जो पुस्तक के अंत में चित्र-श्रेय में दी गई हैं। फ़ॉन्ट SIL Open Font License के अधीन हैं (`fonts/OFL.txt`)।
 
-[Published editions](EDITIONS.tsv)
-
-[CITATION.cff](CITATION.cff)
-
-[Earlier migrated README, preserved exactly](edition/README.before-instruction-migration.md)
-
-This documentation was finalized by GPT-6 Astra (ChatGPT Pro mode) in OLP_WHOLE_FINISH. AI-produced; no human review is claimed. New documentation: CC BY 4.0.
-
-
-## आउटपुट फ़ाइलें / Output filenames (26.12)
-
-- `open-logic-complete-hi.pdf`
-- `open-logic-debug-hi.pdf`
-
-The source filenames stay unchanged. `latexmk` writes `<source>-hi.pdf`, including commands run in `content/`. The matching auxiliary files use the same suffix. Each driver supplies its original basename as `\oljobname`, so the complete-text tags are loaded.
-
-
-## श्रेय और वर्तमान स्रोत / Credits and current source
-
-हिंदी अनुवाद और अक्षर-संयोजन: OpenAI Codex — GPT-5.6 Sol (Ultra), जैसा इस हिंदी संस्करण के अपने मूल README और HI-OLP-PUB-0011 तथा HI-OLP-PUB-0012 के प्रकाशन-अभिलेखों में दर्ज है। 30 नवंबर का स्रोत-सामंजस्य: GPT-6.0 Astra (ChatGPT Pro mode); उसका एकीकरण, संकलन, जाँच और प्रकाशन: Claude Opus 5.5 (Anthropic) at effort max। 26.12 में स्थानांतरण: GPT-6 Astra (ChatGPT Pro mode); उसका एकीकरण और प्रकाशन: Claude Opus 5.5 (Anthropic) at effort max। वर्तमान a699128f अद्यतन, जाँच और स्थानीय प्रकाशन-पैकेज: GPT-6 Astra (ChatGPT Pro mode)।
-
-Original Hindi translation and typesetting: OpenAI Codex — GPT-5.6 Sol (Ultra), as recorded in this edition's own original README and releases HI-OLP-PUB-0011 and HI-OLP-PUB-0012. The 30 November synchronization was prepared by GPT-6.0 Astra (ChatGPT Pro mode), with integration, build checks and publication by Claude Opus 5.5 (Anthropic) at effort max. The 26.12 migration was prepared by GPT-6 Astra (ChatGPT Pro mode), with integration and publication by Claude Opus 5.5 (Anthropic) at effort max. The present a699128f update, checks and local release package are by GPT-6 Astra (ChatGPT Pro mode).
-
-Sources: [the edition's original README](edition/README.original.md), [HI-OLP-PUB-0011](https://github.com/KokunoYumeto/open-logic-hi/releases/tag/HI-OLP-PUB-0011), and [HI-OLP-PUB-0012](https://github.com/KokunoYumeto/open-logic-hi/releases/tag/HI-OLP-PUB-0012). The original textbook is by the Open Logic Project and its contributors. Its notices and the preserved release records remain intact. No human expert review is claimed.
+[अन्य अनुवाद](https://kokunoyumeto.github.io/OpenLogic-translations/)
