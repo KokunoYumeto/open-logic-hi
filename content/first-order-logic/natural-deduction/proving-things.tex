@@ -116,7 +116,7 @@ $\land$ है, इसलिए $\land$ निरसन-नियम लगा�
 \BinaryInfC{$\lfalse$}
 \DeduceC{$!B$}
 \end{prooftree}
-\FalseInt का प्रयोग करके $!B$ को निष्कर्ष के रूप में पा सकते हैं और शाखा
+\FalseInt{} का प्रयोग करके $!B$ को निष्कर्ष के रूप में पा सकते हैं और शाखा
 पूरी कर सकते हैं।
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
@@ -229,7 +229,7 @@ $\lnot(!A \lor \lnot !A)$ और $!A \lor \lnot !A$ पर; दूसरा व�
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-दाईं ओर वही रणनीति अपनाते हैं, केवल $!A$ को~\FalseCl से पाते हैं:
+दाईं ओर वही रणनीति अपनाते हैं, केवल $!A$ को~\FalseCl{} से पाते हैं:
 \begin{prooftree}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}$}
   \AxiomC{$\Discharge{!A}{2}$}

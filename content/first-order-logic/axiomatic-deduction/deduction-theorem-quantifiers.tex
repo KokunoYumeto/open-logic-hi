@@ -26,7 +26,7 @@
 !!{derivation} ऐसे चरण~$!B$ पर समाप्त होती है जिसे कोई अनुमान-नियम उचित
 ठहराता है। यदि अनुमान-नियम पूर्वपक्ष-स्थापन है, तो
 \olref[ded]{thm:deduction-thm} के प्रमाण की तरह आगे बढ़ते हैं। यदि
-अनुमान-नियम \QR है, तो हम जानते हैं कि $!B \ident !C \lif \lforall[x][!D(x)]$ और
+अनुमान-नियम \QR{} है, तो हम जानते हैं कि $!B \ident !C \lif \lforall[x][!D(x)]$ और
 $!C \lif !D(a)$ रूप का !!a{formula},~!!{derivation}
 में पहले आता है, जहाँ $a$,~$!C$, $!A$, या $\Gamma$ में नहीं आता। अतः हमारे
 पास है:
@@ -38,7 +38,7 @@ $!C \lif !D(a)$ रूप का !!a{formula},~!!{derivation}
   & \Proves (!A \lif (!C \lif !D(a))) \lif ((!A \land !C) \lif !D(a))\\
   \intertext{और पूर्वपक्ष-स्थापन द्वारा मिलता है}
   \Gamma & \Proves (!A \land !C) \lif !D(a).\\
-  \intertext{क्योंकि अभिलाक्षणिक-चर शर्त अब भी लागू है, इसलिए इस !!{derivation} में \QR से उचित ठहराया गया चरण जोड़कर मिलता है}
+  \intertext{क्योंकि अभिलाक्षणिक-चर शर्त अब भी लागू है, इसलिए इस !!{derivation} में \QR{} से उचित ठहराया गया चरण जोड़कर मिलता है}
     \Gamma & \Proves (!A \land !C) \lif \lforall[x][!D(x)].\\
     \intertext{हमारे पास यह भी है}
     & \Proves ((!A \land !C) \lif \lforall[x][!D(x)]) \lif (!A \lif (!C \lif \lforall[x][!D(x)])),\\
@@ -47,7 +47,7 @@ $!C \lif !D(a)$ रूप का !!a{formula},~!!{derivation}
 \end{align*}
 अर्थात् $\Gamma \Proves !A \lif !B$।
 
-जिस प्रसंग में $!B$ को \QR नियम उचित ठहराता है, पर वह
+जिस प्रसंग में $!B$ को \QR{} नियम उचित ठहराता है, पर वह
 $\lexists[x][!D(x)] \lif !C$ रूप का है, उसे अभ्यास के लिए छोड़ते हैं।
 \end{proof}
 
