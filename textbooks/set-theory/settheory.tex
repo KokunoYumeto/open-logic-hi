@@ -1,0 +1,347 @@
+% !TeX root = ./settheory-screen.tex
+% settheory.tex
+%
+% driver file settheory.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{सारांश}\addcontentsline{toc}{section}{सारांश}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\part{पूर्वपीठिका}
+
+\olchapter{his}{set}{इतिहास और मिथक}
+
+समुच्चय सिद्धांत के दार्शनिक महत्त्व को समझने के लिए, यह
+कुछ जानना सहायक होगा कि समुच्चय सिद्धांत का उदय ही क्यों हुआ। उसे
+समझने के लिए, गणित के इतिहास और
+मिथक के बारे में थोड़ा सोचना सहायक होगा। अतः, समुच्चय सिद्धांत की
+चर्चा आरंभ करने से पहले ही, हम एक अत्यंत संक्षिप्त ``इतिहास'' से आरंभ करेंगे। किंतु हम
+इसे संदेहसूचक उद्धरण-चिह्नों में रखते हैं, क्योंकि यह अत्यंत संक्षिप्त, अत्यधिक चयनात्मक,
+और कुछ हद तक विवादास्पद है।
+
+\olimport*[history/set-theory]{infinitesimals}
+\olimport*[history/set-theory]{limits}
+\olimport*[history/set-theory]{pathologies}
+\olimport*[history/set-theory]{mythology}
+
+\section{मार्गचित्र}
+
+पिछले खंड की सीख का एक भाग यह है कि
+गणित का इतिहास बड़े पैमाने पर विजेताओं द्वारा लिखा गया। उनके अपने हित
+साधने थे; दार्शनिक और गणितीय हित। गणित के इतिहास का गंभीर अध्ययन
+गंभीर रूप से कठिन (और फलदायी) है, और
+मिनर्वा का उल्लू केवल साँझ ढलने पर ही उड़ान भरता है।
+
+इन सबके बावजूद, यह निर्विवाद है कि ``विकृत'' परिणामों
+में आकर्षक नए गणितीय उपकरणों का विकास, और
+गणितीय कठोरता के मानकों पर पुनर्विचार निहित था। उदाहरण के लिए, उनके लिए
+सातत्य (``वास्तविक संख्या-रेखा'') के बारे में एक विशेष
+ढंग से सोचना, और फलनों को बिंदु-दर-बिंदु प्रतिचित्रणों के रूप में सोचना आवश्यक था। और,
+अंततः, इन सभी उपकरणों के पूर्ण विकास के लिए समुच्चय सिद्धांत के कठोर
+विकास की आवश्यकता पड़ी। इस पुस्तक का शेष भाग उस विकास के
+कुछ अंश की व्याख्या करेगा।
+
+\Olref[sfr][][]{part} \emph{सहज} समुच्चय
+सिद्धांत का एक रूप प्रस्तुत करेगा, जो अभी वर्णित संपूर्ण गणित को विकसित करने के लिए
+आसानी से पर्याप्त है। इसमें कुछ समय लगेगा। किंतु,
+\olref[sfr][][]{part} के अंत तक हम यह समझने की स्थिति में होंगे कि
+वास्तविक संख्याओं को कुछ विशेष समुच्चयों के रूप में कैसे बरतें, और उन पर फलनों
+को---अंतरिक्ष-पूर्ति वक्रों सहित---\emph{और आगे के} समुच्चयों के रूप में कैसे बरतें।
+
+किंतु इस समुच्चय सिद्धांत की \emph{सहजता}
+\olref[sth][][]{part} में उभरेगी, जब हम समुच्चय-सैद्धांतिक विरोधाभासों का सामना करेंगे, और
+चीज़ों का कहीं अधिक सटीक वर्णन करने की अनुभूत आवश्यकता का। इस बिंदु पर,
+हमें समुच्चयों का एक अभिगृहीतीय विवेचन विकसित करना होगा, जिसका उपयोग हम
+अपने सभी सहज परिणामों को पुनः प्राप्त करने के लिए कर सकें, और साथ ही (आशा है)
+विरोधाभासों से बच सकें। (गणितीय कठोरता का उल्लू भी केवल
+साँझ ढलने पर ही उड़ान भरता है।)
+
+\OLEndChapterHook
+
+\olpart{sfr}{सहज समुच्चय सिद्धांत}
+
+\section*{\Olref[sfr][][]{part} का परिचय}
+
+\olref[sfr][][]{part} में, हम समुच्चयों पर सहज, अनौपचारिक
+ढंग से विचार करेंगे। \Olref[sfr][set][]{chap} मूल विचार प्रस्तुत करेगा, कि समुच्चय
+विस्तारिता के आधार पर विचारे गए संग्रह हैं, और कुछ अत्यंत
+मूलभूत संक्रियाएँ प्रस्तुत करेगा। फिर \zcref[range]{sfr:rel::chap,sfr:fun::chap}
+समझाएँगे कि समुच्चय सिद्धांत हमें संबंधों और
+(इसलिए) फलनों के बारे में बात करने की अनुमति कैसे देता है।
+
+\zcref[S,range]{sfr:siz::chap,sfr:infinite::chap} फिर सहज समुच्चय सिद्धांत की कुछ
+आरंभिक उपलब्धियों पर विचार करेंगे।
+\olref[sfr][siz][]{chap} में, हम यह खोजते हैं कि समुच्चयों की तुलना उनके आकार के
+संबंध में कैसे की जाए। \olref[sfr][arith][]{chap} में, हम यह खोजते हैं कि कोई
+पूर्णांकों, परिमेयों और वास्तविक संख्याओं को समुच्चय सिद्धांत और
+मूलभूत अंकगणित में कैसे अपचयित कर सकता है। \olref[sfr][infinite][]{chap} में, हम विचार करते हैं कि कोई
+समुच्चय सिद्धांत के भीतर मूलभूत अंकगणित को कैसे कार्यान्वित कर सकता है।
+
+दोहराएँ तो, यह सब \emph{सहज रूप से} किया जाएगा। किंतु जो कुछ भी
+हम \olref[sfr][][]{part} में करते हैं वह पूर्णतः कठोरता से किया जा सकता है,
+उस औपचारिक समुच्चय सिद्धांत में जिसे हम \olref[sth][][]{part} में प्रस्तुत करते हैं।
+
+\olchapter{sfr}{set}{आरंभ}
+
+\olimport*[sets-functions-relations/sets]{basics}
+\olimport*[sets-functions-relations/sets]{subsets}
+\olimport*[sets-functions-relations/sets]{important-sets}
+\olimport*[sets-functions-relations/sets]{unions-and-intersections}
+\olimport*[sets-functions-relations/sets]{pairs-and-products}
+\olimport*[sets-functions-relations/sets]{russells-paradox}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{rel}{संबंध}
+
+\olimport*[sets-functions-relations/relations]{relations-as-sets}
+\olimport*[sets-functions-relations/relations]{reflections}
+\olimport*[sets-functions-relations/relations]{special-properties}
+\olimport*[sets-functions-relations/relations]{equivalence-relations}
+\olimport*[sets-functions-relations/relations]{orders}
+\olimport*[sets-functions-relations/relations]{operations}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{fun}{फलन}
+
+\olimport*[sets-functions-relations/functions]{function-basics}
+\olimport*[sets-functions-relations/functions]{function-kinds}
+\olimport*[sets-functions-relations/functions]{functions-relations}
+\olimport*[sets-functions-relations/functions]{inverses}
+\olimport*[sets-functions-relations/functions]{composition}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{siz}{समुच्चयों का आकार}
+
+\olimport*[sets-functions-relations/size-of-sets]{introduction}
+\olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{zig-zag}
+\olimport*[sets-functions-relations/size-of-sets]{pairing}
+\olimport*[sets-functions-relations/size-of-sets]{non-enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{reduction-alt}
+\olimport*[sets-functions-relations/size-of-sets]{equinumerous-sets}
+\olimport*[sets-functions-relations/size-of-sets]{comparing-size}
+\olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
+\olimport*[history/set-theory]{cantor-plane}
+\olimport*[history/set-theory]{hilbert-curve}
+
+\OLEndChapterHook
+
+\olsetchapter{nosection}
+\chapter{अंकगणितीकरण}
+
+\olref[his][set][]{chap} में, हमने कुछ ऐतिहासिक
+पृष्ठभूमि पर विचार किया, इस विषय में कि हमारे पास समुच्चय सिद्धांत \emph{क्यों} है।
+\zcref[range]{sfr:set::chap,sfr:siz::chap} ने फिर
+सहज समुच्चय सिद्धांत के कुछ सिद्धांतों पर काम किया। अतः अब हम समझते हैं,
+सहज रूप से, कि संबंध और फलन कैसे निर्मित किए जाएँ और समुच्चयों के
+आकारों की तुलना कैसे की जाए, और \emph{इस प्रकार की चीज़ें}।
+
+इसे आत्मसात करने के बाद, हम समुच्चय सिद्धांत की कुछ आरंभिक
+उपलब्धियों की ओर बढ़ सकते हैं, गणित के बड़े खंडों को (किसी अर्थ में)
+समुच्चय सिद्धांत और अंकगणित में अपचयित करने में। यही इस
+अध्याय का उद्देश्य है।
+
+\olimport*[sets-functions-relations/arithmetization]{arithmetization}
+
+\chapter{अनंत समुच्चय}
+
+पिछले अध्याय में, हमने दिखाया कि कुछ सहज समुच्चय सिद्धांत और प्राकृत संख्याओं को मानकर
+ढेर सारी चीज़ों---पूर्णांकों, परिमेयों, और वास्तविक संख्याओं---का
+निर्माण कैसे किया जाए। इस अध्याय का प्रश्न है: क्या
+हम समुच्चय सिद्धांत का उपयोग करके \emph{स्वयं} प्राकृत संख्याओं के समुच्चय का
+निर्माण कर सकते हैं?
+
+\olimport*[sets-functions-relations/infinite]{infinite}
+\olresetchapter
+
+\OLEndPartHook
+
+\olpart{sth}{पुनरावर्ती अवधारणा}
+
+\section*{\Olref[sth][][]{part} का परिचय}
+
+\Olref[sfr][][]{part} में समुच्चयों पर सहज, अनौपचारिक ढंग से चर्चा की गई। अब
+समय है कि इसे कसा जाए, और समुच्चयों का एक औपचारिक सिद्धांत प्रदान किया जाए।
+यही \olref[sth][][]{part} का उद्देश्य है।
+
+हमारा औपचारिक सिद्धांत एक प्रथम-क्रम सिद्धांत है जिसमें केवल एक दो-स्थानी
+विधेय है, $\in$। हम कई अभिगृहीत निर्धारित करेंगे जो
+सदस्यता संबंध के व्यवहार को नियंत्रित करते हैं। तथापि, हम इन
+अभिगृहीतों को केवल तभी प्रस्तुत करेंगे जब हमें उनकी आवश्यकता होगी, और विचार करेंगे कि
+जब हम उनका सामना करें तो हम उनका औचित्य कैसे सिद्ध कर सकते हैं। परिणामस्वरूप, हम अपने अभिगृहीत
+आगामी अध्यायों में \emph{सर्वत्र} प्रस्तुत करेंगे।
+
+फिर भी, पाठक के लिए सभी
+अभिगृहीतों की सूची एक ही स्थान पर होना सहायक हो सकता है। अतः, यहाँ वे \emph{सभी} अभिगृहीत हैं जिन पर हम
+\olref[sth][][]{part} में विचार करेंगे। \olref[sfr][][]{part} की तरह,
+छोटे और बड़े अक्षरों का चयन केवल
+पठनीयता द्वारा निर्देशित है:
+
+\begin{defish}
+\emph{विस्तारिता।}
+\[\forall A \forall B(\forall x(x \in A \liff x \in B) \lif A = B)\]
+\end{defish}
+
+\begin{defish}
+\emph{सम्मिलन।}
+\[
+\forall A \exists U \forall x(x \in U \liff (\exists b \in A)x \in b),
+\]
+अर्थात् $\bigcup A$ किसी भी समुच्चय~$A$ के लिए अस्तित्व में है।
+\end{defish}
+
+\begin{defish}
+\emph{युग्म।}
+\[
+\forall a \forall b \exists P \forall x (x \in P \liff
+(x = a \lor x = b)),
+\]
+अर्थात् $\{a, b\}$ किसी भी $a$ और~$b$ के लिए अस्तित्व में है।
+\end{defish}
+
+\begin{defish}
+\emph{घात समुच्चय।}
+\[
+\forall A \exists P \forall x(x \in P \liff (\forall z \in x)z \in A),
+\]
+अर्थात् $\Pow{A}$ किसी भी समुच्चय~$A$ के लिए अस्तित्व में है।
+\end{defish}
+
+\begin{defish}
+\emph{अनंतता।}
+\begin{multline*}
+\exists I((\exists o \in I)\forall x(x \notin o) \land {}\\
+(\forall x \in I)(\exists s \in I)\forall z(z \in s \liff (z \in x \lor z = x))),
+\end{multline*}
+अर्थात् एक ऐसा समुच्चय है जिसका $\emptyset$ !!a{element} है और जो
+$x \mapsto x \cup \{x\}$ के अंतर्गत संवृत है।
+\end{defish}
+
+\begin{defish}
+\emph{आधारिता।}
+\[
+\forall A(\forall x\, x \notin A \lor (\exists b \in A)(\forall x \in A)x \notin b),
+\]
+अर्थात् $A = \emptyset$ या $(\exists b \in A)A\cap b = \emptyset$।
+\end{defish}
+
+\begin{defish}
+\emph{सुव्यवस्था।}
+प्रत्येक समुच्चय $A$ के लिए, एक ऐसा संबंध है जो $A$ को सुव्यवस्थित करता है।
+(इसे प्रथम-क्रम तर्कशास्त्र में पूरा लिखना इतना कष्टदायक है कि उसकी चिंता करना व्यर्थ है।)
+\end{defish}
+
+\begin{defish}
+\emph{पृथक्करण योजना।}
+किसी भी सूत्र $\phi(x)$ के लिए जिसमें~``$S$'' नहीं है:
+\[
+\forall A \exists S \forall x(x \in S \liff (\phi(x) \land x \in A)),
+\]
+अर्थात् $\Setabs{x \in A}{\phi(x)}$ किसी भी समुच्चय~$A$ के लिए अस्तित्व में है।
+\end{defish}
+
+\begin{defish}
+\emph{प्रतिस्थापन योजना।} किसी भी सूत्र $\phi(x, y)$ के लिए जिसमें~``$B$'' नहीं है:
+\[
+\forall A((\forall x \in A)\lexists![y][\phi(x,y)] \lif \exists B \forall y (y \in B \liff (\exists x \in A)\phi(x,y))),
+\]
+अर्थात् $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ किसी भी $A$ के लिए अस्तित्व में है, यदि $\phi$ ``फलनात्मक'' है।
+\end{defish}
+
+दोनों योजनाओं में, सूत्रों में प्राचल हो सकते हैं। वास्तव में,
+पूरे \olref[sth][][]{part} में, हम इस परिपाटी का पालन करते हैं कि किसी भी
+सूत्र में प्राचल हो सकते हैं। (यह कहने का क्या अर्थ है कि किसी सूत्र में प्राचल हो सकते हैं, इसके स्मरण के लिए
+\olref[sfr][infinite][induction]{sec}
+देखें।)
+
+\begin{description}
+\item[$\Zminus$] विस्तारिता, सम्मिलन, युग्म, घात समुच्चय, अनंतता, पृथक्करण है।
+\item[$\Z$] $\Zminus$ और आधारिता है।
+\item[$\ZFminus$] $\Z$ और प्रतिस्थापन है।
+\item[$\ZF$] $\ZFminus$ और आधारिता है।
+\item[$\ZFC$] $\ZF$ और सुव्यवस्था है।
+\end{description}
+
+\olimport*[set-theory/story]{story}
+
+\chapter{$\Z$ की ओर कदम}
+
+पिछले अध्याय में, हमने समुच्चय की पुनरावर्ती अवधारणा पर
+विचार किया। इस अध्याय में, हम ज़र्मेलो के समुच्चय सिद्धांत, अर्थात्~$\Z$, के
+अधिकांश अभिगृहीतों को निकालने का प्रयास करेंगे। यह दृष्टिकोण \emph{पूर्णतः}
+\citet{Boolos1971},  \citet{Scott1974}, और
+\citet{Shoenfield:AST} से प्रेरित है।
+
+\olsetchapter{nosection}
+\olimport*[set-theory/z]{z}
+\olresetchapter
+
+\olimport*[set-theory/ordinals]{ordinals}
+
+\olimport*[set-theory/spine]{spine}
+
+\olimport*[set-theory/replacement]{replacement}
+
+\olimport*[set-theory/ord-arithmetic]{ord-arithmetic}
+
+\olimport*[set-theory/cardinals]{cardinals}
+
+\chapter{कार्डिनल अंकगणित}
+
+\olref[sth][cardinals][]{chap} में, हमने कार्डिनलों का एक सिद्धांत विकसित किया।
+हमारा अगला कदम कार्डिनल अंकगणित के एक सिद्धांत की रूपरेखा देना है। यह
+अध्याय संक्षेप में कुछ प्रारंभिक तथ्यों का सार प्रस्तुत करता है, और फिर
+कुछ कठिनाइयों की ओर संकेत करता है, जो आकर्षक
+और दार्शनिक रूप से समृद्ध सिद्ध होती हैं।
+
+\olsetchapter{nosection}
+\olimport*[set-theory/card-arithmetic]{card-arithmetic}
+\olresetchapter
+
+\olimport*[set-theory/choice]{choice}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\appendix
+\part*{परिशिष्ट}\addcontentsline{toc}{part}{परिशिष्ट}
+\def\figurename{आकृति}
+\setlength{\olphotowidth}{.45\textwidth}
+
+\chapter{जीवनियाँ}
+
+\olimport*[history/biographies]{georg-cantor}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{bertrand-russell}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\olimport*[history/biographies]{ernst-zermelo}
+
+\backmatter
+
+\clearpage
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

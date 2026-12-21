@@ -1,0 +1,145 @@
+% Part: incompleteness
+% Chapter: computability-incompleteness
+% Section: g1-halting-problem
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[hi]{inc}{cpi}{hal}
+\olsection{विराम समस्या के माध्यम से अपूर्णता}
+
+\begin{thm}\ollabel{thm:undecidable}
+यदि $\Th{T}$ कोई $\omega$-संगत सिद्धांत है जो सभी
+आदिम पुनरावर्ती संबंधों को निरूपित करता है, तो $\Th{T}$~अनिर्णेय है।
+\end{thm}
+
+\begin{proof}
+  चूँकि $\Th{T}$ सभी आदिम पुनरावर्ती फलनों को निरूपित करता है, इसलिए वह
+  विशेषतः क्लीन के $T$ विधेय को निरूपित करता है। अर्थात्, कोई
+  !!{formula}~$!T(e, x, s)$ ऐसा है कि:
+  \begin{enumerate}
+    \item\ollabel{case:def} यदि $\cfind{e}(n) \fdefined$, तो कोई~$k \in \Nat$ ऐसा है
+    कि $\Th{T} \Proves !T(\num{e}, \num{n}, \num{k})$, और
+    \item\ollabel{case:undef} यदि $\cfind{e}(n) \fundefined$, तो सभी $k \in \Nat$ के लिए
+    $\Th{T} \Proves \lnot !T(\num{e}, \num{n}, \num{k})$।
+  \end{enumerate}
+  हम दिखाएँगे कि यदि $\Th{T}$, $\omega$-संगत है और
+  सभी आदिम पुनरावर्ती संबंधों को निरूपित करता है, तो हम
+  समुच्चय $K = \Setabs{e}{\cfind{e}(e) \fdefined}$ का, अर्थात् ``स्व-विराम
+  समस्या'' का, निर्णय कर सकेंगे।
+
+  चूँकि $\Th{T}$ एक सिद्धांत है, वह परिणाम के अंतर्गत संवृत है।
+  विशेषतः, यदि $\Th{T} \Proves !T(\num{e}, \num{e}, \num{k})$, तो
+  $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$ भी।
+  \olref{case:def} के साथ मिलाकर इसका अर्थ है कि यदि $\cfind{e}(e) \fdefined$,
+  तो $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$। दूसरी
+  ओर, चूँकि $\Th{T}$, $\omega$-संगत है, ऐसा नहीं हो सकता कि एक साथ
+  $\Th{T} \Proves \lnot !T(\num{e}, \num{e}, \num{k})$ सभी $k
+  \in \Nat$ के लिए हो और साथ ही $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e},
+  z)]$ भी हो। अतः, \olref{case:undef} से, यदि $\cfind{e}(e) \fundefined$, तो $\Th{T} \Proves/
+  \lexists[z][!T(\num{e}, \num{n}, z)]$। कुल मिलाकर, हमें प्राप्त होता है कि
+  $\cfind{e}(e) \fdefined$ तभी और केवल तभी जब $\Th{T} \Proves \lexists[z][!T(\num{e},
+  \num{n}, z)]$।
+
+  यदि $\Th{T}$ निर्णेय होता, तो इससे हम इस प्रश्न का उत्तर दे पाते
+  कि क्या $\cfind{e}(e)$ परिभाषित है, अर्थात् क्या $e \in K$; इसके लिए हम यह निर्णय करते
+  कि क्या $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$।
+  किंतु $K$ अनिर्णेय है (\olref[cmp][thy][ncp]{thm:K})।
+\end{proof}
+
+\begin{thm}
+  \ollabel{thm:complete-decidable}
+  यदि\/ $\Th{T}$ कोई !!a{complete} संगत !!{c.e.} सिद्धांत है, तो
+  $\Th{T}$ निर्णेय है।
+\end{thm}
+
+\begin{proof}
+  अनौपचारिक रूप से, हम किसी !!a{c.e.}
+  सिद्धांत के सभी प्रमेयों को संगणनीय रूप से परिगणित कर सकते हैं। यह निर्णय करने के लिए कि क्या $\Th{T} \Proves !A$, जहाँ $!A$ दिया हुआ है,
+  बस सभी प्रमेयों के इस परिगणन में तब तक खोजें जब तक हमें या तो
+  $!A$ या~$\lnot !A$ न मिल जाए। चूँकि $\Th{T}$ !!{complete} है, यह अंततः
+  अवश्य होगा। जब परिगणन में $!A$ आता है, तो हम
+  जानते हैं कि $\Th{T} \Proves !A$। संगतता सुनिश्चित करती है कि $!A$ या
+  $\lnot !A$ में से केवल एक ही प्रमेय है। यह, जब परिगणन में $\lnot !A$ आता है, तो हम
+  जानते हैं कि $\Th{T} \Proves/ !A$।
+
+  अधिक औपचारिक रूप से, चूँकि $\Th{T}$ पूर्ण, संगत, और
+  किसी संगणनीय फलन~$f$ द्वारा परिगणित है,
+  $\Th{T}$ के प्रमेयों की ग्योडेल (G\"odel) संख्याओं के समुच्चय का पूरक यह है
+  \[\Complement{\Gn{\Th{T}}} = \Setabs{n}{\lexists[k][(\lnot
+  \fn{Sent}(n) \lor (\Gn{\lnot} \concat f(k)) = n)]},\] ($\Gn{!A} \in
+  \Nat \setminus \Gn{\Th{T}}$ तभी और केवल तभी जब $!A$ कोई वाक्य ही न हो या उसका
+  निषेध~$\Th{T}$ का एक प्रमेय हो।
+  \olref[cmp][thy][eqc]{thm:exists-char} से, $\Complement{\Gn{\Th{T}}}$
+  !!{c.e.} है, और इसलिए \olref[cmp][thy][cmp]{thm:ce-comp} से, $\Th{T}$
+  निर्णेय है।
+\end{proof}
+
+\begin{cor}
+  यदि\/ $\Th{T}$, $\omega$-संगत, !!{c.e.} है और सभी
+  आदिम पुनरावर्ती संबंधों को निरूपित करता है, तो वह अपूर्ण है।
+\end{cor}
+
+\begin{proof}
+  मान लें $\Th{T}$ पूर्ण है। चूँकि $\omega$-संगत सिद्धांत
+  संगत होते हैं, $\Th{T}$ संगत है, और
+  \olref{thm:complete-decidable} से निर्णेय है। यह
+  \olref{thm:undecidable} का खंडन करता है।
+\end{proof}
+
+ग्योडेल (G\"odel) के प्रथम अपूर्णता प्रमेय का यह प्रमाण
+किसी अनिर्णेय वाक्य का उदाहरण उस प्रकार नहीं देता जिस प्रकार विकर्ण
+उपपत्ति के माध्यम से दिया गया प्रमाण देता है (देखें \olref[inc][inp][1in]{sec})।
+
+\begin{thm}\ollabel{thm:g1} मान लें $\Th{T}$ कोई $\omega$-संगत
+  !!{c.e.} सिद्धांत है जो सभी आदिम पुनरावर्ती संबंधों को निरूपित करता है।
+  तब कोई !!a{sentence}~$G$ ऐसा है कि $\Th{T} \Proves/ G$ और
+  $\Th{T} \Proves/ \lnot G$। $G$~को
+  $\Th{T}$ के संगणनीय परिगणन से स्पष्टतः निर्दिष्ट किया जा सकता है।
+\end{thm}
+
+\begin{proof}
+  मान लें $f$,~$\Th{T}$ का कोई संगणनीय परिगणन है। उस
+  फलन~$g(e)$ पर विचार करें जो $0$ लौटाता है यदि
+  $\lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ के किसी प्रमाण की खोज~$f$ का उपयोग करके सफल हो,
+  और यदि सफल न हो तो अपरिभाषित है। मान लें $k$,~$g$ का सूचकांक है, अर्थात् $g
+  = \cfind{k}$। तब $g(e) \fdefined$ तभी और केवल तभी जब $\Th{T} \Proves
+  \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$, $g$ की परिभाषा से।
+  फलतः, कोई $m$ ऐसा है कि $T(k, e, m)$ तभी और केवल तभी जब $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$। $e = k$ लेने पर,
+  हमें प्राप्त होता है कि कोई $m$ ऐसा है कि $T(k, k, m)$ तभी और केवल तभी जब $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$।
+
+  मान लें कि $g(k) \fdefined$, अर्थात् $\cfind{k}(k) \fdefined$, अर्थात्
+  किसी $m$ के लिए $T(k, k, m)$ लागू होता है। पूर्ववर्ती तुल्यता से हमें
+  प्राप्त होता है कि $\Th{T} \Proves \lnot\lexists[z][!T(\num{k}, \num{k},
+  z)]$। दूसरी ओर, चूँकि $\Th{T}$,~$T$ को निरूपित करता है, हमें प्राप्त होता है कि
+  $\Th{T} \Proves !T(\num{k}, \num{k}, \num{m})$, और इसलिए $\Th{T}
+  \Proves \lexists[z][!T(\num{k}, \num{k}, z)]$ भी। यह
+  $\Th{T}$ की संगतता का खंडन करता है। हम निष्कर्ष निकाल सकते हैं कि $g(k) \fundefined$,
+  अर्थात् $\Th{T} \Proves/ \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$।
+
+  चूँकि $g(k) \fundefined$, $T(k, k, m)$ किसी भी~$m$ के लिए लागू नहीं होता। चूँकि
+  $\Th{T}$,~$T$ को निरूपित करता है, हमें प्राप्त होता है कि $\Th{T} \Proves \lnot
+  !T(\num{k}, \num{k}, \num{m})$, सभी~$m$ के लिए। चूँकि $\Th{T}$,
+  $\omega$-संगत है, $\Th{T} \Proves/ \lexists[z][!T(\num{k},
+  \num{k}, z)]$।
+
+  हमने दिखाया है कि हम वाक्य $G$ को
+  $\lnot\lexists[z][!T(\num{k}, \num{k}, z)]$ सकते हैं। यदि हमारे पास~$g$ का कोई स्पष्ट
+  वर्णन हो, तो हम वह सूचकांक~$k$ निर्धारित कर सकते हैं जो~$g$ का है। इसे
+  $T$ के किसी स्पष्ट वर्णन और
+  $T$ की~$\Th{T}$ में !!a{formula}~$!T$ के रूप में निरूपणीयता के किसी प्रभावी प्रमाण के साथ मिलाकर, हमें प्राप्त होता है
+  कि $G$ को
+  $\Th{T}$ के संगणनीय परिगणन से प्रभावी रूप से पाया जा सकता है।
+\end{proof}
+
+याद रखें कि $\lexists[z][!T(\num{e}, \num{k}, z)]$ ``यह कहता है कि''
+$\cfind{e}(k)\fdefined$। फलतः, $\lexists[z][!T(\num{k},
+\num{k}, z)]$ ``यह कहता है कि'' $g(k) = \cfind{k}(k)\fdefined$, या यह कि
+$g$ स्व-विराम करता है। दूसरे शब्दों में, तब, $g$
+$\Th{T}$ में किसी ऐसे सूत्र के प्रमाण की खोज करता है जो कहता है ``$g$ स्व-विराम नहीं करता'', और
+यदि ऐसा प्रमाण है तो रुक जाता है, किंतु यदि नहीं है तो नहीं रुकता।
+
+\end{document}
