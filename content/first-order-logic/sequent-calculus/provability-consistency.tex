@@ -48,26 +48,23 @@ $\Gamma \Proves !A$ तभी और केवल तभी जब $\Gamma \cup 
 \end{prop}
 
 \begin{proof}
-पहले मान लें कि $\Gamma \Proves !A$। कोई परिमित उपसमुच्चय
-$\Gamma_0 \subseteq \Gamma$ और $\Gamma_0 \Sequent !A$ की
-!!a{derivation}~$\pi_0$ चुनें। $\LeftR{\lnot}$ नियम जोड़ने पर
-$\lnot !A, \Gamma_0 \Sequent \quad$ की !!a{derivation} मिलती है;
-अतः $\Gamma \cup \{\lnot !A\}$ असंगत है।
+पहले मान लें कि $\Gamma \Proves !A$, अर्थात् $\Gamma \Sequent !A$ की
+!!a{derivation}~$\pi_0$ है। $\LeftR{\lnot}$ नियम जोड़ने पर
+$\lnot !A, \Gamma \Sequent \quad$ की !!a{derivation} मिलती है;
+अर्थात् $\Gamma \cup \{\lnot !A\}$ असंगत है।
 
-यदि $\Gamma \cup \{\lnot !A\}$ असंगत है, तो इसका कोई परिमित साक्ष्य चुनें।
-आवश्यक हो तो दुर्बलीकरण और विनिमय लगाकर किसी परिमित
-$\Gamma_0 \subseteq \Gamma$ के लिए $\lnot !A, \Gamma_0 \Sequent \quad$
-की !!a{derivation}~$\pi_1$ मिलती है। निम्नलिखित $\Gamma_0 \Sequent !A$
-की !!a{derivation} है, अतः यह $\Gamma \Proves !A$ का साक्ष्य है:
+यदि $\Gamma \cup \{\lnot !A\}$ असंगत है, तो $\lnot !A, \Gamma \Sequent \quad$
+की !!a{derivation}~$\pi_1$ है। निम्नलिखित $\Gamma \Sequent !A$
+की !!a{derivation} है:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma_0 \fCenter$
+  \Deduce$\lnot !A, \Gamma \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma_0 \fCenter !A$
+  \BinaryInf$\Gamma \fCenter !A$
 \end{prooftree}
 \end{proof}
 

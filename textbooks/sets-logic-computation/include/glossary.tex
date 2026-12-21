@@ -1,0 +1,500 @@
+\newglossaryentry{dtheorem}{
+  name = {निगमन प्रमेय},
+  description = {किसी मान्यता से किसी वाक्य के तात्पर्य और सिद्धता को संगत
+    आपादन के तात्पर्य और सिद्धता से संबंधित करता है। अर्थगत रूप में
+    (\olref[fol][syn][sem]{thm:sem-deduction}), यह कहता है कि
+    $\Gamma \cup \{!A\} \Entails !B$ तभी और केवल तभी जब $\Gamma \Entails !A
+    \lif !B$। प्रमाण-सैद्धांतिक रूप में, यह कहता है कि $\Gamma \cup
+   \{!A\} \Proves !B$ तभी और केवल तभी जब $\Gamma \Proves !A \lif !B$}}
+
+\newglossaryentry{set-extensionality} {
+  name={विस्तारिता (समुच्चयों की)},
+  description={समुच्चय $A$ और~$B$ समान हैं, $A = B$, तभी और केवल तभी जब~$A$
+    का प्रत्येक अवयव~$B$ का भी अवयव हो, और इसके विपरीत भी
+    (देखें \olref[sfr][set][bas]{sec})}}
+
+\newglossaryentry{sat-extensionality}{
+        name = {विस्तारिता (संतुष्टि की)},
+        description = {कोई सूत्र~$!A$ संतुष्ट होता है या नहीं, यह केवल उन
+        अतार्किक प्रतीकों और मुक्त चरों के नियतनों पर निर्भर करता है जो
+        वास्तव में~$!A$ में आते हैं}}
+
+\newglossaryentry{set} {
+  name={समुच्चय},
+  description={वस्तुओं का एक संग्रह, जिस पर इस बात से स्वतंत्र होकर विचार किया
+    जाता है कि इसे कैसे निर्दिष्ट किया गया है, समुच्चय में वस्तुओं का क्रम क्या
+    है, और उनकी बहुलता कितनी है (देखें \olref[sfr][set][bas]{sec})} }
+
+\newglossaryentry{symmetric} {
+  name={सममित},
+  description={$R$ सममित है तभी और केवल तभी जब, जब भी $Rxy$ हो तब $Ryx$ भी हो
+    (देखें \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{cp} {
+  name={कार्तीय गुणनफल},
+  symbol = {\ensuremath{A \times B}},
+  description={$A$ और $B$ के अवयवों के सभी युग्मों का समुच्चय; $A
+    \times B = \Setabs{\tuple{x, y}}{x \in A \text{ और } y \in B}$
+    (देखें \olref[sfr][set][pai]{sec})} }
+
+\newglossaryentry{subset} {
+  name={उपसमुच्चय},
+  plural={उपसमुच्चय},
+  symbol = {\ensuremath{A \subseteq B}},
+  description = {ऐसा समुच्चय जिसका प्रत्येक अवयव किसी दिए गए समुच्चय~$B$ का
+    अवयव हो (देखें \olref[sfr][set][sub]{sec})}  }
+
+\newglossaryentry{finsequence} {
+  name = {अनुक्रम (परिमित)},
+  symbol = {\ensuremath{A^*}},
+  description = {$A$ के अवयवों की एक परिमित वर्ण-शृंखला; किसी $n$ के लिए
+    $A^n$ का एक अवयव (देखें
+    \olref[sfr][set][imp]{sec})}}
+
+\newglossaryentry{infsequence} {
+  name = {अनुक्रम (अनंत)},
+  symbol = {\ensuremath{A^\omega}},
+  description = {$A$ के अवयवों का एक अखंड, अनंत अनुक्रम; औपचारिक रूप से, एक
+    फलन $s\colon \PosInt \to A$ (देखें
+    \olref[sfr][set][imp]{sec})}}
+
+\newglossaryentry{ps} {
+  name={घात समुच्चय},
+  symbol = {\ensuremath{\Pow{A}}},
+  description={वह समुच्चय जिसमें किसी समुच्चय~$A$ के सभी \glspl{subset} समाहित
+    हों, $\Pow{A} = \Setabs{x}{x \subseteq A}$ (देखें
+    \olref[sfr][set][sub]{sec})} }
+
+\newglossaryentry{union} {
+  name={सम्मिलन},
+  symbol = {\ensuremath{A \cup B}},
+  description={$A$ और $B$ के सभी अवयवों को मिलाकर बना समुच्चय: $A
+    \cup B = \Setabs{x}{x \in A \lor x\in B}$ (देखें
+    \olref[sfr][set][uni]{sec})} }
+
+\newglossaryentry{intersection} {
+  name={सर्वनिष्ठ},
+  symbol = {\ensuremath{A \cap B}},
+  description={उन सभी वस्तुओं का समुच्चय जो $A$ और~$B$ दोनों के अवयव हैं:
+    $A \cap B = \Setabs{x}{x \in A \land x\in B}$ (देखें
+    \olref[sfr][set][uni]{sec})} }
+
+\newglossaryentry{difference} {
+  name={समुच्चय-अंतर},
+  symbol = {\ensuremath{A \setminus B}},
+  description={$A$ के उन सभी अवयवों का समुच्चय जो~$B$ के भी अवयव नहीं हैं:
+    $A \setminus B = \Setabs{x}{x \in A \text{ और }
+    x \notin B}$ (देखें \olref[sfr][set][uni]{sec})} }
+
+\newglossaryentry{disjoint}{
+  name={असंयुक्त},
+  description={दो समुच्चय जिनका कोई अवयव उभयनिष्ठ न हो (देखें
+    \olref[sfr][set][uni]{sec})}}
+
+\newglossaryentry{composition} {
+  name={संयोजन},
+  symbol = {\ensuremath{g \circ f}},
+  description={$f$ और $g$ को ``एक साथ शृंखलाबद्ध करने'' से प्राप्त फलन;
+    $(g \circ f)(x) = g(f(x))$ (देखें
+    \olref[sfr][fun][cmp]{sec})} }
+
+\newglossaryentry{function} {
+  name={फलन},
+  plural={फलन},
+  symbol = {\ensuremath{f \colon A \to B}},
+  description={किसी \gls{fdomain}~$A$ के प्रत्येक अवयव का सहप्रांत~$B$ के किसी
+    अवयव पर प्रतिचित्रण (देखें \olref[sfr][fun][bas]{sec})} }
+
+\newglossaryentry{fdomain} {
+  name = {प्रांत (फलन का)},
+  text = {प्रांत},
+  symbol = {\ensuremath{\dom{f}}},
+  description = {उन वस्तुओं का समुच्चय जिनके लिए कोई (आंशिक) फलन परिभाषित है
+    (देखें \olref[sfr][fun][bas]{sec})}}
+
+\newglossaryentry{range}{
+  name = {परिसर},
+  symbol = {\ensuremath{\ran{f}}},
+  description = {सहप्रांत का वह उपसमुच्चय जो वास्तव में $f$ द्वारा निर्गत
+    होता है; $\ran{f} = \Setabs{y \in B}{f(x) = y \text{ किसी $x \in
+        A$ के लिए}}$ (देखें \olref[sfr][fun][bas]{sec})}}
+
+\newglossaryentry{graph} {
+  name={आलेख (फलन का)},
+  description={यदि $f\colon A \pto B$, तो $R_f
+    = \Setabs{\tuple{x,y}}{f(x) = y}$ द्वारा परिभाषित संबंध
+    $R_f \subseteq A \times B$ (देखें
+    \olref[sfr][fun][rel]{sec})} }
+
+\newglossaryentry{inverse} {
+  name={प्रतिलोम फलन},
+  description={यदि $f\colon A \to B$ एक \gls{bijection} है, तो $f^{-1} \colon
+    B \to A$ वह फलन है जिसमें $f^-1(y)$ वह अद्वितीय $x \in
+    A$ होता है जिसके लिए $f(x) = y$ हो (देखें \olref[sfr][fun][inv]{sec})} }
+
+\newglossaryentry{pf} {
+  name={आंशिक फलन},
+    symbol = {\ensuremath{f \colon A \pto B}},
+  description={आंशिक फलन ऐसा प्रतिचित्रण है जो~$A$ के प्रत्येक अवयव को~$B$ का
+    अधिक-से-अधिक एक अवयव नियत करता है। यदि $f$, $x \in A$ को~$B$ का कोई अवयव
+    नियत करता है, तो $f(x)$ परिभाषित है, और अन्यथा अपरिभाषित
+    (देखें \olref[sfr][fun][par]{sec})} }
+
+\newglossaryentry{tc} {
+  name={संक्रामक संवरक},
+  symbol = {\ensuremath{R^+}},
+  description={$R$ को समाहित करने वाला सबसे छोटा \gls{transitive} संबंध
+    (देखें \olref[sfr][rel][ops]{sec})} }
+
+\newglossaryentry{ir} {
+  name={प्रतिलोम संबंध},
+  symbol = {\ensuremath{R^{-1}}},
+  description={``उलट दिया गया'' संबंध $R$; $R^{-1} =
+    \Setabs{\tuple{y, x}}{\tuple{x, y} \in R}$ (देखें
+    \olref[sfr][rel][ops]{sec})} }
+
+\newglossaryentry{preorder} {
+  name={पूर्वक्रम},
+  description={एक \gls{reflexive} और \gls{transitive} संबंध (देखें
+    \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{po} {
+  name={आंशिक क्रम},
+  description={एक \gls{reflexive}, \gls{anti-symmetric},
+    \gls{transitive} संबंध (देखें \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{to} {
+  name={संपूर्ण क्रम},
+  description={देखें \gls{lo}}}
+
+\newglossaryentry{irreflexive} {
+  name={अस्वतुल्य},
+  description={$R$ अस्वतुल्य है यदि किसी भी $x \in A$ के लिए $Rxx$ न हो (देखें
+    \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{asymmetric} {
+  name={असममित},
+  description={$R$ असममित है यदि किसी भी युग्म $x,y\in A$ के लिए हमारे पास
+    $Rxy$ और $Ryx$ दोनों न हों (देखें \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{so} {
+  name={प्रबल क्रम},
+  description={एक \gls{irreflexive}, \gls{asymmetric}, और
+    \gls{transitive} संबंध (देखें \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{slo} {
+  name={प्रबल रैखिक क्रम},
+  description={एक संबद्ध \gls{so} (देखें
+    \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{lo} {
+  name={रैखिक क्रम},
+  description={एक संबद्ध \gls{po} (देखें
+    \olref[sfr][rel][ord]{sec})} }
+
+\newglossaryentry{br} {
+  name={द्वयी संबंध},
+  description={$A^{2}$ का एक उपसमुच्चय; हम $\tuple{x, y} \in R$ के लिए
+    $Rxy$ (या $xRy$) लिखते हैं (देखें \olref[sfr][rel][set]{sec})} }
+
+\newglossaryentry{reflexive} {
+  name={स्वतुल्य},
+  description={$R$ स्वतुल्य है तभी और केवल तभी जब प्रत्येक $x \in A$ के लिए
+    $Rxx$ हो (देखें \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{transitive} {
+  name={संक्रामक},
+  description={$R$ संक्रामक है तभी और केवल तभी जब, जब भी $Rxy$ और $Ryz$ हों,
+    तब $Rxz$ भी हो (देखें \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{anti-symmetric} {
+  name={प्रति-सममित},
+  description={$R$ प्रति-सममित है तभी और केवल तभी जब, जब भी $Rxy$ और $Ryx$
+    दोनों हों, तब $x=y$ हो; दूसरे शब्दों में: यदि $x\neq y$, तो $Rxy$ नहीं या
+    $Ryx$ नहीं (देखें \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{connected} {
+  name={संबद्ध},
+  description={$R$ संबद्ध है यदि $x \neq y$ वाले सभी $x, y\in A$ के लिए या तो
+    $Rxy$ हो या~$Ryx$ हो (देखें
+    \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{er} {
+  name={तुल्यता संबंध},
+  description={एक स्वतुल्य, सममित और संक्रामक संबंध (देखें
+    \olref[sfr][rel][prp]{sec})} }
+
+\newglossaryentry{sf} {
+  name={आच्छादक},
+  description={$f \colon A \to B$ आच्छादक है तभी और केवल तभी जब~$f$ का परिसर
+    संपूर्ण~$B$ हो, अर्थात् प्रत्येक $y \in B$ के लिए कम-से-कम एक $x \in A$
+    ऐसा हो कि~$f(x) = y$ (देखें
+    \olref[sfr][fun][kin]{sec})} }
+
+\newglossaryentry{if} {
+  name={एकैकी},
+  description={$f \colon A \to B$ एकैकी है तभी और केवल तभी जब प्रत्येक
+    $y \in B$ के लिए अधिक-से-अधिक एक $x \in A$ ऐसा हो कि~$f(x) = y$; समतुल्यतः
+    यदि जब भी $x \neq x'$ हो तब $f(x) \neq f(x')$ हो
+    (देखें \olref[sfr][fun][kin]{sec})} }
+
+\newglossaryentry{bijection} {
+  name={एकैकी आच्छादक प्रतिचित्रण},
+  description={ऐसा फलन जो आच्छादक और एकैकी दोनों हो (देखें
+    \olref[sfr][fun][kin]{sec})} }
+
+\newglossaryentry{enumeration} {
+  name={गणन},
+  description={किसी समुच्चय~$A$ के सभी अवयवों की एक संभवतः अनंत सूची; औपचारिक
+    रूप से एक आच्छादक फलन $f\colon \Nat \to A$ (देखें
+    \olref[sfr][siz][enm]{sec})} }
+
+\newglossaryentry{equinumerous} {
+  name={समसंख्यक},
+  description={$A$ और $B$ समसंख्यक हैं तभी और केवल तभी जब $A$ से $B$ तक कोई
+    पूर्ण एकैकी आच्छादक प्रतिचित्रण हो (देखें \olref[sfr][siz][equ]{sec})} }
+
+\newglossaryentry{finitely satisfiable} {
+  name={परिमिततः संतुष्टनीय},
+  description={$\Gamma$ परिमिततः संतुष्टनीय है तभी और केवल तभी जब प्रत्येक
+    परिमित $\Gamma_0 \subseteq \Gamma$ संतुष्टनीय हो (देखें
+    \olref[fol][com][com]{sec})} }
+
+\newglossaryentry{mcs} {
+  name={पूर्ण संगत समुच्चय},
+  description={वाक्यों का कोई समुच्चय पूर्ण और संगत है तभी और केवल तभी जब वह
+    संगत हो, और प्रत्येक वाक्य~$!A$ के लिए या तो $!A$ या $\lnot !A$ उस समुच्चय
+    में हो (देखें \olref[fol][com][ccs]{sec})} }
+
+\newglossaryentry{mos} {
+  name={प्रतिरूप},
+  description={ऐसी संरचना जिसमें~$\Gamma$ का प्रत्येक वाक्य सत्य हो,~$\Gamma$
+    का प्रतिरूप है (देखें
+    \olref[fol][mat][exs]{sec})} }
+
+\newglossaryentry{closed} {
+  name={संवृत},
+  description={वाक्यों का समुच्चय~$\Gamma$ संवृत है तभी और केवल तभी जब, जब भी
+    $\Gamma \Entails !A$ हो तब $!A \in \Gamma$ हो। समुच्चय
+    $\Setabs{!A}{\Gamma \Entails !A}$,~$\Gamma$ का संवरण है (देखें
+    \olref[fol][mat][int]{sec})} }
+
+\newglossaryentry{derivability} {
+  name={व्युत्पन्नता},
+  symbol = {\ensuremath{\Gamma \Proves !A}},
+  description={अनुक्रम-कलन में, $!A$,~$\Gamma$ से व्युत्पन्न है यदि किसी
+    \gls{sequent} $\Gamma_0 \Sequent !A$ की कोई \gls{derivation} हो जहाँ
+    $\Gamma_0 \subseteq \Gamma$,~$\Gamma$ में वाक्यों का एक परिमित क्रम है
+    (देखें \olref[fol][seq][ptn]{sec})। स्वाभाविक निगमन में, $!A$,~$\Gamma$
+    से व्युत्पन्न है यदि अंतिम सूत्र~$!A$ वाली ऐसी व्युत्पत्ति हो जिसमें प्रत्येक
+    मान्यता या तो मुक्त हो या~$\Gamma$ में हो (देखें
+    \olref[fol][ntd][ptn]{sec})} }
+
+\newglossaryentry{theorem} {
+  name={प्रमेय},
+  symbol = {\ensuremath{\Proves !A}},
+  description={अनुक्रम-कलन में, कोई सूत्र~$!A$ (तर्कशास्त्र का) एक प्रमेय है
+    यदि अनुक्रम $\Sequent !A$ की कोई व्युत्पत्ति हो
+    (देखें \olref[fol][seq][ptn]{sec})। स्वाभाविक निगमन में, कोई सूत्र~$!A$
+    एक प्रमेय है यदि $!A$ की ऐसी व्युत्पत्ति हो जिसमें सभी मान्यताएँ
+    \gls{discharged} हों (देखें \olref[fol][ntd][ptn]{sec})। हम यह भी कहते हैं
+    कि $!A$ किसी सिद्धांत~$\Gamma$ का प्रमेय है यदि $\Gamma \Proves !A$} }
+
+\newglossaryentry{consistent} {
+  name={संगत},
+  description={अनुक्रम-कलन में, वाक्यों का समुच्चय~$\Gamma$ संगत है तभी और केवल
+    तभी जब $\Gamma_0 \subseteq \Gamma$ वाले किसी \gls{sequent}
+    $\Gamma_0 \Sequent \quad$ की कोई \gls{derivation} न हो
+    (देखें \olref[fol][seq][ptn]{sec})। स्वाभाविक निगमन में, $\Gamma$ संगत है
+    तभी और केवल तभी जब $\Gamma \Proves/ \lfalse$
+    (देखें \olref[fol][ntd][ptn]{sec})। यदि $\Gamma$ संगत नहीं है, तो वह असंगत
+    है।} }
+
+\newglossaryentry{inconsistent} {
+  name={असंगत},
+  description = {देखें \gls{consistent}}}
+
+\newglossaryentry{derivation} {
+  name={व्युत्पत्ति},
+  description={अनुक्रम-कलन में, अनुक्रमों का एक वृक्ष जिसमें प्रत्येक अनुक्रम
+    या तो प्रारंभिक अनुक्रम हो या अपने ठीक ऊपर स्थित अनुक्रमों से किसी
+    अनुमान-नियम द्वारा निकलता हो (देखें \olref[fol][seq][rul]{sec})। स्वाभाविक
+    निगमन में, सूत्रों का एक वृक्ष जिसमें प्रत्येक सूत्र या तो मान्यता हो या
+    अपने ठीक ऊपर स्थित सूत्रों से किसी अनुमान-नियम द्वारा निकलता हो (देखें
+    \olref[fol][ntd][rul]{sec})} }
+
+\newglossaryentry{eigenvariable}{
+  name = {अभिलाक्षणिक चर},
+  description = {अनुक्रम-कलन में, किसी $\LeftR{\lexists}$ या $\RightR{\lforall}$
+    अनुमान के पूर्वाधार में एक विशेष अचर-चिह्न जो निष्कर्ष में नहीं आ सकता
+    (देखें \olref[fol][seq][rul]{sec})। स्वाभाविक निगमन में, किसी
+    $\Elim{\lexists}$ या $\Intro{\lforall}$ अनुमान के पूर्वाधार में एक विशेष
+    अचर-चिह्न जो निष्कर्ष या किसी \gls{undischarged} मान्यता में नहीं आ सकता
+    (देखें \olref[fol][ntd][rul]{sec})}}
+
+\newglossaryentry{discharged}{
+  name = {मुक्त (मान्यता)},
+  text = {मुक्त},
+  description = {किसी !!a{derivation} में कोई \gls{assumption} उसके नीचे स्थित
+    किसी अनुमान-नियम द्वारा मुक्त की जा सकती है (तब नियम और मान्यता को एक मेल
+    खाता लेबल दिया जाता है, उदा., $[!A]^2$)। यदि वह मुक्त न की गई हो, तो उसे
+    अमुक्त कहते हैं (देखें \olref[fol][ntd][rul]{sec})}}
+
+\newglossaryentry{undischarged}{
+  name = {अमुक्त},
+  description = {देखें \gls{discharged} (मान्यता)}}
+
+\newglossaryentry{assumption}{
+  name = {मान्यता},
+  description = {वह सूत्र जो किसी !!a{derivation} में सबसे ऊपर स्थित हो; इसे
+    प्रारंभिक सूत्र भी कहते हैं। यह \gls{discharged} या अमुक्त हो सकता है
+    (देखें \olref[fol][ntd][rul]{sec})}}
+
+\newglossaryentry{soundness} {
+  name={सुदृढ़ता},
+  description={किसी !!a{derivation}-तंत्र का गुणधर्म: यह सुदृढ़ है यदि जब भी
+    $\Gamma \Proves !A$ हो तब $\Gamma \Entails !A$ हो (देखें
+    \olref[fol][seq][sou]{sec} और \olref[fol][ntd][sou]{sec})} }
+
+\newglossaryentry{sequent}{
+  name={अनुक्रम (अनुक्रम-कलन)},
+  text={अनुक्रम},
+  description = {$\Gamma \Sequent \Delta$ रूप का एक व्यंजक जहाँ $\Gamma$ और
+    $\Delta$ वाक्यों के परिमित क्रम हैं (देखें \olref[fol][seq][rul]{sec})} }
+
+\newglossaryentry{sentence} {
+  name={वाक्य},
+  description={ऐसा सूत्र जिसमें कोई \gls{free} चर न हो। (देखें
+    \olref[fol][syn][fvs]{sec})} }
+
+\newglossaryentry{variable assignment} {
+  name={चर-नियतन},
+  plural={चर-नियतन},
+  description={एक \gls{function} जो प्रत्येक चर को~$\Domain M$ के किसी अवयव पर
+    प्रतिचित्रित करता है (देखें \olref[fol][syn][sat]{sec})} }
+
+\newglossaryentry{$x$-variant} {
+  name={$x$-परिवर्ती},
+  sort={x-परिवर्ती},
+  description={दो \glspl{variable assignment} $x$-परिवर्ती, $s \sim_x s'$,
+    होते हैं यदि वे अधिक-से-अधिक इस बात में भिन्न हों कि वे~$x$ को क्या नियत
+    करते हैं (देखें \olref[fol][syn][sat]{sec})} }
+
+\newglossaryentry{valid} {
+  name={वैध},
+  symbol = {\ensuremath{\Entails !A}},
+  description={कोई वाक्य $!A$ \emph{वैध} है तभी और केवल तभी जब प्रत्येक
+    \gls{structure}~$\Struct M$ के लिए $\Sat{M}{!A}$ हो (देखें
+    \olref[fol][syn][sem]{sec})} }
+
+\newglossaryentry{entailment} {
+  name={तात्पर्य},
+  symbol = {\ensuremath{\Gamma \Entails !A}},
+  description={वाक्यों के समुच्चय~$\Gamma$ से किसी वाक्य~$!A$ का तात्पर्य है
+    तभी और केवल तभी जब प्रत्येक ऐसी \gls{structure}~$\Struct M$ के लिए, जिसके
+    लिए $\Sat{M}{\Gamma}$, $\Sat{M}{!A}$ हो (देखें
+    \olref[fol][syn][sem]{sec})} }
+
+\newglossaryentry{satisfiable} {
+  name={संतुष्टनीय},
+  description={वाक्यों का समुच्चय~$\Gamma$ संतुष्टनीय है यदि किसी
+    \gls{structure}~$\Struct M$ के लिए $\Sat{M}{\Gamma}$ हो, अन्यथा वह
+    असंतुष्टनीय है (देखें \olref[fol][syn][sem]{sec})} }
+
+\newglossaryentry{cs} {
+    name={आच्छादित},
+    description={ऐसी \gls{structure} जिसमें प्रांत का प्रत्येक अवयव किसी बंद पद
+      का मान हो (देखें
+      \olref[fol][syn][str]{sec})} }
+
+\newglossaryentry{subformula} {
+  name={उपसूत्र},
+  description={किसी सूत्र का ऐसा भाग जो स्वयं एक सूत्र हो (देखें
+    \olref[fol][syn][sbf]{sec})} }
+
+\newglossaryentry{free for} {
+  name={के लिए मुक्त},
+  description={कोई पद~$t$, $x$ के लिए $!A$ में मुक्त है यदि $!A$ में~$x$ की
+    कोई भी \gls{free} उपस्थिति ऐसे परिमाणक के परास में न आती हो जो~$t$ के किसी
+    चर को बाँधता हो (देखें
+    \olref[fol][syn][sub]{sec})} }
+
+\newglossaryentry{church-turing thesis} {
+  name={चर्च--ट्यूरिंग अभिधारणा},
+  description={कहती है कि किसी प्रभावी प्रक्रिया द्वारा संगणनीय प्रत्येक वस्तु
+    ट्यूरिंग-संगणनीय है (देखें \olref[tur][mac][ctt]{sec})} }
+
+\newglossaryentry{completeness} {
+  name={पूर्णता},
+  description={किसी !!a{derivation}-तंत्र का गुणधर्म; यह पूर्ण है यदि, जब भी
+    $\Gamma$ से $!A$ का तात्पर्य हो, तब एक ऐसी व्युत्पत्ति भी हो जो
+    $\Gamma \Proves !A$ स्थापित करे; समतुल्यतः, तभी और केवल तभी जब वाक्यों का
+    प्रत्येक \gls{consistent} समुच्चय \gls{satisfiable} हो
+    (देखें \olref[fol][com][int]{sec})} }
+
+\newglossaryentry{formula} {
+  name={सूत्र},
+  description={प्रथम-क्रम भाषा~$\Lang L$ के वे व्यंजक जो संबंधों या गुणधर्मों को
+    व्यक्त करते हैं, अथवा सत्य या असत्य होते हैं (देखें
+    \olref[fol][syn][frm]{sec})} }
+
+\newglossaryentry{structure} {
+  name={संरचना},
+  symbol = {\ensuremath{\Struct{M}}},
+  description={प्रथम-क्रम भाषा का एक निर्वचन, जिसमें एक \gls{sdomain} तथा भाषा
+    के अचरों, विधेय-चिह्नों और फलन-चिह्नों के नियतन होते हैं (देखें
+    \olref[fol][syn][str]{sec})} }
+
+\newglossaryentry{sdomain} {
+  name = {प्रांत (संरचना का)},
+  text = {प्रांत},
+  symbol = {\ensuremath{\Domain{M}}},
+  description = {अरिक्त समुच्चय जिससे कोई \gls{structure} नियतन और चरों के मान
+    लेती है (देखें \olref[fol][syn][str]{sec})} }
+
+\newglossaryentry{halting problem} {
+  name={विराम समस्या},
+  description={(किसी भी $e$, $n$ के लिए) यह निर्धारित करने की समस्या कि ट्यूरिंग
+    मशीन~$M_e$,~$n$ रेखाओं के आगत के लिए रुकती है या नहीं (देखें
+    \olref[tur][und][hal]{sec})} }
+
+\newglossaryentry{bound} {
+  name={आबद्ध},
+  description={किसी चर की ऐसी उपस्थिति जो उसी चर का उपयोग करने वाले किसी
+    परिमाणक के परास के भीतर हो (देखें \olref[fol][syn][fvs]{sec})}
+}
+
+\newglossaryentry{free} {
+  name={मुक्त (चर)},
+  text={मुक्त},
+    description={किसी चर की ऐसी उपस्थिति जो \gls{bound} न हो
+    (देखें \olref[fol][syn][fvs]{sec})}
+}
+
+\newglossaryentry{compactness theorem} {
+  name = {संहतता प्रमेय},
+  description = {कहता है कि वाक्यों का प्रत्येक \gls{finitely satisfiable}
+    समुच्चय संतुष्टनीय होता है (देखें
+    \olref[fol][com][com]{sec})}}
+
+\newglossaryentry{ls}{
+  name = {लोवेनहाइम--स्कोलेम प्रमेय},
+  description = {कहता है कि वाक्यों के प्रत्येक संतुष्टनीय समुच्चय का एक गणनीय
+    प्रतिरूप होता है (देखें \olref[fol][com][dls]{sec})}}
+
+\newglossaryentry{Church-Turing Theorem}{
+  name = {चर्च--ट्यूरिंग प्रमेय},
+  description = {कहता है कि ऐसी कोई ट्यूरिंग मशीन नहीं है जो यह निर्णय कर सके
+    कि प्रथम-क्रम तर्कशास्त्र का दिया गया कोई वाक्य \gls{valid} है या नहीं
+    (देखें \olref[tur][und][uns]{sec})}}
+
+\newglossaryentry{decision problem}{
+  name = {निर्णय समस्या},
+  description = {यह निर्णय करने की समस्या कि प्रथम-क्रम तर्कशास्त्र का दिया गया
+    कोई वाक्य \gls{valid} है या नहीं (देखें \gls{Church-Turing
+    Theorem})}}
+
+\newglossaryentry{completeness-theorem}{
+  name = {पूर्णता प्रमेय},
+  description = {कहता है कि प्रथम-क्रम तर्कशास्त्र पूर्ण है: वाक्यों का प्रत्येक
+    \gls{consistent} समुच्चय \gls{satisfiable} है}}

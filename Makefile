@@ -9,7 +9,7 @@
 # The file latexmkrc chooses XeLaTeX and adds -hi to the names of the PDFs.
 # The index page also requires pandoc http://pandoc.org/
 
-.PHONY : FORCE_MAKE all everything clean clean-all
+.PHONY : FORCE_MAKE all everything textbooks clean clean-all
 
 ALLTEXFILES = open-logic-debug.tex open-logic-complete.tex \
 	$(shell grep 'INPUT content/.*/.*\.tex' open-logic-debug-hi.fls | uniq | sed 's/INPUT //g' )
@@ -19,6 +19,13 @@ ALLPDFFILES = $(ALLTEXFILES:.tex=-hi.pdf)
 all: open-logic-debug-hi.pdf open-logic-complete-hi.pdf index.html
 
 everything: $(ALLPDFFILES) index.html
+
+TEXTBOOKS = sets-logic-computation
+
+textbooks: FORCE_MAKE
+	for text in $(TEXTBOOKS) ; do \
+		$(MAKE) -C textbooks/$$text all ;\
+	done
 
 %-hi.pdf : %.tex FORCE_MAKE
 	latexmk -r latexmkrc -cd $<

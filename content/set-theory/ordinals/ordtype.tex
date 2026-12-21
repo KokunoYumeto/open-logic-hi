@@ -34,7 +34,7 @@ $f$ एक समाकृतिकता $\alpha \to B$ है।
 स्पष्ट है कि $\ran{f} = B$। और \olref[iso]{lemordsegments} से $f$ क्रम को
 संरक्षित करता है; अर्थात $\gamma \in \beta$ तभी और केवल तभी जब
 $f(\gamma) \lessdot f(\beta)$। $\dom{f}$ को क्रमसूचक दिखाने के लिए
-\olref[basic]{corordtransitiveord} से उसकी संक्रमणशीलता दिखाना पर्याप्त है।
+\olref[basic]{corordtransitiveord} से $\dom{f}$ की संक्रमणशीलता दिखाना पर्याप्त है।
 अतः $\beta \in \dom{f}$ को नियत करें; अर्थात किसी $b$ के लिए
 $\ordeq{\beta}{\tuple{B_b, \lessdot_b}}$। यदि $\gamma \in \beta$, तो
 \olref[iso]{wellordinitialsegment} से $\gamma \in \dom{f}$; सामान्यीकरण
@@ -56,7 +56,7 @@ $\ordeq{\tuple{A, < }}{\alpha}$।
 जहाँ $\tuple{A, <}$ और $\tuple{B, \lessdot}$ सुव्यवस्थाएँ हैं:
 \begin{align*}
 	\ordtype{A, <} = \ordtype{B, \lessdot}&\text{ तभी और केवल तभी जब }\ordeq{\tuple{A, <}}{\tuple{B, \lessdot}}\\
-	\ordtype{A, <} \in \ordtype{B, \lessdot}&\text{ तभी और केवल तभी जब किसी }b \in B\text{ के लिए }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}
+	\ordtype{A, <} \in \ordtype{B, \lessdot}&\text{ तभी और केवल तभी जब }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{, किसी }b \in B\text{ के लिए}
 \end{align*}
 \end{cor}
 
@@ -66,15 +66,12 @@ $\ordeq{\tuple{A, < }}{\alpha}$।
 मानें, तथा $f \colon \beta \to \tuple {B, \lessdot}$ को अपनी समाकृतिकता
 मानें। तब:
 \begin{align*}
-	\alpha \in \beta&\text{ तभी और केवल तभी जब किसी $b\in B$ के लिए }\ordeq{\alpha}{\tuple{B_b,\lessdot_b}}\\
-	&\text{ तभी और केवल तभी जब किसी $b\in B$ के लिए }\ordeq{\tuple{A,<}}{\tuple{B_b,\lessdot_b}}
+	\alpha \in \beta&\text{ तभी और केवल तभी जब }\funrestrictionto{f}{\alpha} \colon \alpha \to B_{f(\alpha)}\text{ एक समाकृतिकता है}\\
+	&\text{ तभी और केवल तभी जब }\ordeq{\tuple{A, <}}{\tuple{B_{f(\alpha)}, \lessdot_{f(\alpha)}}}\\
+	&\text{ तभी और केवल तभी जब }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{, किसी $b \in B$ के लिए}
 \end{align*}
 यह \olref[iso]{ordisounique}, \olref[iso]{wellordinitialsegment} और
-\olref[basic]{ordissetofsmallerord} से मिलता है। पहली अग्रगामी दिशा के लिए
-$f$ को $\alpha$ तक सीमित करें और $b=f(\alpha)$ लें। इसके विपरीत, दिए हुए
-$b\in B$ के लिए $\gamma=f^{-1}(b)\in\beta$ लें। $f$ का $\gamma$ तक
-प्रतिबंध दिखाता है कि $\gamma$ का क्रम-प्रकार $B_b$ का क्रम-प्रकार है;
-अतः अद्वितीयता से $\alpha=\gamma\in\beta$।
+\olref[basic]{ordissetofsmallerord} से मिलता है।
 \end{proof}
 
 \end{document}

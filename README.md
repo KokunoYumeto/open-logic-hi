@@ -4,6 +4,8 @@
 
 **[संपूर्ण पाठ डाउनलोड करें (PDF)](https://github.com/KokunoYumeto/open-logic-hi/releases/latest/download/open-logic-complete-hi.pdf)**
 
+**पाठ्यपुस्तक:** _[समुच्चय, तर्कशास्त्र, संगणना](textbooks/sets-logic-computation)_, रिचर्ड ज़ैक की _Sets, Logic, Computation_ का अनुवाद: [स्क्रीन संस्करण (PDF)](https://github.com/KokunoYumeto/open-logic-hi/releases/latest/download/slc-screen-hi.pdf), [मुद्रण संस्करण (PDF)](https://github.com/KokunoYumeto/open-logic-hi/releases/latest/download/slc-print-hi.pdf), [आवरण (PDF)](https://github.com/KokunoYumeto/open-logic-hi/releases/latest/download/slc-print-cover-hi.pdf)।
+
 ## संकलन
 
 इस रिपॉज़िटरी की व्यवस्था OpenLogic के स्थानीयकरणों जैसी है ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): इसे OpenLogic की रिपॉज़िटरी के भीतर `locale/hi` के रूप में क्लोन करें। XeLaTeX और latexmk वाला नया TeX वितरण चाहिए। `latexmkrc` फ़ाइल XeLaTeX चुनती है और PDF के नाम में `-hi` जोड़ती है। देवनागरी के फ़ॉन्ट `fonts/` में हैं।
@@ -35,7 +37,7 @@ latexmk -r ../../../latexmkrc completeness
 
 मूल पाठ [Open Logic Project](https://openlogicproject.org/) और उसके योगदानकर्ताओं की कृति है। हर भाग का स्रोत `content/` की फ़ाइलों में दिया है।
 
-अनुवाद, पुनरीक्षण और अक्षर-संयोजन कृत्रिम बुद्धिमत्ता ने किया है (KokunoYumeto संग्रह); किसी मनुष्य ने इसकी समीक्षा नहीं की है। अनुवाद: OpenAI Codex, GPT-5.6 Sol (Ultra)। दिसंबर 2026 के अंग्रेज़ी पाठ से मिलान: GPT-6 Astra (ChatGPT का Pro मोड)। वर्तमान व्यवस्था: Claude Opus 5.5 (Anthropic, effort max)। पहले के संस्करण, उनकी टिप्पणियाँ और अभिलेख [archive/edition-2026-12](https://github.com/KokunoYumeto/open-logic-hi/tree/archive/edition-2026-12) शाखा और [प्रकाशनों](https://github.com/KokunoYumeto/open-logic-hi/releases) में हैं।
+अनुवाद, पुनरीक्षण और अक्षर-संयोजन कृत्रिम बुद्धिमत्ता ने किया है (KokunoYumeto संग्रह); किसी मनुष्य ने इसकी समीक्षा नहीं की है। अनुवाद: OpenAI Codex, GPT-5.6 Sol (Ultra)। दिसंबर 2026 के अंग्रेज़ी पाठ से मिलान: GPT-6 Astra (ChatGPT का Pro मोड)। वर्तमान व्यवस्था: Claude Opus 5.5 (Anthropic, effort max)। पहले के संस्करण, उनकी टिप्पणियाँ और अभिलेख [archive/edition-2026-12](https://github.com/KokunoYumeto/open-logic-hi/tree/archive/edition-2026-12) शाखा और [प्रकाशनों](https://github.com/KokunoYumeto/open-logic-hi/releases) में हैं। 21 दिसंबर 2026 को Gemini 4 Neon (Google, effort extra high) ने अनुवाद की अंग्रेज़ी पाठ (संशोधन `0c87d6b9`) से तुलना की और अंग्रेज़ी पाठ के लिए हमारे प्रस्तावित सुधार अनुवाद से हटा दिए, जिससे अनुवाद फिर से अंग्रेज़ी पाठ का अनुसरण करता है; Claude Opus 5.5 (Anthropic, effort max) ने इसकी जाँच की और इसे मिलाया।
 
 यह पाठ [क्रिएटिव कॉमन्स एट्रिब्यूशन 4.0 अंतरराष्ट्रीय लाइसेंस](https://creativecommons.org/licenses/by/4.0/deed.hi) के अधीन है। [चित्रों](https://github.com/OpenLogicProject/photos) की अपनी शर्तें हैं, जो पुस्तक के अंत में चित्र-श्रेय में दी गई हैं। फ़ॉन्ट SIL Open Font License के अधीन हैं (`fonts/OFL.txt`)।
 

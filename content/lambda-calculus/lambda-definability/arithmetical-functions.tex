@@ -26,8 +26,8 @@
     हो, तो वह अपचयित होकर चर्च अंक बनता है। विचार करें:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{अंतर्निहित पद $\num{n}fx$ में एक रिडेक्स है, क्योंकि $\num{n}$,
-     ~$\lambd[fx][f^nx]$ है। अतः $\num{n}fx \red f^nx$ और पूरे पद के
+   \intertext{अंतर्निहित पद $\num{n}fx$ एक रिडेक्स है, क्योंकि $\num{n}$,
+     ~$\lambd[fx][f^nx]$ है। अतः $\num{n}fx \redone f^nx$ और पूरे पद के
      लिए}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
@@ -69,14 +69,14 @@
   स्वीकार करके $af(bfx)$ लौटाता है। यदि $a$ और $b$ चर्च अंक $\num{n}$ और
   $\num{m}$ हों, तो यह अपचयित होकर $f^{n+m}(x)$ बनता है, जो
   $f^{n}(f^{m}(x))$ के समान है। अथवा धीरे-धीरे:}
-  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \red
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
-  & \red \lambd[fx][\num{n}\, f (f^m x)] \\
-  & \red \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{योग का दूसरा निरूपण $\fn{Add'}$ अलग ढंग से काम करता है: दो
   चर्च अंकों $\num{n}$ और $\num{m}$ पर लागू करने पर,}
 \fn{Add}' \num n \,\num m
-& \red \num{n}\, \fn{Succ}\, \num{m}.
+& \redone \num{n}\, \fn{Succ}\, \num{m}.
 \intertext{किंतु $\num{n} f x$ सदा अपचयित होकर $f^n(x)$ बनता है। अतः,}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}

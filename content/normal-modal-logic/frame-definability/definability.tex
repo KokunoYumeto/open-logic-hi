@@ -36,7 +36,7 @@
     $\mModel{F} \Entails \Box p \lif \Diamond p$। $\mModel{M} =
     \tuple{W, R, V}$ को $\mModel{F}$ पर आधारित प्रतिरूप और $w \in W$ लें।
     हमें ऐसा $v$ दिखाना है कि~$Rwv$। मान लें ऐसा नहीं है: तब प्रत्येक
-    $!A$, जिसमें~$p$ भी है, के लिए $\mSat{M}{\Box !A}[w]$ और
+    $!A$, जिसमें~$p$ भी है, के लिए $\mSat{M}{\Box !A}$ और
     $\mSat/{M}{\Diamond !A}[w]$ दोनों। किंतु तब
     $\mSat/{M}{\Box p \lif \Diamond p}[w]$, जो
     $\mModel{F} \Entails \Box p \lif \Diamond p$ के विरुद्ध है।
@@ -50,7 +50,7 @@
     परिभाषा से यह केवल $Rww$ होने पर संभव है।
   \item हम प्रतिधनात्मक सिद्ध करते हैं। मान लें $\mModel{F}$ सममित नहीं है;
     हम दिखाते हैं कि \Ax{B}, अर्थात् $p \lif \Box\Diamond p$,
-    $\mModel{F}= \tuple{W, R}$ में मान्य नहीं है। तब ऐसे $u,v \in W$ हैं
+    $\mModel{F}= \tuple{W, R}$ में मान्य नहीं है। यदि $\mModel{F}$ सममित नहीं है, तो ऐसे $u$, $v \in W$ हैं
     कि $Ruv$ पर $Rvu$ नहीं। $V$ इस प्रकार परिभाषित करें कि $w \in V(p)$
     तभी जब $Rvw$ नहीं (अन्यथा $V$ स्वेच्छ है)।
     $\mModel{M} =\tuple{W, R,V}$ लें। $V$ की परिभाषा से प्रत्येक ऐसे $w$ के
@@ -58,11 +58,11 @@
     $\mSat{M}{p}[u]$। चूँकि $Rvw$ तभी जब $w \notin V(p)$, ऐसा कोई $w$ नहीं
     कि $Rvw$ और $\mSat{M}{p}[w]$; अतः $\mSat/{M}{\Diamond p}[v]$। चूँकि
     $Ruv$, इसलिए $\mSat/{M}{\Box\Diamond p}[u]$ भी। फलतः
-    $\mSat/{M}{p \lif \Box\Diamond p}[u]$, अतः \Ax{B}, $\mModel{F}$ में
+    $\mSat/{M}{p \lif \Box\Diamond p}[u]$, अतः $\Ax{B}$, $\mModel{F}$ में
     मान्य नहीं है।
   \item मान लें \Ax{4}, $\mModel{F} = \tuple{W,R}$ में मान्य है, अर्थात्
     $\mModel{F} \Entails \Box p \lif \Box\Box p$। कोई ऐसे स्वेच्छ जगत
-    $u,v,w \in W$ लें कि $Ruv$ और $Rvw$; हमें $Ruw$ दिखाना है। $V$ इस
+    $u$, $v$, $w \in W$ लें कि $Ruv$ और $Rvw$; हमें $Ruw$ दिखाना है। $V$ इस
     प्रकार परिभाषित करें कि $z \in V(p)$ तभी जब $Ruz$ (अन्यथा $V$ स्वेच्छ
     है)। $\mModel{M} =\tuple{W, R, V}$ लें। $V$ की परिभाषा से प्रत्येक
     $Ruz$ वाले $z$ के लिए $\mSat{M}{p}[z]$, अतः $\mSat{M}{\Box p}[u]$।
@@ -72,7 +72,7 @@
   \item प्रतिधनात्मक रूप से, मान लें फ़्रेम $\mModel{F} = \tuple{W, R}$
     यूक्लिडीय नहीं है और दिखाएँ कि वह \Ax{5} को असत्य बनाता है, अर्थात्
     $\mModel{F} \Entails/ \Diamond p \lif \Box\Diamond p$। मान लें ऐसे
-    जगत $u,v,w \in W$ हैं कि $Rwu$ और $Rwv$ पर $Ruv$ नहीं। प्रत्येक जगत
+    जगत $u$, $v$, $w \in W$ हैं कि $Rwu$ और $Rwv$ पर $Ruv$ नहीं। प्रत्येक जगत
     $z$ के लिए $V$ इस प्रकार परिभाषित करें कि $z \in V(p)$ तभी जब
     $Ruz$ \emph{नहीं}। $\mModel{M} =\tuple{W, R, V}$ लें। तब परिकल्पना से
     $\mSat{M}{p}[v]$ और $Rwv$ से $\mSat{M}{\Diamond p}[w]$ भी। किंतु ऐसा

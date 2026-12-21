@@ -39,14 +39,14 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \DisplayProof
 &
 \begin{tabular}[t]{@{}r@{}}
-\Axiom$\Gamma \fCenter !A$
+\Axiom$\Gamma \fCenter \Delta, !A$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof
 \\[3ex]
-\Axiom$ \Gamma \fCenter !B$
+\Axiom$ \Gamma \fCenter \Delta, !B$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof\\[3ex]
 \end{tabular}
 \\[4ex]
@@ -85,10 +85,8 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 $\RightR{\forall}$ और $\LeftR{\exists}$ में !!{constant}~$a$ निष्कर्ष
 अनुक्रम में नहीं आना चाहिए। $\Gamma$, !!{formula}s का बहुसमुच्चय है और
 $\Delta$ या तो रिक्त हो सकता है या उसमें एक अकेला !!{formula} हो सकता है।
-अभिगृहीतियों में !!{formula}~$!C$ परमाण्विक होना चाहिए। न्यूनतम कलन \Log{G3m}, \Log{G3i} के रिक्तेतर अनुवर्ती वाले अंश का
-उपयोग करता है, $\lnot !A$ को $!A\lif\lfalse$ का संक्षेप मानता है,
-और आदिम निषेध नियमों तथा असत्यता की अभिगृहीतियों
-$\lfalse,\Gamma\Sequent\Delta$ को हटा देता है।}
+अभिगृहीतियों में !!{formula}~$!C$ परमाण्विक होना चाहिए। \Log{G1m},
+अभिगृहीतियों $\lfalse, \Gamma \Sequent \Delta$ के बिना \Log{G1i} है।}
 \ollabel{tab:G3i}
 \end{table}
 

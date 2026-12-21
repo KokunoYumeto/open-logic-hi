@@ -10,8 +10,8 @@
 \begin{document}
 
 \iftag{FOL}
-      {\olfileid[hi]{fol}{axd}{prv-alt}}
-      {\olfileid[hi]{pl}{axd}{prv-alt}}
+      {\olfileid[hi]{fol}{axd}{prv}}
+      {\olfileid[hi]{pl}{axd}{prv}}
 
 \olsection{\usetoken{S}{derivability} के गुण}
 
@@ -74,16 +74,16 @@ $\Gamma \Proves !B$।}{}
 चूँकि $\Gamma_0 \subseteq \Gamma$ और $\Gamma_1 \subseteq \Gamma$,
 इसलिए $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$; अतः $\Gamma \Proves \lfalse$।
 
-\item मान लें $\Gamma_0 \cup\{!A\} \Proves \lfalse$।
+\item मान लें $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$।
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & मान्यता \\ 
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & निगमन प्रमेय\\
-3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\ 
-4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\ 
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & मान्यता \\ 
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & निगमन प्रमेय\\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\ 
+4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\ 
 \end{derivation}
 
-\item मान लें $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ और
+\item मान लें $\Gamma \cup \{ !A \} \Proves \lfalse$ और
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 
 \begin{derivation} 
@@ -123,7 +123,7 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A \land !B$ & मान्यता \\ 
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\ 
-3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
+3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
 अतः $\Gamma \Proves !A$। इसी प्रकार आरंभ होने वाली !!{derivation} दिखाती
@@ -133,9 +133,8 @@ $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$।
 \tagitem{defAnd}{}{\iftag{probAnd}{अभ्यास।}{अभ्यास।}}
 
 % prop:provability-mp 
-\tagitem{defIf}{}{ \iftag{probIf}{अभ्यास।}{ ऐसा उभयनिष्ठ परिमित
-$\Gamma_0 \subseteq \Gamma$ चुनें कि $\Gamma_0 \Proves !A$ और
-$\Gamma_0 \Proves !A \lif !B $ दोनों हों।
+\tagitem{defIf}{}{ \iftag{probIf}{अभ्यास।}{ हम मान लेते हैं कि
+$\Gamma_0 \Proves !A$ और $\Gamma_0 \Proves !A \lif !B $ दोनों हैं।
 
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A$ & मान्यता \\ 
@@ -143,7 +142,7 @@ $\Gamma_0 \Proves !A \lif !B $ दोनों हों।
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
-चूँकि $\Gamma_0 \subseteq \Gamma$, इसका अर्थ है कि $\Gamma
+चूँकि $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$, इसका अर्थ है कि $\Gamma
 \Proves !B$।}}
 
 % prop:provability-lif 
@@ -168,7 +167,7 @@ $\Gamma \Proves !B$ का प्रमाण इसी प्रकार ह�
 \end{proof}
 
 \begin{probtag}{probOr,probAnd,probIf}
-\olref[fol][axd][prv-alt]{prop:provability-properties} का प्रमाण पूरा कीजिए।
+\olref[fol][axd][prv]{prop:provability-properties} का प्रमाण पूरा कीजिए।
 \end{probtag}
 
 \begin{thm}[सामान्यीकरण] \ollabel{thm:Generalization} यदि $\Gamma \Proves
@@ -201,7 +200,7 @@ MP से $\Gamma
 $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ यह अनुक्रम
 $\Subst{!A}{x}{c}$ का,~$\Gamma$ से, प्रमाण है। वास्तव में, प्रत्येक
 $i=1,\ldots,n$ के
-लिए: \begin{itemize} \item यदि $!A_i$ कोई अभिगृहीत है, तो
+लिए: \begin{itemize} \item यदि $!A$ कोई अभिगृहीत है, तो
 $\Subst{!A_i}{x}{c}$ भी; \item यदि $!A_i \in \Gamma$, तो क्योंकि $c$,
 $\Gamma$ में नहीं है, $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$; \item यदि
 $!A_i$, $!A_j$ और $!A_j \lif !A_i$ से मिलता है, तो $\Subst{!A_i}{x}{c}$,
@@ -229,7 +228,7 @@ $c$,~$!A$ में उसके लिए !!{free for} है। स्पष�
 $x$, $y$ के लिए,~$\Subst{!A}{y}{c}$ में !!{free for} है।
 \end{lem}
 
-\begin{proof} यदि $x$, $y$ के लिए,~$\Subst{!A}{y}{c}$ में !!{free for} नहीं
+\begin{proof} यदि $x$, $y$ के लिए,~$\Subst{!A}{y}{x}$ में !!{free for} नहीं
 है, तो $y$ का कोई मुक्त आविर्भाव, $\Subst{!A}{y}{c}$ में, किसी परिमाणक
 $\lforall[x]$ के क्षेत्र में आता है। पर परिकल्पना से $y$,~$!A$ में मुक्त
 नहीं है; अतः ऐसे सभी आविर्भाव प्रतिस्थापन $\Subst{}{y}{c}$ से आते हैं। तब
