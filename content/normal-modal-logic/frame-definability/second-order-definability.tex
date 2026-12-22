@@ -57,7 +57,7 @@ $V(\Obj p_i)$ हैं। इसलिए यह आश्चर्यजनक
   !!{structure} है जिसमें $\Domain{M'} = W$, $\Assign{Q}{M'} = R$ और
   $\Assign{P_i}{M'} = V(\Obj p_i)$; तथा $s(x) = w$। तब
   \[
-  \mSat{M}{!A}[w] \text{ तभी जब } \Sat{M'}{\ST_x(!A)}[s]
+  \mSat{M}{!A}[w] \text{ तभी और केवल तभी जब } \Sat{M'}{\ST_x(!A)}[s]
   \]
 \end{prop}
 
@@ -76,12 +76,12 @@ $V(\Obj p_i)$ हैं। इसलिए यह आश्चर्यजनक
   \]
   जहाँ $P_1$, \dots, $P_n$, $\ST_x(!A)$ के सभी एकस्थानिक !!{predicate} हैं। तब
   \[
-  \mModel{F} \Entails !A \text{ तभी जब } \Sat{F'}{!A'}
+  \mModel{F} \Entails !A \text{ तभी और केवल तभी जब } \Sat{F'}{!A'}
   \]
 \end{prop}
 
 \begin{proof}
-  $\Sat{F'}{!A'}$ तभी जब प्रत्येक !!{structure}~$\mModel{M'}$ के लिए, जहाँ
+  $\Sat{F'}{!A'}$ तभी और केवल तभी जब प्रत्येक !!{structure}~$\mModel{M'}$ के लिए, जहाँ
   $i = 1$, \dots,~$n$ के लिए $\Assign{P_i}{M'} \subseteq W$, और प्रत्येक
   ऐसे $s$ के लिए जिसमें $s(x) \in W$, $\Sat{M'}{\ST_x(!A)}[s]$।
   \olref{prop:st} से यह तभी और केवल तभी है जब $\mModel{F}$ पर आधारित सभी
@@ -93,7 +93,7 @@ $V(\Obj p_i)$ हैं। इसलिए यह आश्चर्यजनक
   फ़्रेमों का वर्ग~$\mClass{F}$ \emph{द्वितीय-कोटि परिभाष्य} है, यदि केवल
   एक द्विस्थानिक !!{predicate}~$P$ और केवल एकपदी समुच्चय चरों पर परिमाणकों वाली
   द्वितीय-कोटि भाषा में कोई !!{sentence}~$!A$ ऐसा हो कि $\Domain{M} = W$ और
-  $\Assign{P}{M} = R$ वाली !!{structure}~$\Struct{M}$ में $\Sat{M}{!A}$ तभी
+  $\Assign{P}{M} = R$ वाली !!{structure}~$\Struct{M}$ में $\Sat{M}{!A}$ तभी और केवल तभी
   जब $\mModel{F} = \tuple{W, R} \in \mClass{F}$।
 \end{defn}
 

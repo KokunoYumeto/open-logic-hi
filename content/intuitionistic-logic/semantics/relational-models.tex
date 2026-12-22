@@ -34,15 +34,15 @@
   हम \emph{$\mModel{M}$ में $w$ पर $!A$ के सत्य होने} की धारणा
   $\mSat{M}{!A}[w]$ को आगमनात्मक रूप से इस प्रकार परिभाषित करते हैं:
   \begin{enumerate}
-  \item \indcase{!A}{p}{$\mSat{M}{\indfrm}[w]$ तभी जब $w \in V(p)$।}
+  \item \indcase{!A}{p}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब $w \in V(p)$।}
   \item \indcase{!A}{\lfalse}{$\mSat{M}{\indfrm}[w]$ नहीं।}
-  \item \indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ तभी जब $Rww'$
+  \item \indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब $Rww'$
     वाला कोई $w'$ ऐसा न हो कि $\mSat{M}{!B}[w']$।}
-  \item \indcase{!A}{!B \land !C}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \item \indcase{!A}{!B \land !C}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $\mSat{M}{!B}[w]$ और $\mSat{M}{!C}[w]$।}
-  \item \indcase{!A}{!B \lor !C}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \item \indcase{!A}{!B \lor !C}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $\mSat{M}{!B}[w]$ या $\mSat{M}{!C}[w]$ (या दोनों)।}
-  \item \indcase{!A}{!B \lif !C}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \item \indcase{!A}{!B \lif !C}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $Rww'$ वाले प्रत्येक $w'$ के लिए या तो $\mSat{M}{!B}[w']$ नहीं अथवा
     $\mSat{M}{!C}[w']$} (या दोनों)।
   \end{enumerate}
@@ -53,7 +53,7 @@
 
 \begin{prob}
   \olref[int][sem][rel]{defn:true-at-w} के अनुसार दिखाइए कि
-  $\mSat{M}{\lnot !A}[w]$ तभी जब $\mSat{M}{!A \lif \lfalse}[w]$।
+  $\mSat{M}{\lnot !A}[w]$ तभी और केवल तभी जब $\mSat{M}{!A \lif \lfalse}[w]$।
 \end{prob}
 
 \begin{prop}\ollabel{prop:true-monotonic}

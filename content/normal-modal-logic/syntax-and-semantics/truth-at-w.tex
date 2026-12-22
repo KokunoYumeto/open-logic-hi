@@ -22,23 +22,23 @@
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat{M}{\lfalse}[w]$ कभी नहीं।}}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\mSat{M}{\ltrue}[w]$ सदैव।}}{}
-  \item $\mSat{M}{p}[w]$ तभी जब $w \in V(p)$।
-  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \item $\mSat{M}{p}[w]$ तभी और केवल तभी जब $w \in V(p)$।
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $\mSat/{M}{!B}[w]$।}}{}
-  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $\mSat{M}{!B}[w]$ और $\mSat{M}{!C}[w]$।}}{}
-  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $\mSat{M}{!B}[w]$ या $\mSat{M}{!C}[w]$} (या दोनों)।}{}
-  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $\mSat/{M}{!B}[w]$ या $\mSat{M}{!C}[w]$।}}{}
-  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     या तो $\mSat{M}{!B}[w]$ और $\mSat{M}{!C}[w]$ दोनों, या
     न $\mSat{M}{!B}[w]$ न $\mSat{M}{!C}[w]$।}}{}
   \item\ollabel{defn:sub:mmodels-box}
-    \indcase{!A}{\Box !B}{$\mSat{M}{\indfrm}[w]$ तभी जब $Rww'$ वाले
+    \indcase{!A}{\Box !B}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब $Rww'$ वाले
     प्रत्येक $w' \in W$ के लिए $\mSat{M}{!B}[w']$।}
   \item\ollabel{defn:sub:mmodels-diamond}
-    \indcase{!A}{\Diamond !B}{$\mSat{M}{\indfrm}[w]$ तभी जब $Rww'$ वाले
+    \indcase{!A}{\Diamond !B}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब $Rww'$ वाले
     कम-से-कम एक $w' \in W$ के लिए $\mSat{M}{!B}[w']$।}
   \end{enumerate}
 \end{defn}
@@ -79,23 +79,23 @@ $\mSat/{M}{\Diamond !A}[w]$।
 
 \begin{proof}
   \begin{enumerate}
-    \item $\mSat{M}{\lnot\Diamond\lnot !A}[w]$ तभी जब
+    \item $\mSat{M}{\lnot\Diamond\lnot !A}[w]$ तभी और केवल तभी जब
       $\mSat/{M}{\Diamond\lnot !A}[w]$, जैसा $\mSat{M}{}[w]$ की परिभाषा से
-      मिलता है। $\mSat{M}{\Diamond\lnot !A}[w]$ तभी जब $Rww'$ वाले किसी
+      मिलता है। $\mSat{M}{\Diamond\lnot !A}[w]$ तभी और केवल तभी जब $Rww'$ वाले किसी
       $w'$ के लिए $\mSat{M}{\lnot !A}[w']$। अतः
-      $\mSat/{M}{\Diamond\lnot !A}[w]$ तभी जब $Rww'$ वाले प्रत्येक $w'$ के
+      $\mSat/{M}{\Diamond\lnot !A}[w]$ तभी और केवल तभी जब $Rww'$ वाले प्रत्येक $w'$ के
       लिए $\mSat/{M}{\lnot !A}[w']$। हमारे पास
-      $\mSat/{M}{\lnot !A}[w']$ तभी जब $\mSat{M}{!A}[w']$ भी है। इन दोनों
-      से $\mSat{M}{\lnot\Diamond\lnot !A}[w]$ तभी जब $Rww'$ वाले प्रत्येक
+      $\mSat/{M}{\lnot !A}[w']$ तभी और केवल तभी जब $\mSat{M}{!A}[w']$ भी है। इन दोनों
+      से $\mSat{M}{\lnot\Diamond\lnot !A}[w]$ तभी और केवल तभी जब $Rww'$ वाले प्रत्येक
       $w'$ के लिए $\mSat{M}{!A}[w']$। $\mSat{M}{}[w]$ की परिभाषा से यह ठीक
       तभी है जब $\mSat{M}{\Box !A}[w]$।
-    \item \iftag{probDiamond}{अभ्यास।}{$\mSat{M}{\lnot\Box\lnot !A}[w]$ तभी जब
-      $\mSat/{M}{\Box\lnot !A}$। $\mSat{M}{\Box\lnot !A}[w]$ तभी जब
+    \item \iftag{probDiamond}{अभ्यास।}{$\mSat{M}{\lnot\Box\lnot !A}[w]$ तभी और केवल तभी जब
+      $\mSat/{M}{\Box\lnot !A}$। $\mSat{M}{\Box\lnot !A}[w]$ तभी और केवल तभी जब
       $Rww'$ वाले प्रत्येक $w'$ के लिए $\mSat{M}{\lnot !A}[w']$। अतः
-      $\mSat/{M}{\Box\lnot !A}[w]$ तभी जब $Rww'$ वाले किसी $w'$ के लिए
-      $\mSat/{M}{\lnot !A}[w']$। हमारे पास $\mSat/{M}{\lnot !A}[w']$ तभी
+      $\mSat/{M}{\Box\lnot !A}[w]$ तभी और केवल तभी जब $Rww'$ वाले किसी $w'$ के लिए
+      $\mSat/{M}{\lnot !A}[w']$। हमारे पास $\mSat/{M}{\lnot !A}[w']$ तभी और केवल तभी
       जब $\mSat{M}{!A}[w']$ भी है। इन दोनों से
-      $\mSat{M}{\lnot\Box\lnot !A}[w]$ तभी जब $Rww'$ वाले किसी $w'$ के लिए
+      $\mSat{M}{\lnot\Box\lnot !A}[w]$ तभी और केवल तभी जब $Rww'$ वाले किसी $w'$ के लिए
       $\mSat{M}{!A}[w']$। $\mSat{M}{}[w]$ की परिभाषा से यह ठीक तभी है जब
       $\mSat{M}{\Diamond !A}[w]$।}
   \end{enumerate}
@@ -110,17 +110,17 @@ $\mSat/{M}{\Diamond !A}[w]$।
   मान लें कि $\mModel{M} = \tuple{W, R, V}$ एक प्रतिरूप है और
   $w_1, w_2 \in W$ इस प्रकार हैं कि:
   \begin{enumerate}
-  \item प्रत्येक !!{propositional variable} $p$ के लिए $w_1 \in V(p)$ तभी जब
+  \item प्रत्येक !!{propositional variable} $p$ के लिए $w_1 \in V(p)$ तभी और केवल तभी जब
     $w_2 \in V(p)$; और
-  \item प्रत्येक $w \in W$ के लिए $Rw_1w$ तभी जब $Rw_2w$।
+  \item प्रत्येक $w \in W$ के लिए $Rw_1w$ तभी और केवल तभी जब $Rw_2w$।
   \end{enumerate}
   !!{formula}ों पर आगमन का प्रयोग करके दिखाइए कि प्रत्येक !!{formula} $!A$ के
-  लिए $\mSat{M}{!A}[w_1]$ तभी जब $\mSat{M}{!A}[w_2]$।
+  लिए $\mSat{M}{!A}[w_1]$ तभी और केवल तभी जब $\mSat{M}{!A}[w_2]$।
 \end{prob}
 
 \begin{probtag}{prvDiamond}
   मान लें $\mModel{M} = \tuple{W, R, V}$। दिखाइए कि
-  $\mSat{M}{\lnot\Diamond !A}[w]$ तभी जब
+  $\mSat{M}{\lnot\Diamond !A}[w]$ तभी और केवल तभी जब
   $\mSat{M}{\Box\lnot!A}[w]$।
 \end{probtag}
 

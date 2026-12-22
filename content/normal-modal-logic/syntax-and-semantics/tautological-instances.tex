@@ -34,8 +34,8 @@ $\Box p \lor \lnot \Box p$---अपवर्जित मध्य सिद्�
   $p_1$, \dots, $p_n$ हैं, और $!D_1$, \dots, $!D_n$ मोडल !!{formula} हैं।
   तब प्रत्येक ऐसे नियतन $\pAssign{v}$, प्रतिरूप
   $\mModel{M} = \tuple{W, R, V}$ और $w \in W$ के लिए, जिसमें
-  $\pAssign{v}(p_i) = \True$ तभी जब $\mSat{M}{!D_i}[w]$, हमारे पास
-  $\pSat{v}{!A}$ तभी जब
+  $\pAssign{v}(p_i) = \True$ तभी और केवल तभी जब $\mSat{M}{!D_i}[w]$, हमारे पास
+  $\pSat{v}{!A}$ तभी और केवल तभी जब
   $\mSat{M}{\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
       \subst{!D_n}{p_n}}}[w]$.
 \end{lem}
@@ -149,7 +149,7 @@ $\Box p \lor \lnot \Box p$---अपवर्जित मध्य सिद्�
   प्रतिधनात्मक रूप से, मान लें $!A$ ऐसा है कि
   $\mSat/{M}{\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
   \subst{!D_n}{p_n}}}[w]$, किसी प्रतिरूप $\mModel{M}$ और जगत~$w$ के लिए।
-  ऐसा नियतन $\pAssign{v}$ परिभाषित करें कि $\pAssign{v}(p_i) = \True$ तभी
+  ऐसा नियतन $\pAssign{v}$ परिभाषित करें कि $\pAssign{v}(p_i) = \True$ तभी और केवल तभी
   जब $\mSat{M}{!D_i}[w]$ (और $q \notin \{p_1, \dots, p_n \}$ को
   $\pAssign{v}$ स्वेच्छ मूल्य देता है)। तब \olref{lem:valid-taut} से
   $\pSat/{v}{!A}$, अतः $!A$ सर्वसत्यता नहीं है।

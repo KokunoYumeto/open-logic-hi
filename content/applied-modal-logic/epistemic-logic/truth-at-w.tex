@@ -23,20 +23,20 @@ $\mModel{M}$, !!{formula}~$!A$ को जगत~$w$ पर सत्य बन�
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat{M}{\lfalse}[w]$ कभी नहीं।}}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\mSat{M}{\ltrue}[w]$ सदैव।}}{}
-  \item $\mSat{M}{p}[w]$ तभी जब $w \in V(p)$।
-  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \item $\mSat{M}{p}[w]$ तभी और केवल तभी जब $w \in V(p)$।
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $\mSat/{M}{!B}[w]$।}}{}
-  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $\mSat{M}{!B}[w]$ और $\mSat{M}{!C}[w]$।}}{}
-  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $\mSat{M}{!B}[w]$ या $\mSat{M}{!C}[w]$} (या दोनों)।}{}
-  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $\mSat/{M}{!B}[w]$ या $\mSat{M}{!C}[w]$।}}{}
-  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[w]$ तभी जब
+  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     या तो $\mSat{M}{!B}[w]$ और $\mSat{M}{!C}[w]$ दोनों, या
     न $\mSat{M}{!B}[w]$ न $\mSat{M}{!C}[w]$।}}{}
   \item\ollabel{defn:sub:mmodels-box}
-    \indcase{!A}{\Knows_a !B}{$\mSat{M}{\indfrm}[w]$ तभी जब
+    \indcase{!A}{\Knows_a !B}{$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब
     $R_a ww'$ वाले प्रत्येक $w' \in W$ के लिए $\mSat{M}{!B}[w']$।}
   \end{enumerate} 
 \end{defn}
@@ -107,7 +107,7 @@ $\Box$-सूत्र वहाँ रिक्ततः सत्य होत
 करते हैं।
 
 \begin{defn}
-यदि $G' \subseteq G$, तो $\mSat{M}{\CKnows_{G'} !A}[w]$ तभी जब
+यदि $G' \subseteq G$, तो $\mSat{M}{\CKnows_{G'} !A}[w]$ तभी और केवल तभी जब
 $R_{G'} w w'$ वाले प्रत्येक $w'$ के लिए $\mSat{M}{!A}[w']$।
 \end{defn}
 

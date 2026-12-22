@@ -17,7 +17,7 @@ $\mModel{M}$ का निस्यंदन कब माना जाता �
 अभिगम्यता संबंध~$R^*$ भिन्न हो सकते हैं। फिर भी निस्यंदन माने जाने के लिए
 $R^*$ को कुछ शर्तें संतुष्ट करनी होती हैं। ये ठीक वे शर्तें हैं जिनकी हमें
 मुख्य परिणाम सिद्ध करने के लिए आवश्यकता होगी: यदि $!A \in \Gamma$, तो
-$\mSat{M}{!A}[w]$ तभी जब $\mSat{M^*}{!A}[{[w]}]$।
+$\mSat{M}{!A}[w]$ तभी और केवल तभी जब $\mSat{M^*}{!A}[{[w]}]$।
 
 \begin{defn}\ollabel{defn:filtration}
   मान लें कि $\Gamma$ उपसूत्रों के अधीन संवृत है और $\mModel{M} =
@@ -54,7 +54,7 @@ V^*(p)$, तब हम (केवल) यह निष्कर्ष निक�
 \begin{thm}\ollabel{thm:filtrations}
   यदि $\mModel{M^*}$, $\Gamma$ के माध्यम से $\mModel{M}$ का निस्यंदन
   है, तो प्रत्येक $!A \in \Gamma$ और $w \in W$ के लिए
-  $\mSat{M}{!A}[w]$ तभी जब $\mSat{M^*}{!A}[{[w]}]$।
+  $\mSat{M}{!A}[w]$ तभी और केवल तभी जब $\mSat{M^*}{!A}[{[w]}]$।
 \end{thm}
 
 \begin{proof}
@@ -80,51 +80,51 @@ V^*(p)$, तब हम (केवल) यह निष्कर्ष निक�
     \tagitem{prvNot}{\indcase{!A}{\lnot
           !B}
           {\iftag{probNot}{अभ्यास।}
-          {$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat/{M}{!B}[w]$।
-          आगमनात्मक परिकल्पना से $\mSat/{M}{!B}[w]$ तभी जब
+          {$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब $\mSat/{M}{!B}[w]$।
+          आगमनात्मक परिकल्पना से $\mSat/{M}{!B}[w]$ तभी और केवल तभी जब
           $\mSat/{M^*}{!B}[{[w]}]$। अंततः,
-          $\mSat/{M^*}{!B}[{[w]}]$ तभी जब
+          $\mSat/{M^*}{!B}[{[w]}]$ तभी और केवल तभी जब
           $\mSat{M^*}{\indfrm}[{[w]}]$।}}}{}
         
     \tagitem{prvAnd}{\indcase{!A}{(!B \land
           !C)}
           {\iftag{probAnd}{अभ्यास।}
-          {$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat{M}{!B}[w]$ और
+          {$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब $\mSat{M}{!B}[w]$ और
           $\mSat{M}{!C}[w]$। आगमनात्मक परिकल्पना से
-          $\mSat{M}{!B}[w]$ तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
-          $\mSat{M}{!C}[w]$ तभी जब $\mSat{M^*}{!C}[{[w]}]$। तथा
-          $\mSat{M^*}{\indfrm}[{[w]}]$ तभी जब
+          $\mSat{M}{!B}[w]$ तभी और केवल तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
+          $\mSat{M}{!C}[w]$ तभी और केवल तभी जब $\mSat{M^*}{!C}[{[w]}]$। तथा
+          $\mSat{M^*}{\indfrm}[{[w]}]$ तभी और केवल तभी जब
           $\mSat{M^*}{!B}[{[w]}]$ और $\mSat{M^*}{!C}[{[w]}]$।}}}{}
 
     \tagitem{prvOr}{\indcase{!A}{(!B \lor
           !C)}
           {\iftag{probOr}{अभ्यास।}
-          {$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat{M}{!B}[w]$ या
+          {$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब $\mSat{M}{!B}[w]$ या
           $\mSat{M}{!C}[w]$। आगमनात्मक परिकल्पना से
-          $\mSat{M}{!B}[w]$ तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
-          $\mSat{M}{!C}[w]$ तभी जब $\mSat{M^*}{!C}[{[w]}]$। तथा
-          $\mSat{M^*}{\indfrm}[{[w]}]$ तभी जब
+          $\mSat{M}{!B}[w]$ तभी और केवल तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
+          $\mSat{M}{!C}[w]$ तभी और केवल तभी जब $\mSat{M^*}{!C}[{[w]}]$। तथा
+          $\mSat{M^*}{\indfrm}[{[w]}]$ तभी और केवल तभी जब
           $\mSat{M^*}{!B}[{[w]}]$ या $\mSat{M^*}{!C}[{[w]}]$।}}}{}
 
     \tagitem{prvIf}{\indcase{!A}{(!B \lif
           !C)}
           {\iftag{probIf}{अभ्यास।}
-          {$\mSat{M}{\indfrm}[w]$ तभी जब $\mSat/{M}{!B}[w]$ या
+          {$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब $\mSat/{M}{!B}[w]$ या
           $\mSat{M}{!C}[w]$। आगमनात्मक परिकल्पना से
-          $\mSat{M}{!B}[w]$ तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
-          $\mSat{M}{!C}[w]$ तभी जब $\mSat{M^*}{!C}[{[w]}]$। तथा
-          $\mSat{M^*}{\indfrm}[{[w]}]$ तभी जब
+          $\mSat{M}{!B}[w]$ तभी और केवल तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
+          $\mSat{M}{!C}[w]$ तभी और केवल तभी जब $\mSat{M^*}{!C}[{[w]}]$। तथा
+          $\mSat{M^*}{\indfrm}[{[w]}]$ तभी और केवल तभी जब
           $\mSat/{M^*}{!B}[{[w]}]$ या $\mSat{M^*}{!C}[{[w]}]$।}}}{}
 
     \tagitem{prvIff}{\indcase{!A}{(!B \liff
           !C)}
           {\iftag{probIff}{अभ्यास।}
-          {$\mSat{M}{\indfrm}[w]$ तभी जब या तो
+          {$\mSat{M}{\indfrm}[w]$ तभी और केवल तभी जब या तो
           $\mSat{M}{!B}[w]$ और $\mSat{M}{!C}[w]$, या
           $\mSat/{M}{!B}[w]$ और $\mSat/{M}{!C}[w]$। आगमनात्मक परिकल्पना
-          से $\mSat{M}{!B}[w]$ तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
-          $\mSat{M}{!C}[w]$ तभी जब $\mSat{M^*}{!C}[{[w]}]$। तथा
-          $\mSat{M^*}{\indfrm}[{[w]}]$ तभी जब या तो
+          से $\mSat{M}{!B}[w]$ तभी और केवल तभी जब $\mSat{M^*}{!B}[{[w]}]$, और
+          $\mSat{M}{!C}[w]$ तभी और केवल तभी जब $\mSat{M^*}{!C}[{[w]}]$। तथा
+          $\mSat{M^*}{\indfrm}[{[w]}]$ तभी और केवल तभी जब या तो
           $\mSat{M^*}{!B}[{[w]}]$ और $\mSat{M^*}{!C}[{[w]}]$, या
           $\mSat/{M^*}{!B}[{[w]}]$ और
           $\mSat/{M^*}{!C}[{[w]}]$।}}}{}
@@ -174,12 +174,12 @@ V^*(p)$, तब हम (केवल) यह निष्कर्ष निक�
   मान लें कि $\Gamma$ उपसूत्रों के अधीन संवृत है। तब:
   \begin{enumerate}
   \item यदि $\mModel{M^*}$, $\Gamma$ के माध्यम से $\mModel{M}$ का
-    निस्यंदन है, तो किसी भी $!A \in \Gamma$ के लिए: $\mSat{M}{!A}$ तभी
+    निस्यंदन है, तो किसी भी $!A \in \Gamma$ के लिए: $\mSat{M}{!A}$ तभी और केवल तभी
     जब $\mSat{M^*}{!A}$।
   \item यदि $\mClass{C}$ प्रतिरूपों का वर्ग है और
     $\Gamma(\mClass{C})$, $\mClass{C}$ के प्रतिरूपों के
     $\Gamma$-निस्यंदनों का वर्ग है, तो कोई भी !!{formula}~$!A \in \Gamma$,
-    $\mClass{C}$ में तभी मान्य है जब वह $\Gamma(\mClass{C})$ में मान्य है।
+    $\mClass{C}$ में तभी और केवल तभी मान्य है जब वह $\Gamma(\mClass{C})$ में मान्य है।
   \end{enumerate}
 \end{cor}
 

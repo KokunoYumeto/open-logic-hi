@@ -14,7 +14,7 @@
 !!{formula} अभाज्य समुच्चय~$\Delta$ के !!{element} हैं।
 
 \begin{lem}\ollabel{lem:truth}
-  यदि $\Delta$ अभाज्य है, तो $\mSat{M(\Delta)}{!A}[\sigma]$ तभी जब
+  यदि $\Delta$ अभाज्य है, तो $\mSat{M(\Delta)}{!A}[\sigma]$ तभी और केवल तभी जब
   $\Delta(\sigma) \Proves !A$।
 \end{lem}
 
@@ -25,23 +25,23 @@
       है; अतः $\Delta(\sigma) \Proves/ \indfrm$। परिभाषा से
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$।}
       \item \indcase{!A}{p}{$\mSat{{}}{}$ की परिभाषा से
-        $\mSat{M(\Delta)}{\indfrm}[\sigma]$ तभी जब $\sigma \in V(p)$;
+        $\mSat{M(\Delta)}{\indfrm}[\sigma]$ तभी और केवल तभी जब $\sigma \in V(p)$;
         अर्थात $\Delta(\sigma) \Proves \indfrm$।}
       \item \indcase!{!A}{\lnot !B}{}
       \item \indcase{!A}{!B \land
-        !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ तभी जब
+        !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ तभी और केवल तभी जब
         $\mSat{M(\Delta)}{!B}[\sigma]$ और
         $\mSat{M(\Delta)}{!C}[\sigma]$। आगमन-परिकल्पना से
-        $\mSat{M(\Delta)}{!B}[\sigma]$ तभी जब
+        $\mSat{M(\Delta)}{!B}[\sigma]$ तभी और केवल तभी जब
         $\Delta(\sigma) \Proves !B$, और~$!C$ के लिए भी इसी प्रकार। किंतु
-        $\Delta(\sigma) \Proves !B$ और $\Delta(\sigma) \Proves !C$ तभी
+        $\Delta(\sigma) \Proves !B$ और $\Delta(\sigma) \Proves !C$ तभी और केवल तभी
         जब $\Delta(\sigma) \Proves \indfrm$।}
       \item \indcase{!A}{!B \lor
-        !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ तभी जब
+        !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ तभी और केवल तभी जब
         $\mSat{M(\Delta)}{!B}[\sigma]$ या
-        $\mSat{M(\Delta)}{!C}[\sigma]$। आगमन-परिकल्पना से यह तभी जब
+        $\mSat{M(\Delta)}{!C}[\sigma]$। आगमन-परिकल्पना से यह तभी और केवल तभी जब
         $\Delta(\sigma) \Proves !B$ या $\Delta(\sigma) \Proves !C$। अब
-        दिखाना है कि यह तभी जब $\Delta(\sigma) \Proves \indfrm$। बाएँ से
+        दिखाना है कि यह तभी और केवल तभी जब $\Delta(\sigma) \Proves \indfrm$। बाएँ से
         दाएँ दिशा स्पष्ट है। दाएँ से बाएँ दिशा इस तथ्य से मिलती है कि
         $\Delta(\sigma)$ अभाज्य है।}
       \item \indcase{!A}{!B \lif !C}{पहले बाएँ से दाएँ दिशा का

@@ -11,7 +11,7 @@
 \olsection{सत्यता लेम्मा}
 
 विहित प्रतिरूप~$\mModel{M^\Sigma}$ इस प्रकार परिभाषित है कि
-$\mSat{M^\Sigma}{!A}[\Delta]$ तभी जब $!A \in \Delta$। !!{propositional variable}ों के लिए $V^\Sigma$ की परिभाषा इसे सीधे देती है। किंतु हमें सत्यापित
+$\mSat{M^\Sigma}{!A}[\Delta]$ तभी और केवल तभी जब $!A \in \Delta$। !!{propositional variable}ों के लिए $V^\Sigma$ की परिभाषा इसे सीधे देती है। किंतु हमें सत्यापित
 करना है कि यह तुल्यता सभी !!{formula}ों के लिए सत्य है। हम इसे आगमन से करते
 हैं। आगमनात्मक चरण में प्रतिज्ञप्तिक संकारकों वाले !!{formula}ों के लिए
 (जहाँ हमें \olref[ccs]{prop:ccs-properties} का उपयोग करना है) और मोडल
@@ -20,7 +20,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ तभी जब $!A \in \Delta$। !!{proposition
 
 \begin{prop}[सत्यता लेम्मा]
   \ollabel{prop:truthlemma}
-  प्रत्येक !!{formula}~$!A$ के लिए $\mSat{M^\Sigma}{!A}[\Delta]$ तभी जब
+  प्रत्येक !!{formula}~$!A$ के लिए $\mSat{M^\Sigma}{!A}[\Delta]$ तभी और केवल तभी जब
   $!A \in \Delta$।
 \end{prop}
 
@@ -36,50 +36,50 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ तभी जब $!A \in \Delta$। !!{proposition
         \olref[syn][trw]{defn:mmodels} से, और $\ltrue \in \Delta$ इस परिणाम से:
         \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-ltrue}.}}{}
 
-    \item \indcase{!A}{p}{$\mSat{M^\Sigma}{p}[\Delta]$ तभी जब $\Delta \in
+    \item \indcase{!A}{p}{$\mSat{M^\Sigma}{p}[\Delta]$ तभी और केवल तभी जब $\Delta \in
       V^\Sigma(p)$, \olref[syn][trw]{defn:mmodels} से। साथ ही, $V^\Sigma$
-      की परिभाषा से $\Delta \in V^\Sigma(p)$ तभी जब $p \in \Delta$।}
+      की परिभाषा से $\Delta \in V^\Sigma(p)$ तभी और केवल तभी जब $p \in \Delta$।}
 
     \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
         \iftag{probNot}{अभ्यास।}{$\mSat{M^\Sigma}{\lnot !B}[\Delta]$
-          तभी जब $\mSat/{M^\Sigma}{!B}[\Delta]$
-          (\olref[syn][trw]{defn:mmodels}), तभी जब $!B \notin \Delta$
-          (आगमनात्मक परिकल्पना से), तभी जब $\lnot !B \in \Delta$ (इससे:
+          तभी और केवल तभी जब $\mSat/{M^\Sigma}{!B}[\Delta]$
+          (\olref[syn][trw]{defn:mmodels}), तभी और केवल तभी जब $!B \notin \Delta$
+          (आगमनात्मक परिकल्पना से), तभी और केवल तभी जब $\lnot !B \in \Delta$ (इससे:
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lnot}).}}}{}
 
     \tagitem{prvAnd}{\indcase{!A}{!B \land !C}{%
         \iftag{probAnd}{अभ्यास।}{$\mSat{M^\Sigma}{!B \land
-            !C}[\Delta]$ तभी जब $\mSat{M^\Sigma}{!B}[\Delta]$ और
+            !C}[\Delta]$ तभी और केवल तभी जब $\mSat{M^\Sigma}{!B}[\Delta]$ और
           $\mSat{M^\Sigma}{!C}[\Delta]$ (\olref[syn][trw]{defn:mmodels}
-          से), तभी जब $!B \in \Delta$ और $!C \in \Delta$ (आगमनात्मक
-          परिकल्पना से), तभी जब $!B \land !C \in \Delta$ (इससे:
+          से), तभी और केवल तभी जब $!B \in \Delta$ और $!C \in \Delta$ (आगमनात्मक
+          परिकल्पना से), तभी और केवल तभी जब $!B \land !C \in \Delta$ (इससे:
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-land}).}}}{}
 
     \tagitem{prvOr}{\indcase{!A}{!B \lor !C}{%
         \iftag{probOr}{अभ्यास।}{$\mSat{M^\Sigma}{!B \lor
-            !C}[\Delta]$ तभी जब $\mSat{M^\Sigma}{!B}[\Delta]$ या
+            !C}[\Delta]$ तभी और केवल तभी जब $\mSat{M^\Sigma}{!B}[\Delta]$ या
           $\mSat{M^\Sigma}{!C}[\Delta]$ (\olref[syn][trw]{defn:mmodels}
-          से), तभी जब $!B \in \Delta$ या $!C \in \Delta$ (आगमनात्मक
-          परिकल्पना से), तभी जब $!B \lor !C \in \Delta$ (इससे:
+          से), तभी और केवल तभी जब $!B \in \Delta$ या $!C \in \Delta$ (आगमनात्मक
+          परिकल्पना से), तभी और केवल तभी जब $!B \lor !C \in \Delta$ (इससे:
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lor}).}}}{}
 
     \tagitem{prvIf}{\indcase{!A}{!B \lif !C}{%
         \iftag{probIf}{अभ्यास।}{$\mSat{M^\Sigma}{!B \lif
-            !C}[\Delta]$ तभी जब $\mSat/{M^\Sigma}{!B}[\Delta]$ या
+            !C}[\Delta]$ तभी और केवल तभी जब $\mSat/{M^\Sigma}{!B}[\Delta]$ या
           $\mSat{M^\Sigma}{!C}[\Delta]$ (\olref[syn][trw]{defn:mmodels}
-          से), तभी जब $!B \notin \Delta$ या $!C \in \Delta$ (आगमनात्मक
-          परिकल्पना से), तभी जब $!B \lif !C \in \Delta$ (इससे:
+          से), तभी और केवल तभी जब $!B \notin \Delta$ या $!C \in \Delta$ (आगमनात्मक
+          परिकल्पना से), तभी और केवल तभी जब $!B \lif !C \in \Delta$ (इससे:
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lif}).}}}{}
 
     \tagitem{prvIff}{\indcase{!A}{!B \liff !C}{%
         \iftag{probIff}{अभ्यास।}{$\mSat{M^\Sigma}{!B \liff
-            !C}[\Delta]$ तभी जब या तो $\mSat{M^\Sigma}{!B}[\Delta]$ और
+            !C}[\Delta]$ तभी और केवल तभी जब या तो $\mSat{M^\Sigma}{!B}[\Delta]$ और
           $\mSat{M^\Sigma}{!C}[\Delta]$, या
           $\mSat/{M^\Sigma}{!B}[\Delta]$ और
           $\mSat/{M^\Sigma}{!C}[\Delta]$
-          (\olref[syn][trw]{defn:mmodels} से), तभी जब या तो $!B \in
+          (\olref[syn][trw]{defn:mmodels} से), तभी और केवल तभी जब या तो $!B \in
           \Delta$ और $!C \in \Delta$, या $!B \notin \Delta$ और $!C
-          \notin \Delta$ (आगमनात्मक परिकल्पना से), तभी जब $!B \liff !C
+          \notin \Delta$ (आगमनात्मक परिकल्पना से), तभी और केवल तभी जब $!B \liff !C
           \in \Delta$ (इससे:
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-liff}).}}}{}
 

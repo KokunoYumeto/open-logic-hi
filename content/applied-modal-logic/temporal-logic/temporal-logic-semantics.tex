@@ -96,29 +96,29 @@ $\mModel{M}$, !!{formula}~$!A$ को बिंदु~$t$ पर सत्य �
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat{M}{\lfalse}[t]$ कभी नहीं।}}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\mSat{M}{\ltrue}[t]$ सदैव।}}{}
-  \item $\mSat{M}{p}[t]$ तभी जब $t \in V(p)$।
-  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[t]$ तभी जब
+  \item $\mSat{M}{p}[t]$ तभी और केवल तभी जब $t \in V(p)$।
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[t]$ तभी और केवल तभी जब
     $\mSat/{M}{!B}[t]$।}}{}
-  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[t]$ तभी जब
+  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[t]$ तभी और केवल तभी जब
     $\mSat{M}{!B}[t]$ और $\mSat{M}{!C}[t]$।}}{}
-  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[t]$ तभी जब
+  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[t]$ तभी और केवल तभी जब
     $\mSat{M}{!B}[t]$ या $\mSat{M}{!C}[t]$} (या दोनों)।}{}
-  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[t]$ तभी जब
+  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[t]$ तभी और केवल तभी जब
     $\mSat/{M}{!B}[t]$ या $\mSat{M}{!C}[t]$।}}{}
-  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[t]$ तभी जब
+  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[t]$ तभी और केवल तभी जब
     या तो $\mSat{M}{!B}[t]$ और $\mSat{M}{!C}[t]$ दोनों, या
     न $\mSat{M}{!B}[t]$ न $\mSat{M}{!C}[t]$।}}{}
   \item\ollabel{defn:sub:mmodels-p}
-    \indcase{!A}{\Ptemp  !B}{$\mSat{M}{\indfrm}[t]$ तभी जब
+    \indcase{!A}{\Ptemp  !B}{$\mSat{M}{\indfrm}[t]$ तभी और केवल तभी जब
     $t' \prec t$ वाले किसी $t' \in T$ के लिए $\mSat{M}{!B}[t']$।}
 \item\ollabel{defn:sub:mmodels-h}
-    \indcase{!A}{\Htemp  !B}{$\mSat{M}{\indfrm}[t]$ तभी जब
+    \indcase{!A}{\Htemp  !B}{$\mSat{M}{\indfrm}[t]$ तभी और केवल तभी जब
     $t' \prec t$ वाले प्रत्येक $t' \in T$ के लिए $\mSat{M}{!B}[t']$।}
    \item\ollabel{defn:sub:mmodels-f}
-    \indcase{!A}{\Ftemp  !B}{$\mSat{M}{\indfrm}[t]$ तभी जब
+    \indcase{!A}{\Ftemp  !B}{$\mSat{M}{\indfrm}[t]$ तभी और केवल तभी जब
     $t \prec t'$ वाले किसी $t' \in T$ के लिए $\mSat{M}{!B}[t']$।}
 \item\ollabel{defn:sub:mmodels-g}
-    \indcase{!A}{\Gtemp  !B}{$\mSat{M}{\indfrm}[t]$ तभी जब
+    \indcase{!A}{\Gtemp  !B}{$\mSat{M}{\indfrm}[t]$ तभी और केवल तभी जब
     $t \prec t'$ वाले प्रत्येक $t' \in T$ के लिए $\mSat{M}{!B}[t']$।}
   \end{enumerate} 
 \end{defn}

@@ -8,10 +8,10 @@
 
 \olfileid[hi]{int}{tab}{sou}
 
-\olsection{अंतःप्रज्ञावादी \usetoken{P}{tableau} की यथार्थता}
+\olsection{अंतःप्रज्ञावादी \usetoken{P}{tableau} की सुदृढ़ता}
 
 \begin{explain}
-  अंतःप्रज्ञावादी !!{tableau} को यथार्थ दिखाने के लिए हमें दिखाना होगा कि यदि
+  अंतःप्रज्ञावादी !!{tableau} को सुदृढ़ दिखाने के लिए हमें दिखाना होगा कि यदि
   \[
   \sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1], \sFmla{\False}{!A}[1]
   \]
@@ -40,9 +40,9 @@
 
   उपसर्गों~$P$ की किसी व्याख्या के सापेक्ष हम परिभाषित कर सकते हैं:
   \begin{enumerate}
-  \item $\mModel{M}$, $\sFmla{\True}{!A}[\sigma]$ को तभी संतुष्ट करता है
+  \item $\mModel{M}$, $\sFmla{\True}{!A}[\sigma]$ को तभी और केवल तभी संतुष्ट करता है
     जब $\mSat{M}{!A}[f(\sigma)]$।
-  \item $\mModel{M}$, $\sFmla{\False}{!A}[\sigma]$ को तभी संतुष्ट करता है
+  \item $\mModel{M}$, $\sFmla{\False}{!A}[\sigma]$ को तभी और केवल तभी संतुष्ट करता है
     जब $\mSat/{M}{!A}[f(\sigma)]$।
   \end{enumerate}
 \end{defn}
@@ -57,7 +57,7 @@ $Rf(\sigma)f(\sigma.{*})$ भी मिलता है।
   ~$P(\Gamma)$ की व्याख्या है, तो हम कहते हैं कि $\mModel{M}$,~$f$ के
   सापेक्ष $\Gamma$ को संतुष्ट करता है, $\mSat{M}{\Gamma}[f]$, यदि
   $\mModel{M}$,~$f$ के सापेक्ष~$\Gamma$ के प्रत्येक उपसर्गयुक्त !!{formula}
-  को संतुष्ट करता है। $\Gamma$ \emph{संतोषणीय} है, तभी जब कोई
+  को संतुष्ट करता है। $\Gamma$ \emph{संतोषणीय} है, तभी और केवल तभी जब कोई
   प्रतिरूप~$\mModel{M}$ और $P(\Gamma)$ की कोई व्याख्या~$f$ ऐसी हो कि
   $\mSat{M}{\Gamma}[f]$।
 \end{defn}
@@ -81,13 +81,13 @@ $Rf(\sigma)f(\sigma.{*})$ भी मिलता है।
   $\mSat/{M}{!A}[f(\sigma.{*})]$ दोनों नहीं हो सकते।
 \end{proof}
 
-\begin{thm}[यथार्थता]
+\begin{thm}[सुदृढ़ता]
   \ollabel{thm:tableau-soundness}
   यदि $\Gamma$ का कोई संवृत !!{tableau} है, तो $\Gamma$ असंतोषणीय है।
 \end{thm}
 
 \begin{proof}
-हम किसी !!{tableau} की शाखा को संतोषणीय तभी कहते हैं जब उस पर स्थित
+हम किसी !!{tableau} की शाखा को संतोषणीय तभी और केवल तभी कहते हैं जब उस पर स्थित
 !!{signed formula}ों का समुच्चय संतोषणीय हो; और किसी !!{tableau} को संतोषणीय
 तब कहते हैं जब उसमें कम-से-कम एक संतोषणीय शाखा हो।
 
