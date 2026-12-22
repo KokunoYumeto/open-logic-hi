@@ -8,7 +8,7 @@
 
 \olfileid[hi]{pt}{cut}{itp}
 
-\olsection{माएहारा उपप्रमेय और क्रेग अंतर्वेशन प्रमेय}
+\olsection{माएहारा की प्रमेयिका और क्रेग अंतर्वेशन प्रमेय}
 
 विलियम क्रेग का अंतर्वेशन प्रमेय कहता है कि यदि $!A \Entails !B$, तो ऐसा
 !!a{sentence}~$!C$ (\emph{अंतर्वेशक}) है कि $!A \Entails !C$ और $!C \Entails
@@ -49,9 +49,9 @@ $\Log{G3c} \Proves !A \Sequent !B$, तो !!{language}~$\Lang L(!C) \subseteq
 दोनों को दो-दो भागों में विभक्त मानें। $\maeh{\Gamma_1}{\Gamma_2} \Sequent
 \maeh{\Delta_1}{\Delta_2}$ लिखकर बताते हैं कि $\Gamma_1$ और $\Delta_1$ पहले
 भाग तथा $\Gamma_2$ और $\Delta_2$ दूसरे भाग में हैं। तब अंतर्वेशन प्रमेय निम्न
-उपप्रमेय से तुरंत मिलता है।
+प्रमेयिका से तुरंत मिलता है।
 
-\begin{lem}[माएहारा उपप्रमेय]\ollabel{lem:maehara} यदि $\Log{G3c} \Proves
+\begin{lem}[माएहारा की प्रमेयिका]\ollabel{lem:maehara} यदि $\Log{G3c} \Proves
 \maeh{\Gamma_1}{\Gamma_2} \Sequent \maeh{\Delta_1}{\Delta_2}$, तो
 !!{language}~$\Lang L(!C) \subseteq \Lang L(\Gamma_1, \Delta_1) \cap \Lang
 L(\Gamma_2, \Delta_2)$ में ऐसा !!a{formula}~$!C$ है कि $\Log{G3c} \Proves
@@ -93,7 +93,7 @@ L(\Gamma_2, \Delta_2)$ में ऐसा !!a{formula}~$!C$ है कि $\Log
 
   यदि $n>0$, तो $\pi$ किसी तार्किक अनुमान पर समाप्त होता है। प्रयुक्त नियम
   और प्रमुख सूत्र के भाग के अनुसार स्थितियों में भेद करना होगा। प्रत्येक
-  स्थिति में हम आगमन परिकल्पना का उपयोग कर सकते हैं: उपप्रमेय उन सभी
+  स्थिति में हम आगमन परिकल्पना का उपयोग कर सकते हैं: प्रमेयिका उन सभी
   !!{proof}s~$\pi_1$ के लिए सत्य है जिनमें $\pheight{\pi_1} < n$, और चाहे
   ~$\pi_1$ का अंतिम अनुक्रम दो भागों में किसी भी तरह विभाजित हो। कुछ विशेष
   स्थितियों पर विचार करें।
@@ -454,10 +454,10 @@ L(\Gamma_2, \Delta_2)$ में ऐसा !!a{formula}~$!C$ है कि $\Log
 \DisplayProof
 \]
 \olref{lem:maehara} के प्रमाण की उन स्थितियों को पूरा करके दिखाएँ कि माएहारा
-उपप्रमेय अब भी सत्य है जिनमें $\pi$ इन नियमों में से किसी एक पर समाप्त होता है।
+की प्रमेयिका अब भी सत्य है जिनमें $\pi$ इन नियमों में से किसी एक पर समाप्त होता है।
 \end{prob}
 
-माएहारा उपप्रमेय स्थापित कर लेने के बाद हम उससे क्रेग अंतर्वेशन प्रमेय सिद्ध कर
+माएहारा की प्रमेयिका स्थापित कर लेने के बाद हम उससे क्रेग अंतर्वेशन प्रमेय सिद्ध कर
 सकते हैं।
 
 \begin{proof}[\olref{thm:interpolation} का प्रमाण]
@@ -497,9 +497,9 @@ R'(x_1, \dots, x_n))]],
     \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) 
     \liff R'(x_1, \dots, x_n))]]
   \intertext{$c_1$, \dots,~$c_n$ ऐसे !!{constant}s हों जो~$\Gamma$ में नहीं
-  आते। उत्क्रमणीयता उपप्रमेय से हमें मिलता है}
+  आते। उत्क्रमणीयता प्रमेयिका से हमें मिलता है}
     \Gamma, \Gamma', R(c_1,\dots,c_n) & \Sequent  R'(c_1, \dots, c_n)
-  \intertext{माएहारा उपप्रमेय को निम्न पर लगाएँ}
+  \intertext{माएहारा की प्रमेयिका को निम्न पर लगाएँ}
     \maeh{\Gamma, R(c_1,\dots,c_n)}{\Gamma'} & \Sequent
       \maeh{\ }{R'(c_1, \dots, c_n)}
   \intertext{जिससे ऐसा~$!A \ident !A(x_1, \dots, x_n)$ मिले कि}
@@ -518,7 +518,7 @@ R'(x_1, \dots, x_n))]],
   से परिभाषित करता है।
 \end{proof}
 
-अंतर्वेशन के समतुल्य तीसरा परिणाम (जिसे उसकी तरह माएहारा उपप्रमेय से सिद्ध किया
+अंतर्वेशन के समतुल्य तीसरा परिणाम (जिसे उसकी तरह माएहारा की प्रमेयिका से सिद्ध किया
 जा सकता है) यह है: यदि दो संगत सिद्धांत~$\Gamma_1$, $\Gamma_2$
 भाषा~$\Lang L(\Gamma) \subseteq \Lang L(\Gamma_1)
 \cap \Lang L(\Gamma_2)$ के किसी पूर्ण सिद्धांत $\Gamma$ को समाहित करते हैं, तो $\Gamma_1 \cup \Gamma_2$ संगत है।
@@ -537,7 +537,7 @@ $\Gamma \Entails/ \lnot !A$, अन्यथा $\Gamma_2$ असंगत ह�
 
 प्रमाण के लिए संयुक्त !!{language}~$\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$
 में ऐसे !!a{sentence}~$!A$ का न होना ही पर्याप्त है जिसके लिए $\Gamma_1
-\Entails !A$ और $\Gamma_2 \Entails \lnot !A$। यहाँ हम माएहारा उपप्रमेय का
+\Entails !A$ और $\Gamma_2 \Entails \lnot !A$। यहाँ हम माएहारा की प्रमेयिका का
 उपयोग करके इसका प्रमाण-सैद्धांतिक प्रमाण देते हैं।
 
 \begin{thm}[रॉबिन्सन संयुक्त संगति प्रमेय]
@@ -550,7 +550,7 @@ $\Gamma_1 \Entails !A$ और $\Gamma_2 \Entails \lnot !A$। तब $\Gamma_1 \
 \begin{proof}
   इसके विपरीत मान लें कि $\Gamma_1 \cup \Gamma_2$ असंगत है। तब अनुक्रम
   $\Gamma_1, \Gamma_2 \Sequent \ $ का कोई !!a{proof} है।
-  $\maeh{\Gamma_1}{\Gamma_2} \Sequent \maeh{\ }{\ }$ पर माएहारा उपप्रमेय लगाकर
+  $\maeh{\Gamma_1}{\Gamma_2} \Sequent \maeh{\ }{\ }$ पर माएहारा की प्रमेयिका लगाकर
   !!{language}~$\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$ में ऐसा
   !!a{sentence}~$!A$ पाएँ कि $\Proves \Gamma_1 \Sequent !A$ और $\Proves !A,
   \Gamma_2 \Sequent \quad$। दूसरे से $\Proves \Gamma_2 \Sequent \lnot !A$
