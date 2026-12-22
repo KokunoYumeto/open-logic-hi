@@ -215,13 +215,13 @@
       \\ \hline
     \end{tabular}
   \end{center}
-  \caption{विभिन्न मोडल तर्कशास्त्रों के सीक्वेंट नियम।}
+  \caption{विभिन्न मोडल तर्कशास्त्रों के अनुक्रम नियम।}
   \ollabel{tab:logics-rules}
 \end{table}
 
 \iftag{prvBox}{
 \begin{ex}
-  हम ऐसी सीक्वेंट !!{derivation} देते हैं जो $\Log{K4} \Proves \Ax{4}$,
+  हम ऐसी अनुक्रम !!{derivation} देते हैं जो $\Log{K4} \Proves \Ax{4}$,
   अर्थात् $\Box!A \lif \Box\Box!A$, दिखाती है।
   \begin{prooftree}
     \Axiom$\Box!A \fCenter \Box!A$
@@ -233,7 +233,7 @@
 \end{ex}
 }{\iftag{prvDiamond}{
 \begin{ex}
-  हम ऐसी सीक्वेंट !!{derivation} देते हैं जो $\Log{K4} \Proves \Ax{4}$,
+  हम ऐसी अनुक्रम !!{derivation} देते हैं जो $\Log{K4} \Proves \Ax{4}$,
   अर्थात् $\Diamond\Diamond!A \lif \Diamond!A$, दिखाती है।
   \begin{prooftree}
     \Axiom$\Diamond!A \fCenter \Diamond!A$
@@ -247,7 +247,7 @@
 
 \iftag{prvBox}{\iftag{prvDiamond}{% <> and [] primitive
 \begin{ex}
-  हम ऐसी सीक्वेंट !!{derivation} देते हैं जो $\Log{S5} \Proves \Ax{5}$,
+  हम ऐसी अनुक्रम !!{derivation} देते हैं जो $\Log{S5} \Proves \Ax{5}$,
   अर्थात् $\Diamond!A \lif \Box\Diamond!A$, दिखाती है।
   \begin{prooftree}
     \Axiom$\Diamond!A \fCenter \Diamond!A$
@@ -259,7 +259,7 @@
 \end{ex}
 }{% only Box primitive
 \begin{ex}
-  हम ऐसी सीक्वेंट !!{derivation} देते हैं जो $\Log{S5} \Proves \Ax{5}$,
+  हम ऐसी अनुक्रम !!{derivation} देते हैं जो $\Log{S5} \Proves \Ax{5}$,
   अर्थात् $\Diamond!A \lif \Box\Diamond!A$, दिखाती है।
   \begin{prooftree}
     \Axiom$\Box\lnot!A \fCenter \Box\lnot!A$
@@ -275,7 +275,7 @@
 \end{ex}
 }}{% only <> primitive
 \begin{ex}
-  हम ऐसी सीक्वेंट !!{derivation} देते हैं जो $\Log{S5} \Proves \Ax{5}$,
+  हम ऐसी अनुक्रम !!{derivation} देते हैं जो $\Log{S5} \Proves \Ax{5}$,
   अर्थात् $\Diamond!A \lif \Box\Diamond!A$, दिखाती है।
   \begin{prooftree}
     \Axiom$\Diamond!A \fCenter\Diamond!A$
@@ -291,7 +291,7 @@
 \end{ex}
 }
 \begin{ex}
-\Log{S5} का सीक्वेंट कलन \Cut{} नियम के बिना पूर्ण नहीं है; उदाहरणार्थ,
+\Log{S5} का अनुक्रम-कलन \Cut{} नियम के बिना पूर्ण नहीं है; उदाहरणार्थ,
 \iftag{prvBox}{$\Diamond\Box !A \lif !A$}{$!A \lif \Box\Diamond !A$},
 जो $\Log{S5}$ में मान्य है, का \Cut{} के बिना कोई प्रमाण नहीं है। यह
 \Cut{} का उपयोग करने वाली !!a{derivation} है:
@@ -350,7 +350,7 @@
 \end{ex}
 
 \begin{prob}
-ऐसी सीक्वेंट !!{derivation}याँ दीजिए जो निम्न दिखाएँ:
+ऐसी अनुक्रम !!{derivation}याँ दीजिए जो निम्न दिखाएँ:
   \begin{enumerate}
   \item $\Log{KT5} \Proves \Ax{B}$;
   \item $\Log{KT5} \Proves \Ax{4}$;

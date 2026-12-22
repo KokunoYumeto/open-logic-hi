@@ -11,7 +11,7 @@
 \olsection{~$\LogCL$ के उपतर्कशास्त्रों के रूप में बहुमूल्य तर्कशास्त्र}
 
 सभी प्रचलित बहुमूल्य तर्कशास्त्र ऐसे आव्यूहों से परिभाषित होते हैं जिनमें
-$\{\True, \False\}$ के तर्कों पर सत्य-फलन का मान चिरसम्मत सत्य-फलनों से मेल
+$\{\True, \False\}$ के कोणांकों पर सत्य-फलन का मान चिरसम्मत सत्य-फलनों से मेल
 खाता है। विशेषतः, इन तर्कशास्त्रों में यदि $x \in \{\True, \False\}$, तो
 $\tf{\lnot}[\Log L](x) = \tf{\lnot}[\LogCL](x)$; और $\star$, ~$\land$,
 $\lor$, $\lif$ में से कोई भी हो, यदि $x, y \in \{\True, \False\}$, तो
@@ -74,7 +74,7 @@ $!A \ident (!B \lor !C)$ और $!A \ident (!B \lif !C)$ वाली स्थ�
 \end{cor}
 
 \begin{proof}
-  हम प्रतिधनात्मक सिद्ध करते हैं। मान लें $\Gamma \Entails/[\LogCL] !B$।
+  हम प्रतिधन सिद्ध करते हैं। मान लें $\Gamma \Entails/[\LogCL] !B$।
   तब कोई ऐसा !!{valuation}~$\pAssign v\colon \PVar \to \{\True,
   \False\}$ है कि सभी $!A \in \Gamma$ के लिए $\pValue v[\LogCL](!A) =
   \True$ और $\pValue v[\LogCL](!B) = \False$। चूँकि $\True, \False \in

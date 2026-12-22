@@ -14,14 +14,14 @@
 जिस प्रकार हमने अनेक महत्त्वपूर्ण अर्थगत धारणाएँ (मान्यता, परिणाम,
 संतुष्टता) परिभाषित की हैं, उसी प्रकार अब हम उनकी संगत
 \emph{प्रमाण-सैद्धांतिक धारणाएँ} परिभाषित करते हैं। ये !!{structure}ओं में
-!!{sentence}ों की संतुष्टि के आधार पर नहीं, बल्कि कुछ सीक्वेंटों की
+!!{sentence}ों की संतुष्टि के आधार पर नहीं, बल्कि कुछ अनुक्रमों की
 !!{derivability} या !!{nonderivability} के आधार पर परिभाषित होती हैं। यह एक
 महत्त्वपूर्ण खोज थी कि ये धारणाएँ परस्पर मेल खाती हैं। इनका मेल खाना
 \emph{सुदृढ़ता} और \emph{पूर्णता प्रमेय} की अंतर्वस्तु है।
 \end{explain}
 
 \begin{defn}[प्रमेय]
-कोई !!{sentence}~$!A$ \emph{प्रमेय} है यदि $\Log{LK}$ में सीक्वेंट
+कोई !!{sentence}~$!A$ \emph{प्रमेय} है यदि $\Log{LK}$ में अनुक्रम
 $\quad \Sequent !A$ की कोई !!{derivation} हो। यदि $!A$ प्रमेय है तो हम
 $\Proves !A$ लिखते हैं और यदि नहीं है तो $\Proves/ !A$।
 \end{defn}
@@ -30,19 +30,19 @@ $\Proves !A$ लिखते हैं और यदि नहीं है त�
 कोई !!{sentence}~$!A$, !!{sentence}ों के समुच्चय~$\Gamma$ से
 \emph{!!{derivable}} है, $\Gamma \Proves !A$, तभी और केवल तभी जब कोई परिमित
 उपसमुच्चय~$\Gamma_0 \subseteq \Gamma$ और $\Gamma_0$ के !!{sentence}ों का कोई
-अनुक्रम $\Gamma_0'$ ऐसा हो कि $\Log{LK}$, $\Gamma_0' \Sequent !A$ को
+क्रम $\Gamma_0'$ ऐसा हो कि $\Log{LK}$, $\Gamma_0' \Sequent !A$ को
 !!{derive}। यदि $!A$, $\Gamma$ से !!{derivable} नहीं है तो हम
 $\Gamma \Proves/ !A$ लिखते हैं।
 \end{defn}
 
 संकुचन, दुर्बलीकरण और विनिमय नियमों के कारण $\Gamma_0'$ में !!{sentence}ों का
-क्रम और संख्या महत्त्व नहीं रखते: यदि कोई सीक्वेंट
-$\Gamma_0' \Sequent !A$ !!{derivable} है, तो ऐसा प्रत्येक
+क्रम और संख्या महत्त्व नहीं रखते: यदि कोई अनुक्रम
+$\Gamma_0' \Sequent !A$ !!{derivable} है, तो
 किसी भी $\Gamma_0''$ के लिए $\Gamma_0'' \Sequent !A$ भी !!{derivable} है जिसमें वही !!{sentence} आते
 हैं जो $\Gamma_0'$ में आते हैं। उदाहरणार्थ, यदि
 $\Gamma_0 = \{!B, !C\}$, तो $\Gamma_0' = \tuple{!B, !B, !C}$ और
-$\Gamma_0'' = \tuple{!C, !C, !B}$ दोनों ऐसे अनुक्रम हैं जिनमें केवल
-$\Gamma_0$ के !!{sentence} आते हैं। यदि इनमें से एक वाला सीक्वेंट !!{derivable}
+$\Gamma_0'' = \tuple{!C, !C, !B}$ दोनों ऐसे क्रम हैं जिनमें केवल
+$\Gamma_0$ के !!{sentence} आते हैं। यदि इनमें से एक वाला अनुक्रम !!{derivable}
 है तो दूसरा भी है, जैसे:
 \begin{prooftree}
   \AxiomC{}
@@ -55,11 +55,11 @@ $\Gamma_0$ के !!{sentence} आते हैं। यदि इनमें 
   \UnaryInf$!C, !C, !B \fCenter !A$
 \end{prooftree}
 अब से यदि $\Gamma_0$ !!{sentence}ों का परिमित समुच्चय हो, तो
-$\Gamma_0 \Sequent !A$ से हमारा आशय ऐसा कोई भी सीक्वेंट होगा जिसका
-पूर्ववर्ती $\Gamma_0$ के !!{sentence}ों का अनुक्रम हो; और आवश्यकता होने पर हम
+$\Gamma_0 \Sequent !A$ से हमारा आशय ऐसा कोई भी अनुक्रम होगा जिसका
+पूर्ववर्ती $\Gamma_0$ के !!{sentence}ों का क्रम हो; और आवश्यकता होने पर हम
 संकुचन, विनिमय और दुर्बलीकरण को अंतर्निहित मानेंगे।
 
-\begin{defn}[संगति]
+\begin{defn}[संगतता]
 वाक्यों का समुच्चय~$\Gamma$ \emph{असंगत} है, तभी और केवल तभी जब कोई परिमित उपसमुच्चय
 $\Gamma_0 \subseteq \Gamma$ ऐसा हो कि $\Log{LK}$,
 $\Gamma_0 \Sequent \quad$ को !!{derive}। यदि $\Gamma$ असंगत
@@ -74,7 +74,7 @@ $\Log{LK}$, $\Gamma_0 \Sequent \quad$ को !!{derive} न करे, तो �
 \end{prop}
 
 \begin{proof}
-आरंभिक सीक्वेंट $!A \Sequent !A$ !!{derivable} है और
+आरंभिक अनुक्रम $!A \Sequent !A$ !!{derivable} है और
 $\{!A\} \subseteq \Gamma$।
 \end{proof}
   
@@ -150,7 +150,7 @@ $\Gamma \Proves {!A}$।
 \begin{proof}
   \begin{enumerate}
     \item यदि $\Gamma \Proves !A$, तो कोई परिमित उपसमुच्चय
-      $\Gamma_0 \subseteq \Gamma$ ऐसा है कि सीक्वेंट
+      $\Gamma_0 \subseteq \Gamma$ ऐसा है कि अनुक्रम
       $\Gamma_0 \Sequent !A$ की कोई !!{derivation} है। फलतः
       $\Gamma_0 \Proves !A$।
     \item यदि $\Gamma$ असंगत है, तो कोई परिमित उपसमुच्चय

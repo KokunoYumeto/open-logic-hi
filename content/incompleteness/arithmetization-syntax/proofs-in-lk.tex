@@ -116,8 +116,8 @@
   $\Gamma \Sequent \Delta$ आरंभिक अनुक्रम है यदि या तो कोई !!a{sentence}~$!A$
   ऐसा है कि $\Gamma \Sequent \Delta$, $!A \Sequent !A$ है, अथवा कोई पद~$t$
   ऐसा है कि $\Gamma \Sequent \Delta$, $\emptyset \Sequent \eq[t][t]$ है।
-  ग्योडेल (G\"odel) संख्याओं के पदों में $\fn{InitSeq}(s)$ लागू होता है यदि
-  और केवल यदि
+  ग्योडेल (G\"odel) संख्याओं के पदों में $\fn{InitSeq}(s)$ तभी और केवल तभी लागू होता है
+  जब
   \begin{align*}
   \bexists{x < s}{} (\fn{Sent}(x) & \land
   s = \tuple{\tuple{x},\tuple{x}})
@@ -125,6 +125,7 @@
   \bexists{t<s}{} (\fn{Term}(t) & \land
   s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}}).
   \end{align*}
+
   हमें यह भी दिखाना है कि प्रत्येक अनुमान-नियम~$R$ के लिए संबंध
   $\fn{FollowsBy}_R(p)$ आदिम पुनरावर्ती है, जहाँ $\fn{FollowsBy}_R(p)$ तभी और केवल तभी
   लागू होता है जब $p$, !!{derivation}~$\pi$ की ग्योडेल (G\"odel) संख्या हो और
@@ -146,14 +147,14 @@
     \BinaryInf$\Gamma \fCenter \Delta, !A \land !B$
   \end{prooftree}
   अतः !!{derivation} $\pi$ का अंतिम अनुमान $\RightR{\land}$ का सही अनुप्रयोग
-  है यदि और केवल यदि !!{sentence} के ऐसे अनुक्रम $\Gamma$ और $\Delta$ तथा
+  तभी और केवल तभी है जब !!{sentence} के ऐसे अनुक्रम $\Gamma$ और $\Delta$ तथा
   ऐसे दो !!{sentence} $!A$ और~$!B$ हैं कि $\pi_1$ का अंतिम अनुक्रम $\Gamma
   \Sequent \Delta, !A$, $\pi_2$ का अंतिम अनुक्रम $\Gamma \Sequent \Delta,
   !B$, और $\pi$ का अंतिम अनुक्रम $\Gamma \Sequent \Delta, !A \land !B$ है।
   हमें इसे केवल ग्योडेल (G\"odel) संख्याओं में अनूदित करना है। यदि $s =
   \Gn{\Gamma \Sequent \Delta}$, तो $(s)_0 = \Gn{\Gamma}$ और $(s)_1 =
-  \Gn{\Delta}$। अतः $\fn{FollowsBy}_{\RightR{\land}}(p)$ लागू होता है यदि
-  और केवल यदि
+  \Gn{\Delta}$। अतः $\fn{FollowsBy}_{\RightR{\land}}(p)$ तभी और केवल तभी लागू होता है
+  जब
 \begin{align*}
 & \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
 & \qquad \fn{EndSequent}(p) = 
@@ -172,12 +173,12 @@ $\Gamma \Sequent \Delta, !A$ है'', ``$\pi_2$ का अंतिम अन�
 \Sequent \Delta, !B$ है'', और ``$\pi$ की दो तात्कालिक उपव्युत्पत्तियाँ हैं
 तथा अंतिम अनुमान-नियम $\RightR\land$ (संख्या~$10$ वाला) है''।
 
-~$\pi$ का अंतिम अनुमान $\RightR\lexists$ का सही अनुप्रयोग है यदि और केवल यदि
+~$\pi$ का अंतिम अनुमान $\RightR\lexists$ का सही अनुप्रयोग तभी और केवल तभी है जब
 ऐसे अनुक्रम $\Gamma$ और $\Delta$, !!a{formula}~$!A$, चर~$x$ और पद~$t$ हैं कि
 $\pi$ का अंतिम अनुक्रम $\Gamma \Sequent \Delta, \lexists[x][!A]$ और
 $\pi_1$ का अंतिम अनुक्रम $\Gamma \Sequent \Delta, \Subst{!A}{t}{x}$ है। अतः
 ग्योडेल (G\"odel) संख्याओं के पदों में $\fn{FollowsBy}_{\RightR\lexists}(p)$
-लागू होता है यदि और केवल यदि
+तभी और केवल तभी लागू होता है जब
 \begin{align*}
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
   & \qquad \fn{EndSequent}(p) = 
@@ -222,14 +223,14 @@ $\pi_1$ का अंतिम अनुक्रम $\Gamma \Sequent \Delta, \S
 
 \begin{prop}
   \ollabel{prop:deriv}
-  संबंध $\fn{Deriv}(p)$, जो तभी और केवल तभी लागू होता है जब $p$ किसी सही
+  संबंध $\fn{Deriv}(p)$, जो तब लागू होता है जब $p$ किसी सही
   !!{derivation}~$\pi$ की ग्योडेल (G\"odel) संख्या हो, आदिम पुनरावर्ती है।
 \end{prop}
 
 \begin{proof}
   !!^a{derivation}~$\pi$ तब सही है जब उसका प्रत्येक अनुमान किसी नियम का सही
   अनुप्रयोग हो; अर्थात् उसकी प्रत्येक उप-!!{derivation} किसी सही अनुमान पर
-  समाप्त हो। अतः $\fn{Deriv}(d)$ यदि और केवल यदि
+  समाप्त हो। अतः $\fn{Deriv}(d)$ तभी और केवल तभी जब
   \[
   \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i)}.
   \]
@@ -246,7 +247,7 @@ $\pi_1$ का अंतिम अनुक्रम $\Gamma \Sequent \Delta, \S
 
 \begin{proof}
 मान लें कि ``$y \in \Gamma$'' आदिम पुनरावर्ती विधेय~$R_\Gamma(y)$ से दिया
-गया है। हमें दिखाना है कि $\Prf[\Gamma](x, y)$ आदिम पुनरावर्ती है, जो तब
+गया है। हमें दिखाना है कि $\Prf[\Gamma](x, y)$ आदिम पुनरावर्ती है, जो तभी और केवल तभी
 लागू होता है जब $y$ किसी वाक्य~$!A$ की ग्योडेल (G\"odel) संख्या हो और $x$,
 अंतिम अनुक्रम $\Gamma_0 \Sequent !A$ वाली किसी $\Log{LK}$-!!{derivation} का
 कूट हो।

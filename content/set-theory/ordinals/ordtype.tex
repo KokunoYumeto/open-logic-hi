@@ -9,27 +9,27 @@
 हम अंततः अपना लक्षित परिणाम सिद्ध कर सकते हैं:
 
 \begin{thm}\ollabel{thmOrdinalRepresentation}
-प्रत्येक सुव्यवस्था किसी अद्वितीय क्रमसूचक के समाकृतिक है।
+प्रत्येक सुव्यवस्था किसी अद्वितीय क्रमसूचक के समरूपी है।
 \end{thm}
 
 \begin{proof}
 $\tuple{A, <}$ को सुव्यवस्था मानें। \olref[basic]{ordisoidentity} से वह
-अधिक-से-अधिक एक क्रमसूचक के समाकृतिक है। अतः विरोधाभास द्वारा प्रमाण के लिए
-मान लें कि $\tuple{A, <}$ \emph{किसी भी} क्रमसूचक के समाकृतिक नहीं है। पहले
+अधिक-से-अधिक एक क्रमसूचक के समरूपी है। अतः विरोधाभास द्वारा प्रमाण के लिए
+मान लें कि $\tuple{A, <}$ \emph{किसी भी} क्रमसूचक के समरूपी नहीं है। पहले
 हम ``$\tuple{A, <}$ को यथासंभव छोटा बनाएँगे''। विस्तार से: यदि कोई उचित
-आरंभिक खंड $\tuple{A_a, <_a}$ किसी भी क्रमसूचक के समाकृतिक नहीं है, तो उस
+आरंभिक खंड $\tuple{A_a, <_a}$ किसी भी क्रमसूचक के समरूपी नहीं है, तो उस
 गुणधर्म वाला कोई लघुतम $a \in A$ है; तब $B = A_a$ और
 $\mathord{\lessdot} = \mathord{<_a}$ रखें। अन्यथा $B = A$ और
 $\mathord{\lessdot} = \mathord{<}$ रखें।
 
-परिभाषा से $B$ का प्रत्येक उचित आरंभिक खंड किसी क्रमसूचक के समाकृतिक है,
+परिभाषा से $B$ का प्रत्येक उचित आरंभिक खंड किसी क्रमसूचक के समरूपी है,
 जो ऊपर की तरह अद्वितीय है। अतः प्रतिस्थापन से निम्न समुच्चय का अस्तित्व है
 और वह फलन है:
 \[
 	f = \Setabs{\tuple{\beta, b}}{b \in B\text{ और }\ordeq{\beta}{\tuple{B_b, \lessdot_b}}}
 \]
 विरोधाभास पूर्ण करने के लिए हम दिखाएँगे कि किसी क्रमसूचक $\alpha$ के लिए
-$f$ एक समाकृतिकता $\alpha \to B$ है।
+$f$ एक समरूपता $\alpha \to B$ है।
 
 स्पष्ट है कि $\ran{f} = B$। और \olref[iso]{lemordsegments} से $f$ क्रम को
 संरक्षित करता है; अर्थात $\gamma \in \beta$ तभी और केवल तभी जब
@@ -63,10 +63,10 @@ $\ordeq{\tuple{A, < }}{\alpha}$।
 \begin{proof}
 समानता \olref[basic]{ordisoidentity} से मिलती है। दूसरे दावे को सिद्ध करने
 के लिए $\ordtype{A, <} = \alpha$ और $\ordtype{B, \lessdot} = \beta$
-मानें, तथा $f \colon \beta \to \tuple {B, \lessdot}$ को अपनी समाकृतिकता
+मानें, तथा $f \colon \beta \to \tuple {B, \lessdot}$ को अपनी समरूपता
 मानें। तब:
 \begin{align*}
-	\alpha \in \beta&\text{ तभी और केवल तभी जब }\funrestrictionto{f}{\alpha} \colon \alpha \to B_{f(\alpha)}\text{ एक समाकृतिकता है}\\
+	\alpha \in \beta&\text{ तभी और केवल तभी जब }\funrestrictionto{f}{\alpha} \colon \alpha \to B_{f(\alpha)}\text{ एक समरूपता है}\\
 	&\text{ तभी और केवल तभी जब }\ordeq{\tuple{A, <}}{\tuple{B_{f(\alpha)}, \lessdot_{f(\alpha)}}}\\
 	&\text{ तभी और केवल तभी जब }\ordeq{\tuple{A, <}}{\tuple{B_b, \lessdot_b}}\text{, किसी $b \in B$ के लिए}
 \end{align*}

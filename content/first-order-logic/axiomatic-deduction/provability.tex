@@ -218,7 +218,7 @@ $\Subst{!A}{x}{c}$ की !!{derivation} में आते हैं। तब
 \begin{explain}
 हमारा लक्ष्य \olref{thm:WeakGen} की इस अपेक्षा को—कि $x$,~$!A$ में कहीं भी
 नहीं आता—इन दुर्बल अपेक्षाओं से बदलना है कि $x$,~$!A$ में मुक्त नहीं है और
-$c$,~$!A$ में उसके लिए !!{free for} है। स्पष्टतः इसे आबद्ध !!{variable} बदलकर
+वह $c$ के लिए,~$!A$ में !!{free for} है। स्पष्टतः इसे आबद्ध !!{variable} बदलकर
 किया जा सकता है; इसलिए पहले हम यही सिद्ध करेंगे।
 \end{explain}
 
@@ -266,7 +266,7 @@ $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
 \begin{thm}[अचरों पर प्रबल सामान्यीकरण]
 \ollabel{thm:StrongGen} 
 यदि $\Gamma \Proves !A$, !!{constant}~$c$,~$\Gamma$ में नहीं आता, और $x$,
-~$!A$ में मुक्त नहीं है पर $c$ उसके लिए~$!A$ में !!{free for} है, तो
+~$!A$ में मुक्त नहीं है पर वह $c$ के लिए~$!A$ में !!{free for} है, तो
 $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$।
 \end{thm}
 
@@ -274,9 +274,9 @@ $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$।
 चूँकि $\Gamma \Proves !A$ और $c$,~$\Gamma$ में नहीं है, दुर्बल सामान्यीकरण
 से कोई !!a{variable}~$y$ ऐसा है जो $!A$ में नहीं आता और जिसके लिए
 $\Gamma \Proves \lforall[y][\Subst{!A}{y}{c}]$। चूँकि $y$,~$!A$ में कहीं
-भी नहीं है, इसलिए वह~$!A$ में मुक्त नहीं है और $c$ उसके लिए~$!A$ में
+भी नहीं है, इसलिए वह~$!A$ में मुक्त नहीं है और वह $c$ के लिए~$!A$ में
 !!{free for} भी है। यदि इसके अतिरिक्त परिकल्पना से $x$,~$!A$ में मुक्त नहीं
-है और $c$ उसके लिए~$!A$ में !!{free for} है, तो आबद्ध !!{variable} बदलने की
+है और $c$ के लिए~$!A$ में !!{free for} है, तो आबद्ध !!{variable} बदलने की
 शर्तें पूरी होती हैं; अतः
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \lforall[y][\Subst{!A}{y}{c}]$; फलतः $\Gamma \Proves
