@@ -1,0 +1,778 @@
+file	paragraphs	fixed	his	note	utc
+content/applied-modal-logic/applied-modal-logic.tex	5	0	0	matches his text	2026-12-22T20:26Z
+content/applied-modal-logic/epistemic-logic/bisimulations.tex	13	2	0	two dropped qualifiers restored	2026-12-22T20:26Z
+content/applied-modal-logic/epistemic-logic/epistemic-logic.tex	4	0	0	matches his text	2026-12-22T20:26Z
+content/applied-modal-logic/epistemic-logic/introduction.tex	4	1	0	one dropped phrase restored	2026-12-22T20:26Z
+content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex	17	2	0	one grammar fix: the formula token with ें (printing सूत्रें) replaced by the plain token, masculine agreement; otherwise matches his text	2026-12-22T20:26Z
+content/applied-modal-logic/epistemic-logic/properties-accessibility.tex	9	4	0	four deviations corrected	2026-12-22T20:26Z
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex	17	2	0	one grammar fix: the formula token with ें (printing सूत्रें) replaced by the plain token, masculine agreement; otherwise matches his text	2026-12-22T20:27Z
+content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex	16	0	0	matches his text	2026-12-22T20:27Z
+content/applied-modal-logic/epistemic-logic/relational-models.tex	6	1	0	one changed phrase corrected	2026-12-22T20:27Z
+content/applied-modal-logic/epistemic-logic/truth-at-w.tex	11	4	0	one word for "hold" corrected; the recalled terms (transitive closure, union) made the glossary's	2026-12-22T20:27Z
+content/applied-modal-logic/temporal-logic/extra-temporal-operators.tex	7	0	0	matches his text	2026-12-22T20:27Z
+content/applied-modal-logic/temporal-logic/introduction.tex	6	1	0	one calque corrected	2026-12-22T20:27Z
+content/applied-modal-logic/temporal-logic/possible-histories.tex	7	3	0	three deviations corrected	2026-12-22T20:27Z
+content/applied-modal-logic/temporal-logic/properties-accessibility.tex	6	1	0	one term made the glossary's	2026-12-22T20:28Z
+content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex	20	3	0	two dropped phrases restored; one grammar fix: the formula token with ें (printing सूत्रें) replaced by the plain token, masculine agreement	2026-12-22T20:28Z
+content/applied-modal-logic/temporal-logic/temporal-logic.tex	4	0	0	matches his text	2026-12-22T20:28Z
+content/computability/computability-theory/application-fixed-point.tex	6	0	0	matches his text	2026-12-22T20:28Z
+content/computability/computability-theory/ce-closed-cup-cap.tex	11	2	1	the glossary's terms for union and intersection restored in the title; one his slip recorded	2026-12-22T20:28Z
+content/computability/computability-theory/ce-sets.tex	5	0	0	matches his text	2026-12-22T20:28Z
+content/computability/computability-theory/coding-computations.tex	4	2	0	the glossary's term for "tape" restored twice	2026-12-22T20:28Z
+content/computability/computability-theory/complement-ce.tex	8	0	2	matches his text; two his slips recorded	2026-12-22T20:28Z
+content/computability/computability-theory/complete-ce-sets.tex	9	2	0	two deviations corrected	2026-12-22T20:29Z
+content/computability/computability-theory/computability-theory.tex	26	0	0	matches his text	2026-12-22T20:29Z
+content/computability/computability-theory/computable-sets.tex	5	0	0	matches his text	2026-12-22T20:29Z
+content/computability/computability-theory/def-functions-self-reference.tex	4	5	0	one dropped word restored; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 3 term, 1 grammar	2026-12-22T20:29Z
+content/computability/computability-theory/equiv-ce-defs.tex	15	0	1	matches his text; one his slip recorded	2026-12-22T20:29Z
+content/computability/computability-theory/fixed-point-thm.tex	17	4	0	three deviations corrected, among them the line break of his verbatim program; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 grammar	2026-12-22T20:29Z
+content/computability/computability-theory/halting-problem.tex	6	0	0	matches his text	2026-12-22T20:30Z
+content/computability/computability-theory/introduction.tex	6	2	0	one sentence brought back to his: strength, connective, "try to" and the object of the proofs; the glossary's word for "thesis"	2026-12-22T20:30Z
+content/computability/computability-theory/k-1.tex	9	1	0	one sentence brought back to his two questions	2026-12-22T20:30Z
+content/computability/computability-theory/no-universal-function.tex	6	0	1	matches his text; one his slip recorded	2026-12-22T20:30Z
+content/computability/computability-theory/non-comp-set.tex	9	1	0	one changed qualifier corrected	2026-12-22T20:30Z
+content/computability/computability-theory/normal-form.tex	11	1	0	one dropped qualifier restored	2026-12-22T20:30Z
+content/computability/computability-theory/prop-reduce.tex	12	0	0	matches his text	2026-12-22T20:31Z
+content/computability/computability-theory/reducibility.tex	7	2	0	two deviations corrected	2026-12-22T20:31Z
+content/computability/computability-theory/rice-theorem.tex	14	0	0	matches his text	2026-12-22T20:31Z
+content/computability/computability-theory/russells-paradox.tex	8	1	0	one changed qualifier corrected	2026-12-22T20:32Z
+content/computability/computability-theory/s-m-n.tex	4	0	2	matches his text; two his slips recorded	2026-12-22T20:32Z
+content/computability/computability-theory/total.tex	6	1	0	one dropped modal restored	2026-12-22T20:32Z
+content/computability/computability-theory/universal-part-function.tex	4	0	0	matches his text	2026-12-22T20:32Z
+content/computability/computability.tex	5	2	0	the part title and its note had the word for enumerability; made the glossary's computability	2026-12-22T20:32Z
+content/computability/recursive-functions/bounded-minimization.tex	6	0	2	matches his text; two his slips recorded	2026-12-22T20:32Z
+content/computability/recursive-functions/composition.tex	7	1	2	one deviation corrected; two his slips recorded	2026-12-22T20:32Z
+content/computability/recursive-functions/examples.tex	21	1	1	one addition removed; one his slip recorded	2026-12-22T20:32Z
+content/computability/recursive-functions/general-recursive-functions.tex	4	0	0	matches his text	2026-12-22T20:32Z
+content/computability/recursive-functions/halting-problem.tex	5	8	0	the glossary's term for "index" restored throughout (eight places)	2026-12-22T20:33Z
+content/computability/recursive-functions/introduction.tex	4	2	0	two terms made the edition's	2026-12-22T20:33Z
+content/computability/recursive-functions/non-pr-functions.tex	8	3	0	three deviations corrected	2026-12-22T20:33Z
+content/computability/recursive-functions/normal-form.tex	4	5	0	the glossary's term for "index" restored (five places)	2026-12-22T20:34Z
+content/computability/recursive-functions/notation-pr-functions.tex	5	0	0	matches his text	2026-12-22T20:34Z
+content/computability/recursive-functions/other-recursions.tex	4	0	0	matches his text	2026-12-22T20:34Z
+content/computability/recursive-functions/partial-functions.tex	12	0	0	matches his text	2026-12-22T20:34Z
+content/computability/recursive-functions/pr-functions-computable.tex	4	0	0	matches his text	2026-12-22T20:34Z
+content/computability/recursive-functions/pr-functions.tex	15	1	0	one misattached phrase corrected	2026-12-22T20:34Z
+content/computability/recursive-functions/pr-relations.tex	12	0	1	matches his text; one his slip recorded	2026-12-22T20:34Z
+content/computability/recursive-functions/primes.tex	7	0	2	matches his text; two his slips recorded	2026-12-22T20:34Z
+content/computability/recursive-functions/primitive-recursion.tex	7	0	1	matches his text; one his slip recorded	2026-12-22T20:34Z
+content/computability/recursive-functions/recursive-functions.tex	21	0	0	matches his text	2026-12-22T20:34Z
+content/computability/recursive-functions/sequences.tex	21	1	1	one term corrected; one his slip recorded	2026-12-22T20:35Z
+content/computability/recursive-functions/trees.tex	6	0	0	matches his text	2026-12-22T20:35Z
+content/content.tex	23	0	0	matches his text	2026-12-22T20:35Z
+content/counterfactuals/counterfactuals.tex	4	0	0	matches his text	2026-12-22T20:35Z
+content/counterfactuals/introduction/counterfactuals.tex	7	0	0	matches his text	2026-12-22T20:35Z
+content/counterfactuals/introduction/introduction.tex	6	0	0	matches his text	2026-12-22T20:35Z
+content/counterfactuals/introduction/material-conditional.tex	6	0	0	matches his text	2026-12-22T20:35Z
+content/counterfactuals/minimal-change-semantics/contraposition.tex	5	0	0	matches his text	2026-12-22T20:35Z
+content/counterfactuals/introduction/paradoxes-material.tex	7	1	0	one addition removed	2026-12-22T20:35Z
+content/counterfactuals/introduction/strict-conditional.tex	9	0	1	matches his text; one his slip recorded	2026-12-22T20:35Z
+content/counterfactuals/minimal-change-semantics/antecedent-strengthening.tex	7	0	2	matches his text; two his slips recorded	2026-12-22T20:35Z
+content/counterfactuals/minimal-change-semantics/introduction.tex	5	1	0	one changed adjective corrected	2026-12-22T20:36Z
+content/counterfactuals/minimal-change-semantics/minimal-change-semantics.tex	8	0	0	matches his text	2026-12-22T20:36Z
+content/counterfactuals/minimal-change-semantics/sphere-models.tex	11	1	0	the glossary's term for "union" restored	2026-12-22T20:36Z
+content/counterfactuals/minimal-change-semantics/transitivity.tex	9	0	1	matches his text; one his slip recorded	2026-12-22T20:36Z
+content/counterfactuals/minimal-change-semantics/true-false.tex	5	0	0	matches his text	2026-12-22T20:36Z
+content/first-order-logic/axiomatic-deduction/axiomatic-deduction.tex	16	0	0	matches his text	2026-12-22T20:36Z
+content/first-order-logic/axiomatic-deduction/axioms-rules-propositional.tex	5	2	0	the glossary's term for "modus ponens" restored	2026-12-22T20:37Z
+content/first-order-logic/axiomatic-deduction/axioms-rules-quantifiers.tex	5	1	0	one addition removed	2026-12-22T20:37Z
+content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex	8	3	0	the glossary's term for "modus ponens" restored	2026-12-22T20:37Z
+content/first-order-logic/axiomatic-deduction/deduction-theorem.tex	16	3	0	the glossary's term for "modus ponens" restored; one doubled noun removed	2026-12-22T20:37Z
+content/first-order-logic/axiomatic-deduction/identity.tex	10	0	0	matches his text	2026-12-22T20:37Z
+content/first-order-logic/axiomatic-deduction/proof-theoretic-notions.tex	19	1	0	the glossary's term for "modus ponens" restored	2026-12-22T20:37Z
+content/first-order-logic/axiomatic-deduction/provability-consistency.tex	15	0	0	matches his text	2026-12-22T20:37Z
+content/first-order-logic/axiomatic-deduction/provability-propositional.tex	10	4	0	the glossary's term for "modus ponens" restored	2026-12-22T20:37Z
+content/first-order-logic/axiomatic-deduction/provability-quantifiers.tex	8	0	1	matches his text; one his slip recorded	2026-12-22T20:37Z
+content/first-order-logic/axiomatic-deduction/provability.tex	54	5	4	four reversals of "free for" corrected; four his slips recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 grammar	2026-12-22T20:37Z
+content/first-order-logic/axiomatic-deduction/proving-things-quant.tex	4	0	0	matches his text	2026-12-22T20:37Z
+content/first-order-logic/axiomatic-deduction/proving-things.tex	9	1	0	one wrong word corrected	2026-12-22T20:38Z
+content/first-order-logic/axiomatic-deduction/rules-and-proofs.tex	9	2	0	the glossary's term for "modus ponens" restored	2026-12-22T20:38Z
+content/first-order-logic/axiomatic-deduction/soundness.tex	15	2	0	the glossary terms for "modus ponens" and "proposition" restored	2026-12-22T20:38Z
+content/first-order-logic/beyond/beyond.tex	10	0	0	matches his text	2026-12-22T20:38Z
+content/first-order-logic/beyond/higher-order-logic.tex	8	0	2	matches his text; two his slips recorded	2026-12-22T20:38Z
+content/first-order-logic/beyond/introduction.tex	5	1	0	one dropped claim restored	2026-12-22T20:42Z
+content/first-order-logic/beyond/intuitionistic-logic.tex	24	9	0	three meaning shifts, one dropped hedge and five terms corrected	2026-12-22T20:42Z
+content/first-order-logic/beyond/many-sorted-logic.tex	6	0	0	matches his text	2026-12-22T20:42Z
+content/first-order-logic/beyond/modal-logics.tex	7	5	0	three meaning shifts, one dropped hedge and one term corrected	2026-12-22T20:42Z
+content/first-order-logic/beyond/other-logics.tex	5	1	0	one meaning shift corrected	2026-12-22T20:42Z
+content/first-order-logic/beyond/second-order-logic.tex	14	6	0	one addition, two dropped qualifiers, three terms corrected, and homomorphism restored (समाकारिता)	2026-12-22T20:42Z
+content/first-order-logic/completeness/compactness-direct.tex	21	4	0	matches his text; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 4 term	2026-12-22T20:44Z
+content/first-order-logic/completeness/compactness.tex	14	0	0	matches his text	2026-12-22T20:44Z
+content/first-order-logic/completeness/complete-consistent-sets.tex	22	0	0	matches his text	2026-12-22T20:44Z
+content/first-order-logic/completeness/completeness.tex	13	0	0	matches his text	2026-12-22T20:44Z
+content/first-order-logic/completeness/completeness-thm.tex	12	3	0	a stray reference put back into its sentence twice; one term corrected	2026-12-22T20:44Z
+content/first-order-logic/completeness/construction-of-model.tex	26	10	1	eight terms corrected; one his slip recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term	2026-12-22T20:44Z
+content/first-order-logic/completeness/downward-ls.tex	7	0	0	matches his text	2026-12-22T20:45Z
+content/first-order-logic/completeness/henkin-expansions.tex	19	3	0	three terms corrected	2026-12-22T20:45Z
+content/first-order-logic/completeness/identity.tex	17	2	0	matches his text; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term	2026-12-22T20:45Z
+content/first-order-logic/completeness/introduction.tex	6	0	1	matches his text; one his slip recorded	2026-12-22T20:45Z
+content/first-order-logic/completeness/lindenbaums-lemma.tex	9	4	0	one term corrected; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 3 term	2026-12-22T20:45Z
+content/first-order-logic/completeness/maximally-consistent-sets.tex	24	1	0	one term corrected	2026-12-22T20:45Z
+content/first-order-logic/completeness/outline.tex	12	3	0	three terms corrected	2026-12-22T20:46Z
+content/first-order-logic/first-order-logic.tex	15	0	0	title and editorial match his text	2026-12-22T20:46Z
+content/first-order-logic/introduction/first-order-logic.tex	6	5	0	two additions and three terms corrected	2026-12-22T20:46Z
+content/first-order-logic/introduction/formulas.tex	11	0	1	matches his text; one his slip recorded	2026-12-22T20:46Z
+content/first-order-logic/introduction/introduction.tex	11	0	0	chapter title matches his text	2026-12-22T20:46Z
+content/first-order-logic/introduction/models-theories.tex	5	4	0	two additions and two meaning shifts corrected	2026-12-22T20:46Z
+content/first-order-logic/introduction/satisfaction.tex	7	5	2	four terms and one meaning corrected; two his slips recorded	2026-12-22T20:47Z
+content/first-order-logic/introduction/semantic-notions.tex	5	1	0	two terms corrected	2026-12-22T20:47Z
+content/first-order-logic/introduction/sentences.tex	6	2	0	one meaning shift and two terms corrected	2026-12-22T20:47Z
+content/first-order-logic/introduction/soundness-completeness.tex	7	0	0	matches his text	2026-12-22T20:47Z
+content/first-order-logic/introduction/substitution.tex	4	0	0	matches his text	2026-12-22T20:47Z
+content/first-order-logic/introduction/syntax.tex	4	1	0	one addition removed	2026-12-22T20:47Z
+content/first-order-logic/models-theories/expressing-props-of-structures.tex	5	2	0	one meaning shift and one dropped quotation corrected	2026-12-22T20:48Z
+content/first-order-logic/models-theories/expressing-relations.tex	10	0	0	matches his text	2026-12-22T20:48Z
+content/first-order-logic/models-theories/introduction.tex	7	5	0	four additions and one dropped phrase corrected	2026-12-22T20:49Z
+content/first-order-logic/models-theories/models-theories.tex	8	0	0	chapter title matches his text	2026-12-22T20:49Z
+content/first-order-logic/models-theories/set-theory.tex	11	3	0	one meaning shift and two additions corrected	2026-12-22T20:49Z
+content/first-order-logic/models-theories/size-of-structures.tex	8	0	0	matches his text	2026-12-22T20:49Z
+content/first-order-logic/models-theories/theories.tex	11	1	1	one dropped hedge restored; one his slip recorded	2026-12-22T20:49Z
+content/first-order-logic/natural-deduction/derivations.tex	8	2	0	one dropped clause restored; token form put back to his	2026-12-22T20:51Z
+content/first-order-logic/natural-deduction/identity.tex	9	1	0	one term corrected	2026-12-22T20:51Z
+content/first-order-logic/natural-deduction/natural-deduction.tex	16	0	0	chapter title and editorial match his text	2026-12-22T20:51Z
+content/first-order-logic/natural-deduction/proof-theoretic-notions.tex	21	2	0	two meaning errors corrected	2026-12-22T20:51Z
+content/first-order-logic/natural-deduction/propositional-rules.tex	14	0	0	matches his text	2026-12-22T20:51Z
+content/first-order-logic/natural-deduction/provability-consistency.tex	13	0	0	matches his text	2026-12-22T20:52Z
+content/first-order-logic/natural-deduction/provability-propositional.tex	10	1	0	one term corrected	2026-12-22T20:52Z
+content/first-order-logic/natural-deduction/provability-quantifiers.tex	9	0	0	matches his text	2026-12-22T20:52Z
+content/first-order-logic/natural-deduction/proving-things-quant.tex	12	0	1	one his slip recorded; otherwise matches	2026-12-22T20:52Z
+content/first-order-logic/natural-deduction/proving-things.tex	15	0	2	two his slips recorded; otherwise matches	2026-12-22T20:52Z
+content/first-order-logic/natural-deduction/quantifier-rules.tex	12	0	0	matches his text	2026-12-22T20:52Z
+content/first-order-logic/natural-deduction/rules-and-proofs.tex	6	0	1	one his slip recorded; otherwise matches	2026-12-22T20:53Z
+content/first-order-logic/natural-deduction/soundness-identity.tex	5	0	0	matches his text	2026-12-22T20:53Z
+content/first-order-logic/natural-deduction/soundness.tex	28	0	2	two his slips recorded; otherwise matches	2026-12-22T20:53Z
+content/first-order-logic/proof-systems/axiomatic-deduction.tex	7	0	0	matches his text	2026-12-22T20:53Z
+content/first-order-logic/proof-systems/introduction.tex	8	0	0	matches his text	2026-12-22T20:53Z
+content/first-order-logic/proof-systems/natural-deduction.tex	7	2	0	one addition removed; dropped quotation marks restored	2026-12-22T20:53Z
+content/first-order-logic/proof-systems/proof-systems.tex	8	0	0	chapter title and editorial match his text	2026-12-22T20:53Z
+content/first-order-logic/proof-systems/sequent-calculus.tex	6	0	1	one his slip recorded; otherwise matches	2026-12-22T20:53Z
+content/first-order-logic/proof-systems/tableaux.tex	7	0	2	two his slips recorded; otherwise matches	2026-12-22T20:53Z
+content/first-order-logic/sequent-calculus/derivations.tex	5	1	0	token form put back to his; otherwise matches	2026-12-22T20:54Z
+content/first-order-logic/sequent-calculus/identity.tex	9	0	0	matches his text	2026-12-22T20:54Z
+content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex	20	0	1	one his slip recorded; otherwise matches	2026-12-22T20:54Z
+content/first-order-logic/sequent-calculus/propositional-rules.tex	10	0	0	matches his text	2026-12-22T20:54Z
+content/first-order-logic/sequent-calculus/provability-consistency.tex	14	0	1	one his slip recorded; otherwise matches	2026-12-22T20:54Z
+content/first-order-logic/sequent-calculus/provability-propositional.tex	9	1	1	one term corrected; one his slip recorded	2026-12-22T20:54Z
+content/first-order-logic/sequent-calculus/provability-quantifiers.tex	6	0	0	matches his text	2026-12-22T20:54Z
+content/first-order-logic/sequent-calculus/proving-things-quant.tex	7	1	0	one term corrected	2026-12-22T20:54Z
+content/first-order-logic/sequent-calculus/proving-things.tex	18	1	2	one added gloss removed; two his slips recorded	2026-12-22T20:54Z
+content/first-order-logic/sequent-calculus/quantifier-rules.tex	11	0	1	one his slip recorded; otherwise matches	2026-12-22T20:55Z
+content/first-order-logic/sequent-calculus/rules-and-proofs.tex	8	0	0	matches his text	2026-12-22T20:55Z
+content/first-order-logic/sequent-calculus/sequent-calculus.tex	16	0	0	chapter title and editorial match his text	2026-12-22T20:55Z
+content/first-order-logic/sequent-calculus/soundness-identity.tex	6	0	0	matches his text	2026-12-22T20:55Z
+content/first-order-logic/sequent-calculus/soundness.tex	21	0	1	one his slip recorded; otherwise matches	2026-12-22T20:55Z
+content/first-order-logic/sequent-calculus/structural-rules.tex	11	1	0	one dropped qualifier restored	2026-12-22T20:55Z
+content/first-order-logic/syntax-and-semantics/assignments.tex	47	1	0	iff put in its fixed form; otherwise matches	2026-12-22T20:56Z
+content/first-order-logic/syntax-and-semantics/covered-structures.tex	7	0	0	matches his text	2026-12-22T20:56Z
+content/first-order-logic/syntax-and-semantics/extensionality.tex	19	0	0	matches his text	2026-12-22T20:56Z
+content/first-order-logic/syntax-and-semantics/first-order-languages.tex	17	1	1	one meaning corrected; one his slip recorded	2026-12-22T20:56Z
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	30	0	1	one his slip recorded; otherwise matches	2026-12-22T20:56Z
+content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex	14	1	0	one addition to the title removed; otherwise matches	2026-12-22T20:56Z
+content/first-order-logic/syntax-and-semantics/intro-semantics.tex	4	0	0	matches his text	2026-12-22T20:57Z
+content/first-order-logic/syntax-and-semantics/intro-syntax.tex	3	0	0	matches his text	2026-12-22T20:57Z
+content/first-order-logic/syntax-and-semantics/introduction.tex	5	0	0	matches his text	2026-12-22T20:57Z
+content/first-order-logic/syntax-and-semantics/main-operator.tex	15	1	1	one added emphasis removed; one his slip recorded	2026-12-22T20:57Z
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	44	6	0	three meaning shifts, two terms and one addition corrected	2026-12-22T20:57Z
+content/first-order-logic/syntax-and-semantics/semantic-notions.tex	20	1	0	one term corrected	2026-12-22T20:57Z
+content/first-order-logic/syntax-and-semantics/semantics.tex	9	0	0	chapter title matches his text	2026-12-22T20:58Z
+content/first-order-logic/syntax-and-semantics/structures.tex	10	1	0	one term corrected	2026-12-22T20:58Z
+content/first-order-logic/syntax-and-semantics/subformulas.tex	19	2	0	one addition to the title removed; one term corrected	2026-12-22T20:58Z
+content/first-order-logic/syntax-and-semantics/substitution.tex	23	0	0	matches his text	2026-12-22T20:58Z
+content/first-order-logic/syntax-and-semantics/syntax-and-semantics.tex	17	0	0	chapter title matches his text	2026-12-22T20:58Z
+content/first-order-logic/syntax-and-semantics/syntax.tex	11	0	0	chapter title matches his text	2026-12-22T20:58Z
+content/first-order-logic/syntax-and-semantics/terms-formulas.tex	39	4	0	one title addition removed; three terms corrected	2026-12-22T20:58Z
+content/first-order-logic/syntax-and-semantics/unique-readability.tex	36	0	1	one his slip recorded; otherwise matches	2026-12-22T20:58Z
+content/first-order-logic/tableaux/derivations.tex	7	0	0	matches his text	2026-12-22T20:58Z
+content/first-order-logic/tableaux/identity.tex	8	0	2	two his slips recorded; otherwise matches	2026-12-22T20:58Z
+content/first-order-logic/tableaux/proof-theoretic-notions.tex	21	0	1	one his slip recorded; otherwise matches	2026-12-22T20:59Z
+content/first-order-logic/tableaux/propositional-rules.tex	13	0	0	matches his text (subsection "कट-नियम" follows the printed \Cut label; the sequent-calculus files say छेदन)	2026-12-22T20:59Z
+content/first-order-logic/tableaux/provability-consistency.tex	16	0	4	four his slips recorded; otherwise matches	2026-12-22T20:59Z
+content/first-order-logic/tableaux/provability-propositional.tex	9	1	0	one term corrected	2026-12-22T20:59Z
+content/first-order-logic/tableaux/provability-quantifiers.tex	6	0	0	matches his text	2026-12-22T20:59Z
+content/first-order-logic/tableaux/proving-things-quant.tex	9	0	2	two his slips recorded; otherwise matches	2026-12-22T20:59Z
+content/first-order-logic/tableaux/proving-things.tex	14	1	0	one sentence put back to his quantifier; otherwise matches	2026-12-22T21:00Z
+content/first-order-logic/tableaux/quantifier-rules.tex	11	0	1	one his slip recorded; otherwise matches	2026-12-22T21:00Z
+content/first-order-logic/tableaux/rules-and-proofs.tex	8	1	0	one inserted gloss removed; otherwise matches	2026-12-22T21:00Z
+content/first-order-logic/tableaux/soundness-identity.tex	6	1	2	two his slips recorded; one term corrected	2026-12-22T21:00Z
+content/first-order-logic/tableaux/soundness.tex	22	0	2	two his slips recorded; otherwise matches	2026-12-22T21:00Z
+content/first-order-logic/tableaux/tableaux.tex	16	0	1	title note: his "Tableaux" is सत्य-वृक्ष (glossary); one his slip recorded	2026-12-22T21:01Z
+content/history/biographies/alan-turing.tex	10	1	0	one term corrected; otherwise matches	2026-12-22T21:01Z
+content/history/biographies/alfred-tarski.tex	7	0	0	matches his text	2026-12-22T21:01Z
+content/history/biographies/alonzo-church.tex	7	6	0	six terms corrected (calculability, computability, thesis)	2026-12-22T21:01Z
+content/history/biographies/bertrand-russell.tex	9	0	0	matches his text	2026-12-22T21:01Z
+content/history/biographies/biographies.tex	13	0	0	title note: his "Biographies" is जीवनियाँ; matches	2026-12-22T21:01Z
+content/history/biographies/emmy-noether.tex	8	0	0	matches his text	2026-12-22T21:01Z
+content/history/biographies/ernst-zermelo.tex	8	0	0	matches his text	2026-12-22T21:01Z
+content/history/biographies/georg-cantor.tex	8	0	0	matches his text	2026-12-22T21:01Z
+content/history/biographies/gerhard-gentzen.tex	8	0	0	matches his text	2026-12-22T21:02Z
+content/history/biographies/julia-robinson.tex	9	0	0	matches his text	2026-12-22T21:02Z
+content/history/biographies/kurt-goedel.tex	11	0	0	matches his text	2026-12-22T21:02Z
+content/history/biographies/rozsa-peter.tex	9	1	0	one grammar slip corrected; otherwise matches	2026-12-22T21:02Z
+content/history/history.tex	4	0	0	title note: his "History" is इतिहास; matches	2026-12-22T21:02Z
+content/history/set-theory/cantor-plane.tex	10	0	1	one his slip recorded; otherwise matches	2026-12-22T21:02Z
+content/history/set-theory/hilbert-curve.tex	11	2	4	four his slips recorded; the colour token restored twice	2026-12-22T21:03Z
+content/history/set-theory/infinitesimals.tex	10	0	0	matches his text	2026-12-22T21:03Z
+content/history/set-theory/limits.tex	11	1	2	two his slips recorded; one term corrected	2026-12-22T21:03Z
+content/history/set-theory/mythology.tex	7	0	0	matches his text	2026-12-22T21:03Z
+content/history/set-theory/pathologies.tex	7	0	1	one his slip recorded; otherwise matches	2026-12-22T21:03Z
+content/history/set-theory/set-theory.tex	3	0	0	title note: his "History and Mythology of Set Theory" rendered exactly; matches	2026-12-22T21:03Z
+content/incompleteness/arithmetization-syntax/arithmetization-syntax.tex	11	0	0	title note: his "Arithmetization of Syntax" rendered exactly; matches	2026-12-22T21:04Z
+content/incompleteness/arithmetization-syntax/coding-formulas.tex	12	3	1	iff rendering corrected three times; one his wording recorded	2026-12-22T21:04Z
+content/incompleteness/arithmetization-syntax/coding-symbols.tex	7	2	0	iff rendering corrected twice; otherwise matches	2026-12-22T21:04Z
+content/incompleteness/arithmetization-syntax/coding-terms.tex	12	2	0	iff rendering corrected twice; otherwise matches	2026-12-22T21:04Z
+content/incompleteness/arithmetization-syntax/introduction.tex	6	2	0	two terms corrected; otherwise matches	2026-12-22T21:04Z
+content/incompleteness/arithmetization-syntax/proofs-in-ax.tex	13	10	4	iff rendering corrected five times and once restored from "if"; concatenation, instance and conditional terms; nested; four his slips recorded	2026-12-22T21:05Z
+content/incompleteness/arithmetization-syntax/proofs-in-lk.tex	21	9	4	iff rendering corrected six times; one iff weakened and one "if" strengthened put back; his paragraph break restored at "We also have to show"; four his slips recorded	2026-12-22T21:06Z
+content/incompleteness/arithmetization-syntax/proofs-in-nd.tex	27	3	1	two "if" put back from iff; node संधि-बिंदु; one his slip recorded	2026-12-22T21:07Z
+content/incompleteness/arithmetization-syntax/substitution.tex	7	0	0	matches his text	2026-12-22T21:08Z
+content/incompleteness/incompleteness-provability/first-incompleteness-thm.tex	15	1	0	matches his text; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T21:08Z
+content/incompleteness/incompleteness-provability/fixed-point-lemma.tex	13	6	0	two terms corrected; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 4 term	2026-12-22T21:08Z
+content/incompleteness/incompleteness-provability/godels-paper.tex	3	3	0	two terms corrected; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T21:08Z
+content/incompleteness/incompleteness-provability/incompleteness-provability.tex	11	0	0	title note: his "Incompleteness and Provability" rendered with the token text सिद्धता; matches	2026-12-22T21:08Z
+content/incompleteness/incompleteness-provability/introduction.tex	9	4	0	one term corrected; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 3 term	2026-12-22T21:08Z
+content/incompleteness/incompleteness-provability/lob-thm.tex	10	6	1	four terms corrected; one his slip recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term	2026-12-22T21:09Z
+content/incompleteness/incompleteness-provability/provability-conditions.tex	5	1	2	one term corrected (instance); two his slips recorded	2026-12-22T21:09Z
+content/incompleteness/incompleteness-provability/rosser-thm.tex	9	4	1	three term fixes (computably inseparable अपृथक्करणीय, glossary, twice; provable सिद्ध-योग्य); one his slip recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T21:09Z
+content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex	13	1	2	one term corrected; two his slips recorded	2026-12-22T21:09Z
+content/incompleteness/incompleteness-provability/tarski-thm.tex	16	2	1	one term corrected; one his slip recorded (Tarski spelled तार्स्की here, टार्स्की elsewhere); lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T21:10Z
+content/incompleteness/incompleteness.tex	8	0	0	title note: his "Incompleteness" is अपूर्णता; matches	2026-12-22T21:10Z
+content/incompleteness/introduction/definitions.tex	32	26	0	iff rendering corrected eleven times; instance, argument, conditional, input and entailment terms (the token represents prints निरूपित करता है, so "!!{represents} करता है" doubles करता है; a token-text matter for fork 1)	2026-12-22T21:11Z
+content/incompleteness/introduction/historical-background.tex	19	10	0	ten rows (axiom of choice वरण अभिगृहीत here, चयन अभिगृहीत elsewhere; finitary परिमितवादी here, परिमितीय elsewhere; combinatorial संयोजकीय; left as variants)	2026-12-22T21:12Z
+content/incompleteness/introduction/introduction.tex	6	0	0	title note: his "Introduction to Incompleteness" is अपूर्णता का परिचय; matches	2026-12-22T21:13Z
+content/incompleteness/introduction/overview.tex	9	4	3	four terms corrected; three his slips recorded	2026-12-22T21:13Z
+content/incompleteness/introduction/undecidability.tex	18	2	1	one grammar fix and one iff fix; one his slip ($!A$ used without being introduced); his stray "s" in "!!{represents}s" at three places is not carried by the edition	2026-12-22T21:13Z
+content/incompleteness/representability-in-q/basic-representable.tex	29	10	1	eight rows; one his slip recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term	2026-12-22T21:14Z
+content/incompleteness/representability-in-q/beta-function.tex	12	7	0	one term corrected (composition संयोजन is the glossary term); lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 6 term	2026-12-22T21:14Z
+content/incompleteness/representability-in-q/c-representable.tex	20	5	4	three rows; four his slips recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term	2026-12-22T21:14Z
+content/incompleteness/representability-in-q/c.tex	3	3	0	three rows	2026-12-22T21:14Z
+content/incompleteness/representability-in-q/comp-representable.tex	5	0	1	one his slip recorded; otherwise matches	2026-12-22T21:14Z
+content/incompleteness/representability-in-q/composition-representable.tex	11	2	0	two rows	2026-12-22T21:15Z
+content/incompleteness/representability-in-q/introduction.tex	10	5	0	five terms corrected (universal quantifier सार्विक here, सार्वत्रिक elsewhere; left as a variant)	2026-12-22T21:15Z
+content/incompleteness/representability-in-q/minimization-representable.tex	29	2	2	one meaning fix; two his slips recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T21:15Z
+content/incompleteness/representability-in-q/prim-rec.tex	5	2	1	one grammar fix; one his slip recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T21:15Z
+content/incompleteness/representability-in-q/representability-in-q.tex	13	0	0	title note: his "Representability in $\Th{Q}$" is "$\Th{Q}$ में निरूपणीयता"; matches	2026-12-22T21:15Z
+content/incompleteness/representability-in-q/representable-comp.tex	9	1	2	two his slips recorded; otherwise matches; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T21:15Z
+content/incompleteness/representability-in-q/representing-relations.tex	8	0	0	matches his text	2026-12-22T21:16Z
+content/incompleteness/representability-in-q/sigma1-completeness.tex	28	11	3	ten terms corrected; three his slips recorded (closed term बंद पद, glossary closed संवृत, an edition-wide variant; empty conjunction रिक्त संयोजन); lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T21:16Z
+content/incompleteness/representability-in-q/undecidability.tex	6	0	0	matches his text (conjunction संयोजन, an edition-wide rendering)	2026-12-22T21:17Z
+content/incompleteness/theories-computability/complete-decidable.tex	7	1	0	one term corrected	2026-12-22T21:17Z
+content/incompleteness/theories-computability/computably-axiomatizable.tex	6	0	0	matches his text	2026-12-22T21:17Z
+content/incompleteness/theories-computability/consis-with-q.tex	11	4	0	four terms corrected	2026-12-22T21:17Z
+content/incompleteness/theories-computability/extensions-of-q-not-decidable.tex	10	1	0	one term corrected	2026-12-22T21:17Z
+content/incompleteness/theories-computability/first-incompleteness.tex	6	0	0	matches his text	2026-12-22T21:17Z
+content/incompleteness/theories-computability/inseparability.tex	6	4	1	four terms corrected; one his slip recorded	2026-12-22T21:17Z
+content/incompleteness/theories-computability/interpretability.tex	11	2	1	two terms corrected; one his slip recorded	2026-12-22T21:18Z
+content/incompleteness/theories-computability/introduction.tex	5	1	0	one row (editorial "This section should be rewritten." is kept, translated)	2026-12-22T21:18Z
+content/incompleteness/theories-computability/oconsis-ext-of-q-undec.tex	6	1	0	one term corrected	2026-12-22T21:18Z
+content/incompleteness/theories-computability/q-is-ce.tex	6	0	1	one his slip recorded; otherwise matches	2026-12-22T21:18Z
+content/incompleteness/theories-computability/theories-computability.tex	13	0	0	title note: his "Theories and Computability" is सिद्धांत और संगणनीयता; editorial matches	2026-12-22T21:18Z
+content/intuitionistic-logic/introduction/axiomatic-derivations.tex	9	0	0	matches his text (classical शास्त्रीय here, चिरसम्मत elsewhere: an edition-wide variant)	2026-12-22T21:18Z
+content/intuitionistic-logic/introduction/bhk-interpretation.tex	17	2	1	two terms corrected; one his slip recorded (validity मान्यता and input/output आगत/निर्गत, edition-wide variants)	2026-12-22T21:18Z
+content/intuitionistic-logic/introduction/constructive-reasoning.tex	12	1	0	one grammar fix	2026-12-22T21:18Z
+content/intuitionistic-logic/introduction/introduction.tex	7	0	0	title note: his "Introduction" is परिचय; matches	2026-12-22T21:18Z
+content/intuitionistic-logic/introduction/natural-deduction.tex	30	2	1	two rows; one his slip recorded (natural deduction प्राकृतिक निगमन and classical शास्त्रीय, edition-wide variants)	2026-12-22T21:19Z
+content/intuitionistic-logic/introduction/syntax.tex	14	1	0	one term corrected	2026-12-22T21:19Z
+content/intuitionistic-logic/intuitionistic-logic.tex	6	0	0	title note: his "Intuitionistic Logic" is अंतःप्रज्ञावादी तर्कशास्त्र; matches	2026-12-22T21:19Z
+content/intuitionistic-logic/semantics/introduction.tex	10	2	0	two terms corrected (reflexive स्वपरावर्ती at line 23 and स्वतुल्य at line 36; transitive संक्रमणशील; left as edition-wide variants)	2026-12-22T21:19Z
+content/intuitionistic-logic/semantics/propositions.tex	7	1	0	one term corrected	2026-12-22T21:19Z
+content/intuitionistic-logic/semantics/relational-models.tex	9	0	0	matches his text (validity मान्यता, entailment निष्कर्षण, binary द्विपदी, reflexive स्वपरावर्ती, transitive संक्रमणशील: edition-wide variants)	2026-12-22T21:19Z
+content/intuitionistic-logic/semantics/semantic-notions.tex	10	1	1	one grammar fix; one his slip recorded (valid मान्य, an edition-wide variant)	2026-12-22T21:20Z
+content/intuitionistic-logic/semantics/semantics.tex	4	0	0	title note: his "Semantics" is अर्थविज्ञान; editorial matches	2026-12-22T21:20Z
+content/intuitionistic-logic/semantics/topological-semantics.tex	11	6	0	six rows (absurd असंगत, valid मान्य: edition-wide renderings)	2026-12-22T21:20Z
+content/intuitionistic-logic/soundness-completeness/canonical-model.tex	6	1	0	one term corrected	2026-12-22T21:20Z
+content/intuitionistic-logic/soundness-completeness/completeness-thm.tex	7	1	0	matches his text; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T21:20Z
+content/intuitionistic-logic/soundness-completeness/decidability.tex	7	0	1	one his slip recorded; his "proposition" (प्रतिज्ञप्ति) for the theorem kept	2026-12-22T21:20Z
+content/intuitionistic-logic/soundness-completeness/lindenbaum.tex	18	3	2	one term corrected; two his slips recorded (his "theorem" for the lemma's hypothesis kept as प्रमेय); lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term	2026-12-22T21:21Z
+content/intuitionistic-logic/soundness-completeness/soundness-axd.tex	8	0	2	two his slips recorded; otherwise matches	2026-12-22T21:21Z
+content/intuitionistic-logic/soundness-completeness/soundness-completeness.tex	4	0	0	title note: his "Soundness and Completeness" is सुदृढ़ता और पूर्णता; editorial matches	2026-12-22T21:21Z
+content/intuitionistic-logic/soundness-completeness/soundness-nd.tex	19	0	2	two his slips recorded; otherwise matches	2026-12-22T21:21Z
+content/intuitionistic-logic/soundness-completeness/truth-lemma.tex	6	3	0	matches his text; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term, 1 grammar	2026-12-22T21:21Z
+content/intuitionistic-logic/tableaux/introduction.tex	6	1	1	one term corrected; one his slip recorded	2026-12-22T21:21Z
+content/intuitionistic-logic/tableaux/proofs.tex	4	1	1	one his slip recorded; plain "tableau" टैब्लो → सत्य-वृक्ष (glossary, as the token prints): 1 term row	2026-12-22T21:22Z
+content/intuitionistic-logic/tableaux/rules.tex	12	2	2	one term corrected; two his slips recorded; plain "tableau" टैब्लो → सत्य-वृक्ष (glossary): 1 term row	2026-12-22T21:22Z
+content/intuitionistic-logic/tableaux/soundness.tex	22	1	5	five his slips recorded (modal विधात्मक, an edition-wide rendering); plain "tableau" टैब्लो → सत्य-वृक्ष (glossary): 1 term row	2026-12-22T21:22Z
+content/intuitionistic-logic/tableaux/tableaux.tex	4	2	0	title note: his "Intuitionistic \usetoken{P}{tableau}" kept with the token; editorial matches; plain "tableau(x)" टैब्लो → सत्य-वृक्ष (glossary): 2 term rows	2026-12-22T21:22Z
+content/lambda-calculus/church-rosser/beta-eta-reduction.tex	12	2	1	two grammar fixes; one his slip recorded	2026-12-22T21:22Z
+content/lambda-calculus/church-rosser/beta-reduction.tex	11	1	2	one grammar fix; two his slips recorded	2026-12-22T21:22Z
+content/lambda-calculus/church-rosser/church-rosser.tex	3	0	0	title note: his "The Church--Rosser Property" is चर्च--रॉसर गुण	2026-12-22T21:23Z
+content/lambda-calculus/church-rosser/definitions-and-properties.tex	12	0	0	matches his text ("model of computation" संगणन का मॉडल, the edition's rendering of this non-logical sense; line 24-25 keeps his sentence, which fr records as changed by our PR in its edition)	2026-12-22T21:23Z
+content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex	16	2	3	two grammar fixes; three his slips recorded	2026-12-22T21:23Z
+content/lambda-calculus/church-rosser/parallel-beta-reduction.tex	18	2	2	two grammar fixes; two his slips recorded	2026-12-22T21:23Z
+content/lambda-calculus/introduction/basic-pr-lambda.tex	5	1	1	one term corrected; one his slip recorded ("by our conventions" हमारे नियमों के अनुसार: the chapter renders his notational conventions as संकेत-लिपि के नियम throughout)	2026-12-22T21:23Z
+content/lambda-calculus/introduction/church-rosser.tex	5	0	0	matches his text	2026-12-22T21:23Z
+content/lambda-calculus/introduction/composition.tex	3	1	0	one meaning fix	2026-12-22T21:24Z
+content/lambda-calculus/introduction/computable-lambda.tex	4	1	0	one term corrected (Kleene क्लिनी, an edition-wide spelling variant)	2026-12-22T21:24Z
+content/lambda-calculus/introduction/currying.tex	5	13	1	thirteen term corrections (argument कोणांक); one his slip recorded (करीकरण with the gloss "(Currying)")	2026-12-22T21:24Z
+content/lambda-calculus/introduction/fixed-point-combinator.tex	2	1	0	one term corrected (combinator संयोजक, which the edition also uses for "connective": reported)	2026-12-22T21:25Z
+content/lambda-calculus/introduction/introduction.tex	16	0	0	title note: his "Introduction" is परिचय; editorial matches	2026-12-22T21:25Z
+content/lambda-calculus/introduction/lambda-computable.tex	4	4	0	four term corrections	2026-12-22T21:25Z
+content/lambda-calculus/introduction/lambda-definability.tex	7	3	1	two term corrections, one meaning fix, one his slip recorded	2026-12-22T21:25Z
+content/lambda-calculus/introduction/minimization.tex	6	6	1	five term corrections, one grammar fix, one his slip recorded	2026-12-22T21:25Z
+content/lambda-calculus/introduction/overview.tex	8	2	0	one term correction, one meaning fix (line 53-56 keep his sentence, which fr records as changed by our PR in its edition)	2026-12-22T21:25Z
+content/lambda-calculus/introduction/primitive-recursion.tex	11	5	2	two term corrections; two his slips recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term, 2 grammar	2026-12-22T21:26Z
+content/lambda-calculus/introduction/reduction.tex	6	0	0	matches his text (lines 13-17 keep his "the result of substituting $N$ for~$x$ in~$M$", which fr records as narrowed by our PR in its edition)	2026-12-22T21:26Z
+content/lambda-calculus/introduction/syntax.tex	7	0	0	matches his text ("lowercase/uppercase letters" छोटे/बड़े लैटिन अक्षर: the added "Latin" is needed in Hindi; conventions संकेत-लिपि के नियम)	2026-12-22T21:26Z
+content/lambda-calculus/lambda-calculus.tex	7	0	0	title note: his "The Lambda Calculus" is लैम्ब्डा कलन; editorial matches	2026-12-22T21:26Z
+content/lambda-calculus/lambda-definability/arithmetical-functions.tex	16	10	2	ten term corrections (numeral संख्यांक, argument कोणांक); two his slips recorded (exponentiation घातांक, the edition's word also in computability)	2026-12-22T21:26Z
+content/lambda-calculus/lambda-definability/fixpoints.tex	14	8	3	eight term corrections (fixpoint नियत-बिंदु); three his slips recorded (combinator संयोजक, reported)	2026-12-22T21:27Z
+content/lambda-calculus/lambda-definability/introduction.tex	9	10	1	ten term corrections; one his slip recorded	2026-12-22T21:27Z
+content/lambda-calculus/lambda-definability/lambda-definability.tex	4	0	0	title note: his "Lambda Definability" is लैम्ब्डा-परिभाष्यता; editorial matches	2026-12-22T21:27Z
+content/lambda-calculus/lambda-definability/lambda-definable-recursive.tex	5	4	0	four term corrections; the four passages id and zh record as changed by our PR in their editions keep his text here (Gödel गोडेल)	2026-12-22T21:27Z
+content/lambda-calculus/lambda-definability/lists.tex	7	1	0	one term corrected ("right fold" with its English gloss)	2026-12-22T21:27Z
+content/lambda-calculus/lambda-definability/minimization.tex	7	2	0	two term corrections	2026-12-22T21:27Z
+content/lambda-calculus/lambda-definability/pairs.tex	6	1	0	one term corrected	2026-12-22T21:27Z
+content/lambda-calculus/lambda-definability/partial-recursive-functions.tex	5	1	0	one term corrected	2026-12-22T21:27Z
+content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex	17	3	1	three term corrections; one his slip recorded	2026-12-22T21:28Z
+content/lambda-calculus/lambda-definability/truth-values.tex	8	11	0	ten term corrections and one meaning fix (iff); conjunction संयोजन (an edition-wide variant)	2026-12-22T21:28Z
+content/lambda-calculus/syntax/abbreviated-syntax.tex	5	0	0	matches his text	2026-12-22T21:29Z
+content/lambda-calculus/syntax/alpha.tex	35	5	2	three term corrections, two grammar fixes, two his slips recorded; his stray "we" in "we there is $N'$" (id) is not carried by the Hindi; compatible संगत (also the edition's word for consistent: reported); reflexive परावर्ती (variant); lines 73-74 keep his text, which fr records as changed by our PR in its edition	2026-12-22T21:29Z
+content/lambda-calculus/syntax/beta.tex	16	1	0	one less fix; compatible संगत (reported); reflexive परावर्ती (variant)	2026-12-22T21:29Z
+content/lambda-calculus/syntax/conversion.tex	3	1	1	one term corrected; one his slip recorded	2026-12-22T21:29Z
+content/lambda-calculus/syntax/de-bruijn.tex	12	0	0	matches his text (lines 46-47 keep his "the position of the variable $x$ in $\Gamma$", which fr records as narrowed by our PR in its edition)	2026-12-22T21:29Z
+content/lambda-calculus/syntax/eta.tex	14	2	0	two term corrections; compatible संगत (reported); reflexive/reflexivity परावर्ती/परावर्तिता (variant)	2026-12-22T21:29Z
+content/lambda-calculus/syntax/free-variables.tex	14	4	1	four term corrections; one his slip recorded; combinator संयोजक (reported); lines 31-32 keep his text, which fr records as narrowed by our PR in its edition	2026-12-22T21:29Z
+content/lambda-calculus/syntax/substitution.tex	18	3	5	three term corrections; five his slips recorded	2026-12-22T21:30Z
+content/lambda-calculus/syntax/syntax.tex	12	0	0	title note: his "Syntax" is वाक्यविन्यास	2026-12-22T21:30Z
+content/lambda-calculus/syntax/term-revisited.tex	15	0	1	one his slip recorded; compatible संगत (reported)	2026-12-22T21:30Z
+content/lambda-calculus/syntax/terms.tex	6	0	0	matches his text (conventions नियम, as in the chapter)	2026-12-22T21:30Z
+content/lambda-calculus/syntax/unique-readability.tex	11	0	0	matches his text	2026-12-22T21:30Z
+content/many-valued-logic/infinite-valued-logics/goedel.tex	13	0	1	one his slip recorded (Gödel गोडेल; matrix आव्यूह; truth value सत्य-मूल्य, which the edition also writes सत्य-मान: reported)	2026-12-22T21:31Z
+content/many-valued-logic/infinite-valued-logics/infinite-valued-logics.tex	5	0	0	title note: his "Infinite-valued Logics" is अनंत-मूल्य तर्कशास्त्र	2026-12-22T21:31Z
+content/many-valued-logic/infinite-valued-logics/introduction.tex	4	1	1	one grammar fix; one his slip recorded	2026-12-22T21:31Z
+content/many-valued-logic/infinite-valued-logics/lukasiewicz.tex	12	1	1	one term corrected; one his slip recorded (Kleene क्लिनी)	2026-12-22T21:31Z
+content/many-valued-logic/many-valued-logic.tex	7	0	0	title note: his "Many-valued Logic" is बहुमूल्य तर्कशास्त्र; editorial matches	2026-12-22T21:31Z
+content/many-valued-logic/sequent-calculus/introduction.tex	9	14	2	fourteen term corrections (sequent अनुक्रम, sequent calculus अनुक्रम-कलन, conditional आपादन, biconditional द्विशर्त); two his slips recorded	2026-12-22T21:31Z
+content/many-valued-logic/sequent-calculus/proof-theoretic-notions.tex	19	12	0	eleven term corrections, one grammar fix; lines 58-60 keep his text, which es records as changed by our PR in its edition (validity मान्यता, entailment परिणाम, reflexivity स्वपरावर्तन, transitivity संक्रमणशीलता, antecedent पूर्ववर्ती: variants)	2026-12-22T21:33Z
+content/many-valued-logic/sequent-calculus/propositional-rules.tex	23	2	0	two term corrections (Kleene क्लिनी; Gödel गोडेल)	2026-12-22T21:33Z
+content/many-valued-logic/sequent-calculus/rules-and-proofs.tex	10	16	2	sixteen term corrections (sequent अनुक्रम, sequence क्रम, sequent calculus अनुक्रम-कलन); two his slips recorded	2026-12-22T21:33Z
+content/many-valued-logic/sequent-calculus/sequent-calculus.tex	6	1	0	title corrected to the glossary term	2026-12-22T21:33Z
+content/many-valued-logic/sequent-calculus/structural-rules.tex	6	2	0	two term corrections	2026-12-22T21:33Z
+content/many-valued-logic/syntax-and-semantics/connectives.tex	6	5	0	five term corrections (arity स्थान-संख्या)	2026-12-22T21:33Z
+content/many-valued-logic/syntax-and-semantics/formulas.tex	5	1	0	one grammar fix	2026-12-22T21:34Z
+content/many-valued-logic/syntax-and-semantics/introduction.tex	6	6	0	five grammar fixes (number of the formula and propositional-variable tokens), one meaning fix (entailment अनुगमन, satisfiability संतुष्ट्यता: variants)	2026-12-22T21:34Z
+content/many-valued-logic/syntax-and-semantics/matrices.tex	5	0	0	matches his text (matrix आव्यूह; truth value सत्य-मान)	2026-12-22T21:34Z
+content/many-valued-logic/syntax-and-semantics/semantic-notions.tex	9	4	0	two grammar fixes, two term corrections (satisfiable संतुष्ट्य, entailment अनुगमन: variants)	2026-12-22T21:34Z
+content/many-valued-logic/syntax-and-semantics/sublogics.tex	7	2	0	two term corrections	2026-12-22T21:34Z
+content/many-valued-logic/syntax-and-semantics/syntax-and-semantics.tex	9	0	0	title note: his "Syntax and Semantics" is वाक्यविन्यास और अर्थविज्ञान	2026-12-22T21:34Z
+content/many-valued-logic/syntax-and-semantics/valuations-sat.tex	6	2	0	two grammar fixes	2026-12-22T21:34Z
+content/many-valued-logic/three-valued-logics/goedel.tex	9	0	0	matches his text (line 64-65 "differ for each" तीनों में भिन्न; his sentence kept, which es records as changed by our PR in its edition)	2026-12-22T21:34Z
+content/many-valued-logic/three-valued-logics/introduction.tex	4	0	0	matches his text	2026-12-22T21:34Z
+content/many-valued-logic/three-valued-logics/kleene.tex	15	1	0	one term corrected (Kleene क्लिनी; "in terms of" के पदों में: variants)	2026-12-22T21:34Z
+content/many-valued-logic/three-valued-logics/lukasiewicz.tex	18	5	3	two term corrections, three grammar fixes, three his slips recorded	2026-12-22T21:35Z
+content/many-valued-logic/three-valued-logics/multiple-designation.tex	23	1	4	one grammar fix, four his slips recorded (classical शास्त्रीय beside चिरसम्मत; "hold" मान्य: variants)	2026-12-22T21:36Z
+content/many-valued-logic/three-valued-logics/three-valued-logics.tex	7	0	0	title note: his "Three-valued Logics" is त्रिमूल्य तर्कशास्त्र	2026-12-22T21:36Z
+content/methods/induction/induction-on-N.tex	14	1	1	one term corrected, one his slip recorded (line 98 display has no comma, as his; pattern प्रतिरूप is the everyday word here, not the logical term)	2026-12-22T21:36Z
+content/methods/induction/inductive-definitions.tex	14	2	1	two term corrections, one his slip recorded	2026-12-22T21:36Z
+content/methods/induction/introduction.tex	6	0	0	matches his text	2026-12-22T21:36Z
+content/methods/induction/relations.tex	19	0	1	one his slip recorded (display line 164 has no full stop, as his)	2026-12-22T21:36Z
+content/methods/induction/induction.tex	8	0	0	title note: his "Induction" is आगमन	2026-12-22T21:36Z
+content/methods/induction/strong-induction.tex	6	2	1	two term corrections, one his slip recorded	2026-12-22T21:37Z
+content/methods/induction/structural-induction.tex	11	1	1	one term corrected, one his slip recorded	2026-12-22T21:37Z
+content/methods/methods.tex	5	0	0	title note: his part title "Methods" is विधियाँ; the editorial note matches his text	2026-12-22T21:37Z
+content/methods/proofs/cant-do-it.tex	7	0	0	matches his text	2026-12-22T21:37Z
+content/methods/proofs/example-1.tex	10	0	0	matches his text	2026-12-22T21:37Z
+content/methods/proofs/example-2.tex	5	2	0	one grammar fix, one term corrected (conditional statement सशर्त कथन kept as adjective)	2026-12-22T21:37Z
+content/methods/proofs/inference-patterns.tex	42	5	2	five term corrections (conditional, biconditional), two his slips recorded; his "(iff)" abbreviation has no Hindi counterpart, the edition writes the iff form in full throughout; pattern प्रतिरूप is the everyday word	2026-12-22T21:38Z
+content/methods/proofs/introduction.tex	7	8	0	two term corrections; his "done in English" is rendered "हिंदी में", the language of this edition, kept as a localisation; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 5 term, 1 grammar	2026-12-22T21:38Z
+content/methods/proofs/proof-by-contradiction.tex	18	0	1	one his slip recorded (contradiction विरोधाभास is the glossary term; conditional claim सशर्त दावा kept as adjective)	2026-12-22T21:38Z
+content/methods/proofs/proofs.tex	12	0	0	title note: his "Proofs" is प्रमाण	2026-12-22T21:38Z
+content/methods/proofs/reading-proofs.tex	11	0	0	matches his text	2026-12-22T21:38Z
+content/methods/proofs/resources.tex	7	0	0	matches his text (his links and link texts, without the changes of our PR that fr records)	2026-12-22T21:38Z
+content/methods/proofs/starting-proofs.tex	6	0	0	matches his text	2026-12-22T21:38Z
+content/methods/proofs/using-definitions.tex	13	1	0	one term corrected (definiendum परिभाष्य, definiens परिभाषक)	2026-12-22T21:39Z
+content/model-theory/basics/basics.tex	9	0	0	title note: his "Basics of Model Theory" is प्रतिरूप सिद्धांत की आधारभूत बातें	2026-12-22T21:39Z
+content/model-theory/basics/dlo.tex	7	0	0	matches his text (glossary terms for dense linear order, isomorphic, partial isomorphism, back-and-forth, elementarily equivalent)	2026-12-22T21:39Z
+content/model-theory/basics/isomorphism.tex	10	1	0	one grammar fix (his definable परिभाष्य, the edition's usual word; the Latin name added after ल्योवेनहाइम--स्कोलेम is a transliteration aid; none of the additions our PRs made in es and id is present)	2026-12-22T21:39Z
+content/model-theory/basics/nonstandard-arithmetic.tex	14	27	3	twenty-seven term corrections (model निदर्श to प्रतिरूप, isomorphism समाकृतिकता to समरूपता, automorphism, reduct, transitive), three his slips recorded; irreflexive अस्वपरावर्ती is a reflexive variant, reported; block खंड	2026-12-22T21:40Z
+content/model-theory/basics/overspill.tex	5	1	0	one term corrected ("a model of cardinality~$n$" rendered as a model whose domain has n elements, same meaning; satisfiable संतुष्टनीय: variant)	2026-12-22T21:41Z
+content/model-theory/basics/partial-iso.tex	23	2	4	two term corrections, four his slips recorded (the change our PR made in es at "suffices to show" is not present)	2026-12-22T21:41Z
+content/model-theory/basics/reducts-and-expansions.tex	7	0	0	matches his text (reduct न्यूनीकृत रूप, expansion विस्तार)	2026-12-22T21:42Z
+content/model-theory/basics/substructures.tex	4	2	1	two term corrections, one his slip recorded	2026-12-22T21:42Z
+content/model-theory/basics/theory-of-m.tex	10	0	0	matches his text (the clause our PR added in id is not present)	2026-12-22T21:42Z
+content/model-theory/interpolation/definability.tex	8	0	2	two his slips recorded (entailment तात्पर्य and monotonicity एकदिशता: variants)	2026-12-22T21:42Z
+content/model-theory/interpolation/interpolation-proof.tex	14	1	2	one term corrected, two his slips recorded (satisfiable संतुष्टनीय: variant)	2026-12-22T21:42Z
+content/model-theory/interpolation/interpolation.tex	6	0	0	title note: his "The Interpolation Theorem" is अंतर्वेशन प्रमेय	2026-12-22T21:42Z
+content/model-theory/interpolation/introduction.tex	4	0	0	matches his text	2026-12-22T21:42Z
+content/model-theory/interpolation/separation.tex	9	3	1	three term corrections, one his slip recorded	2026-12-22T21:42Z
+content/model-theory/lindstrom/abstract-logics.tex	7	0	3	three his slips recorded; his "constants" at line 18 kept (our PR reading "symbols", in es, id and zh, is not present); monotonicity एकदिशता: variant	2026-12-22T21:43Z
+content/model-theory/lindstrom/introduction.tex	2	0	0	matches his text (the Latin names added after लिंडस्ट्रॉम and लोवेनहाइम--स्कोलेम are transliteration aids; Downward अवरोही beside अधोमुखी: variant)	2026-12-22T21:43Z
+content/model-theory/lindstrom/lindstrom-proof.tex	11	2	2	one term corrected, two his slips recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T21:43Z
+content/model-theory/lindstrom/lindstrom.tex	6	0	0	title note: his "Lindstr\"om's Theorem" is लिंडस्ट्रॉम का प्रमेय, with the Latin name added	2026-12-22T21:43Z
+content/model-theory/lindstrom/ls-property.tex	12	1	3	one term corrected, three his slips recorded; his "constants" at line 30 kept (our PR readings in es, id and zh are not present)	2026-12-22T21:43Z
+content/model-theory/model-theory.tex	7	2	0	two term corrections in the title note and the editorial (model theory प्रतिरूप सिद्धांत)	2026-12-22T21:43Z
+content/model-theory/models-of-arithmetic/computable-models.tex	10	0	3	three his slips recorded (successor परवर्ती is the glossary word for the successor of a number; displays end without the full stop, as his)	2026-12-22T21:43Z
+content/model-theory/models-of-arithmetic/introduction.tex	4	0	2	two his slips recorded (the quotation marks at lines 34 and 53 are typographic “ ” where the edition elsewhere writes `` ''; the display at line 46 has no comma, as his)	2026-12-22T21:43Z
+content/model-theory/models-of-arithmetic/models-of-arithmetic.tex	8	0	0	title note: his "Models of Arithmetic" is अंकगणित के प्रतिरूप	2026-12-22T21:43Z
+content/model-theory/models-of-arithmetic/models-of-pa.tex	32	5	3	two grammar fixes, one meaning fix, two term corrections (one change over lines 210-211), three his slips recorded (the display at line 107 ends without a full stop, as his)	2026-12-22T21:44Z
+content/model-theory/models-of-arithmetic/models-of-q.tex	11	1	3	one grammar fix, three his slips recorded (the displays end without full stops, as his)	2026-12-22T21:44Z
+content/model-theory/models-of-arithmetic/non-standard-models.tex	11	0	3	three his slips recorded (the displays end without full stops, as his)	2026-12-22T21:44Z
+content/model-theory/models-of-arithmetic/standard-models.tex	15	0	1	one his slip recorded (the displays end without full stops, as his)	2026-12-22T21:45Z
+content/normal-modal-logic/axioms-systems/axioms-systems.tex	3	0	0	title note: his "Axiomatic !!{derivation}s" is अभिगृहीतीय (token) with his token	2026-12-22T21:45Z
+content/normal-modal-logic/axioms-systems/consistency.tex	7	2	1	two term corrections, one his slip recorded	2026-12-22T21:45Z
+content/normal-modal-logic/axioms-systems/derived-rules.tex	22	0	1	one his slip recorded	2026-12-22T21:45Z
+content/normal-modal-logic/axioms-systems/duals.tex	5	0	0	matches his text	2026-12-22T21:45Z
+content/normal-modal-logic/axioms-systems/introduction.tex	9	1	0	one less fix (valid मान्य: variant; the change our PR made in es at "based on the frame" is not present)	2026-12-22T21:45Z
+content/normal-modal-logic/axioms-systems/logics-proofs.tex	10	0	0	matches his text	2026-12-22T21:46Z
+content/normal-modal-logic/axioms-systems/more-proofs-in-K.tex	12	0	0	matches his text	2026-12-22T21:46Z
+content/normal-modal-logic/axioms-systems/normal-logics.tex	16	3	2	one term fix, one grammar fix, one less fix, two his slips recorded	2026-12-22T21:46Z
+content/normal-modal-logic/axioms-systems/proofs-in-K.tex	12	0	0	matches his text	2026-12-22T21:46Z
+content/normal-modal-logic/axioms-systems/proofs-modal-systems.tex	10	1	0	one term fix	2026-12-22T21:47Z
+content/normal-modal-logic/axioms-systems/provability-from-set.tex	4	2	0	two term fixes (the display ends with his full stop)	2026-12-22T21:47Z
+content/normal-modal-logic/axioms-systems/provability-properties.tex	5	0	0	matches his text (reflexivity स्वपरावर्तन and monotonicity एकदिष्टता: edition variants)	2026-12-22T21:47Z
+content/normal-modal-logic/axioms-systems/soundness.tex	5	0	1	one his slip recorded	2026-12-22T21:47Z
+content/normal-modal-logic/axioms-systems/systems-distinct.tex	16	0	2	two his slips recorded	2026-12-22T21:47Z
+content/normal-modal-logic/completeness/canonical-models.tex	4	0	0	matches his text (valuation मूल्यांकन for the modal V: the chapter's word)	2026-12-22T21:47Z
+content/normal-modal-logic/completeness/complete-consistent-sets.tex	17	1	1	one term fix, one his slip recorded	2026-12-22T21:47Z
+content/normal-modal-logic/completeness/completeness-K.tex	11	2	0	matches his text; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term	2026-12-22T21:47Z
+content/normal-modal-logic/completeness/completeness.tex	3	0	0	title note: his "Completeness and Canonical Models" is पूर्णता और विहित प्रतिरूप	2026-12-22T21:48Z
+content/normal-modal-logic/completeness/frame-completeness.tex	19	4	0	two term fixes (the additions our PRs made in fr are not present here); lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term	2026-12-22T21:48Z
+content/normal-modal-logic/completeness/introduction.tex	7	0	1	one his slip recorded (the local-satisfaction wording our PRs had put into es is not present)	2026-12-22T21:48Z
+content/normal-modal-logic/completeness/lindenbaums-lemma.tex	12	9	1	two term fixes, one his slip recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 5 term, 2 grammar	2026-12-22T21:48Z
+content/normal-modal-logic/completeness/modalities-ccs.tex	27	5	2	three term fixes, two his slips recorded; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term	2026-12-22T21:48Z
+content/normal-modal-logic/completeness/truth-lemma.tex	17	2	0	matches his text; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term	2026-12-22T21:48Z
+content/normal-modal-logic/filtrations/S5-decidable.tex	5	0	1	one his slip recorded	2026-12-22T21:48Z
+content/normal-modal-logic/filtrations/S5-fmp.tex	12	0	0	matches his text	2026-12-22T21:48Z
+content/normal-modal-logic/filtrations/euclidean-filtrations.tex	9	0	3	three his slips recorded (the arrow is singular, as his; the plural our PR put into es is not present)	2026-12-22T21:49Z
+content/normal-modal-logic/filtrations/examples-of-filtrations.tex	23	0	3	three his slips recorded	2026-12-22T21:49Z
+content/normal-modal-logic/filtrations/filtrations-def.tex	19	0	0	matches his text	2026-12-22T21:49Z
+content/normal-modal-logic/filtrations/filtrations.tex	3	0	0	title note: his "Filtrations and Decidability" is निस्यंदन और निर्णेयता	2026-12-22T21:49Z
+content/normal-modal-logic/filtrations/finite.tex	5	1	0	one meaning fix	2026-12-22T21:50Z
+content/normal-modal-logic/filtrations/introduction.tex	9	1	3	one grammar fix, three his slips recorded ("models", as his; the "valuations" our PR put into fr is not present)	2026-12-22T21:50Z
+content/normal-modal-logic/filtrations/more-filtrations.tex	8	0	1	one his slip recorded	2026-12-22T21:50Z
+content/normal-modal-logic/filtrations/preliminaries.tex	10	0	1	one his slip recorded (the definition of the finite model property is his; the change our PR made in fr is not present)	2026-12-22T21:50Z
+content/normal-modal-logic/frame-definability/definability.tex	16	0	1	one his slip recorded	2026-12-22T21:50Z
+content/normal-modal-logic/frame-definability/equivalence-S5.tex	14	0	0	matches his text	2026-12-22T21:50Z
+content/normal-modal-logic/frame-definability/first-order-definability.tex	8	1	1	one more fix (a full stop inside his display), one his slip recorded	2026-12-22T21:51Z
+content/normal-modal-logic/frame-definability/frame-definability.tex	3	0	0	title note: his "Frame Definability" is फ़्रेम-परिभाष्यता	2026-12-22T21:51Z
+content/normal-modal-logic/frame-definability/frames.tex	8	0	0	matches his text (the paragraph our PR had changed in fr is his here)	2026-12-22T21:51Z
+content/normal-modal-logic/frame-definability/introduction.tex	7	2	1	two meaning fixes (non-reflexive vs irreflexive), one his slip recorded	2026-12-22T21:51Z
+content/normal-modal-logic/frame-definability/properties-accessibility.tex	15	0	2	two his slips recorded	2026-12-22T21:51Z
+content/normal-modal-logic/frame-definability/second-order-definability.tex	15	3	2	three term fixes (domain प्रांत), two his slips recorded (the displays end without full stops, as his)	2026-12-22T21:51Z
+content/normal-modal-logic/normal-modal-logic.tex	10	0	0	title note: his part "Normal Modal Logics" is सामान्य मोडल तर्कशास्त्र; his editorial matches	2026-12-22T21:52Z
+content/normal-modal-logic/sequent-calculus/introduction.tex	4	3	0	three term fixes (sequent calculus); हाइपरसीक्वेंट for "hypersequent" left, no glossary term	2026-12-22T21:52Z
+content/normal-modal-logic/sequent-calculus/more-rules.tex	13	8	5	eight term fixes (sequent अनुक्रम, sequent calculus अनुक्रम-कलन), five his slips recorded	2026-12-22T21:52Z
+content/normal-modal-logic/sequent-calculus/proofs-in-K.tex	8	4	2	four term fixes (sequent), two his slips recorded	2026-12-22T21:53Z
+content/normal-modal-logic/sequent-calculus/rules-for-K.tex	6	5	0	five term fixes (sequent अनुक्रम; sequence क्रम); "at most one", as his (the "exactly one" our PR put into es is not present)	2026-12-22T21:53Z
+content/normal-modal-logic/sequent-calculus/sequent-calculus.tex	3	2	0	two term fixes (title and editorial)	2026-12-22T21:53Z
+content/normal-modal-logic/syntax-and-semantics/entailment.tex	9	1	1	one less fix, one his slip recorded (entailment परिणाम: the chapter's word)	2026-12-22T21:53Z
+content/normal-modal-logic/syntax-and-semantics/introduction.tex	9	0	1	one his slip recorded (material conditional भौतिक सशर्त, as in counterfactuals; प्रक्षेत्र at line 69 is "fields", not a structure's domain)	2026-12-22T21:53Z
+content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex	26	2	1	two grammar fixes (the feminine plural of the formula token), one his slip recorded	2026-12-22T21:54Z
+content/normal-modal-logic/syntax-and-semantics/modal-validity.tex	9	0	0	matches his text	2026-12-22T21:54Z
+content/normal-modal-logic/syntax-and-semantics/normal-modal-logics.tex	7	1	0	one more fix (punctuation added inside his display)	2026-12-22T21:54Z
+content/normal-modal-logic/syntax-and-semantics/relational-models.tex	6	2	0	node संधि-बिंदु (twice); otherwise matches his text	2026-12-22T21:54Z
+content/normal-modal-logic/syntax-and-semantics/schemas.tex	21	1	1	one term fix, one his slip recorded	2026-12-22T21:54Z
+content/normal-modal-logic/syntax-and-semantics/substitution.tex	5	0	2	two his slips recorded	2026-12-22T21:54Z
+content/normal-modal-logic/syntax-and-semantics/syntax-and-semantics.tex	3	0	0	title note: his "Syntax and Semantics" is वाक्यविन्यास और अर्थविज्ञान	2026-12-22T21:54Z
+content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex	8	1	2	one term fix, two his slips recorded	2026-12-22T21:54Z
+content/normal-modal-logic/syntax-and-semantics/truth-at-w.tex	11	2	1	two term fixes (iff), one his slip recorded	2026-12-22T21:55Z
+content/normal-modal-logic/syntax-and-semantics/truth-in-model.tex	9	0	0	matches his text	2026-12-22T21:55Z
+content/normal-modal-logic/tableaux/completeness.tex	21	2	9	nine his slips recorded (satisfiable संतोषणीय, a variant); plain "tableau" टैब्लो → सत्य-वृक्ष (glossary): 2 term rows	2026-12-22T22:08Z
+content/normal-modal-logic/tableaux/countermodels.tex	5	5	4	four his slips recorded (checkmark सही-चिह्न; decision procedure निर्णय प्रक्रिया); plain "tableau" टैब्लो → सत्य-वृक्ष (glossary): 5 term rows	2026-12-22T22:08Z
+content/normal-modal-logic/tableaux/introduction.tex	5	2	0	one meaning fix (non-empty); assumption मान्यता as in the glossary; plain "tableau" टैब्लो → सत्य-वृक्ष (glossary): 1 term row	2026-12-22T22:09Z
+content/normal-modal-logic/tableaux/more-rules.tex	8	1	1	one his slip recorded (serial सीरियल, transitive संक्रमणशील: variants); plain "tableau" टैब्लो → सत्य-वृक्ष (glossary): 1 term row	2026-12-22T22:09Z
+content/normal-modal-logic/tableaux/more-soundness.tex	19	0	2	two his slips recorded	2026-12-22T22:09Z
+content/normal-modal-logic/tableaux/proofs-in-K.tex	6	2	0	matches his text; plain "tableau" टैब्लो → सत्य-वृक्ष (glossary): 2 term rows	2026-12-22T22:10Z
+content/normal-modal-logic/tableaux/rules-for-K.tex	13	2	3	three his slips recorded (closure condition संवृत्ति-शर्त); plain "tableau" टैब्लो → सत्य-वृक्ष (glossary): 2 term rows	2026-12-22T22:10Z
+content/normal-modal-logic/tableaux/simple-S5.tex	5	1	0	matches his text; plain "tableau" टैब्लो → सत्य-वृक्ष (glossary): 1 term row	2026-12-22T22:10Z
+content/normal-modal-logic/tableaux/soundness.tex	24	2	4	four his slips recorded (premise आधार-वाक्य); plain "tableau" टैब्लो → सत्य-वृक्ष (glossary): 2 term rows	2026-12-22T22:11Z
+content/normal-modal-logic/tableaux/tableaux.tex	4	2	0	title note: his "Modal \usetoken{P}{tableau}" is मोडल \usetoken{P}{tableau}; the editorial note matches his; plain "tableau" टैब्लो → सत्य-वृक्ष (glossary): 2 term rows	2026-12-22T22:11Z
+content/open-logic-about.tex	4	0	0	title note: his "About the Open Logic Project" is ओपन लॉजिक प्रोजेक्ट के बारे में; the text matches his	2026-12-22T22:11Z
+content/proof-theory/cut-elimination/ce-largest.tex	20	6	3	three term fixes (instance, lemma twice), three his slips recorded (cut कट, rank कोटि); lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 2 term, 1 grammar	2026-12-22T22:12Z
+content/proof-theory/cut-elimination/ce-topmost.tex	37	2	9	one meaning fix, nine his slips recorded (permuting क्रम-विनिमय, weakening दुर्बलीकरण, contraction संकुचन, eigenvariable आइगेनचर); lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 grammar	2026-12-22T22:13Z
+content/proof-theory/cut-elimination/cut-elimination.tex	3	0	0	title note: his "Cut Elimination" is कट-विलोपन	2026-12-22T22:13Z
+content/proof-theory/cut-elimination/interpolation.tex	33	26	3	thirteen term fixes (lemma, model theory प्रतिरूप सिद्धांत, finite परिमित), one less, three his slips; displays carry none of our added periods or commas; iff तभी और केवल तभी जब at 471, 478; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 11 term	2026-12-22T22:15Z
+content/proof-theory/cut-elimination/introduction.tex	9	9	2	one less, four term fixes (lemma, model-theoretic प्रतिरूप-सैद्धांतिक), two his slips; Herbrand' (his misprint) rendered हेरब्रांड प्रमेय; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 4 term	2026-12-22T22:16Z
+content/proof-theory/cut-elimination/intuitionistic.tex	1	0	3	three his slips; the sentence his display leaves without a verb ("The !!{proof} ending in \Cut, [display] Both its cut rank ...") is joined by जिसकी, which keeps his meaning	2026-12-22T22:16Z
+content/proof-theory/cut-elimination/midsequent.tex	17	0	2	two his slips; the order of a quantifier inference is कोटि here (as in प्रथम-कोटि), not the glossary's क्रम for order relations; Herbrand disjunction हेरब्रांड विकल्प; the period inside his display "!A(t_n).\]" goes after the verb है in the Hindi sentence	2026-12-22T22:17Z
+content/proof-theory/natural-deduction/grafting.tex	11	0	3	three his slips; grafting कलमबंदी, undischarged अमुक्त	2026-12-22T22:17Z
+content/proof-theory/natural-deduction/introduction.tex	10	6	1	six term fixes (conditional आपादन; intuitionistic अंतःप्रज्ञावादी, the edition's word, for अंतर्ज्ञानवादी), one his slip; his "complete set ... is not complete" kept as पूरा समुच्चय ... पूर्ण नहीं; classical is शास्त्रीय here (चिरसम्मत in other files), a variant left as it is	2026-12-22T22:17Z
+content/proof-theory/natural-deduction/natural-deduction.tex	3	0	0	title note: his "Natural Deduction" is प्राकृतिक निगमन	2026-12-22T22:17Z
+content/proof-theory/natural-deduction/quantifiers.tex	12	0	2	two his slips; HI adds क्रमशः (respectively) at 107, which his pairing implies; clean स्वच्छ, dirty मलिन	2026-12-22T22:18Z
+content/proof-theory/natural-deduction/rules-N1.tex	1	0	1	caption matches his text; one his imprecision recorded	2026-12-22T22:18Z
+content/proof-theory/natural-deduction/rules-N2.tex	1	0	0	caption matches his text	2026-12-22T22:18Z
+content/proof-theory/natural-deduction/rules-proofs.tex	16	1	6	one term fix (conditional आपादन), six his slips; major मुख्य, minor गौण, discharge label मुक्तिकरण चिह्न	2026-12-22T22:18Z
+content/proof-theory/natural-deduction/sequents.tex	15	0	2	two his slips; his "We discuss just a one case" rendered as the intended sentence; the context प्रसंग	2026-12-22T22:19Z
+content/proof-theory/natural-deduction/translation-G2i.tex	8	0	11	eleven his slips; corresponds अनुरूप, multiset बहुसमुच्चय, multiplicity बहुलता, relabel पुनः चिह्नित	2026-12-22T22:19Z
+content/proof-theory/natural-deduction/translation-N2i.tex	6	0	3	three his slips	2026-12-22T22:20Z
+content/proof-theory/normalization/introduction.tex	5	1	2	one term fix (conditional आपादन), two his slips; detour चक्कर, normalization प्रसामान्यीकरण; intuitionistic is अंतःप्रज्ञात्मक here, a variant of the edition's अंतःप्रज्ञावादी	2026-12-22T22:20Z
+content/proof-theory/normalization/normalization-thm.tex	9	0	0	matches his text; iff तभी और केवल तभी जब at 14; the induction on cut rank and length as his (no added lexicographic order)	2026-12-22T22:20Z
+content/proof-theory/normalization/normalization.tex	3	0	0	title note: his "Normalization" is प्रसामान्यीकरण	2026-12-22T22:21Z
+content/proof-theory/normalization/permutations.tex	13	3	1	two meaning rows (one change over two lines), one grammar fix, one his slip; permutation conversion क्रम-विनिमय रूपांतरण; the longtable displays match his	2026-12-22T22:21Z
+content/proof-theory/normalization/reductions.tex	10	0	2	two his slips; reduction conversion अपचयन रूपांतरण, detour conversion चक्कर रूपांतरण, rightmost सबसे दाहिने; "as usual" is rendered सामान्यतः	2026-12-22T22:21Z
+content/proof-theory/normalization/segments.tex	8	3	1	three term fixes (sequence क्रम, not the sequent word अनुक्रम), one his slip; segment खंड, detour चक्कर	2026-12-22T22:21Z
+content/proof-theory/normalization/translations.tex	20	0	8	eight his slips; main branch मुख्य शाखा	2026-12-22T22:21Z
+content/proof-theory/proof-search/completeness.tex	24	8	3	seven term fixes (sound सुदृढ़, soundness सुदृढ़ता, finitely परिमित, lemma, model प्रतिरूप, node संधि-बिंदु), three his slips; iff at 65 and 84; valid is वैध here (a variant); failure branch विफलता शाखा; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T22:22Z
+content/proof-theory/proof-search/introduction.tex	10	7	0	seven term fixes (finite परिमित, sequence क्रम, sound सुदृढ़); his spelling slips (diferent, precedure, chose, obvioulsy) and "solves the proof search methods" rendered as intended; fool-proof अचूक	2026-12-22T22:22Z
+content/proof-theory/proof-search/proof-search.tex	3	0	0	title note: his "Proof Search" is प्रमाण की खोज	2026-12-22T22:22Z
+content/proof-theory/proof-search/rules-Tc.tex	1	0	0	caption matches his text	2026-12-22T22:22Z
+content/proof-theory/proof-search/search-algorithm.tex	17	0	0	matches his text; fairness निष्पक्षता, maximal index अधिकतम सूचकांक; different formulas (not formula occurrences) as his	2026-12-22T22:22Z
+content/proof-theory/proof-search/tableaux.tex	14	30	0	thirty term fixes: tableau सत्य-वृक्ष for सार्थक वृक्ष (found only here), node संधि-बिंदु for आसंधि, model प्रतिरूप, finite परिमित; semantic tableaux अर्थविज्ञानपरक सारणी, truth trees सत्य-वृक्ष; checkmarks सही के चिह्न	2026-12-22T22:24Z
+content/proof-theory/proof-theory.tex	4	0	0	title note: his "Proof Theory" is प्रमाण सिद्धांत; editorial note matches	2026-12-22T22:24Z
+content/proof-theory/propositions-as-types/introduction.tex	9	3	2	three term fixes (sequence क्रम), two his slips; model of computation निदर्श left (not the model-theory sense); function argument तर्क at 31, 32, 36 (open, with the computability places); his "can be computated" rendered as intended; his tabular {c c c} kept	2026-12-22T22:24Z
+content/proof-theory/propositions-as-types/normalization.tex	19	5	5	five term rows (iff over two lines; reduction sequence अपचयन क्रम), five his slips; redex अपचय्य, reductum अपचयफल, confluent संगमशील; lemma is प्रमेयिका at 144 and in "Newman's Lemma" (the term decided on 23 Dec)	2026-12-22T22:25Z
+content/proof-theory/propositions-as-types/proof-terms.tex	10	0	3	three his slips; constructor रचयिता, destructor विघटक; function-symbol arguments are तर्क at 30 and 51 (open, with the computability places)	2026-12-22T22:25Z
+content/proof-theory/propositions-as-types/proofs-to-terms.tex	6	0	0	matches his text; witnesses साक्षी	2026-12-22T22:25Z
+content/proof-theory/propositions-as-types/propositions-as-types.tex	4	0	0	title note: his "Propositions as Types" is प्रकारों के रूप में प्रतिज्ञप्तियाँ; editorial note matches	2026-12-22T22:25Z
+content/proof-theory/propositions-as-types/reduction.tex	10	1	4	one term fix (sequence क्रम), four his slips; detour चक्कर, cancel out निरस्त, beta reduction बीटा-अपचयन	2026-12-22T22:25Z
+content/proof-theory/propositions-as-types/rules-tN2.tex	1	0	0	caption and headings match his text	2026-12-22T22:26Z
+content/proof-theory/propositions-as-types/rules-tN3.tex	1	0	0	caption and headings match his text (type assignment system प्रकार-निर्धारण प्रणाली)	2026-12-22T22:26Z
+content/proof-theory/propositions-as-types/terms-to-proofs.tex	4	0	0	matches his text; his N2i and tN2i (not the propositional names) kept	2026-12-22T22:26Z
+content/proof-theory/propositions-as-types/sequent-natural-deduction.tex	11	0	3	three his slips; undischarged मुक्त न की गई	2026-12-22T22:26Z
+content/proof-theory/propositions-as-types/type-preservation.tex	9	0	0	matches his text; his "carefuly" and mixed construction rendered as intended; progress प्रगति, well-typed सुप्रकारित	2026-12-22T22:26Z
+content/proof-theory/propositions-as-types/types.tex	13	0	0	matches his text; iff at 32; model of computation निदर्श left (not the model-theory sense); disjoint union असंयुक्त सम्मिलन	2026-12-22T22:26Z
+content/proof-theory/sequent-calculus/admissible-derivable.tex	20	24	3	twenty-four term fixes (derivable व्युत्पन्न, axiom अभिगृहीत, inference अनुमान, sound सुदृढ़), three his slips; this chapter's translator used अभिगृहीति, निगमन (and निगमन नियम) where the glossary and the other proof-theory chapters have अभिगृहीत, अनुमान (अनुमान-नियम); left conjunct वाम संयोज्य	2026-12-22T22:27Z
+content/proof-theory/sequent-calculus/interpretation-rules.tex	10	15	1	sixteen term fixes (iff, including the variant तब और केवल तब, which occurs only in this file; sound सुदृढ़; axiom अभिगृहीत), one his slip; अंतःप्रज्ञात्मक left as a variant; conjunctive normal form संयोजक प्रसामान्य रूप left (only occurrence)	2026-12-22T22:28Z
+content/proof-theory/sequent-calculus/introduction.tex	14	15	2	sixteen term fixes (sequence क्रम, finite परिमित, iff, union सम्मिलन, axiom अभिगृहीत, inference rule अनुमान-नियम, sound सुदृढ़, model theory प्रतिरूप सिद्धांत), two his slips; multiset बहुसमुच्चय, multiplicity बहुलता	2026-12-22T22:29Z
+content/proof-theory/sequent-calculus/invertibility.tex	25	17	2	sixteen term fixes (axiom अभिगृहीत, inference अनुमान), two his slips; invertible प्रतिलोम्य; inversion lemma प्रतिलोमन प्रमेयिका (the term decided on 23 Dec); his "occuring" rendered as intended; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 grammar	2026-12-22T22:30Z
+content/proof-theory/sequent-calculus/proof-examples.tex	22	14	9	fourteen term fixes (axiom अभिगृहीत, inference अनुमान), nine his slips; depth गहराई, schematic योजनाबद्ध	2026-12-22T22:30Z
+content/proof-theory/sequent-calculus/quantifiers.tex	10	21	1	twenty-one term fixes (inference अनुमान, axiom अभिगृहीत, proposition प्रतिज्ञप्ति), one his slip; eigenvariable आइगेनचर, regular नियमित, clean/dirty स्वच्छ/अस्वच्छ	2026-12-22T22:31Z
+content/proof-theory/sequent-calculus/rules-G1c.tex	1	1	0	one term fix (axiom अभिगृहीत); caption matches his	2026-12-22T22:32Z
+content/proof-theory/sequent-calculus/rules-G2c.tex	1	1	0	one term fix (axiom अभिगृहीत); caption matches his	2026-12-22T22:32Z
+content/proof-theory/sequent-calculus/rules-G1i.tex	1	2	1	two term fixes (axiom अभिगृहीत), one his slip; his "a multisets" rendered as intended	2026-12-22T22:32Z
+content/proof-theory/sequent-calculus/rules-G3c.tex	1	2	0	two term fixes (axiom अभिगृहीत); caption matches his	2026-12-22T22:32Z
+content/proof-theory/sequent-calculus/rules-G3i.tex	1	3	2	three term fixes (axiom अभिगृहीत), two his slips; his "a multisets" rendered as intended	2026-12-22T22:32Z
+content/proof-theory/sequent-calculus/rules-LK.tex	1	2	0	two term fixes (axiom अभिगृहीत, sequence क्रम); caption matches his	2026-12-22T22:32Z
+content/proof-theory/sequent-calculus/rules-mG3i.tex	1	3	3	three term fixes (axiom अभिगृहीत), three his slips; multi-conclusion बहु-निष्कर्ष	2026-12-22T22:33Z
+content/proof-theory/sequent-calculus/rules-proofs.tex	13	21	3	twenty term fixes (inference अनुमान, inference rule अनुमान-नियम, axiom अभिगृहीत, finite परिमित, node संधि-बिंदु), three his slips; his "consists of" and "and$S_2$" rendered as intended	2026-12-22T22:33Z
+content/proof-theory/sequent-calculus/sequent-calculus.tex	3	0	0	title note: his "The Sequent Calculus" is अनुक्रम कलन	2026-12-22T22:33Z
+content/proof-theory/sequent-calculus/translations.tex	9	7	1	seven term fixes (sound सुदृढ़, soundness सुदृढ़ता, axiom अभिगृहीत, derivable व्युत्पन्न), one his slip; his "using purely proof-theoretically" and "no also" rendered as intended	2026-12-22T22:33Z
+content/propositional-logic/propositional-logic.tex	13	0	0	title and editorial match his text (classical शास्त्रीय, first-order प्रथम-क्रम: edition-wide variants)	2026-12-22T22:33Z
+content/propositional-logic/syntax-and-semantics/completeness.tex	14	1	0	matches his text; sequence अनुक्रम outside proof theory; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T22:34Z
+content/propositional-logic/syntax-and-semantics/formation-sequences.tex	13	0	3	three his slips; formation sequence निर्माण अनुक्रम; atomic परमाणु here (परमाण्विक elsewhere; no glossary entry)	2026-12-22T22:34Z
+content/propositional-logic/syntax-and-semantics/formulas.tex	31	2	0	one meaning fix ("(material) equivalence"), one term fix (concatenation संलग्नन); atomic परमाणु/परमाण्विक both used; the "।}." double stop in the defined-symbol clauses is left, as in the first-order chapter	2026-12-22T22:34Z
+content/propositional-logic/syntax-and-semantics/introduction.tex	6	2	0	one meaning fix (material conditional), one term fix (satisfiable); entailment तार्किक परिणाम and tautology पुनरुक्ति left	2026-12-22T22:35Z
+content/propositional-logic/syntax-and-semantics/preliminaries.tex	20	0	0	matches his text; parsing वाक्यविन्यास-विश्लेषण, uniform substitution एकसमान प्रतिस्थापन; atomic परमाणु (variant)	2026-12-22T22:35Z
+content/propositional-logic/syntax-and-semantics/semantic-notions.tex	14	0	0	matches his text; contingent आपातिक, monotonicity एकदिष्टता, transitivity संक्रामकता	2026-12-22T22:35Z
+content/propositional-logic/syntax-and-semantics/soundness.tex	5	3	1	three term fixes (soundness सुदृढ़ता, modus ponens spelling), one his slip	2026-12-22T22:35Z
+content/propositional-logic/syntax-and-semantics/syntax-and-semantics.tex	9	0	0	title and editorial match his text	2026-12-22T22:35Z
+content/propositional-logic/syntax-and-semantics/valuations-sat.tex	19	0	0	matches his text; iff throughout; evaluation function मूल्य-फलन, local determination स्थानीय निर्धारण	2026-12-22T22:35Z
+content/reference/fraktur-alphabet/fraktur-alphabet.tex	2	0	0	title note: his "The Fraktur Alphabet" is फ़्राक्टूर वर्णमाला; table unchanged	2026-12-22T22:35Z
+content/reference/greek-alphabet/greek-alphabet.tex	2	0	0	title note: his "The Greek Alphabet" is यूनानी वर्णमाला; the letter names are transliterated, symbols unchanged	2026-12-22T22:35Z
+content/reference/reference.tex	5	0	0	title and editorial match his text	2026-12-22T22:35Z
+content/second-order-logic/metatheory/compactness.tex	7	0	1	one his slip; finitely satisfiable परिमिततः संतुष्ट्य, entailment अनुगमन (edition variant), "immediate corollary" तात्कालिक उपप्रमेय (the corollary caption's word)	2026-12-22T22:36Z
+content/second-order-logic/metatheory/introduction.tex	4	2	0	two term fixes (model प्रतिरूप); sound सुदृढ़ already	2026-12-22T22:36Z
+content/second-order-logic/metatheory/loewenheim-skolem.tex	7	9	0	nine term fixes (model प्रतिरूप; this chapter's translator used मॉडल); Downward/Upward अवरोही/आरोही	2026-12-22T22:36Z
+content/second-order-logic/metatheory/metatheory.tex	7	0	0	title note: his "Metatheory of Second-order Logic" is द्वितीय-कोटि तर्कशास्त्र का अधिसिद्धांत	2026-12-22T22:36Z
+content/second-order-logic/metatheory/second-order-arithmetic.tex	15	6	2	six term fixes (model प्रतिरूप; conditional आपादन), two his slips; "pattern" stays प्रतिरूप as elsewhere in the edition; the display of $!B(x,Y)$ keeps his missing full stop	2026-12-22T22:36Z
+content/second-order-logic/metatheory/undecidability-and-axiomatizability.tex	6	0	1	one his slip; iff throughout; axiomatizable अभिगृहीतीकरणीय	2026-12-22T22:36Z
+content/second-order-logic/second-order-logic.tex	6	0	0	title and editorial match his text	2026-12-22T22:37Z
+content/second-order-logic/sol-and-set-theory/cardinalities.tex	7	3	3	three term fixes (cardinality कार्डिनलता twice; countable गणनीय, not the c.e. word परिगणनीय), three his slips; title "Cardinalities of Sets" rendered as समुच्चयों के आकार (sizes), kept; aleph-nought अलेफ़-नॉट	2026-12-22T22:37Z
+content/second-order-logic/sol-and-set-theory/comparing-sets.tex	12	1	0	one grammar fix (token form); iff throughout; equinumerous समसंख्यक	2026-12-22T22:37Z
+content/second-order-logic/sol-and-set-theory/introduction.tex	3	1	0	one term fix (union सम्मिलन); intersection सर्वनिष्ठ	2026-12-22T22:37Z
+content/second-order-logic/sol-and-set-theory/power-of-continuum.tex	17	3	2	three term fixes (cardinality कार्डिनलता twice; countable गणनीय, not the c.e. word परिगणनीय), two his slips; codes कूटित करता है; arguments of relation variables तर्क (line 25, open item with the computability places); his "ruled out be" not carried	2026-12-22T22:37Z
+content/second-order-logic/sol-and-set-theory/sol-and-set-theory.tex	7	0	0	title and editorial match his text (his "section" kept as खंड)	2026-12-22T22:37Z
+content/second-order-logic/syntax-and-semantics/expressive-power.tex	7	0	0	matches his text; transitive closure संक्रामक संवरण; definable परिभाषणीय	2026-12-22T22:38Z
+content/second-order-logic/syntax-and-semantics/inf-count.tex	10	1	1	one term fix (conditional आपादन), one his slip; Dedekind infinite (डेडेकिंड) अनंत	2026-12-22T22:38Z
+content/second-order-logic/syntax-and-semantics/introduction.tex	4	0	0	matches his text; standard semantics मानक अर्थविज्ञान	2026-12-22T22:38Z
+content/second-order-logic/syntax-and-semantics/language-of-sol.tex	5	0	0	matches his text; his "!!{denumerable}s set" rendered as intended; this file has द्वितीय-क्रम/प्रथम-क्रम where the rest of the chapter has द्वितीय-कोटि/प्रथम-कोटि (no glossary entry; first-order is split edition-wide)	2026-12-22T22:38Z
+content/second-order-logic/syntax-and-semantics/satisfaction.tex	19	0	0	matches his text; variable assignment चर-नियतन, x-variant x-परिवर्ती	2026-12-22T22:38Z
+content/second-order-logic/syntax-and-semantics/semantic-notions.tex	5	0	0	matches his text; validity वैधता, entailment अनुगमन, satisfiability संतुष्ट्यता (edition variants)	2026-12-22T22:38Z
+content/second-order-logic/syntax-and-semantics/syntax-and-semantics.tex	9	0	0	title and editorial match his text (his "SOL" spelled out as द्वितीय-कोटि तर्कशास्त्र)	2026-12-22T22:38Z
+content/set-theory/card-arithmetic/card-arithmetic.tex	3	0	0	title note: his "Cardinal Arithmetic" is कार्डिनल अंकगणित	2026-12-22T22:38Z
+content/second-order-logic/syntax-and-semantics/terms-formulas.tex	14	1	0	one term fix (arity स्थान-संख्या); his "!!{denumerable}s set" rendered as intended; metavariable अधिचर	2026-12-22T22:39Z
+content/set-theory/card-arithmetic/ch.tex	22	0	3	three his slips; transfinite परिमितेतर, cofinality सह-अंतिमता, instance दृष्टांत	2026-12-22T22:39Z
+content/set-theory/card-arithmetic/expotough.tex	14	0	1	one his slip; "familiar pattern" परिचित प्रतिरूप (the edition's word for pattern)	2026-12-22T22:39Z
+content/set-theory/card-arithmetic/fix.tex	19	0	1	one his slip; fixed point नियत बिंदु; Boolos quotations rendered, citations kept	2026-12-22T22:39Z
+content/set-theory/card-arithmetic/opps.tex	23	0	0	matches his text; disjoint sum असंयुक्त योग, commutative/associative क्रमविनिमेय/साहचर्यात्मक	2026-12-22T22:39Z
+content/set-theory/card-arithmetic/simp.tex	16	1	0	matches his text (his "induction hypothesis" and "Just let f induce" kept); canonical ordering विहित क्रम; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T22:39Z
+content/set-theory/cardinals/cardinals.tex	3	0	0	title note: his "Cardinals" is कार्डिनल	2026-12-22T22:39Z
+content/set-theory/cardinals/cardsasords.tex	11	2	0	one meaning fix, one term fix (isomorphic समरूपी); well-ordered सुव्यवस्थित (edition-wide set-theory word; glossary सुक्रमित), equinumerosity समसंख्यता, Trichotomy त्रिविभाजन	2026-12-22T22:40Z
+content/set-theory/cardinals/classing.tex	28	0	1	one his slip; Dedekind infinite डेडेकिंड-अनंत, Trichotomy त्रिविभाजन; his raw "countable ordinals" गणनीय क्रमसूचक	2026-12-22T22:40Z
+content/set-theory/cardinals/cp.tex	4	2	0	two term fixes (naive अनौपचारिक, isomorphism समरूपता); equinumerous समसंख्य	2026-12-22T22:40Z
+content/set-theory/cardinals/hp.tex	9	3	0	three term fixes (naive comprehension अनौपचारिक समुच्चय-निर्माण); his raw "bijection" द्विआक्षेपी संगति; first-order प्रथम-क्रम (variant), Basic Law V मूल नियम V, impredicative अविधेयात्मक	2026-12-22T22:41Z
+content/set-theory/cardinals/milestone.tex	4	0	0	matches his text; Well-Ordering सुव्यवस्था, Choice चयन	2026-12-22T22:41Z
+content/set-theory/choice/banach.tex	9	1	0	one ours row reverted to his wording (OLP-0599); ball rendered ठोस गोला (idiom for a solid ball), rigid motions दृढ़ गतियाँ, measurable मापनीय	2026-12-22T22:41Z
+content/set-theory/choice/choice.tex	3	0	0	title note: his "Choice" is चयन	2026-12-22T22:41Z
+content/set-theory/choice/countablechoice.tex	19	0	1	one his slip; countable गणनीय (his raw word), supertask अतिसंकार्य, multiplicative axiom गुणात्मक अभिगृहीत	2026-12-22T22:41Z
+content/set-theory/choice/hartogs.tex	9	2	2	two his slips, one term fix (isomorphism समरूपता); lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T22:41Z
+content/set-theory/choice/introduction.tex	3	0	0	matches his text	2026-12-22T22:42Z
+content/set-theory/choice/justifications.tex	10	0	0	matches his text; intrinsic आंतरिक, choice set चयन समुच्चय	2026-12-22T22:42Z
+content/set-theory/choice/tarskiscott.tex	11	0	0	matches his text; rank रैंक (set-theory variant), "industry standard" प्रचलित मानक	2026-12-22T22:42Z
+content/set-theory/choice/vitali.tex	34	1	4	four his slips, one iff fix; his "basis" आधार kept; countably many गणनीयतः अनेक (no sharpening); unmeasurable अमापनीय, countable additivity गणनीय योज्यता; the corollary head keeps the Latin name [Vitali]	2026-12-22T22:42Z
+content/set-theory/choice/wellorderingproblem.tex	15	0	1	one his slip; choice function चयन फलन, "stop!" रुकें!	2026-12-22T22:42Z
+content/set-theory/ord-arithmetic/addition.tex	23	2	0	two term fixes (isomorphic समरूपी, isomorphism समरूपता); his "well-formed" सुगठित and "ordinal arithmetic" kept; displays without added full stops	2026-12-22T22:42Z
+content/set-theory/ord-arithmetic/exponentiation.tex	6	0	3	three his slips; synthetic संश्लेषणात्मक, ordered sum/product क्रमित योग/गुणनफल; display without added full stop	2026-12-22T22:42Z
+content/set-theory/ord-arithmetic/introduction.tex	4	0	0	matches his text	2026-12-22T22:42Z
+content/set-theory/ord-arithmetic/multiplication.tex	16	0	0	matches his text; his "well-formed" सुगठित kept; reverse lexicographic प्रतिलोम शब्दकोशीय	2026-12-22T22:43Z
+content/set-theory/ord-arithmetic/ord-arithmetic.tex	3	0	0	title note: his "Ordinal Arithmetic" is क्रमसूचक अंकगणित	2026-12-22T22:43Z
+content/set-theory/ord-arithmetic/using-addition.tex	17	1	0	one term fix (isomorphism समरूपता); Trichotomy त्रिकोटी here, त्रिविभाजन in cardinals (variant, no glossary entry); rank रैंक	2026-12-22T22:43Z
+content/set-theory/ordinals/basic.tex	32	0	0	matches his text; Trichotomy त्रिकोटी (variant), Transfinite Induction परिमितेतर आगमन, reductio ad absurdum असंगति तक अपचय; commented lines kept	2026-12-22T22:43Z
+content/set-theory/ordinals/idea.tex	4	0	0	matches his text; jargon तकनीकी भाषा	2026-12-22T22:43Z
+content/set-theory/ordinals/introduction.tex	4	0	0	matches his text ("infinite-th stage" अनंतवाँ चरण, no added "first")	2026-12-22T22:43Z
+content/set-theory/ordinals/iso.tex	21	27	1	isomorphism terms brought to the glossary (समरूपी/समरूपता, 25 lines), robust मज़बूत (not the sound word सुदृढ़), one his slip	2026-12-22T22:44Z
+content/set-theory/ordinals/milestone.tex	3	0	0	matches his text; milestone महत्त्वपूर्ण पड़ाव	2026-12-22T22:44Z
+content/set-theory/ordinals/opps.tex	12	0	0	matches his text; "lsub" glossed with the English expansion it abbreviates (needed for the acronym); contrapositive प्रतिधनात्मक	2026-12-22T22:44Z
+content/set-theory/ordinals/ordinals.tex	3	0	0	title note: his "Ordinals" is क्रमसूचक	2026-12-22T22:44Z
+content/set-theory/ordinals/ordtype.tex	11	8	0	isomorphism terms brought to the glossary (समरूपी/समरूपता); otherwise matches his text	2026-12-22T22:44Z
+content/set-theory/ordinals/replacement.tex	9	1	0	one term fix (isomorphic समरूपी); a fortiori और भी अधिक स्पष्टतः	2026-12-22T22:44Z
+content/set-theory/ordinals/vn.tex	6	0	0	matches his text; transitive संक्रमणशील, canonical विहित	2026-12-22T22:44Z
+content/set-theory/ordinals/wo.tex	11	1	0	one term fix (robust मज़बूत, not the sound word); irreflexive स्व-अप्रतिवर्ती, contrapositive प्रतिधनात्मक	2026-12-22T22:44Z
+content/set-theory/replacement/absinf.tex	12	2	0	two term fixes (isomorphic समरूपी); no added precision (map प्रतिचित्रण, no 'definable'); cofinal सह-अंतिम; Gödel spelled ग्योडेल here (name variant)	2026-12-22T22:44Z
+content/set-theory/replacement/extrinsic.tex	12	1	0	one term fix (naive comprehension); no added precision ("So $\ZF$ proves $\LT$" kept); Level Theory स्तर सिद्धांत	2026-12-22T22:44Z
+content/set-theory/replacement/finiteaxiomatizability.tex	8	1	5	five his slips, one term fix (isomorphic समरूपी); first-order प्रथम-क्रम here (variant); displays without added full stops	2026-12-22T22:45Z
+content/set-theory/replacement/introduction.tex	4	0	0	matches his text; extrinsic/intrinsic बाह्य/आंतरिक	2026-12-22T22:45Z
+content/set-theory/replacement/limofsize.tex	7	1	0	one term fix (an English word left untranslated); limitation of size आकार-परिसीमन	2026-12-22T22:45Z
+content/set-theory/replacement/ref.tex	4	0	0	matches his text ("arbitrarily many" मनमाने रूप से अनेक, no sharpening); Reflection परावर्तन	2026-12-22T22:45Z
+content/set-theory/replacement/refproofs.tex	16	3	5	five his slips, one term fix (biconditional द्विशर्त); his "by hypothesis" kept (no "induction"); conditionals सशर्त here (edition-wide variant of आपादन, as in the counterfactuals part); atomic परमाण्विक; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term, 1 grammar	2026-12-22T22:45Z
+content/set-theory/replacement/replacement.tex	3	0	0	title note: his "Replacement" is प्रतिस्थापन	2026-12-22T22:45Z
+content/set-theory/replacement/strength.tex	6	2	0	two term fixes (isomorphic समरूपी); relativization सापेक्षीकरण	2026-12-22T22:45Z
+content/set-theory/set-theory.tex	2	0	0	title note: his "Set Theory" is समुच्चय सिद्धांत; the edition-wide \OLEndPartHook stands after a blank line (paragraph-break check from pbfix: no break dropped)	2026-12-22T22:45Z
+content/set-theory/spine/foundation.tex	16	0	1	one his slip; Foundation आधारिता, Regularity नियमितता, transitive closure संक्रमणशील संवृति; conditional सशर्त (variant)	2026-12-22T22:46Z
+content/set-theory/spine/idea.tex	5	0	0	matches his text; characterise अभिलक्षित करना	2026-12-22T22:46Z
+content/set-theory/spine/rank.tex	16	0	1	one his slip; rank रैंक, potent सामर्थ्य, hereditary वंशानुगत; commented lines kept	2026-12-22T22:46Z
+content/set-theory/spine/recursion.tex	20	0	1	one his slip; his "agree on all values" kept (no added precision); approximation सन्निकटन, function argument निवेश	2026-12-22T22:46Z
+content/set-theory/spine/spine.tex	3	0	0	title note: his "Stages and Ranks" is चरण और रैंक	2026-12-22T22:46Z
+content/set-theory/spine/stagesbasics.tex	14	1	2	two his slips; his "by hypothesis"/"by assumption" kept (no "induction"); potent सामर्थ्यवान, with the English word and "translation of the name" in the footnote (needed for a coined term); lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 grammar	2026-12-22T22:46Z
+content/set-theory/spine/zf.tex	8	0	2	two his slips; milestone महत्त्वपूर्ण पड़ाव	2026-12-22T22:46Z
+content/set-theory/story/cumulative-approach.tex	6	1	0	one term fix (naive comprehension); a fortiori और भी अधिक स्पष्टतः, cumulative-iterative संचयी-पुनरावर्ती	2026-12-22T22:46Z
+content/set-theory/story/extensionality.tex	6	0	0	matches his text; Extensionality विस्तारिता	2026-12-22T22:46Z
+content/set-theory/story/grundgesetze.tex	10	3	0	three term fixes (naive comprehension); first-/second-order प्रथम-/द्वितीय-क्रम here (variant of -कोटि); Basic Law V मूल नियम V, coextensive समविस्तारी	2026-12-22T22:46Z
+content/set-theory/story/predicativity.tex	14	1	2	two his slips, one term fix (naive comprehension scheme); predicative/impredicative विधेयात्मक/अविधेयात्मक, vicious-circle principle दूषित-चक्र सिद्धांत; "kosher" निर्दोष (not the sound word)	2026-12-22T22:46Z
+content/set-theory/story/russells-paradox-again.tex	10	3	0	three term fixes (naive set theory, naive comprehension); "very naive conception"/"naive thought" left as सहज (no glossary term); classical चिरसम्मत, first-order प्रथम-क्रम (variants)	2026-12-22T22:47Z
+content/set-theory/story/story.tex	3	0	0	title note: his "The Iterative Conception" is पुनरावर्ती अवधारणा	2026-12-22T22:47Z
+content/set-theory/story/urelements.tex	6	0	0	matches his text; urelements मूलतत्त्व (with the English word at first use), his raw "bijection" द्विएकी	2026-12-22T22:47Z
+content/set-theory/z/arbintersections.tex	5	3	0	three term fixes (naive अनौपचारिक); intersection सर्वनिष्ठ, closure संवृति, "kosher" निर्दोष; commented lines kept	2026-12-22T22:47Z
+content/set-theory/z/infinity-again.tex	18	0	0	matches his text; Dedekind algebra डेडेकिंड बीजगणित, his raw "injection" अंतःक्षेप; "intrinsic justification" अंतर्निहित औचित्य here (आंतरिक elsewhere in the part; same sense); display without added full stop	2026-12-22T22:47Z
+content/set-theory/z/milestone.tex	5	1	1	one his slip, one term fix (naive अनौपचारिक)	2026-12-22T22:47Z
+content/set-theory/z/nat.tex	7	0	0	matches his text (his commented lines kept); simulate अनुकरण करना	2026-12-22T22:47Z
+content/set-theory/z/pairs.tex	12	0	0	matches his text; Pairs युग्म	2026-12-22T22:47Z
+content/set-theory/z/powerset.tex	10	0	0	matches his text; Powersets घात समुच्चय, Cartesian product कार्तीय गुणनफल	2026-12-22T22:47Z
+content/set-theory/z/separation.tex	21	2	0	two term fixes (naive comprehension); Separation पृथक्करण, universal set सार्वत्रिक समुच्चय	2026-12-22T22:47Z
+content/set-theory/z/story.tex	3	0	0	matches his text; the stage principles keep his macro names	2026-12-22T22:47Z
+content/set-theory/z/union.tex	4	0	0	matches his text; Union सम्मिलन	2026-12-22T22:48Z
+content/set-theory/z/z.tex	3	0	0	title note: his "Steps towards $\Z$" is "$\Z$ की ओर कदम"	2026-12-22T22:48Z
+content/sets-functions-relations/arithmetization/arithmetization.tex	4	1	0	title and editorial match; one term fix (naive set theory)	2026-12-22T22:48Z
+content/sets-functions-relations/arithmetization/cauchy.tex	20	0	1	one his slip; title kept as his ("the Reals as Cauchy Sequences", no added precision); no added precision on limits or representatives; Cauchy sequence कौशी अनुक्रम, tends to अभिसरित होता है	2026-12-22T22:48Z
+content/sets-functions-relations/arithmetization/checking-details.tex	26	0	0	matches his text; ring वलय, field क्षेत्र, cut विच्छेद; trichotomy त्रिविकल्प here (third variant beside त्रिकोटी/त्रिविभाजन)	2026-12-22T22:48Z
+content/sets-functions-relations/arithmetization/cuts.tex	10	0	1	one his slip; no added precision in the completeness proof; cut विच्छेद, Completeness Property पूर्णता गुणधर्म	2026-12-22T22:48Z
+content/sets-functions-relations/arithmetization/integers.tex	12	2	0	two meaning fixes; reflexive स्वतुल्य, symmetric सममित, transitive संक्रामक, equivalence class तुल्यता वर्ग	2026-12-22T22:49Z
+content/sets-functions-relations/arithmetization/rationals.tex	5	2	0	one term fix, one dropped hedge restored	2026-12-22T22:49Z
+content/sets-functions-relations/arithmetization/reals.tex	10	1	1	one meaning fix, one his slip; commented display kept; Completeness Property पूर्णता गुणधर्म	2026-12-22T22:49Z
+content/sets-functions-relations/arithmetization/reflections.tex	10	3	0	two meaning fixes (one sentence), one term fix; his commented notes kept	2026-12-22T22:49Z
+content/sets-functions-relations/functions/composition.tex	8	1	0	one added phrase removed; composition संयोजन; successor उत्तराधिकारी here (glossary उत्तरवर्ती; edition-wide variant, left)	2026-12-22T22:50Z
+content/sets-functions-relations/functions/function-basics.tex	17	0	2	two his slips; no "unique" added in the definition; argument फलन-कोणांक here (computability uses तर्क; no glossary entry); successor परवर्ती (glossary उत्तरवर्ती; variant left)	2026-12-22T22:50Z
+content/sets-functions-relations/functions/function-kinds.tex	16	3	0	three iff fixes; surjective/injective/bijective by token; one-to-one correspondence एकैकी संगति	2026-12-22T22:50Z
+content/sets-functions-relations/functions/functions-relations.tex	13	0	0	matches his text; graph आलेख, restriction प्रतिबंधन, image प्रतिबिंब; tuples क्रमित समूह here (टपल elsewhere; no glossary entry); curly quotes	2026-12-22T22:50Z
+content/sets-functions-relations/functions/functions.tex	8	0	0	title note: his "Functions" is "फलन"	2026-12-22T22:50Z
+content/sets-functions-relations/functions/inverses.tex	24	0	0	matches his text; left/right inverse वाम/दक्षिण प्रतिलोम, Axiom of Choice चयन का अभिगृहीत; successor उत्तराधिकारी (variant); curly quotes	2026-12-22T22:50Z
+content/sets-functions-relations/functions/isomorphic-functions.tex	4	0	0	matches his text; isomorphism समरूपता (glossary); his plain "bijection" as plain words	2026-12-22T22:50Z
+content/sets-functions-relations/functions/partial-functions.tex	10	1	0	one grammar fix; partial function आंशिक फलन, total पूर्ण, serial क्रमिक	2026-12-22T22:50Z
+content/sets-functions-relations/inductive-defs-proofs/introduction.tex	27	3	5	one term fix, two untranslated tags rendered, five his slips; natural number प्राकृतिक संख्या here (glossary प्राकृत संख्या; edition-wide variant, left); successor उत्तरवर्ती (glossary)	2026-12-22T22:51Z
+content/sets-functions-relations/infinite/card-sb.tex	15	1	1	one term fix, one his slip; "na\"ive (but sophisticated!) proof" सरल (पर परिष्कृत!) kept; closure संवृति	2026-12-22T22:52Z
+content/sets-functions-relations/infinite/dedekind-algebra.tex	17	1	1	one meaning fix, one his slip; closed संवृत, Dedekind algebra डेडेकिंड बीजगणित; first-order प्रथम-कोटि (variant)	2026-12-22T22:52Z
+content/sets-functions-relations/infinite/dedekind-induction.tex	10	0	0	matches his text; Arithmetical induction अंकगणितीय आगमन, parameters प्राचल, surrogate स्थानापन्न	2026-12-22T22:52Z
+content/sets-functions-relations/infinite/dedekinds-proof.tex	12	4	0	four term fixes (isomorphic, naive three times); "outgrow our na\"ivety" भोलेपन kept; Dedekind's quotations rendered in full	2026-12-22T22:52Z
+content/sets-functions-relations/infinite/hilberts-hotel.tex	4	0	0	matches his text (his "a lecture from 1924" kept, no added precision); Dedekind infinite डेडेकिंड-अनंत; "imagine" carried into the quotation for Hindi word order	2026-12-22T22:52Z
+content/sets-functions-relations/infinite/infinite.tex	3	0	0	title and editorial match: "Infinite Sets" अनंत समुच्चय, Open Set Theory named	2026-12-22T22:52Z
+content/sets-functions-relations/relations/equivalence-relations.tex	12	0	0	matches his text; equivalence class तुल्यता वर्ग, quotient विभाग समुच्चय, partitions खंड	2026-12-22T22:52Z
+content/sets-functions-relations/relations/graphs.tex	6	0	0	matches his text ("a graph is a diagram" kept); node संधि-बिंदु, vertex शीर्ष, edge कोर, directed graph दिष्ट आलेख; the English-plural aside on "vertices" is not carried (language idiom); curly quotes	2026-12-22T22:52Z
+content/sets-functions-relations/relations/operations.tex	17	0	0	matches his text; union सम्मिलन, relative product सापेक्ष गुणनफल, transitive closure संक्रामक संवरक (glossary), restriction प्रतिबंधन	2026-12-22T22:53Z
+content/sets-functions-relations/relations/orders.tex	26	0	0	matches his text; preorder पूर्वक्रम, partial order आंशिक क्रम, strict order प्रबल क्रम, reflexive closure स्वतुल्य संवरक (glossary); curly quotes	2026-12-22T22:53Z
+content/sets-functions-relations/relations/reflections.tex	6	1	0	one term fix; set-theoretic reductionism अपचयनवाद, concept \emph{horse} संकल्पना 'घोड़ा'	2026-12-22T22:53Z
+content/sets-functions-relations/relations/relations-as-sets.tex	9	1	1	one iff fix, one his slip; binary relation द्वयी संबंध here (द्विआधारी in operations.tex; no glossary entry); union सम्मिलन	2026-12-22T22:53Z
+content/sets-functions-relations/relations/relations-complete.tex	10	0	0	title note: his "Relations" is "संबंध"	2026-12-22T22:53Z
+content/sets-functions-relations/relations/relations.tex	9	0	0	title note: his "Relations" is "संबंध"	2026-12-22T22:53Z
+content/sets-functions-relations/relations/special-properties.tex	12	1	1	one dropped hedge restored, one his slip; reflexive स्वतुल्य, anti-symmetric प्रति-सममित, connected संबद्ध, irreflexive अस्वतुल्य, asymmetric असममित (glossary)	2026-12-22T22:54Z
+content/sets-functions-relations/relations/trees.tex	17	3	0	matches his text; tree वृक्ष, root मूल, successor उत्तरवर्ती (glossary), well-ordered सुक्रमित (glossary); lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 3 term	2026-12-22T22:54Z
+content/sets-functions-relations/sets-functions-relations-complete.tex	9	2	0	part title and editorial: two term fixes (naive set theory); "Open Set Theory" kept in Latin script here	2026-12-22T22:54Z
+content/sets-functions-relations/sets-functions-relations.tex	7	2	0	part title matches ("Sets, Relations, Functions"); editorial: two term fixes (naive set theory)	2026-12-22T22:54Z
+content/sets-functions-relations/sets/basics.tex	11	1	0	one term fix (section title); empty set रिक्त समुच्चय, perfect परिपूर्ण; his display without full stop kept; singular token for plural elements (edition-wide)	2026-12-22T22:54Z
+content/sets-functions-relations/sets/important-sets.tex	6	0	0	matches his text; string वर्ण-शृंखला, alphabet वर्णमाला, continuum सातत्य (अविच्छिन्न in reals.tex); his "letters" rendered प्रतीक (symbols), same sense	2026-12-22T22:54Z
+content/sets-functions-relations/sets/pairs-and-products.tex	16	0	0	matches his text; ordered pair क्रमित युग्म, Cartesian product कार्तीय गुणनफल; tuple क्रमित अवयव-समूह / n-अवयवी समूह here (no glossary entry; टपल and क्रमित समूह elsewhere); his displays without added punctuation	2026-12-22T22:54Z
+content/sets-functions-relations/sets/proofs-about-sets.tex	12	1	0	one term fix; intersection सर्वनिष्ठ, union सम्मिलन, conjunction elimination संयोजन विलोपन (glossary elimination विलोपन), Absorption अवशोषण	2026-12-22T22:55Z
+content/sets-functions-relations/sets/russells-paradox.tex	11	0	1	one his slip; comprehension समुच्चय-निर्माण, "genuinely na\"ive" सचमुच अनौपचारिक (glossary)	2026-12-22T22:55Z
+content/sets-functions-relations/sets/sets.tex	8	0	0	title note: his "Sets" is "समुच्चय"	2026-12-22T22:55Z
+content/sets-functions-relations/sets/subsets.tex	15	0	0	matches his text; subset उपसमुच्चय, proper subset उचित उपसमुच्चय, power set घात समुच्चय; his displays without added full stop	2026-12-22T22:55Z
+content/sets-functions-relations/sets/unions-and-intersections.tex	26	1	0	one grammar fix; union सम्मिलन, intersection सर्वनिष्ठ, disjoint असंयुक्त, difference अंतर; his displays without added punctuation; "belongs to !!a{element} of $A$" reordered with $A$ after a colon (Hindi word order)	2026-12-22T22:55Z
+content/sets-functions-relations/size-of-sets/comparing-size.tex	15	13	2	thirteen iff fixes (eleven iffs), two his slips; equinumerous समसंख्यक, Cantor's Theorem कैंटर का प्रमेय; well-defined सुव्याख्यायित here	2026-12-22T22:56Z
+content/sets-functions-relations/size-of-sets/enumerability-alt.tex	16	7	0	five iff fixes, two meaning fixes (correspondence संगति; ceiling लघुतम पूर्णांक फलन, not the floor's name); enumeration गणन; "so is $A \cup B$" supplied with plain गणनीय (no token in his sentence)	2026-12-22T22:56Z
+content/sets-functions-relations/size-of-sets/enumerability.tex	32	14	0	eight iff fixes, six grammar fixes (प्रत्येक/हर added before the plural token); ceiling लघुतम पूर्णांक फलन (छत फलन); his plain "enumerable" as plain गणनीय; "pattern" प्रतिरूप (also the model word)	2026-12-22T22:57Z
+content/sets-functions-relations/size-of-sets/equinumerous-sets.tex	15	4	2	two iff fixes (four lines), two his slips; equinumerous समसंख्यक, Frege's waiter quoted in full	2026-12-22T22:58Z
+content/sets-functions-relations/size-of-sets/introduction.tex	4	0	0	matches his text; actual infinity वास्तविक अनंतता	2026-12-22T22:58Z
+content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex	15	5	2	three iff fixes, one grammar fix, one meaning fix, two his slips; diagonal method विकर्ण विधि, diagonalization विकर्णीकरण; strings लड़ी here (वर्ण-शृंखला elsewhere)	2026-12-22T22:58Z
+content/sets-functions-relations/size-of-sets/non-enumerability.tex	23	6	2	four iffs fixed (six lines), two his slips; mirror sequence पूरक अनुक्रम; diagonal method विकर्ण विधि	2026-12-22T22:58Z
+content/sets-functions-relations/size-of-sets/pairing-alt.tex	7	9	0	eight term fixes (enumeration गणन, not गणना "counting"), one meaning fix; pairing function युग्मन फलन, code कूट	2026-12-22T22:59Z
+content/sets-functions-relations/size-of-sets/pairing.tex	15	12	2	two iff fixes, two union fixes (सम्मिलन), seven enumeration fixes (गणन), two his slips; enumerability गणनीयता (his plain word); his plain "injective" अंतःक्षेपी	2026-12-22T22:59Z
+content/sets-functions-relations/size-of-sets/reduction-alt.tex	18	1	0	one iff fix; reduction न्यूनीकरण, enumeration गणन (glossary); his commented blocks kept	2026-12-22T23:00Z
+content/sets-functions-relations/size-of-sets/reduction.tex	18	6	0	one iff fix, five enumeration fixes (गणन); his text-mode \{0,1\} kept; "for some argument" किसी तर्क के लिए here (तर्क for a function argument, open across the edition; reduction-alt.tex has निवेश)	2026-12-22T23:00Z
+content/sets-functions-relations/size-of-sets/schroder-bernstein.tex	7	1	0	one dropped phrase restored; Schr\"oder-Bernstein श्रोडर--बर्नस्टीन, equinumerous समसंख्यक	2026-12-22T23:01Z
+content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex	15	0	0	title and editorials match ("The Size of Sets" समुच्चयों का आकार; countability गणनीयता); the second editorial lists the six sections with "alternative versions of" after the last three, as in his sentence	2026-12-22T23:01Z
+content/sets-functions-relations/size-of-sets/size-of-sets.tex	13	0	0	title and editorial match	2026-12-22T23:01Z
+content/sets-functions-relations/size-of-sets/zig-zag.tex	9	0	1	one his slip; zig-zag method आड़ी-तिरछी विधि, array सरणी; "pattern" प्रतिरूप (also the model word)	2026-12-22T23:01Z
+content/turing-machines/machines-computations/church-turing-thesis.tex	5	1	0	one grammar fix; Church--Turing thesis चर्च--ट्यूरिंग अभिधारणा, effective procedure प्रभावी प्रक्रिया, halting problem विराम समस्या (glossary)	2026-12-22T23:01Z
+content/turing-machines/machines-computations/combining-machines.tex	13	0	0	matches; displays carry no added punctuation (as his); input/output आगत/निर्गत here (glossary निवेश/निर्गम; the TM and computability chapters use आगत/निर्गत throughout, left as a variant); halting configuration अंतिम विन्यास	2026-12-22T23:01Z
+content/turing-machines/machines-computations/configuration.tex	10	0	1	one his slip; configuration विन्यास (glossary), run क्रिया, string अक्षर-शृंखला; input/output आगत/निर्गत (variant)	2026-12-22T23:02Z
+content/turing-machines/machines-computations/disciplined-machines.tex	10	0	1	one his slip; disciplined अनुशासित, halting state विराम-अवस्था	2026-12-22T23:02Z
+content/turing-machines/machines-computations/halting-states.tex	10	0	0	matches; "the proof of the Halting Problem" kept as his (विराम समस्या के प्रमाण), no added "undecidability"; reject state अस्वीकार-अवस्था	2026-12-22T23:02Z
+content/turing-machines/machines-computations/introduction.tex	7	0	4	four his slips; model of computation संगणना का प्रतिरूप, read-write head पठन-लेखन शीर्ष, square खाना, alphabet वर्णमाला	2026-12-22T23:02Z
+content/turing-machines/machines-computations/machines-computations.tex	12	0	0	chapter title matches	2026-12-22T23:02Z
+content/turing-machines/machines-computations/representing-tms.tex	27	1	1	one ours row (his "initial state" restored), one his slip; state diagram अवस्था आरेख (glossary), machine table मशीन सारणी, doubler द्विगुणक	2026-12-22T23:02Z
+content/turing-machines/machines-computations/turing-machines.tex	5	0	0	matches; the even-machine display has his punctuation (no comma after the Q line); transition function संक्रमण फलन, instruction set निर्देश-समुच्चय; tuple टपल (variant)	2026-12-22T23:03Z
+content/turing-machines/machines-computations/unary-numbers.tex	19	2	1	one his slip, two digits restored in the equality display; unary representation एकाधारी निरूपण, stroke आघात, block खंड; "arguments" of min rendered तर्क (open across the edition)	2026-12-22T23:03Z
+content/turing-machines/machines-computations/variants.tex	7	0	0	matches; non-deterministic अनियतात्मक, unary/binary representation एकाधारी/द्विआधारी निरूपण	2026-12-22T23:03Z
+content/turing-machines/turing-machines.tex	4	0	0	part title matches	2026-12-22T23:03Z
+content/turing-machines/undecidability/decision-problem.tex	5	0	1	one his slip; decision problem निर्णय समस्या, decidable निर्णेय (glossary); reduce अपचयित (the computability chapters' word; size-of-sets uses न्यूनीकरण, the word for minimization elsewhere: reported)	2026-12-22T23:04Z
+content/turing-machines/undecidability/enumerating-tms.tex	15	2	1	two term fixes (enumerable गणनीय), one his slip; his "tape vocabulary" kept as शब्दावली (no correction to "alphabet"), and his sentences "This is true as far as it goes" and "We wanted to show" without added qualifications	2026-12-22T23:04Z
+content/turing-machines/undecidability/halting-problem.tex	16	1	0	one term fix (stroke आघात); halting function विराम फलन, index सूचकांक; displays without added punctuation (as his); the 3rd problem keeps his "if the input is a number~$e$"	2026-12-22T23:05Z
+content/turing-machines/undecidability/introduction.tex	8	0	0	matches; "cardinality considerations" rendered as considerations on the size of sets (same meaning, informal use); Church--Turing Theorem चर्च--ट्यूरिंग प्रमेय as his (not the thesis)	2026-12-22T23:05Z
+content/turing-machines/undecidability/representing-tms.tex	17	1	2	one term fix (numeral संख्यांक), two his slips; successor उत्तरवर्ती (glossary); the argument of $\prime$ rendered आगत ("input")	2026-12-22T23:05Z
+content/turing-machines/undecidability/trakhtenbrot.tex	20	2	8	one meaning fix (quantifier scope in the corollary, two lines), eight his slips; input string आगत डोरी (string variant); contrapositive प्रतिधनात्मक कथन; model प्रतिरूप (glossary)	2026-12-22T23:06Z
+content/turing-machines/undecidability/undecidability.tex	11	0	0	chapter title matches	2026-12-22T23:06Z
+content/turing-machines/undecidability/universal-tm.tex	13	1	0	one term fix (the zig-zag method's name); universal Turing machine सार्वत्रिक ट्यूरिंग मशीन, index सूचकांक	2026-12-22T23:06Z
+content/turing-machines/undecidability/unsolvability-decision-problem.tex	10	2	1	one iff fix (two lines), one his slip; semi-decidable अर्ध-निर्णेय, satisfiable संतुष्टनीय	2026-12-22T23:06Z
+content/turing-machines/undecidability/verification.tex	32	0	11	eleven his slips; all formulas match his (no added display punctuation); universal instantiation सार्वत्रिक निदर्शन; conditional सशर्त (variant)	2026-12-22T23:07Z
+textbooks/boxes-and-diamonds/bd-metadata.tex	1	0	0	title note: "Boxes and Diamonds" बॉक्स और डायमंड, subtitle मोडल तर्कशास्त्र का एक मुक्त परिचय, version शरद 2025; source link points to the Hindi repository; colophon names the translation as AI-made without human review	2026-12-22T23:08Z
+textbooks/boxes-and-diamonds/bd.tex	33	0	0	driver: titles match (Summary सारांश, Appendices परिशिष्ट, Tableaux सत्य-वृक्ष as in the glossary, Axiomatic अभिगृहीतीय, The Completeness Theorem पूर्णता प्रमेय)	2026-12-22T23:08Z
+textbooks/boxes-and-diamonds/include/introduction.tex	7	0	0	matches; intensional/extensional आशयात्मक/विस्तारात्मक, accessibility relation अभिगम्यता संबंध, tableaux सत्य-वृक्ष (glossary), filtrations निस्यंदन	2026-12-22T23:08Z
+textbooks/boxes-and-diamonds/include/preface.tex	4	0	0	matches; his course names and the title of Antonelli's notes kept in English	2026-12-22T23:08Z
+textbooks/incompleteness-computability/ic-metadata.tex	1	0	0	title note: "Incompleteness and Computability" अपूर्णता और संगणनीयता, subtitle ग्योडेल (G\"odel) के प्रमेयों का एक मुक्त परिचय, version शरद 2025; source link points to the Hindi repository; colophon names the translation as AI-made without human review	2026-12-22T23:08Z
+textbooks/incompleteness-computability/ic.tex	96	0	1	driver: chapter titles match; one his slip in the theories appendix; closure संवरण, axiomatized अभिगृहीतीकृत, strict linear order प्रबल रैखिक क्रम (glossary); "First-order Logic" प्रथम-क्रम as in the FOL part (प्रथम-कोटि elsewhere: variant)	2026-12-22T23:08Z
+textbooks/incompleteness-computability/include/ce-theories.tex	12	1	3	one term fix (tape पट्टी), three his slips; Craig's trick क्रेग की युक्ति, axiomatizable अभिगृहीतीकरणीय	2026-12-22T23:09Z
+textbooks/incompleteness-computability/include/g1-halting-problem.tex	17	2	5	one term fix (diagonal lemma, not उपपत्ति "proof"), five his slips; self-halting स्व-विराम, Kleene's $T$ predicate क्लीन का $T$ विधेय; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T23:09Z
+textbooks/incompleteness-computability/include/ic-derivations.tex	24	2	5	one term fix (Diagonal Lemma, now विकर्ण प्रमेयिका), five his slips; proof trees match his; successor परवर्ती here (glossary उत्तरवर्ती: variant); lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T23:10Z
+textbooks/incompleteness-computability/include/preface.tex	18	0	1	one his slip; the course names, Avigad's and Antonelli's note titles kept in English; Zesen Qian ज़ेसेन चियान, Dana Hägg डाना हेग	2026-12-22T23:10Z
+textbooks/incompleteness-computability/include/summary-1.tex	1	0	3	three his slips	2026-12-22T23:11Z
+textbooks/incompleteness-computability/include/summary-2.tex	3	0	2	two his slips; composition संयोजन, unbounded search अपरिबद्ध खोज, total पूर्ण (glossary)	2026-12-22T23:11Z
+textbooks/incompleteness-computability/include/summary-3.tex	1	0	1	one his slip	2026-12-22T23:11Z
+textbooks/incompleteness-computability/include/summary-4.tex	1	1	0	one term fix (standard numeral मानक संख्यांक)	2026-12-22T23:11Z
+textbooks/incompleteness-computability/include/summary-5.tex	4	2	2	one term fix (standard numeral), two his slips; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T23:11Z
+textbooks/incompleteness-computability/include/summary-7.tex	5	3	2	two term fixes (numeral संख्यांक), one ours row (his "Tannenbaum" restored), two his slips plus the name slip	2026-12-22T23:12Z
+textbooks/incompleteness-computability/include/summary-8.tex	4	0	0	matches; transitive closure संक्रामक संवरण (glossary has संवरक: the glossary itself is inconsistent, left for fork 1); pure second-order sentences शुद्ध	2026-12-22T23:12Z
+textbooks/incompleteness-computability/include/summary-9.tex	4	2	5	two term fixes (Church numeral चर्च संख्यांक), five his slips; arguments तर्क (open item)	2026-12-22T23:12Z
+textbooks/incompleteness-computability/include/summary-B.tex	4	0	3	three his slips; arguments फलन-कोणांक (sfr rendering; argument: open item), entailed तात्पर्य as in the FOL chapters, scope परास	2026-12-22T23:12Z
+textbooks/incompleteness-computability/include/summary-6.tex	3	0	1	one his slip; Kleene normal form theorem क्लीन प्रसामान्य रूप प्रमेय, index सूचकांक, self-halting set स्व-विराम समुच्चय; arguments तर्क (open item)	2026-12-22T23:12Z
+textbooks/incompleteness-computability/include/summary-C.tex	2	0	2	two his slips; introduction/elimination rule प्रवेश-नियम/निरसन-नियम (glossary), discharged मुक्त, soundness सुदृढ़ता	2026-12-22T23:12Z
+textbooks/intermediate-logic/il-metadata.tex	1	0	0	title note: "Intermediate Logic" मध्यवर्ती तर्कशास्त्र, subtitle एक मुक्त परिचय, version शीत 2024; authors as his; source link points to the Hindi repository; colophon names the translating models	2026-12-22T23:12Z
+textbooks/intermediate-logic/il.tex	50	0	0	driver: titles match (Incompleteness अपूर्णता, Models of Arithmetic अंकगणित के प्रतिरूप, Appendices परिशिष्ट, Biographies जीवनियाँ, Fig. आकृति)	2026-12-22T23:12Z
+textbooks/intermediate-logic/include/preface.tex	17	0	9	nine his slips; the self-describing English example sentence and the Liar sentence kept in English (their wording is the point); Skolem's Theorem स्कोलेम का प्रमेय	2026-12-22T23:13Z
+textbooks/intermediate-logic/include/summary-15.tex	1	0	2	two his slips; regular minimization नियमित न्यूनीकरण, composition संयोजन, total पूर्ण (glossary)	2026-12-22T23:13Z
+textbooks/intermediate-logic/include/summary-18.tex	4	2	3	one term fix (standard numeral), three his slips; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T23:13Z
+textbooks/intermediate-logic/include/tarski-loeb.tex	24	3	10	two term fixes (iff fixed form; Diagonal Lemma, now विकर्ण प्रमेयिका), ten his slips; the quotations of Tarski, Gödel and Boolos translated, with "Truth and proof", The Logic of Provability, the Liar and green-cheese sentences in English as in his text; his commented-out footnotes kept in English; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T23:14Z
+textbooks/sequents-proofs-types/include/introduction.tex	2	0	0	matches ("To be written." अभी लिखा जाना है)	2026-12-22T23:14Z
+textbooks/sequents-proofs-types/include/preface.tex	4	0	1	one his slip; course names Philosophy~579.6 (Proof Theory) and Logic~II, and the project name, kept in English as proper names	2026-12-22T23:14Z
+textbooks/sequents-proofs-types/spt-metadata.tex	1	0	0	title note: "Sequents, Proofs, Types" अनुक्रम, प्रमाण, प्रकार, subtitle प्रमाण सिद्धांत का एक मुक्त परिचय, version शीत 2026$\alpha$; author as his; source link points to the Hindi repository; colophon names the translating model	2026-12-22T23:14Z
+textbooks/sequents-proofs-types/spt.tex	42	0	0	driver: titles match (Sequent Calculus अनुक्रम-कलन, Natural Deduction स्वाभाविक निगमन, Propositions as Types प्रकारों के रूप में प्रतिज्ञप्तियाँ, Proof Search प्रमाण-खोज, Tableaux सत्य-वृक्ष, Axiomatic Derivations अभिगृहीतीय व्युत्पत्तियाँ); his toc entry "Appendix" for the part "Appendices" both परिशिष्ट (number-neutral)	2026-12-22T23:14Z
+textbooks/set-theory/include/preface.tex	4	0	0	matches; his links (http://openlogicproject.org) kept; "Open Set Theory" kept as the title of the earlier book; names transliterated	2026-12-22T23:15Z
+textbooks/set-theory/settheory-metadata.tex	1	0	0	title note: "Set Theory" समुच्चय सिद्धांत, subtitle एक मुक्त परिचय, version शरद 2021; author and his author link as his; source link points to the Hindi repository; colophon names the translating model	2026-12-22T23:15Z
+textbooks/set-theory/settheory.tex	84	9	3	nine term fixes (naive अनौपचारिक, glossary; the pair "na\"ive, informal" at lines 77 and 178 kept as सहज, अनौपचारिक, since अनौपचारिक twice would lose his pairing), three his slips; iterative conception पुनरावर्ती अवधारणा and space-filling curve अंतरिक्ष-पूर्ति वक्र as in the content chapters	2026-12-22T23:16Z
+textbooks/sets-logic-computation/include/glossary.tex	79	1	2	one term fix (stroke आघात), two his slips; entries otherwise match, glossary terms throughout (transitive closure संक्रामक संवरक, eigenvariable अभिलाक्षणिक चर as in the derivation chapters, closed term बंद पद as in the content)	2026-12-22T23:16Z
+textbooks/sets-logic-computation/include/preface.tex	12	1	3	three his slips; Cantor कांटोर here (Cantor variants reported); course names, Carnap, forall x: Calgary and links kept; lemma pass 23 Dec (lemma प्रमेयिका, fork 1's decision): 1 term	2026-12-22T23:17Z
+textbooks/sets-logic-computation/include/summary-1.tex	2	0	1	one his slip; strings वर्ण-शृंखलाएँ (string renderings reported), extensionality विस्तारिता (glossary विस्तारात्मकता: variant reported)	2026-12-22T23:17Z
+textbooks/sets-logic-computation/include/summary-10.tex	2	1	0	one term fix (corresponding तदनुरूप, not संगत = consistent); initial sequent प्रारंभिक अनुक्रम, premise पूर्वाधार, soundness सुदृढ़ता	2026-12-22T23:17Z
+textbooks/sets-logic-computation/include/summary-11.tex	2	1	1	one term fix (corresponding तदनुरूप), one his slip; discharged मुक्त, introduction/elimination rule प्रवेश-नियम/निरसन-नियम	2026-12-22T23:17Z
+textbooks/sets-logic-computation/include/summary-12.tex	2	0	1	one his slip; saturated संतृप्त, complete consistent set पूर्ण संगत समुच्चय, corollaries उपप्रमेय (the caption)	2026-12-22T23:18Z
+textbooks/sets-logic-computation/include/summary-14.tex	2	1	1	one term fix (stroke आघात), one his slip; tape पट्टी, read-write head पठन-लेखन शीर्ष, configuration विन्यास, input/output आगत/निर्गत (variants reported)	2026-12-22T23:18Z
+textbooks/sets-logic-computation/include/summary-15.tex	3	0	1	one his slip; index सूचकांक, halting function/problem विराम फलन/समस्या, quintuples पाँच-गुणज, reduction argument अपचयन तर्क	2026-12-22T23:18Z
+textbooks/sets-logic-computation/include/summary-2.tex	3	0	1	one his slip; reflexive स्वतुल्य, anti-symmetric प्रति-सममित, transitive closure संक्रामक संवरक (glossary), relative product सापेक्ष गुणनफल	2026-12-22T23:18Z
+textbooks/sets-logic-computation/include/summary-3.tex	4	0	1	one his slip; argument फलन-कोणांक (sfr rendering; argument renderings reported), bijective एकैकी आच्छादक	2026-12-22T23:18Z
+textbooks/sets-logic-computation/include/summary-4.tex	3	0	2	two his slips; enumeration गणन, zig-zag method आड़ी-तिरछी विधि; reduction न्यूनीकरण as in sfr size-of-sets (reduction/minimization clash reported); Cantor कांटोर (variant reported)	2026-12-22T23:18Z
+textbooks/sets-logic-computation/include/summary-6.tex	2	0	1	one his slip; arguments फलन-कोणांक (argument renderings reported), identity symbol तादात्म्य-चिह्न, atomic formulas परमाण्विक सूत्र, scope परास	2026-12-22T23:18Z
+textbooks/sets-logic-computation/include/summary-7.tex	2	0	2	two his slips; entailed तात्पर्य, satisfiable संतुष्टनीय, variable assignment चर-नियतन	2026-12-22T23:18Z
+textbooks/sets-logic-computation/include/summary-8.tex	3	0	1	one his slip; closed संवृत, axiomatized अभिगृहीतीकृत, Zermelo-Fraenkel ज़र्मेलो--फ़्रेंकेल	2026-12-22T23:18Z
+textbooks/sets-logic-computation/slc-metadata.tex	1	0	0	title note: "Sets, Logic, Computation" समुच्चय, तर्कशास्त्र, संगणना (set on three lines in the short title), subtitle अधितर्कशास्त्र का एक मुक्त परिचय, version शरद 2025; author as his; source link points to the Hindi repository; colophon names the translating model	2026-12-22T23:18Z
+textbooks/sets-logic-computation/slc.tex	35	0	0	driver: matches (Appendices परिशिष्ट, set with a hook for the toc line; Biographies जीवनियाँ; Fig. आकृति; the glossary printed with the title शब्दावली); the chapter illustrations as his	2026-12-22T23:18Z
+textbooks/what-if/include/introduction.tex	11	0	6	six his slips; his elided verb in "in paraconsistent logic the inference ex contradictione quodlibet" kept elided; conditional सशर्त, material conditional भौतिक सशर्त, alethic/epistemic/doxastic/deontic एलेथिक/ज्ञानात्मक/विश्वासात्मक/कर्तव्यात्मक, dialetheism द्विसत्यवाद	2026-12-22T23:19Z
+textbooks/what-if/include/preface.tex	3	0	1	one his slip; book and project names kept	2026-12-22T23:19Z
+textbooks/what-if/paraconsistent-logic.tex	2	0	0	matches; his play on "To be or not to be" rendered on the Hindi line of the same quotation (होना ... यही प्रश्न है)	2026-12-22T23:19Z
+textbooks/what-if/wi-metadata.tex	1	0	0	title note: "What If?" क्या हो यदि?, subtitle गैर-शास्त्रीय तर्कशास्त्रों का एक मुक्त परिचय, version शरद 2025; authors as his; source link points to the Hindi repository; colophon names the translating model	2026-12-22T23:19Z
+textbooks/what-if/wi.tex	54	0	0	driver: the part titles (his questions) rendered as questions: याद दिलाइए ...; क्या हर चीज़ का सत्य या असत्य होना आवश्यक है?; किंतु क्या सत्यता (किसी जगत के) सापेक्ष नहीं है?; क्या यह सचमुच आवश्यक है?; किंतु आप मुझे यह नहीं बता सकते कि मैं क्या सोचूँ!; क्या यह सदा चलता रहेगा?; यदि चीज़ें भिन्न होतीं तो?; यदि आप उसे सिद्ध नहीं कर सकते ...?; रुकिए, मेरी बात सुनिए ...; chapter titles match (Frame Definability फ़्रेम-परिभाष्यता)	2026-12-22T23:19Z
