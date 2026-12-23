@@ -53,8 +53,8 @@ $\lexists[x][!A(x)]$ में, निष्कर्ष~$!C$ में, या 
 होने वाली !!{derivation}s में हो। हम $a$ को \Elim{\lexists} अनुमान का
 \emph{अभिलाक्षणिक चर} कहते हैं।
 
-यह शर्त कि \Intro{\lforall} या \Elim{\lexists} अनुमान के लिए अभिलाक्षणिक चर न तो पूर्वाधारों में आए और न ही पूर्वाधारों तक जाने वाली !!{derivation}s की किसी !!{undischarged} मान्यता में आए,
-\emph{अभिलाक्षणिक-चर शर्त} कहलाती है।
+\Intro{\lforall} और \Elim{\lexists} अनुमानों में~$a$ पर लगे ये प्रतिबंध
+\emph{अभिलाक्षणिक-चर शर्त} कहलाते हैं।
 
 \begin{explain}
 स्मरण करें: जब $!A$ ऐसा !!a{formula} हो जिसमें !!{variable}~$x$ मुक्त है, तो
@@ -87,7 +87,7 @@ $\lforall[x][\Atom{\Obj P}{a,x}]$ को $\Atom{\Obj P}{a,a}$ से~$\Intro\lfo
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 परंतु $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$।

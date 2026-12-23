@@ -103,11 +103,15 @@ $\Gamma$ का प्रत्येक परिमित उपसमुच�
 \{\sFmla{\False}{!B}, & \sFmla{\True}{!A}, \sFmla{\True}{!C_1},
 \dots, \sFmla{\True}{!C_n}\}
 \intertext{के लिए कोई बंद !!{tableau} है। यदि $\Gamma \Proves !A$, तो
-  $!D_1$, \dots, $!D_m \subseteq \Gamma$ ऐसे हैं कि}
+  $!D_1$, \dots, $!D_m \in \Gamma$ ऐसे हैं कि}
 \{\sFmla{\False}{!A}, & \sFmla{\True}{!D_1},
 \dots, \sFmla{\True}{!D_m}\}
 \end{align*}
-के लिए कोई बंद !!{tableau} है।
+के लिए कोई बंद !!{tableau} है। \iftag{FOL}{हम मान सकते हैं कि इनमें से किसी एक
+!!{tableau} में अभिलाक्षणिक चर के रूप में प्रयुक्त कोई भी !!{constant} दूसरे की
+मान्यताओं में नहीं आता। (यदि कोई आता हो, तो उसे उसके !!{tableau} में हर जगह
+किसी नए !!{constant} से बदल दें। इससे उस !!{tableau} की मान्यताएँ नहीं बदलतीं,
+क्योंकि अभिलाक्षणिक-चर शर्त के कारण उनमें वह नहीं आता।)}{}
 
 अब निम्न मान्यताओं वाले !!{tableau} पर विचार करें:
 \[

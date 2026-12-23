@@ -48,13 +48,14 @@ $\Gamma \Proves !A$ तभी और केवल तभी जब $\Gamma \cup 
 \end{prop}
 
 \begin{proof}
-पहले मान लें कि $\Gamma \Proves !A$, अर्थात् $\Gamma \Sequent !A$ की
-!!a{derivation}~$\pi_0$ है। $\LeftR{\lnot}$ नियम जोड़ने पर
-$\lnot !A, \Gamma \Sequent \quad$ की !!a{derivation} मिलती है;
+पहले मान लें कि $\Gamma \Proves !A$, अर्थात् किसी परिमित $\Gamma_0 \subseteq \Gamma$ के
+लिए $\Gamma_0 \Sequent !A$ की !!a{derivation}~$\pi_0$ है। $\LeftR{\lnot}$ नियम जोड़ने पर
+$\lnot !A, \Gamma_0 \Sequent \quad$ की !!a{derivation} मिलती है;
 अर्थात् $\Gamma \cup \{\lnot !A\}$ असंगत है।
 
-यदि $\Gamma \cup \{\lnot !A\}$ असंगत है, तो $\lnot !A, \Gamma \Sequent \quad$
-की !!a{derivation}~$\pi_1$ है। निम्नलिखित $\Gamma \Sequent !A$
+यदि $\Gamma \cup \{\lnot !A\}$ असंगत है, तो किसी परिमित
+$\Gamma_0 \subseteq \Gamma$ के लिए $\lnot !A, \Gamma_0 \Sequent \quad$ की
+!!a{derivation}~$\pi_1$ है। निम्नलिखित $\Gamma_0 \Sequent !A$
 की !!a{derivation} है:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
@@ -62,9 +63,9 @@ $\lnot !A, \Gamma \Sequent \quad$ की !!a{derivation} मिलती है;
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_0 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_0 \fCenter !A$
 \end{prooftree}
 \end{proof}
 
