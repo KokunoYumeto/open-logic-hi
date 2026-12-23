@@ -387,3 +387,6 @@
     \expandafter\edef\csname\olp@part\endcsname{\noexpand\olp@imprint{%
       \expandafter\noexpand\csname olp@full@\olp@part\endcsname}}}}
 \makeatother
+
+% शब्दावली की हर व्याख्या के अंत में पूर्ण विराम (।) आता है; glossaries पैकेज अपने-आप अंग्रेज़ी पूर्ण विराम लगाता
+\AtBeginDocument{\ifdefined\glspostdescription\renewcommand*{\glspostdescription}{।}\fi}
