@@ -8,7 +8,7 @@
 
 \olfileid[hi]{pt}{seq}{inv}
 
-\olsection{नियमों की प्रतिलोम्यता}
+\olsection{नियमों की व्युत्क्रमणीयता}
 
 \begin{defn}
 कोई नियम~$R$,
@@ -20,15 +20,15 @@
 \TrinaryInfC{$S$}
 \DisplayProof
 \]
-किसी प्रणाली में \emph{प्रतिलोम्य} है यदि जब भी $\Proves S$ हो, तब $i = 1$,
+किसी प्रणाली में \emph{व्युत्क्रमणीय} है यदि जब भी $\Proves S$ हो, तब $i = 1$,
 \dots,~$n$ के लिए $\Proves[h_i] S_i$ हो। वह किसी प्रणाली में
-\emph{!!{height}-संरक्षक प्रतिलोम्य} (या \emph{!!{hp}-प्रतिलोम्य}) है यदि जब
+\emph{!!{height}-संरक्षक व्युत्क्रमणीय} (या \emph{!!{hp}-व्युत्क्रमणीय}) है यदि जब
 भी $\Proves_n S$ हो, तब $i = 1$, \dots,~$n$ के लिए $\Proves[n] S_i$ हो।
 \end{defn}
 
 \begin{lem}\ollabel{lem:G3c-invert}
 $\lnot$, $\land$, $\lor$ और $\lif$ के लिए \Log{G3c} के नियम
-!!{height}-संरक्षक प्रतिलोम्य हैं, अर्थात:
+!!{height}-संरक्षक व्युत्क्रमणीय हैं, अर्थात:
 \begin{enumerate}
   \item \RightR{\lnot}: यदि $\Log{G3c} \Proves[n] \Gamma \Sequent
   \Delta, \lnot !A$, तो $\Log{G3c} \Proves[n] !A, \Gamma \Sequent
@@ -142,7 +142,7 @@ $!A, !B$ हैं। प्रमाण~$\pi'$ पाने के लिए �
 
 \begin{lem}\ollabel{lem:invert-quant}
 नियम \RightR{\lforall} और \LeftR{\lexists} निम्न अर्थ में
-!!{height}-संरक्षक प्रतिलोम्य हैं:
+!!{height}-संरक्षक व्युत्क्रमणीय हैं:
 \begin{enumerate}
   \item यदि $\Log{G3c} \Proves[n] \Gamma \Sequent \Delta,
   \lforall[x][!A(x)]$, तो $\Log{G3c} \Proves[n] \Gamma \Sequent
@@ -168,8 +168,7 @@ $\lforall[x][!A(x)]$ अथवा $\lexists[x][!A(x)]$ में न आता �
 
   दूसरी स्थिति में $\lforall[x][!A(x)]$ अंतिम अनुमान में प्रमुख नहीं है; कोई
   अन्य सूत्र प्रमुख है। हम फिर उदाहरण के रूप में एक स्थिति देखते हैं। मान
-  लें कि अंतिम अनुमान~\RightR{\land} है। $\Delta$ का कोई !!{formula}
-  ~$!B \land !C$ रूप का है और प्रमुख है। !!{proof}~$\pi$ इस पर समाप्त होता है:
+  लें कि अंतिम अनुमान~\RightR{\land} है। $\Delta$ का कोई !!{formula}~$!B \land !C$ रूप का है और प्रमुख है। !!{proof}~$\pi$ इस पर समाप्त होता है:
   \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -265,7 +264,7 @@ $!A$ परमाण्विक और~$\Gamma$ का !!a{element} है। �
 \]
 
 यदि $!A$ अंतिम अनुमान में प्रमुख है, तो हम~$\pi$ के निकटस्थ उप-!!{proof}s पर
-प्रतिलोमन प्रमेयिका (\olref{lem:G3c-invert}), फिर आगमन परिकल्पना और फिर
+व्युत्क्रमण प्रमेयिका (\olref{lem:G3c-invert}), फिर आगमन परिकल्पना और फिर
 नियम~$R$ लगाते हैं। उदाहरणतः मान लें कि $\pi$, $\Gamma \Sequent \Delta,
 !A, !A$ सिद्ध करता है, $!A \ident (!B \land !C)$ है और अंतिम अनुमान में
 प्रमुख है। तब $\pi$ इस प्रकार दिखता है:
@@ -282,9 +281,8 @@ $!A$ परमाण्विक और~$\Gamma$ का !!a{element} है। �
 \]
 $\Gamma \Sequent \Delta, !B, !B$ का !!a{proof}~$\pi_1'$ पाने के लिए
 \olref{lem:G3c-invert} को $\pi_1$ पर लगाएँ। (यह $\Gamma \Sequent \Delta,
-!C, !B$ का !!a{proof} भी देता है, किंतु हमें उसकी आवश्यकता नहीं।) इसी प्रकार
-~$\pi_2$ पर \olref{lem:G3c-invert} लगाकर हमें $\Gamma \Sequent \Delta, !C,
-!C$ का !!a{proof}~$\pi_2'$ मिलता है। क्योंकि \RightR{\land} का प्रतिलोमन
+!C, !B$ का !!a{proof} भी देता है, किंतु हमें उसकी आवश्यकता नहीं।) इसी प्रकार~$\pi_2$ पर \olref{lem:G3c-invert} लगाकर हमें $\Gamma \Sequent \Delta, !C,
+!C$ का !!a{proof}~$\pi_2'$ मिलता है। क्योंकि \RightR{\land} का व्युत्क्रमण
 !!{height}-संरक्षक है, $\pheight{\pi_1'} \le \pheight{\pi_1} <
 \pheight{\pi}$ और $\pheight{\pi_2'} \le \pheight{\pi_2} <
 \pheight{\pi}$। अतः आगमन परिकल्पना $\pi_1'$ और $\pi_2'$ पर लागू होती है:
@@ -349,7 +347,7 @@ $\pi$ इस प्रकार दिखता है:
 \]
 आगमन परिकल्पना~$\pi_1$ पर लागू होती है और $\Gamma \Sequent \Delta,
 \lexists[x][!B(x)], !B(t)$ का !!a{proof}~$\pi_1'$ है। (ध्यान दें कि यहाँ किसी
-प्रतिलोमन प्रमेयिका की आवश्यकता नहीं!) तब !!{proof}~$\pi'$ है:
+व्युत्क्रमण प्रमेयिका की आवश्यकता नहीं!) तब !!{proof}~$\pi'$ है:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}

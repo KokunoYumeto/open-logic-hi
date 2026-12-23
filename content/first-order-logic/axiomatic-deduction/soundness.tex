@@ -85,21 +85,18 @@ $!C \lif \lforall[x][!B(x)]$ रूप का है और उससे पह�
 
 ऐसी किसी संरचना~$\Struct{M}$ पर विचार करें कि $\Sat{M}{\Gamma \cup
   \{!C\}}$। हमें $\Sat{M}{\lforall[x][!B(x)]}$ दिखाना है। चूँकि
-$\lforall[x][!B(x)]$ !!a{sentence} है, इसका अर्थ है कि प्रत्येक चर-नियतन
-~$s$ के लिए $\Sat{M}{!B(x)}[s]$ दिखाना होगा
+$\lforall[x][!B(x)]$ !!a{sentence} है, इसका अर्थ है कि प्रत्येक चर-नियतन~$s$ के लिए $\Sat{M}{!B(x)}[s]$ दिखाना होगा
 (\olref[syn][ass]{prop:sat-quant})। चूँकि $\Gamma \cup \{!C\}$ केवल वाक्यों
 से बना है, इसलिए \olref[syn][ass]{defn:sat} और \olref[syn][ass]{defn:satisfaction} से $\Sat{M}{!D}[s]$,
 हर $!D \in
 \Gamma$ के लिए। संरचना~$\Struct{M'}$ को $\Struct{M}$ जैसा
-ही मानें, सिवाय इसके कि $\Assign{c}{M'} = s(x)$। चूँकि $c$,~$\Gamma$ या
-~$!C$ में नहीं आता, \olref[syn][ext]{cor:extensionality-sent} से
+ही मानें, सिवाय इसके कि $\Assign{c}{M'} = s(x)$। चूँकि $c$,~$\Gamma$ या~$!C$ में नहीं आता, \olref[syn][ext]{cor:extensionality-sent} से
 $\Sat{M'}{\Gamma \cup \{!C\}}$। चूँकि $\Gamma \cup \{!C\}
 \Entails !B(c)$, इसलिए $\Sat{M'}{!B(c)}$। चूँकि $!B(c)$ !!a{sentence} है,
 \olref[syn][ass]{prop:sentence-sat-true} से $\Sat{M'}{!B(c)}[s]$।
 \olref[syn][ext]{prop:ext-formulas} से $\Sat{M'}{!B(x)}[s]$ तभी और केवल
 तभी जब $\Sat{M'}{!B(c)}[s]$ (याद रखें कि $!B(c)$ केवल
-$\Subst{!B(x)}{c}{x}$ है)। इसलिए $\Sat{M'}{!B(x)}[s]$। चूँकि $c$,
-~$!B(x)$ में नहीं आता, \olref[syn][ext]{prop:extensionality} से
+$\Subst{!B(x)}{c}{x}$ है)। इसलिए $\Sat{M'}{!B(x)}[s]$। चूँकि $c$,~$!B(x)$ में नहीं आता, \olref[syn][ext]{prop:extensionality} से
 $\Sat{M}{!B(x)}[s]$। पर $s$ एक स्वेच्छ चर-नियतन था, अतः
 $\Sat{M}{\lforall[x][!B(x)]}$। फलतः $\Gamma \cup \{!C\} \Entails
 \lforall[x][!B(x)]$। \olref[syn][sem]{thm:sem-deduction} से $\Gamma
@@ -127,8 +124,7 @@ $\lexists[x][!B(x)] \lif !C$ रूप का है, उसे अभ्या�
 
 \begin{proof}
 हम प्रतिधन कथन सिद्ध करते हैं। मान लें कि $\Gamma$ संगत नहीं है। तब
-$\Gamma \Proves \lfalse$, अर्थात्~$\lfalse$ की कोई !!a{derivation},
-~$\Gamma$ से, है। \olref{thm:soundness} से प्रत्येक
+$\Gamma \Proves \lfalse$, अर्थात्~$\lfalse$ की कोई !!a{derivation},~$\Gamma$ से, है। \olref{thm:soundness} से प्रत्येक
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
 जो $\Gamma$ को संतुष्ट करती है, उसे~$\lfalse$ को भी संतुष्ट करना होगा। चूँकि
 \iftag{FOL}{$\Sat/{M}{\lfalse}$, प्रत्येक

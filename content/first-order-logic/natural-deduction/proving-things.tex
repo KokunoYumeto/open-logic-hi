@@ -196,8 +196,7 @@ $!A \lor \lnot !A$। सामान्य रणनीति $!A \lor \lnot !A
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-हमारी रणनीति में !!a{derivation} खोजनी है:~$\lnot !A$ की; इसके लिए
-~$\Intro{\lnot}$ का प्रयोग चाहिए:
+हमारी रणनीति में !!a{derivation} खोजनी है:~$\lnot !A$ की; इसके लिए~$\Intro{\lnot}$ का प्रयोग चाहिए:
 \begin{prooftree}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}, \Discharge{!A}{2}$}
   \DeduceC{$\lfalse$}

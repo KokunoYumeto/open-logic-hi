@@ -8,22 +8,21 @@
 
 \olfileid[hi]{fol}{syn}{ext}
 
-\olsection{विस्तारात्मकता}
+\olsection{विस्तारिता}
 
 \begin{explain}
-विस्तारात्मकता, जिसे कभी-कभी प्रासंगिकता भी कहते हैं, अनौपचारिक रूप से इस
+विस्तारिता, जिसे कभी-कभी प्रासंगिकता भी कहते हैं, अनौपचारिक रूप से इस
 प्रकार कही जा सकती है: किसी !!{formula}~$!A$ की, किसी
 !!a{structure}~$\Struct M$ में किसी !!a{variable} नियतन~$s$ के सापेक्ष
 संतुष्टि को प्रभावित करने वाले एकमात्र कारक !!{domain} का आकार और वे नियतन हैं जो~$\Struct M$
 और~$s$,~$!A$ में वास्तव में आने वाले भाषा के अवयवों को देते हैं।
 
-विस्तारात्मकता का एक तात्कालिक परिणाम यह है कि जहाँ दो !!{structure}s
-~$\Struct M$ और~$\Struct M'$ किसी वाक्य~$!A$ में आने वाले भाषा के सभी
+विस्तारिता का एक तात्कालिक परिणाम यह है कि जहाँ दो !!{structure}s~$\Struct M$ और~$\Struct M'$ किसी वाक्य~$!A$ में आने वाले भाषा के सभी
 अवयवों पर सहमत हों और उनका प्रांत समान हो, वहाँ~$\Struct M$ और~$\Struct M'$
 को इस बात पर भी सहमत होना चाहिए कि स्वयं~$!A$ सत्य है या नहीं।
 \end{explain}
 
-\begin{prop}[विस्तारात्मकता]
+\begin{prop}[विस्तारिता]
   \ollabel{prop:extensionality}
   मान लें कि~$!A$ कोई !!a{formula}, और~$\Struct M_1$ तथा~$\Struct M_2$
   ऐसी !!{structure}s हैं जिनके लिए $\Domain{M_1} = \Domain{M_2}$; और~$s$,
@@ -47,7 +46,7 @@
 \olref[fol][syn][ext]{prop:extensionality} का प्रमाण विस्तार से पूरा कीजिए।
 \end{prob}
 
-\begin{cor}[!!^{sentence}s के लिए विस्तारात्मकता]
+\begin{cor}[!!^{sentence}s के लिए विस्तारिता]
   \ollabel{cor:extensionality-sent}
   मान लें कि~$!A$ कोई !!a{sentence} और~$\Struct{M_1}$, $\Struct{M_2}$,
   \olref{prop:extensionality} के अनुसार हैं। तब $\Sat{M_1}{!A}$ तभी और
@@ -68,8 +67,7 @@
 \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$।
 \end{prop}
 
-\begin{proof}
-~$t$ पर आगमन से।
+\begin{proof}~$t$ पर आगमन से।
 \begin{enumerate}
 \item यदि~$t$ कोई अचर है, मान लें $t\ident c$, तो
   $\Subst{t}{t'}{x} =

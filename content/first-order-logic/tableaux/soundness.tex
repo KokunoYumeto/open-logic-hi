@@ -45,8 +45,7 @@
 केवल तभी जब $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, और वह
 $\sFmla{\False}{!A}$ को तभी और केवल तभी संतुष्ट करता है जब
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$।
-$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$, !!{signed formula}s के समुच्चय
-~$\Gamma$ को तभी और केवल तभी संतुष्ट करता है जब वह प्रत्येक
+$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$, !!{signed formula}s के समुच्चय~$\Gamma$ को तभी और केवल तभी संतुष्ट करता है जब वह प्रत्येक
 $\sFmla{S}{!A} \in \Gamma$ को संतुष्ट करे। $\Gamma$~\emph{संतुष्टनीय} है
 यदि उसे संतुष्ट करने वाली कोई \iftag{FOL}{!!a{structure}}{!!a{valuation}}
 हो; अन्यथा वह \emph{असंतुष्टनीय} है।
@@ -136,8 +135,7 @@ $\sFmla{S}{!A} \in \Gamma$ मानें। यदि नियम से श�
   !!a{constant} है जो~$\Gamma$ में नहीं आता। चूँकि $\Gamma$ संतुष्टनीय है,
   कोई $\Struct{M}$ ऐसी है कि $\Sat{M}{\Gamma}$, विशेषतः
   $\Sat/{M}{\lforall[x][!B(x)]}$। हमें दिखाना है कि
-  $\Gamma \cup \{\sFmla{\False}{!A(a)}\}$ संतुष्टनीय है। इसके लिए उपयुक्त
-  ~$\Struct{M'}$ को इस प्रकार परिभाषित करते हैं।
+  $\Gamma \cup \{\sFmla{\False}{!A(a)}\}$ संतुष्टनीय है। इसके लिए उपयुक्त~$\Struct{M'}$ को इस प्रकार परिभाषित करते हैं।
 
   \olref[syn][ass]{prop:sat-quant} से
   $\Sat/{M}{\lforall[x][!B(x)]}$ तभी और केवल तभी जब किसी $s$ के लिए
@@ -145,8 +143,7 @@ $\sFmla{S}{!A} \in \Gamma$ मानें। यदि नियम से श�
   केवल $\Assign{a}{M'} = s(x)$।
   \olref[syn][ext]{cor:extensionality-sent} से प्रत्येक
   $\sFmla{\True}{!C} \in \Gamma$ के लिए $\Sat{M'}{!C}$ और प्रत्येक
-  $\sFmla{\False}{!C} \in \Gamma$ के लिए $\Sat/{M'}{!C}$, क्योंकि $a$,
-  ~ $\Gamma$ में नहीं आता।
+  $\sFmla{\False}{!C} \in \Gamma$ के लिए $\Sat/{M'}{!C}$, क्योंकि $a$,~ $\Gamma$ में नहीं आता।
 
   \olref[syn][ext]{prop:extensionality} से $\Sat/{M'}{!A(x)}[s]$।
   \olref[syn][ext]{prop:ext-formulas} से $\Sat/{M'}{!A(a)}[s]$। चूँकि

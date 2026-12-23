@@ -1,422 +1,434 @@
-english	translation
-height	ऊँचाई
-hp	ऊँ.सं.
-depth	गहराई
-language	भाषा
-formula	सूत्र
-subformula	उपसूत्र
-sentence	वाक्य
-variable	चर
-propositional variable	प्रतिज्ञप्ति चर
-constant symbol	अचर
-predicate symbol	विधेय-चिह्न
-function symbol	फलन-चिह्न
-logical operator	संक्रियक
-main operator	प्रधान संक्रियक
-free for	मुक्त
-identity predicate	तादात्म्य
-conditional	आपादन
-biconditional	द्विशर्त
-falsity	असत्यता
-truth	सत्यता
-structure	संरचना
-valuation	सत्य-मूल्यांकन
-domain	प्रांत
-value	मान
-relational model	संबंधपरक निदर्श
-derivation	व्युत्पत्ति
-derive	व्युत्पन्न
-derivable	व्युत्पन्न
-derivability	व्युत्पन्नता
-non-derivability	अव्युत्पन्नता
-derivation	प्रमाण
-derive	सिद्ध
-deriving	सिद्ध
-derivable	सिद्ध-योग्य
-derivability	सिद्धता
-non-derivability	असिद्धता
-introduction	प्रवेशन
-elimination	विलोपन
-tableau	सत्य-वृक्ष
-signed formula	चिह्नित सूत्र
-complete	पूर्ण
-axiomatizable	अभिगृहीतीकरणीय
-axiomatized	अभिगृहीतीकृत
-axiomatizability	अभिगृहीतीकरणीयता
-represents	निरूपित करता है
-discharge	मुक्त
-discharged	मुक्त
-undischarged	अमुक्त
-enumerable	गणनीय
-non-enumerable	अगणनीय
-denumerable	गणनीय अनंत
-element	अवयव
-injective	एकैकी
-injection	एकैकी प्रतिचित्रण
-surjective	आच्छादक
-surjection	आच्छादक प्रतिचित्रण
-bijective	एकैकी आच्छादक
-bijection	एकैकी आच्छादक प्रतिचित्रण
-decidable	निर्णेय
-computably enumerable	संगणनीयतः परिगणनीय
-c.e.\@	संगणनीयतः परिगणनीय
-parameter	प्राचल
-$\lambd$-define	लैम्ब्डा-परिभाषित
-$\lambd$-defined	लैम्ब्डा-परिभाषित
-$\lambd$-definable	लैम्ब्डा-परिभाष्य
-red	लाल
-blue	नीले
-green	हरा
-set	समुच्चय
-member	सदस्य
-empty set	रिक्त समुच्चय
-extensionality	विस्तारात्मकता
-element-determined equality	अवयव-निर्धारित समानता
-perfect number	परिपूर्ण संख्या
-proper divisor	उचित भाजक
-if and only if	तभी और केवल तभी
-problem	प्रश्न
-definition	परिभाषा
-example	उदाहरण
-subset	उपसमुच्चय
-proper subset	उचित उपसमुच्चय
-power set	घात समुच्चय
-criterion	निकष
-proposition	प्रतिज्ञप्ति
-natural number	प्राकृत संख्या
-integer	पूर्णांक
-rational number	परिमेय संख्या
-real number	वास्तविक संख्या
-infinite set	अनंत समुच्चय
-positive integer	धन पूर्णांक
-continuum	सातत्य
-alphabet	वर्णमाला
-finite string	परिमित वर्ण-शृंखला
-empty string	रिक्त वर्ण-शृंखला
-string length	वर्ण-शृंखला की लंबाई
-infinite sequence	अनंत अनुक्रम
-union	सम्मिलन
-intersection	सर्वनिष्ठ
-common element	उभयनिष्ठ अवयव
-disjoint sets	असंयुक्त समुच्चय
-set difference	समुच्चय-अंतर
-operation	संक्रिया
-index	सूचकांक
-dual operation	द्वैत संक्रिया
-ordered pair	क्रमित युग्म
-unordered pair	अक्रमित युग्म
-triple	त्रिक
-quadruple	चतुष्टय
-ordered n-tuple	क्रमित n-अवयवी समूह
-Cartesian product	कार्तीय गुणनफल
-recursive definition	पुनरावर्ती परिभाषा
-induction	आगमन
-grid	जालिका
-word over an alphabet	वर्णमाला पर बना शब्द
-Russell's paradox	रसेल का विरोधाभास
-set-builder form / comprehension	समुच्चय-निर्माण
-property	गुणधर्म
-contradiction	विरोधाभास
-non-self-membered	स्वयं का अवयव न होने वाला
-axiom	अभिगृहीत
-inconsistent	असंगत
-naive set theory	अनौपचारिक समुच्चय सिद्धान्त
-relation	संबंध
-binary relation	द्वयी संबंध
-order relation	क्रम-संबंध
-identity relation	तत्समक संबंध
-less-than relation	‘से छोटा है’ संबंध
-greater-than relation	‘से बड़ा है’ संबंध
-less-than-or-equal relation	‘से छोटा या बराबर है’ संबंध
-greater-than-or-equal relation	‘से बड़ा या बराबर है’ संबंध
-order	क्रम
-irreflexive	अस्वतुल्य
-strict order	प्रबल क्रम
-empty relation	रिक्त संबंध
-universal relation	सार्वत्रिक संबंध
-diagonal	विकर्ण
-reflexivity	स्वतुल्यता
-reflexive	स्वतुल्य
-transitivity	संक्रामकता
-transitive	संक्रामक
-symmetry	सममिति
-symmetric	सममित
-anti-symmetry	प्रति-सममिति
-anti-symmetric	प्रति-सममित
-connectivity	संबद्धता
-connected	संबद्ध
-equivalence relation	तुल्यता संबंध
-irreflexivity	अस्वतुल्यता
-asymmetry	असममिति
-asymmetric	असममित
-equivalence class	तुल्यता वर्ग
-R-equivalent	R-तुल्य
-partition	विभाजन
-quotient set	विभाग समुच्चय
-modular arithmetic	मापांक अंकगणित
-remainder	शेषफल
-preorder	पूर्वक्रम
-partial order	आंशिक क्रम
-total order	संपूर्ण क्रम
-linear order	रैखिक क्रम
-comparable	तुलनीय
-strict linear order	प्रबल रैखिक क्रम
-strict total order	प्रबल संपूर्ण क्रम
-divisibility without remainder	निःशेष विभाज्यता
-extension relation	विस्तार संबंध
-initial segment	आरंभिक खंड
-reflexive closure	स्वतुल्य संवरक
-graph	आलेख
-directed graph	दिष्ट आलेख
-vertex	शीर्ष
-node	संधि-बिंदु
-edge	कोर
-isolated vertex	पृथक शीर्ष
-diagram	आरेख
-graphical representation	आलेखी निरूपण
-discrete mathematics	विविक्त गणित
-computer science	संगणक विज्ञान
-syntax tree	वाक्यविन्यास-वृक्ष
-tree	वृक्ष
-root	मूल
-ancestor	पूर्वज
-least element	न्यूनतम अवयव
-well-ordered	सुक्रमित
-successor	उत्तरवर्ती
-predecessor	पूर्ववर्ती
-parent	जनक
-child	संतान
-branch	शाखा
-maximal chain	अधिकतम शृंखला
-finitely branching	परिमित-शाखी
-binary tree	द्विआधारी वृक्ष
-subtree	उपवृक्ष
-lemma	प्रमेयिका
-computability theory	संगणनीयता सिद्धांत
-inverse relation	प्रतिलोम संबंध
-relative product	सापेक्ष गुणनफल
-restriction of a relation	प्रतिबंधन
-application of a relation	अनुप्रयोग
-transitive closure	संक्रामक संवरक
-reflexive transitive closure	स्वतुल्य संक्रामक संवरक
-function	फलन
-mapping	प्रतिचित्रण
-codomain	सहप्रांत
-range of a function	परिसर
-image under a function	प्रतिबिंब
-input	निवेश
-output	निर्गम
-argument of a function	फलन-कोणांक
-value of a function	फलन का मान
-black box	काली पेटी
-piecewise definition	खंडशः परिभाषा
-exhaustive cases	सर्वसमावेशी स्थितियाँ
-mutually exclusive cases	परस्पर अपवर्जी स्थितियाँ
-successor of a number	परवर्ती
-surjective function	आच्छादक फलन
-injective function	एकैकी फलन
-bijective function	एकैकी आच्छादक फलन
-one-to-one correspondence	एकैकी संगति
-graph of a function	फलन का आलेख
-functional relation	फलनात्मक संबंध
-well-defined	सुपरिभाषित
-restriction of a function	प्रतिबंधन
-application of a function to a set	अनुप्रयोग
-image of a set under a function	प्रतिबिंब
-inverse of a function	फलन का प्रतिलोम
-invertible function	व्युत्क्रमणीय फलन
-left inverse	वाम प्रतिलोम
-right inverse	दक्षिण प्रतिलोम
-composition of functions	फलन-संयोजन
-partial function	आंशिक फलन
-total function	पूर्ण फलन
-serial relation	क्रमिक संबंध
-enumeration	गणन
-enumerable set	गणनीय समुच्चय
-non-enumerable set	अगणनीय समुच्चय
-ceiling function	लघुतम पूर्णांक फलन (छत फलन)
-complete set	पूर्ण समुच्चय
-formal language	भाषा
-term value	पद का मान
-semantics	अर्थविज्ञान
-model	प्रतिरूप
-satisfaction	संतुष्टि
-variable assignment	चर-नियतन
-x-variant	x-परिवर्ती
-validity	वैधता
-semantic consequence	अर्थगत तात्पर्य
-satisfiable	संतुष्टनीय
-covered structure	आच्छादित संरचना
-theory	सिद्धांत
-axiom system	अभिगृहीत-तंत्र
-closure	संवरण
-closed	संवृत
-intended structure	अभीष्ट संरचना
-definability	परिभाषणीयता
-induction schema	आगमन-योजना
-naive comprehension scheme	अनौपचारिक समुच्चय-निर्माण योजना
-extensional	विस्तारात्मक
-mereology	भागमीमांसा
-parthood	भाग-संबंध
-co-finite	सहपरिमित
-separation principle	पृथक्करण सिद्धांत
-derivation system	व्युत्पत्ति-तंत्र
-sequent	अनुक्रम
-sequent calculus	अनुक्रम-कलन
-natural deduction	स्वाभाविक निगमन
-truth tree	सत्य-वृक्ष
-axiomatic derivation	अभिगृहीतीय व्युत्पत्ति
-axiom schema	अभिगृहीत-प्रतिरूप
-inference rule	अनुमान-नियम
-soundness	सुदृढ़ता
-completeness	पूर्णता
-consistency	संगतता
-introduction rule	प्रवेश-नियम
-elimination rule	निरसन-नियम
-discharge an assumption	मान्यता को मुक्त करना
-undischarged assumption	अमुक्त मान्यता
-proof by cases	स्थिति-भेद से प्रमाण
-conditional proof	आपादन-प्रमाण
-indirect proof	अप्रत्यक्ष प्रमाण
-proof-theoretic semantics	प्रमाण-सैद्धांतिक अर्थविज्ञान
-modus ponens	मोडस पोनेन्स
-many-sorted logic	बहु-वर्गीय तर्कशास्त्र
-sort	वर्ग
-second-order logic	द्वितीय-कोटि तर्कशास्त्र
-higher-order logic	उच्चतर-कोटि तर्कशास्त्र
-type	प्रकार
-comprehension schema	परिग्रहण-योजना
-full semantics	पूर्ण अर्थविज्ञान
-weak semantics	दुर्बल अर्थविज्ञान
-predicative	विधेयात्मक
-impredicative	अविधेयात्मक
-intuitionistic logic	अंतःप्रज्ञावादी तर्कशास्त्र
-law of excluded middle	मध्यनिषेध नियम
-double-negation translation	द्विनिषेध अनुवाद
-possible world	संभावित जगत
-accessibility relation	अभिगम्यता-संबंध
-forcing relation	बलन-संबंध
-monotone assignment	क्रम-संरक्षी नियतन
-modal logic	विधात्मक तर्कशास्त्र
-default logic	पूर्वकल्पना-आधारित तर्कशास्त्र
-nonmonotonic logic	अ-एकदिशी तर्कशास्त्र
-deontic logic	कर्तव्यात्मक तर्कशास्त्र
-model theory	प्रतिरूप सिद्धांत
-reduct	न्यूनीकृत रूप
-expansion	विस्तार
-extension	विस्तार
-substructure	उपसंरचना
-overspill	अतिप्रवाह
-elementarily equivalent	प्राथमिकतः तुल्य
-isomorphism	समरूपता
-isomorphic	समरूपी
-automorphism	स्वसमरूपता
-partial isomorphism	आंशिक समरूपता
-back-and-forth	आगे-पीछे
-quantifier rank	परिमाणक-कोटि
-concatenation	संलग्नन
-dense linear order without endpoints	अंतबिंदु-रहित सघन रैखिक क्रम
-range	परिसर
-arithmetic	अंकगणित
-standard model	मानक प्रतिरूप
-non-standard model	अमानक प्रतिरूप
-standard numeral	मानक संख्यांक
-standard number	मानक संख्या
-non-standard number	अमानक संख्या
-Peano arithmetic	पियानो अंकगणित
-computable model	संगणनीय प्रतिरूप
-computable	संगणनीय
-primitive recursion	आदिम पुनरावर्तन
-block (non-standard arithmetic)	खंड
-standard part	मानक भाग
-cancellation law	निरसन नियम
-Tennenbaum's theorem	टेनेनबाउम का प्रमेय
-interpolation theorem	अंतर्वेशन प्रमेय
-interpolant	अंतर्वेशक
-separation (of theories or sentence sets)	पृथक्करण
-inseparable	अपृथक्करणीय
-explicit definition	स्पष्ट परिभाषा
-implicit definition	अंतर्निहित परिभाषा
-joint consistency theorem	संयुक्त संगतता प्रमेय
-compactness	संहतता
-abstract logic	अमूर्त तर्क
-normal logic	प्रसामान्य तर्क
-monotonicity	एकदिशता
-expansion property	विस्तार गुण
-renaming property	पुनर्नामकरण गुण
-Boolean property	बूलीय गुण
-quantifier property	परिमाणक गुण
-relativization	सापेक्षीकरण
-at least as expressive	कम-से-कम उतना ही अभिव्यंजक
-downward Löwenheim–Skolem property	अवरोही लोवेनहाइम--स्कोलेम गुण
-Lindström's theorem	लिंडस्ट्रॉम का प्रमेय
-characterization	अभिलक्षणन
-primitive recursive function	आदिम पुनरावर्ती फलन
-primitive recursive relation	आदिम पुनरावर्ती संबंध
-computable function	संगणनीय फलन
-composition (of functions)	संयोजन
-projection function	प्रक्षेपण फलन
-arity	स्थान-संख्या
-characteristic function	अभिलाक्षणिक फलन
-bounded quantification	परिबद्ध परिमाणीकरण
-bounded minimization	परिबद्ध न्यूनीकरण
-unbounded search	अपरिबद्ध खोज
-partial recursive function	आंशिक पुनरावर्ती फलन
-course-of-values recursion	मान-क्रम पुनरावर्तन
-normal form	प्रसामान्य रूप
-halting problem	विराम समस्या
-general recursive function	सामान्य पुनरावर्ती फलन
-computable set	संगणनीय समुच्चय
-computably enumerable set	संगणनीयतः परिगणनीय समुच्चय
-recursively enumerable set	पुनरावर्ततः परिगणनीय समुच्चय
-semi-decidable	अर्ध-निर्णेय
-enumeration	परिगणन
-reducibility	अपचयनीयता
-many-one reduction	अनेक-एक अपचयन
-one-one reducible	एक-एक अपचयनीय
-Turing reducibility	ट्यूरिंग अपचयनीयता
-complete computably enumerable set	पूर्ण संगणनीयतः परिगणनीय समुच्चय
-fixed-point theorem	नियत-बिंदु प्रमेय
-index set	सूचकांक समुच्चय
-diagonalization	विकर्णीकरण
-oracle	दैवज्ञ
-greatest common divisor	महत्तम समापवर्तक
-arithmetical hierarchy	अंकगणितीय पदानुक्रम
-self-reference	स्व-संदर्भ
-Turing machine	ट्यूरिंग मशीन
-tape	पट्टी
-tape alphabet	पट्टी-वर्णमाला
-read-write head	पठन-लेखन शीर्ष
-state	अवस्था
-state diagram	अवस्था आरेख
-configuration	विन्यास
-transition function	संक्रमण फलन
-instruction set	निर्देश-समुच्चय
-Turing-machine input	आगत
-Turing-machine output	निर्गत
-end marker	अंत-चिह्नक
-halting state	विराम-अवस्था
-disciplined Turing machine	अनुशासित ट्यूरिंग मशीन
-unary representation	एकाधारी निरूपण
-doubler machine	द्विगुणक मशीन
-nondeterministic	अनियतात्मक
-Church--Turing thesis	चर्च--ट्यूरिंग अभिधारणा
-undecidability	अनिर्णेयता
-decision problem	निर्णय समस्या
-halting function	विराम फलन
-universal Turing machine	सार्वत्रिक ट्यूरिंग मशीन
-simulation	अनुकरण
-finite model	परिमित प्रतिरूप
-finite satisfiability	परिमित संतुष्टनीयता
-Trakhtenbrot's theorem	ट्राख्टेनब्रॉट का प्रमेय
-Stages-are-key	चरण मूलभूत हैं
-Stages-are-ordered	चरण क्रमित हैं
-Stages-accumulate	चरण संचयी हैं
-Stages-keep-going	चरण आगे बढ़ते रहते हैं
-Stages-hit-infinity	चरण अनंतता तक पहुँचते हैं
-Limitation-of-size	आकार-परिसीमन
-Stages-are-inexhaustible	चरण अक्षय हैं
-Stages-are-super-cofinal	समुच्चय द्वारा सूचकांकित हर चरण-परिवार से आगे चरण हैं
-is atomic	$#3$ परमाण्विक है:
-exercise.	अभ्यास।
-equation	समीकरण
+english	translation	source
+height	ऊँचाई	HinKhoj Dictionary, "Height Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/height-meaning-in-hindi
+hp	ऊँ.सं.	ours
+depth	गहराई	HinKhoj Dictionary, "Depth Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/depth-meaning-in-hindi
+language	भाषा	HinKhoj Dictionary, "Language Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/language-meaning-in-hindi
+formula	सूत्र	Hindi Wikipedia, गणित की पारिभाषिक शब्दावली, https://hi.wikipedia.org/wiki/गणित_की_पारिभाषिक_शब्दावली
+subformula	उपसूत्र	ours
+sentence	वाक्य	HinKhoj Dictionary, "Sentence Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/sentence-meaning-in-hindi
+variable	चर	Hindi Wikipedia, गणित की पारिभाषिक शब्दावली, https://hi.wikipedia.org/wiki/गणित_की_पारिभाषिक_शब्दावली
+propositional variable	प्रतिज्ञप्ति चर	ours
+constant symbol	अचर	ours
+predicate symbol	विधेय-चिह्न	ours
+function symbol	फलन-चिह्न	ours
+logical operator	संक्रियक	ours
+main operator	प्रधान संक्रियक	ours
+free for	मुक्त	HinKhoj Dictionary, "Free Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/free-meaning-in-hindi
+identity predicate	तादात्म्य	HinKhoj Dictionary, "Identity Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/identity-meaning-in-hindi
+conditional	आपादन	ours
+biconditional	द्विशर्त	ours
+falsity	असत्यता	HinKhoj Dictionary, "Falsity Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/falsity-meaning-in-hindi
+truth	सत्यता	HinKhoj Dictionary, "Truth Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/truth-meaning-in-hindi
+structure	संरचना	HinKhoj Dictionary, "Structure Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/structure-meaning-in-hindi
+valuation	सत्य-मूल्यांकन	ours
+domain	प्रांत	HinKhoj Dictionary, "Domain Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/domain-meaning-in-hindi
+value	मान	HinKhoj Dictionary, "Value Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/value-meaning-in-hindi
+relational model	संबंधपरक निदर्श	ours
+derivation	व्युत्पत्ति	HinKhoj Dictionary, "Derivation Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/derivation-meaning-in-hindi
+derive	व्युत्पन्न	HinKhoj Dictionary, "Derive Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/derive-meaning-in-hindi
+derivable	व्युत्पन्न	ours
+derivability	व्युत्पन्नता	ours
+non-derivability	अव्युत्पन्नता	ours
+derivation	प्रमाण	ours
+derive	सिद्ध	ours
+deriving	सिद्ध	ours
+derivable	सिद्ध-योग्य	ours
+provable (in a theory)	सिद्ध-योग्य	ours
+derivability	सिद्धता	HinKhoj Dictionary, "Provable Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/provable-meaning-in-hindi
+non-derivability	असिद्धता	ours
+introduction	प्रवेशन	ours
+elimination	विलोपन	HinKhoj Dictionary, "Elimination Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/elimination-meaning-in-hindi
+tableau	सत्य-वृक्ष	ours
+signed formula	चिह्नित सूत्र	ours
+complete	पूर्ण	HinKhoj Dictionary, "Complete Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/complete-meaning-in-hindi
+axiomatizable	अभिगृहीतीकरणीय	ours
+axiomatized	अभिगृहीतीकृत	ours
+axiomatizability	अभिगृहीतीकरणीयता	ours
+represents	निरूपित करता है	ours
+discharge	मुक्त	ours
+discharged	मुक्त	ours
+undischarged	अमुक्त	ours
+enumerable	गणनीय	HinKhoj Dictionary, "Enumerable Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/enumerable-meaning-in-hindi
+non-enumerable	अगणनीय	ours
+denumerable	गणनीय अनंत	ours
+element	अवयव	HinKhoj Dictionary, "Element Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/element-meaning-in-hindi
+injective	एकैकी	Hindi Wikipedia, एकैकी फलन, https://hi.wikipedia.org/wiki/एकैकी_फलन
+injection	एकैकी प्रतिचित्रण	ours
+surjective	आच्छादक	ours
+surjection	आच्छादक प्रतिचित्रण	ours
+bijective	एकैकी आच्छादक	ours
+bijection	एकैकी आच्छादक प्रतिचित्रण	ours
+decidable	निर्णेय	ours
+computably enumerable	संगणनीयतः परिगणनीय	ours
+c.e.\@	संगणनीयतः परिगणनीय	ours
+parameter	प्राचल	HinKhoj Dictionary, "Parameter Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/parameter-meaning-in-hindi
+$\lambd$-define	लैम्ब्डा-परिभाषित	ours
+$\lambd$-defined	लैम्ब्डा-परिभाषित	ours
+$\lambd$-definable	लैम्ब्डा-परिभाष्य	ours
+red	लाल	HinKhoj Dictionary, "Red Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/red-meaning-in-hindi
+blue	नीले	HinKhoj Dictionary, "Blue Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/blue-meaning-in-hindi
+green	हरा	HinKhoj Dictionary, "Green Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/green-meaning-in-hindi
+set	समुच्चय	HinKhoj Dictionary, "Set Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/set-meaning-in-hindi
+member	सदस्य	HinKhoj Dictionary, "Member Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/member-meaning-in-hindi
+empty set	रिक्त समुच्चय	Hindi Wikipedia, समुच्चय (गणित), https://hi.wikipedia.org/wiki/समुच्चय
+extensionality	विस्तारिता	ours
+element-determined equality	अवयव-निर्धारित समानता	ours
+perfect number	परिपूर्ण संख्या	ours
+proper divisor	उचित भाजक	ours
+if and only if	तभी और केवल तभी	ours
+problem	प्रश्न	ours
+definition	परिभाषा	HinKhoj Dictionary, "Definition Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/definition-meaning-in-hindi
+example	उदाहरण	HinKhoj Dictionary, "Example Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/example-meaning-in-hindi
+subset	उपसमुच्चय	HinKhoj Dictionary, "Subset Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/subset-meaning-in-hindi
+proper subset	उचित उपसमुच्चय	ours
+power set	घात समुच्चय	ours
+criterion	निकष	ours
+proposition	प्रतिज्ञप्ति	Hindi Wikipedia, निरूपाधिक प्रतिज्ञप्ति, https://hi.wikipedia.org/wiki/निरूपाधिक_प्रतिज्ञप्ति
+natural number	प्राकृत संख्या	ours
+integer	पूर्णांक	Hindi Wikipedia, गणित की पारिभाषिक शब्दावली, https://hi.wikipedia.org/wiki/गणित_की_पारिभाषिक_शब्दावली
+rational number	परिमेय संख्या	HinKhoj Dictionary, "Rational number Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/rational%20number-meaning-in-hindi
+real number	वास्तविक संख्या	Hindi Wikipedia, गणित की पारिभाषिक शब्दावली, https://hi.wikipedia.org/wiki/गणित_की_पारिभाषिक_शब्दावली
+infinite set	अनंत समुच्चय	ours
+positive integer	धन पूर्णांक	ours
+continuum	सातत्य	HinKhoj Dictionary, "Continuum Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/continuum-meaning-in-hindi
+alphabet	वर्णमाला	HinKhoj Dictionary, "Alphabet Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/alphabet-meaning-in-hindi
+string	वर्ण-शृंखला	ours
+finite string	परिमित वर्ण-शृंखला	ours
+empty string	रिक्त वर्ण-शृंखला	ours
+string length	वर्ण-शृंखला की लंबाई	ours
+substring	उपशृंखला	ours
+infinite sequence	अनंत अनुक्रम	ours
+union	सम्मिलन	ours
+intersection	सर्वनिष्ठ	Hindi Wikipedia, समुच्चय सिद्धान्त, https://hi.wikipedia.org/wiki/समुच्चय_सिद्धान्त
+common element	उभयनिष्ठ अवयव	ours
+disjoint sets	असंयुक्त समुच्चय	ours
+set difference	समुच्चय-अंतर	ours
+operation	संक्रिया	HinKhoj Dictionary, "Operation Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/operation-meaning-in-hindi
+index	सूचकांक	HinKhoj Dictionary, "Index Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/index-meaning-in-hindi
+dual operation	द्वैत संक्रिया	ours
+ordered pair	क्रमित युग्म	Hindi Wikipedia, कार्तीय गुणन, https://hi.wikipedia.org/wiki/कार्तीय_गुणन
+unordered pair	अक्रमित युग्म	ours
+triple	त्रिक	ours
+quadruple	चतुष्टय	ours
+ordered n-tuple	क्रमित n-अवयवी समूह	ours
+Cartesian product	कार्तीय गुणनफल	ours
+recursive definition	पुनरावर्ती परिभाषा	HinKhoj Dictionary, "Recursive definition Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/recursive%20definition-meaning-in-hindi
+induction	आगमन	Hindi Wikipedia, पियानो के अभिगृहीत, https://hi.wikipedia.org/wiki/पियानो_के_अभिगृहीत
+grid	जालिका	ours
+word over an alphabet	वर्णमाला पर बना शब्द	ours
+Russell's paradox	रसेल का विरोधाभास	ours
+set-builder form / comprehension	समुच्चय-निर्माण	ours
+property	गुणधर्म	HinKhoj Dictionary, "Property Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/property-meaning-in-hindi
+contradiction	विरोधाभास	HinKhoj Dictionary, "Contradiction Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/contradiction-meaning-in-hindi
+non-self-membered	स्वयं का अवयव न होने वाला	ours
+axiom	अभिगृहीत	Hindi Wikipedia, अभिगृहीत, https://hi.wikipedia.org/wiki/अभिगृहीत
+inconsistent	असंगत	HinKhoj Dictionary, "Inconsistent Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/inconsistent-meaning-in-hindi
+naive set theory	अनौपचारिक समुच्चय सिद्धान्त	ours
+relation	संबंध	HinKhoj Dictionary, "Relation Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/relation-meaning-in-hindi
+binary relation	द्वयी संबंध	ours
+order relation	क्रम-संबंध	ours
+identity relation	तत्समक संबंध	ours
+less-than relation	‘से छोटा है’ संबंध	ours
+greater-than relation	‘से बड़ा है’ संबंध	ours
+less-than-or-equal relation	‘से छोटा या बराबर है’ संबंध	ours
+greater-than-or-equal relation	‘से बड़ा या बराबर है’ संबंध	ours
+order	क्रम	HinKhoj Dictionary, "Order Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/order-meaning-in-hindi
+irreflexive	अस्वतुल्य	ours
+strict order	प्रबल क्रम	ours
+empty relation	रिक्त संबंध	ours
+universal relation	सार्वत्रिक संबंध	ours
+diagonal	विकर्ण	Hindi Wikipedia, गणित की पारिभाषिक शब्दावली, https://hi.wikipedia.org/wiki/गणित_की_पारिभाषिक_शब्दावली
+reflexivity	स्वतुल्यता	ours
+reflexive	स्वतुल्य	ours
+transitivity	संक्रामकता	HinKhoj Dictionary, "Transitivity Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/transitivity-meaning-in-hindi
+transitive	संक्रामक	ours
+symmetry	सममिति	Hindi Wikipedia, गणित की पारिभाषिक शब्दावली, https://hi.wikipedia.org/wiki/गणित_की_पारिभाषिक_शब्दावली
+symmetric	सममित	ours
+anti-symmetry	प्रति-सममिति	ours
+anti-symmetric	प्रति-सममित	ours
+connectivity	संबद्धता	ours
+connected	संबद्ध	ours
+equivalence relation	तुल्यता संबंध	HinKhoj Dictionary, "Equivalence relation Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/equivalence%20relation-meaning-in-hindi
+irreflexivity	अस्वतुल्यता	ours
+asymmetry	असममिति	HinKhoj Dictionary, "Asymmetry Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/asymmetry-meaning-in-hindi
+asymmetric	असममित	HinKhoj Dictionary, "Asymmetric Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/asymmetric-meaning-in-hindi
+equivalence class	तुल्यता वर्ग	ours
+R-equivalent	R-तुल्य	Hindi Wikipedia, गणित की पारिभाषिक शब्दावली, https://hi.wikipedia.org/wiki/गणित_की_पारिभाषिक_शब्दावली
+partition	विभाजन	HinKhoj Dictionary, "Partition Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/partition-meaning-in-hindi
+quotient set	विभाग समुच्चय	ours
+modular arithmetic	मापांक अंकगणित	ours
+remainder	शेषफल	HinKhoj Dictionary, "Remainder Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/remainder-meaning-in-hindi
+preorder	पूर्वक्रम	ours
+partial order	आंशिक क्रम	ours
+total order	संपूर्ण क्रम	ours
+linear order	रैखिक क्रम	ours
+comparable	तुलनीय	HinKhoj Dictionary, "Comparable Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/comparable-meaning-in-hindi
+strict linear order	प्रबल रैखिक क्रम	ours
+strict total order	प्रबल संपूर्ण क्रम	ours
+divisibility without remainder	निःशेष विभाज्यता	ours
+extension relation	विस्तार संबंध	ours
+initial segment	आरंभिक खंड	ours
+reflexive closure	स्वतुल्य संवरक	ours
+graph	आलेख	HinKhoj Dictionary, "Graph Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/graph-meaning-in-hindi
+directed graph	दिष्ट आलेख	ours
+vertex	शीर्ष	Hindi Wikipedia, गणित की पारिभाषिक शब्दावली, https://hi.wikipedia.org/wiki/गणित_की_पारिभाषिक_शब्दावली
+node	संधि-बिंदु	ours
+edge	कोर	HinKhoj Dictionary, "Edge Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/edge-meaning-in-hindi
+isolated vertex	पृथक शीर्ष	ours
+diagram	आरेख	HinKhoj Dictionary, "Diagram Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/diagram-meaning-in-hindi
+graphical representation	आलेखी निरूपण	ours
+discrete mathematics	विविक्त गणित	Hindi Wikipedia, विविक्त गणित, https://hi.wikipedia.org/wiki/विविक्त_गणित
+computer science	संगणक विज्ञान	Hindi Wikipedia, कम्प्यूटर विज्ञान, https://hi.wikipedia.org/wiki/संगणक_विज्ञान
+syntax tree	वाक्यविन्यास-वृक्ष	ours
+tree	वृक्ष	HinKhoj Dictionary, "Tree Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/tree-meaning-in-hindi
+root	मूल	ours
+ancestor	पूर्वज	HinKhoj Dictionary, "Ancestor Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/ancestor-meaning-in-hindi
+least element	न्यूनतम अवयव	ours
+well-ordered	सुव्यवस्थित	ours
+well-ordering	सुव्यवस्था	ours
+successor	उत्तरवर्ती	ours
+predecessor	पूर्ववर्ती	HinKhoj Dictionary, "Predecessor Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/predecessor-meaning-in-hindi
+parent	जनक	ours
+child	संतान	HinKhoj Dictionary, "Child Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/child-meaning-in-hindi
+branch	शाखा	HinKhoj Dictionary, "Branch Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/branch-meaning-in-hindi
+maximal chain	अधिकतम शृंखला	ours
+finitely branching	परिमित-शाखी	ours
+binary tree	द्विआधारी वृक्ष	ours
+subtree	उपवृक्ष	ours
+lemma	प्रमेयिका	NCERT class 10 mathematics, ch. 1, §1.2
+computability theory	संगणनीयता सिद्धांत	ours
+inverse relation	प्रतिलोम संबंध	ours
+relative product	सापेक्ष गुणनफल	ours
+restriction of a relation	प्रतिबंधन	ours
+application of a relation	अनुप्रयोग	HinKhoj Dictionary, "Application Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/application-meaning-in-hindi
+transitive closure	संक्रामक संवरक	ours
+reflexive transitive closure	स्वतुल्य संक्रामक संवरक	ours
+function	फलन	Hindi Wikipedia, गणित की पारिभाषिक शब्दावली, https://hi.wikipedia.org/wiki/गणित_की_पारिभाषिक_शब्दावली
+mapping	प्रतिचित्रण	HinKhoj Dictionary, "Mapping Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/mapping-meaning-in-hindi
+codomain	सहप्रांत	ours
+range of a function	परिसर	HinKhoj Dictionary, "Range Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/range-meaning-in-hindi
+image under a function	प्रतिबिंब	HinKhoj Dictionary, "Image Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/image-meaning-in-hindi
+input	निवेश	Hindi Wikipedia, फलन का कोणांक, https://hi.wikipedia.org/wiki/फलन_का_कोणांक ; Hindi Wikipedia, अवकलज, https://hi.wikipedia.org/wiki/अवकलज
+output	निर्गत	ours
+argument of a function	कोणांक	Hindi Wikipedia, फलन का कोणांक, https://hi.wikipedia.org/wiki/फलन_का_कोणांक
+argument (reasoning, proof)	तर्क	HinKhoj Dictionary, "Argument Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/argument-meaning-in-hindi
+value of a function	फलन का मान	HinKhoj Dictionary, "Value Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/value-meaning-in-hindi
+black box	काली पेटी	ours
+piecewise definition	खंडशः परिभाषा	ours
+exhaustive cases	सर्वसमावेशी स्थितियाँ	ours
+mutually exclusive cases	परस्पर अपवर्जी स्थितियाँ	ours
+successor of a number	परवर्ती	ours
+surjective function	आच्छादक फलन	ours
+injective function	एकैकी फलन	Hindi Wikipedia, एकैकी फलन, https://hi.wikipedia.org/wiki/एकैकी_फलन
+bijective function	एकैकी आच्छादक फलन	ours
+one-to-one correspondence	एकैकी संगति	ours
+graph of a function	फलन का आलेख	ours
+functional relation	फलनात्मक संबंध	ours
+well-defined	सुपरिभाषित	HinKhoj Dictionary, "Well-defined Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/well-defined-meaning-in-hindi
+restriction of a function	प्रतिबंधन	ours
+application of a function to a set	अनुप्रयोग	HinKhoj Dictionary, "Application Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/application-meaning-in-hindi
+image of a set under a function	प्रतिबिंब	HinKhoj Dictionary, "Image Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/image-meaning-in-hindi
+inverse of a function	फलन का प्रतिलोम	HinKhoj Dictionary, "Inverse Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/inverse-meaning-in-hindi
+invertible function	व्युत्क्रमणीय फलन	HinKhoj Dictionary, "Invertible Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/invertible-meaning-in-hindi
+invertible (rule)	व्युत्क्रमणीय	HinKhoj Dictionary, "Invertible Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/invertible-meaning-in-hindi
+invertibility (of rules); invertibility lemma	व्युत्क्रमणीयता; व्युत्क्रमणीयता प्रमेयिका	HinKhoj Dictionary, "Invertible Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/invertible-meaning-in-hindi
+inversion (of a rule); inversion lemma	व्युत्क्रमण; व्युत्क्रमण प्रमेयिका	HinKhoj Dictionary, "Invertible Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/invertible-meaning-in-hindi
+left inverse	वाम प्रतिलोम	ours
+right inverse	दक्षिण प्रतिलोम	ours
+composition of functions	फलन-संयोजन	ours
+partial function	आंशिक फलन	ours
+total function	पूर्ण फलन	ours
+serial relation	क्रमिक संबंध	ours
+enumeration	गणन	ours
+enumerable set	गणनीय समुच्चय	ours
+non-enumerable set	अगणनीय समुच्चय	ours
+ceiling function	लघुतम पूर्णांक फलन (छत फलन)	ours
+complete set	पूर्ण समुच्चय	ours
+formal language	भाषा	ours
+term value	पद का मान	ours
+semantics	अर्थविज्ञान	ours
+model	प्रतिरूप	ours
+satisfaction	संतुष्टि	ours
+variable assignment	चर-नियतन	ours
+x-variant	x-परिवर्ती	ours
+validity	वैधता	HinKhoj Dictionary, "Validity Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/validity-meaning-in-hindi
+semantic consequence	अर्थगत तात्पर्य	ours
+satisfiable	संतुष्टनीय	ours
+covered structure	आच्छादित संरचना	ours
+theory	सिद्धांत	HinKhoj Dictionary, "Theory Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/theory-meaning-in-hindi
+axiom system	अभिगृहीत-तंत्र	ours
+closure	संवरक	ours
+closure (being closed: closure properties, deductive closure, closure condition)	संवृत्ति	ours
+closed	संवृत	ours
+intended structure	अभीष्ट संरचना	ours
+definability	परिभाषणीयता	ours
+induction schema	आगमन-योजना	ours
+naive comprehension scheme	अनौपचारिक समुच्चय-निर्माण योजना	ours
+iterative conception (of set)	पुनरावृत्तीय अवधारणा	HinKhoj Dictionary, "Iterative Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/iterative-meaning-in-hindi
+extensional	विस्तारात्मक	ours
+mereology	भागमीमांसा	ours
+parthood	भाग-संबंध	ours
+co-finite	सहपरिमित	ours
+separation principle	पृथक्करण सिद्धांत	ours
+derivation system	व्युत्पत्ति-तंत्र	ours
+sequent	अनुक्रम	ours
+sequent calculus	अनुक्रम-कलन	ours
+natural deduction	स्वाभाविक निगमन	ours
+truth tree	सत्य-वृक्ष	ours
+axiomatic derivation	अभिगृहीतीय व्युत्पत्ति	ours
+axiom schema	अभिगृहीत-प्रतिरूप	ours
+inference rule	अनुमान-नियम	ours
+soundness	सुदृढ़ता	ours
+completeness	पूर्णता	HinKhoj Dictionary, "Completeness Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/completeness-meaning-in-hindi
+consistency	संगतता	HinKhoj Dictionary, "Consistency Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/consistency-meaning-in-hindi
+introduction rule	प्रवेश-नियम	ours
+elimination rule	निरसन-नियम	ours
+discharge an assumption	मान्यता को मुक्त करना	ours
+undischarged assumption	अमुक्त मान्यता	ours
+proof by cases	स्थिति-भेद से प्रमाण	ours
+conditional proof	आपादन-प्रमाण	ours
+indirect proof	अप्रत्यक्ष प्रमाण	ours
+proof-theoretic semantics	प्रमाण-सैद्धांतिक अर्थविज्ञान	ours
+modus ponens	मोडस पोनेन्स	ours
+many-sorted logic	बहु-वर्गीय तर्कशास्त्र	ours
+sort	वर्ग	ours
+first-order	प्रथम-कोटि	Hindi Wikipedia, निरूपाधिक प्रतिज्ञप्ति, https://hi.wikipedia.org/wiki/निरूपाधिक_प्रतिज्ञप्ति
+second-order logic	द्वितीय-कोटि तर्कशास्त्र	ours
+higher-order logic	उच्चतर-कोटि तर्कशास्त्र	ours
+type	प्रकार	HinKhoj Dictionary, "Type Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/type-meaning-in-hindi
+comprehension schema	परिग्रहण-योजना	ours
+full semantics	पूर्ण अर्थविज्ञान	ours
+weak semantics	दुर्बल अर्थविज्ञान	ours
+predicative	विधेयात्मक	HinKhoj Dictionary, "Predicative Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/predicative-meaning-in-hindi
+impredicative	अविधेयात्मक	ours
+intuitionistic logic	अंतःप्रज्ञावादी तर्कशास्त्र	ours
+law of excluded middle	मध्यनिषेध नियम	ours
+double-negation translation	द्विनिषेध अनुवाद	ours
+possible world	संभावित जगत	ours
+accessibility relation	अभिगम्यता-संबंध	ours
+forcing relation	बलन-संबंध	ours
+monotone assignment	क्रम-संरक्षी नियतन	ours
+modal logic	विधात्मक तर्कशास्त्र	ours
+default logic	पूर्वकल्पना-आधारित तर्कशास्त्र	ours
+nonmonotonic logic	अ-एकदिशी तर्कशास्त्र	ours
+deontic logic	कर्तव्यात्मक तर्कशास्त्र	ours
+model theory	प्रतिरूप सिद्धांत	ours
+reduct	न्यूनीकृत रूप	ours
+expansion	विस्तार	HinKhoj Dictionary, "Expansion Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/expansion-meaning-in-hindi
+extension	विस्तार	HinKhoj Dictionary, "Extension Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/extension-meaning-in-hindi
+substructure	उपसंरचना	HinKhoj Dictionary, "Substructure Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/substructure-meaning-in-hindi
+overspill	अतिप्रवाह	ours
+elementarily equivalent	प्राथमिकतः तुल्य	ours
+isomorphism	समरूपता	HinKhoj Dictionary, "Isomorphism Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/isomorphism-meaning-in-hindi
+isomorphic	समरूपी	HinKhoj Dictionary, "Isomorphic Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/isomorphic-meaning-in-hindi
+automorphism	स्वसमरूपता	ours
+partial isomorphism	आंशिक समरूपता	ours
+back-and-forth	आगे-पीछे	ours
+quantifier rank	परिमाणक-कोटि	ours
+concatenation	संलग्नन	ours
+dense linear order without endpoints	अंतबिंदु-रहित सघन रैखिक क्रम	ours
+range	परिसर	HinKhoj Dictionary, "Range Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/range-meaning-in-hindi
+arithmetic	अंकगणित	HinKhoj Dictionary, "Arithmetic Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/arithmetic-meaning-in-hindi
+standard model	मानक प्रतिरूप	ours
+non-standard model	अमानक प्रतिरूप	ours
+standard numeral	मानक संख्यांक	ours
+standard number	मानक संख्या	ours
+non-standard number	अमानक संख्या	ours
+Peano arithmetic	पियानो अंकगणित	ours
+computable model	संगणनीय प्रतिरूप	ours
+computable	संगणनीय	HinKhoj Dictionary, "Computable Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/computable-meaning-in-hindi
+primitive recursion	आदिम पुनरावर्तन	ours
+block (non-standard arithmetic)	खंड	HinKhoj Dictionary, "Block Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/block-meaning-in-hindi
+standard part	मानक भाग	ours
+cancellation law	निरसन नियम	ours
+Tennenbaum's theorem	टेनेनबाउम का प्रमेय	ours
+interpolation theorem	अंतर्वेशन प्रमेय	ours
+interpolant	अंतर्वेशक	ours
+separation (of theories or sentence sets)	पृथक्करण	HinKhoj Dictionary, "Separation Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/separation-meaning-in-hindi
+inseparable	अपृथक्करणीय	ours
+explicit definition	स्पष्ट परिभाषा	HinKhoj Dictionary, "Explicit definition Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/explicit%20definition-meaning-in-hindi
+implicit definition	अंतर्निहित परिभाषा	ours
+joint consistency theorem	संयुक्त संगतता प्रमेय	ours
+compactness	संहतता	ours
+abstract logic	अमूर्त तर्क	ours
+normal logic	प्रसामान्य तर्क	ours
+monotonicity	एकदिशता	ours
+expansion property	विस्तार गुण	ours
+renaming property	पुनर्नामकरण गुण	ours
+Boolean property	बूलीय गुण	ours
+quantifier property	परिमाणक गुण	ours
+relativization	सापेक्षीकरण	ours
+at least as expressive	कम-से-कम उतना ही अभिव्यंजक	ours
+downward Löwenheim–Skolem property	अवरोही लोवेनहाइम--स्कोलेम गुण	ours
+Lindström's theorem	लिंडस्ट्रॉम का प्रमेय	ours
+characterization	अभिलक्षणन	ours
+primitive recursive function	आदिम पुनरावर्ती फलन	ours
+primitive recursive relation	आदिम पुनरावर्ती संबंध	ours
+computable function	संगणनीय फलन	ours
+composition (of functions)	संयोजन	HinKhoj Dictionary, "Composition Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/composition-meaning-in-hindi
+projection function	प्रक्षेपण फलन	ours
+arity	स्थान-संख्या	ours
+characteristic function	अभिलाक्षणिक फलन	HinKhoj Dictionary, "Characteristic function Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/characteristic%20function-meaning-in-hindi
+bounded quantification	परिबद्ध परिमाणीकरण	ours
+bounded minimization	परिबद्ध न्यूनीकरण	ours
+unbounded search	अपरिबद्ध खोज	ours
+partial recursive function	आंशिक पुनरावर्ती फलन	ours
+course-of-values recursion	मान-क्रम पुनरावर्तन	ours
+normal form	प्रसामान्य रूप	ours
+halting problem	विराम समस्या	ours
+general recursive function	सामान्य पुनरावर्ती फलन	ours
+computable set	संगणनीय समुच्चय	ours
+computably enumerable set	संगणनीयतः परिगणनीय समुच्चय	ours
+recursively enumerable set	पुनरावर्ततः परिगणनीय समुच्चय	ours
+semi-decidable	अर्ध-निर्णेय	ours
+enumeration	परिगणन	ours
+reducibility	अपचयनीयता	ours
+reduction (of one problem to another)	अपचयन	HinKhoj Dictionary, "Reduction Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/reduction-meaning-in-hindi
+many-one reduction	अनेक-एक अपचयन	ours
+one-one reducible	एक-एक अपचयनीय	ours
+Turing reducibility	ट्यूरिंग अपचयनीयता	ours
+complete computably enumerable set	पूर्ण संगणनीयतः परिगणनीय समुच्चय	ours
+fixed-point theorem	नियत-बिंदु प्रमेय	ours
+index set	सूचकांक समुच्चय	ours
+diagonalization	विकर्णीकरण	HinKhoj Dictionary, "Diagonalization Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/diagonalization-meaning-in-hindi
+oracle	दैवज्ञ	ours
+greatest common divisor	महत्तम समापवर्तक	Hindi Wikipedia, महत्तम समापवर्तक, https://hi.wikipedia.org/wiki/महत्तम_समापवर्तक
+arithmetical hierarchy	अंकगणितीय पदानुक्रम	ours
+self-reference	स्व-संदर्भ	ours
+Turing machine	ट्यूरिंग मशीन	Hindi Wikipedia, अभिकलन का सिद्धांत, https://hi.wikipedia.org/wiki/अभिकलन_का_सिद्धांत
+tape	पट्टी	HinKhoj Dictionary, "Tape Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/tape-meaning-in-hindi
+tape alphabet	पट्टी-वर्णमाला	ours
+read-write head	पठन-लेखन शीर्ष	ours
+state	अवस्था	HinKhoj Dictionary, "State Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/state-meaning-in-hindi
+state diagram	अवस्था आरेख	ours
+configuration	विन्यास	HinKhoj Dictionary, "Configuration Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/configuration-meaning-in-hindi
+transition function	संक्रमण फलन	ours
+instruction set	निर्देश-समुच्चय	ours
+Turing-machine input	निवेश	Hindi Wikipedia, फलन का कोणांक, https://hi.wikipedia.org/wiki/फलन_का_कोणांक ; Hindi Wikipedia, अवकलज, https://hi.wikipedia.org/wiki/अवकलज
+Turing-machine output	निर्गत	ours
+end marker	अंत-चिह्नक	ours
+halting state	विराम-अवस्था	ours
+disciplined Turing machine	अनुशासित ट्यूरिंग मशीन	ours
+unary representation	एकाधारी निरूपण	ours
+doubler machine	द्विगुणक मशीन	ours
+nondeterministic	अनियतात्मक	ours
+Church--Turing thesis	चर्च--ट्यूरिंग अभिधारणा	ours
+undecidability	अनिर्णेयता	ours
+decision problem	निर्णय समस्या	ours
+halting function	विराम फलन	ours
+universal Turing machine	सार्वत्रिक ट्यूरिंग मशीन	ours
+simulation	अनुकरण	HinKhoj Dictionary, "Simulation Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/simulation-meaning-in-hindi
+finite model	परिमित प्रतिरूप	ours
+finite satisfiability	परिमित संतुष्टनीयता	ours
+Trakhtenbrot's theorem	ट्राख्टेनब्रॉट का प्रमेय	ours
+Stages-are-key	चरण मूलभूत हैं	ours
+Stages-are-ordered	चरण क्रमित हैं	ours
+Stages-accumulate	चरण संचयी हैं	ours
+Stages-keep-going	चरण आगे बढ़ते रहते हैं	ours
+Stages-hit-infinity	चरण अनंतता तक पहुँचते हैं	ours
+Limitation-of-size	आकार-परिसीमन	ours
+Stages-are-inexhaustible	चरण अक्षय हैं	ours
+Stages-are-super-cofinal	समुच्चय द्वारा सूचकांकित हर चरण-परिवार से आगे चरण हैं	ours
+is atomic	$#3$ परमाण्विक है:	ours
+exercise.	अभ्यास।	HinKhoj Dictionary, "Exercise Meaning in Hindi", https://hinkhojdictionary.com/english-hindi/exercise-meaning-in-hindi
+equation	समीकरण	Hindi Wikipedia, गणित की पारिभाषिक शब्दावली, https://hi.wikipedia.org/wiki/गणित_की_पारिभाषिक_शब्दावली

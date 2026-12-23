@@ -17,9 +17,9 @@ Open Logic Text [कई भाषाओं](https://builds.openlogicproject.org/
 
 [![](textbooks/sets-logic-computation/slc.png)](textbooks/sets-logic-computation/)_समुच्चय, तर्कशास्त्र, संगणना_ रिचर्ड ज़ैक की अधितर्कशास्त्र की परिचयात्मक
 पाठ्यपुस्तक _[Sets, Logic, Computation](https://slc.openlogicproject.org/)_
-का हिंदी अनुवाद है। इसमें अनौपचारिक समुच्चय सिद्धांत, प्रथम-क्रम तर्कशास्त्र,
+का हिंदी अनुवाद है। इसमें अनौपचारिक समुच्चय सिद्धांत, प्रथम-कोटि तर्कशास्त्र,
 अनुक्रम-कलन और स्वाभाविक निगमन, पूर्णता, संहतता और लोवेनहाइम--स्कोलेम प्रमेय,
-ट्यूरिंग मशीनें, तथा विराम समस्या और प्रथम-क्रम तर्कशास्त्र की अनिर्णेयता
+ट्यूरिंग मशीनें, तथा विराम समस्या और प्रथम-कोटि तर्कशास्त्र की अनिर्णेयता
 सम्मिलित हैं। यह उन स्नातक विद्यार्थियों के लिए तैयार की गई है जिनकी औपचारिक
 तर्कशास्त्र में कुछ पृष्ठभूमि हो, उदाहरण के लिए जैसी
 _[forall x](https://forallx.openlogicproject.org)_ में पढ़ाई जाती है।
@@ -77,7 +77,7 @@ _[Set Theory: An Open Introduction](https://st.openlogicproject.org/)_ का �
 _[Intermediate Logic](https://builds.openlogicproject.org/textbooks/intermediate-logic/)_ का
 हिंदी अनुवाद है, जो मैकगिल विश्वविद्यालय के Intermediate Logic पाठ्यक्रम के लिए Open
 Logic Project के आधार पर तैयार की गई थी। इसमें मूलभूत समुच्चय सिद्धांत,
-प्रथम-क्रम तर्कशास्त्र, और ग्योडेल (Gödel) के अपूर्णता प्रमेय सम्मिलित हैं।
+प्रथम-कोटि तर्कशास्त्र, और ग्योडेल (Gödel) के अपूर्णता प्रमेय सम्मिलित हैं।
 
 - [स्क्रीन संस्करण (PDF)](textbooks/intermediate-logic/il-screen-hi.pdf)
 - [मुद्रण संस्करण (PDF)](textbooks/intermediate-logic/il-print-hi.pdf)

@@ -33,8 +33,7 @@ $\Lang{L_A}$ की कोई !!{structure} \emph{मानक} है, यद�
 \begin{proof}
 स्पष्टतः प्रत्येक $\Value{\num{n}}{M} \in \Domain{M}$ है। हमें केवल यह
 दिखाना है कि प्रत्येक $x \in \Domain{M}$, $\Value{\num{n}}{M}$ के बराबर है
-किसी~$n$ के लिए। चूँकि $\Struct{M}$ मानक है, वह
-~$\Struct{N}$ की समरूपी है। मान लें कि $g\colon \Nat \to \Domain{M}$
+किसी~$n$ के लिए। चूँकि $\Struct{M}$ मानक है, वह~$\Struct{N}$ की समरूपी है। मान लें कि $g\colon \Nat \to \Domain{M}$
 एक समरूपता है। तब $g(n) = g(\Value{\num{n}}{N}) =
 \Value{\num{n}}{M}$। किंतु प्रत्येक $x \in \Domain{M}$ के लिए कोई
 $n
@@ -54,8 +53,7 @@ $n
 \begin{prob}
 दिखाइए कि \olref[mod][mar][stm]{prop:standard-domain} का विलोम असत्य है;
 अर्थात् ऐसी !!a{structure}~$\Struct{M}$ का उदाहरण दीजिए जिसमें
-$\Domain{M} = \Setabs{\Value{\num{n}}{M}}{n \in \Nat}$ हो, पर जो
-~$\Struct{N}$ की समरूपी न हो।
+$\Domain{M} = \Setabs{\Value{\num{n}}{M}}{n \in \Nat}$ हो, पर जो~$\Struct{N}$ की समरूपी न हो।
 \end{prob}
 
 \begin{prop}
@@ -86,8 +84,7 @@ $\Value{\num{n}}{M} \neq
   !!{constant} को निर्दिष्ट करती है, अर्थात्
   $\Value{\Obj{0}}{M} = \Assign{\Obj{0}}{M}$। इसलिए, जैसा अपेक्षित था,
   $g(\Assign{\Obj{0}}{N}) = \Assign{\Obj{0}}{M}$।
-\item $g(\Assign{\prime}{N}(n)) = g(n+1)$, क्योंकि $\prime$,
-  ~$\Struct{N}$ में~$\Nat$ पर परवर्ती फलन है। फिर
+\item $g(\Assign{\prime}{N}(n)) = g(n+1)$, क्योंकि $\prime$,~$\Struct{N}$ में~$\Nat$ पर परवर्ती फलन है। फिर
   $g(n+1) =
   \Value{\num{n+1}}{M}$,~$g$ की परिभाषा से। किंतु $\num{n+1}$ और
   $\num{n}'$ एक ही पद हैं, इसलिए
@@ -96,8 +93,7 @@ $\Value{\num{n}}{M} \neq
   परिभाषा से यह $= \Assign{\prime}{M}(\Value{\num{n}}{M})$ है। चूँकि
   $\Value{\num{n}}{M} = g(n)$, हमें $g(\Assign{\prime}{N}(n)) =
   \Assign{\prime}{M}(g(n))$ मिलता है।
-\item $g(\Assign{+}{N}(n,m)) = g(n+m)$, क्योंकि $+$,
-  ~$\Struct{N}$ में~$\Nat$ पर योग-फलन है। फिर
+\item $g(\Assign{+}{N}(n,m)) = g(n+m)$, क्योंकि $+$,~$\Struct{N}$ में~$\Nat$ पर योग-फलन है। फिर
   $g(n+m) =
   \Value{\num{n+m}}{M}$,~$g$ की परिभाषा से। किंतु $\Th{Q} \Proves
   \num{n+m} = (\num{n} + \num{m})$, इसलिए $\Value{\num{n+m}}{M} =
@@ -138,13 +134,11 @@ $\Struct{M}$, $\num{n}$ के बारे में कम-से-कम क�
 
 \begin{prop}
 \ollabel{prop:thq-unique-iso} यदि $\Struct{M}$ मानक है, तो
-\olref{prop:thq-standard} के प्रमाण में दिया गया $g$,~$\Struct{N}$ से
-~$\Struct{M}$ तक की एकमात्र समरूपता है।
+\olref{prop:thq-standard} के प्रमाण में दिया गया $g$,~$\Struct{N}$ से~$\Struct{M}$ तक की एकमात्र समरूपता है।
 \end{prop}
 
 \begin{proof}
-मान लें कि $h\colon \Nat \to \Domain{M}$,~$\Struct{N}$ और
-~$\Struct{M}$ के बीच एक समरूपता है। हम दिखाते हैं कि $g = h$,~$n$ पर आगमन
+मान लें कि $h\colon \Nat \to \Domain{M}$,~$\Struct{N}$ और~$\Struct{M}$ के बीच एक समरूपता है। हम दिखाते हैं कि $g = h$,~$n$ पर आगमन
 द्वारा। यदि $n = 0$, तो
 $g(0) = \Assign{\Obj{0}}{M}$,~$g$ की परिभाषा से। किंतु $h$ समरूपता है,
 इसलिए $h(0) =
@@ -174,8 +168,7 @@ $\Assign{\Obj{0}}{M}$ और $\Assign{\prime}{M}$ के रूप में च
 प्रतिरूप में केवल वे फलन~$s\colon M \to M \setminus \{z\}$, जो
 !!{injective} और !!{surjective} दोनों हों,~$\Assign{\prime}{M}$ के लिए
 उपयुक्त हैं। $s$ के परास में~$z$ नहीं हो सकता, क्योंकि अन्यथा
-$\lforall[x][\eq/[\Obj 0][x']]$ असत्य होता। वह !!{sentence}
-~$\Struct{N}$ में सत्य है, इसलिए $\Struct{M}$ को भी उसे सत्य बनाना होगा।
+$\lforall[x][\eq/[\Obj 0][x']]$ असत्य होता। वह !!{sentence}~$\Struct{N}$ में सत्य है, इसलिए $\Struct{M}$ को भी उसे सत्य बनाना होगा।
 फलन~$s$ को !!{injective} होना चाहिए, क्योंकि परवर्ती फलन
 $\Assign{\prime}{N}$,~$\Struct{N}$ में ऐसा है, और
 $\Assign{\prime}{N}$ का !!{injective} होना~$\Struct{N}$ में सत्य
@@ -183,8 +176,7 @@ $\Assign{\prime}{N}$ का !!{injective} होना~$\Struct{N}$ में �
 !!{surjective} भी होना चाहिए, क्योंकि अन्यथा कोई
 $x \in M \setminus \{z\}$ ऐसा होता जो~$s$ के प्रांत में न होता, अर्थात्
 !!{sentence} $\lforall[x][(\eq[x][\Obj 0] \lor
-\lexists[y][\eq[y'][x]])]$,~$\Struct{M}$ में असत्य होता---जबकि वह
-~$\Struct{N}$ में सत्य है।
+\lexists[y][\eq[y'][x]])]$,~$\Struct{M}$ में असत्य होता---जबकि वह~$\Struct{N}$ में सत्य है।
 \end{explain}
 
 
