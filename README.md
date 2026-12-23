@@ -4,6 +4,8 @@
 
 **[संपूर्ण पाठ डाउनलोड करें (PDF)](https://github.com/KokunoYumeto/open-logic-hi/releases/latest/download/open-logic-complete-hi.pdf)**
 
+यही किताब बोलचाल की हिंदी में भी है: https://github.com/KokunoYumeto/OpenLogic-hi-bolchal
+
 **पाठ्यपुस्तकें:**
 
 - _[समुच्चय, तर्कशास्त्र, संगणना](textbooks/sets-logic-computation)_, रिचर्ड ज़ैक की _Sets, Logic, Computation_ का अनुवाद: [स्क्रीन संस्करण (PDF)](https://github.com/KokunoYumeto/open-logic-hi/releases/latest/download/slc-screen-hi.pdf), [मुद्रण संस्करण (PDF)](https://github.com/KokunoYumeto/open-logic-hi/releases/latest/download/slc-print-hi.pdf), [आवरण (PDF)](https://github.com/KokunoYumeto/open-logic-hi/releases/latest/download/slc-print-cover-hi.pdf)।
