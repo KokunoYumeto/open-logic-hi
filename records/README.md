@@ -30,4 +30,6 @@ In the text the terms are tokens (`!!{formula}s` and so on), which print the wor
 
 A second look on the same day, at the words beside the tokens and at the textbooks' own texts (introductions and summaries), gave 28 more places: a word in the wrong gender beside a token (ऐसी संरचना, but ऐसा सत्य-मूल्यांकन), four headings, three lists of symbols, and twelve plurals in the textbooks.
 
-- `case_forms_changes.tsv`: one row for each place (395 rows): the file, the line, and the text before and after, with one word on each side.
+A comparison with the English, paragraph by paragraph, then gave 136 more places in 40 files: a singular token stood before a postposition where the English has the plural ("a set of sentences" was वाक्य का समुच्चय, now वाक्यों का समुच्चय), most of them in the chapters on incompleteness, on second-order logic and on the size of sets.
+
+- `case_forms_changes.tsv`: one row for each place (531 rows): the file, the line, and the text before and after, with one word on each side.
