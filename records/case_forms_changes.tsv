@@ -357,3 +357,40 @@ textbooks/sequents-proofs-types/spt-config.sty	51	% - `derive`: derive in a calc
 textbooks/sequents-proofs-types/spt-config.sty	52	% - `derivable`: derivable in a calculus, provable \settexttoken{derivable}{सिद्ध-योग्य}{सिद्ध-योग्य}[सिद्ध-योग्य][सिद्ध-योग्य]\definetoken{a}{derivable}{}\definetoken{A}{derivable}{} %	% around them agree with the feminine noun, and the Hindi word for "proof" %
 textbooks/sequents-proofs-types/spt-config.sty	53	% - `derivability`: derivability in a calculus, provability \settexttoken{derivability}{सिद्धता}{सिद्धता}[सिद्धता][सिद्धता]\definetoken{a}{derivability}{}\definetoken{A}{derivability}{} % - `nonderivability`: derivability in a calculus, unprovability \settexttoken{nonderivability}{असिद्धता}{असिद्धता}[असिद्धता][असिद्धता]\definetoken{a}{nonderivability}{}\definetoken{A}{nonderivability}{} %	% is masculine. %
 textbooks/set-theory/settheory-config.sty	6	अनंत]\definetoken{a}{denumerable}{}\definetoken{A}{denumerable}{} \settexttoken{element}{सदस्य}{सदस्यों}[सदस्य][सदस्यों]\definetoken{a}{element}{}\definetoken{A}{element}{}	अनंत]\definetoken{a}{denumerable}{}\definetoken{A}{denumerable}{} \settexttoken{element}{सदस्य}{सदस्य}[सदस्य][सदस्य]\definetoken{a}{element}{}\definetoken{A}{element}{}
+content/computability/recursive-functions/introduction.tex	30	समुच्चय की !!a{element}	समुच्चय का !!a{element}
+content/computability/recursive-functions/introduction.tex	32	संबंध की !!a{element}	संबंध का !!a{element}
+content/first-order-logic/completeness/construction-of-model.tex	28	हम ऐसी !!a{valuation}	हम ऐसा !!a{valuation}
+content/first-order-logic/completeness/construction-of-model.tex	29	सत्य बनाती है।	सत्य बनाता है।
+content/first-order-logic/completeness/outline.tex	43	c_{k_i}$)।}{% ऐसी !!a{valuation}~$\pAssign{v}$	c_{k_i}$)।}{% ऐसा !!a{valuation}~$\pAssign{v}$
+content/first-order-logic/completeness/outline.tex	43	!!a{valuation}~$\pAssign{v}$ चुननी है	!!a{valuation}~$\pAssign{v}$ चुनना है
+content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex	11	\olsection{मुक्त \printtoken{P}{variable} और	\olsection{मुक्त \printtoken{S}{variable} और
+content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex	11	और \printtoken{P}{sentence}} \begin{defn}[!!a{variable}	और \printtoken{S}{sentence}} \begin{defn}[!!a{variable}
+content/first-order-logic/syntax-and-semantics/subformulas.tex	11	\olfileid[hi]{fol}{syn}{sbf} \olsection{\printtoken{P}{subformula}} \begin{explain}	\olfileid[hi]{fol}{syn}{sbf} \olsection{\printtoken{S}{subformula}} \begin{explain}
+content/first-order-logic/syntax-and-semantics/terms-formulas.tex	11	तथा \printtoken{P}{formula}} प्रथम-कोटि	तथा \printtoken{S}{formula}} प्रथम-कोटि
+content/incompleteness/introduction/definitions.tex	73	प्रत्येक ऐसे !!{structure}	प्रत्येक ऐसी !!{structure}
+content/incompleteness/introduction/definitions.tex	74	संतुष्ट करता है।	संतुष्ट करती है।
+content/model-theory/models-of-arithmetic/standard-models.tex	162	!!a{bijection} होती है,	!!a{bijection} होता है,
+content/second-order-logic/syntax-and-semantics/introduction.tex	14	उसके !!{constant}, !!{function} और	उसके !!{constant}s, !!{function}s और
+content/second-order-logic/syntax-and-semantics/introduction.tex	14	और !!{predicate} चिह्नों को	और !!{predicate}s को
+content/second-order-logic/syntax-and-semantics/introduction.tex	19	उसके !!{constant}, !!{function} और	उसके !!{constant}s, !!{function}s और
+content/second-order-logic/syntax-and-semantics/introduction.tex	19	और !!{predicate} चिह्नों की	और !!{predicate}s की
+content/second-order-logic/syntax-and-semantics/terms-formulas.tex	11	और \printtoken{P}{formula}} प्रथम-कोटि	और \printtoken{S}{formula}} प्रथम-कोटि
+content/second-order-logic/syntax-and-semantics/terms-formulas.tex	35	उसके !!{constant}, !!{function} और	उसके !!{constant}s, !!{function}s और
+content/second-order-logic/syntax-and-semantics/terms-formulas.tex	35	और !!{predicate} चिह्नों की	और !!{predicate}s की
+content/sets-functions-relations/size-of-sets/comparing-size.tex	113	एक की !!a{element}	एक का !!a{element}
+content/sets-functions-relations/size-of-sets/comparing-size.tex	113	दूसरे की नहीं।	दूसरे का नहीं।
+content/turing-machines/undecidability/trakhtenbrot.tex	63	हम ऐसा परिमित	हम ऐसी परिमित
+content/turing-machines/undecidability/trakhtenbrot.tex	65	संतुष्ट करता है	संतुष्ट करती है
+content/turing-machines/undecidability/trakhtenbrot.tex	66	ताकि ऐसे !!{structure} अपवर्जित	ताकि ऐसी !!{structure}s अपवर्जित
+textbooks/boxes-and-diamonds/include/introduction.tex	84	अभिगृहीतीय !!{derivation}s, संबंधात्मक	अभिगृहीतीय !!{derivation}यों, संबंधात्मक
+textbooks/incompleteness-computability/include/ce-theories.tex	34	और !!{derivation}s के	और !!{derivation}यों के
+textbooks/incompleteness-computability/include/ce-theories.tex	42	किंतु !!{variable}s, !!{constant}s आदि	किंतु !!{variable}, !!{constant} आदि
+textbooks/incompleteness-computability/include/preface.tex	133	निगमन !!{derivation}s के	निगमन !!{derivation}यों के
+textbooks/incompleteness-computability/include/preface.tex	136	अभिगृहीतीय !!{derivation}s के	अभिगृहीतीय !!{derivation}यों के
+textbooks/incompleteness-computability/include/preface.tex	150	और !!{derivation}s के	और !!{derivation}यों के
+textbooks/incompleteness-computability/include/summary-3.tex	5	या !!{derivation}s से	या !!{derivation}यों से
+textbooks/incompleteness-computability/include/summary-3.tex	6	और !!{derivation}s से	और !!{derivation}यों से
+textbooks/incompleteness-computability/include/summary-3.tex	18	प्रकार, !!{derivation}s के	प्रकार, !!{derivation}यों के
+textbooks/intermediate-logic/include/summary-16.tex	5	या !!{derivation}s से	या !!{derivation}यों से
+textbooks/intermediate-logic/include/summary-16.tex	6	और !!{derivation}s से	और !!{derivation}यों से
+textbooks/intermediate-logic/include/summary-16.tex	18	प्रकार, !!{derivation}s के	प्रकार, !!{derivation}यों के

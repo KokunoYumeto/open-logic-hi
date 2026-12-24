@@ -28,4 +28,6 @@ After the full reading, each point of the edition's term list (one sense of his 
 
 In the text the terms are tokens (`!!{formula}s` and so on), which print the word that the configuration sets. The plural tokens print one form, either the one before a postposition (सूत्रों) or the one of the subject (व्युत्पत्तियाँ), and in 320 places the sentence needs the other. These places were corrected on 24 December 2026 by Claude Opus 5.6 (Anthropic) at effort max, with 15 headings, ten sentences that had the noun twice beside a reference, and the settings of *Sequents, Proofs, Types*, where "derivation" is now व्युत्पत्ति as in the complete text.
 
-- `case_forms_changes.tsv`: one row for each place (358 rows): the file, the line, and the text before and after, with one word on each side.
+A second look on the same day, at the words beside the tokens and at the textbooks' own texts (introductions and summaries), gave 28 more places: a word in the wrong gender beside a token (ऐसी संरचना, but ऐसा सत्य-मूल्यांकन), four headings, three lists of symbols, and twelve plurals in the textbooks.
+
+- `case_forms_changes.tsv`: one row for each place (395 rows): the file, the line, and the text before and after, with one word on each side.
